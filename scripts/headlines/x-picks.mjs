@@ -1,9 +1,13 @@
 import fs from "node:fs";
 import allowlist from "./x-allowlist.json" with { type: "json" };
 import { echoesHeadline, wordCount } from "./copy.mjs";
+import { BIO_TOPIC } from "./lab-feeds.mjs";
 
 const HANDLES = new Set(allowlist.handles.map((handle) => handle.toLowerCase()));
 const HOSTS = allowlist.linkedHosts.map((host) => host.toLowerCase());
+export const PASSIVE_HANDLES = new Set(
+  (Array.isArray(allowlist.passiveHandles) ? allowlist.passiveHandles : []).map((handle) => String(handle).toLowerCase()),
+);
 const KINDS = new Set(["paper", "approval", "model", "other"]);
 const BLURB_SOURCES = new Set(["page-description", "abstract", "crossref"]);
 const DOI = /^10\.\d{4,9}\/\S+$/;
@@ -64,6 +68,15 @@ export function hostAllowed(value) {
   return HOSTS.some((allowed) => host === allowed || host.endsWith(`.${allowed}`));
 }
 
+export function isPassiveHandle(handle) {
+  const key = String(handle || "").replace(/^@/, "").trim().toLowerCase();
+  return Boolean(key) && PASSIVE_HANDLES.has(key);
+}
+
+export function passiveTopicMatch(headline, blurb) {
+  return BIO_TOPIC.test(String(headline || "")) || BIO_TOPIC.test(String(blurb || ""));
+}
+
 export function xAccountHandle(item) {
   if (item?.scout_source !== "x" && !item?.x_handle) return "";
   const explicit = String(item?.x_handle || "").replace(/^@/, "").trim();
@@ -91,6 +104,8 @@ export function xPickItems(file, existingUrls = []) {
     if (!/^https:\/\/(?:x|twitter)\.com\/[^/]+\/status\/\d+/.test(postUrl)) continue;
     if (!hostAllowed(linkedUrl) || !KINDS.has(kind)) continue;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(postedAt) || !headline || !blurb) continue;
+    const passive = isPassiveHandle(handleKey);
+    if (passive && !passiveTopicMatch(headline, blurb)) continue;
     if (wordCount(blurb) > 30) continue;
     if (echoesHeadline(headline, blurb)) continue;
     if (pick.blurbSource != null && !BLURB_SOURCES.has(pick.blurbSource)) continue;
@@ -112,6 +127,7 @@ export function xPickItems(file, existingUrls = []) {
       rule: "x-pick",
       adjustments: [],
       x_handle: handleKey,
+      ...(passive ? { passive: true, deferTop: true } : {}),
       dedupe_key: `linked:${key}:${handleKey}`,
       linked_url: linkedUrl,
       ...(pick.doi ? { doi: String(pick.doi) } : {}),

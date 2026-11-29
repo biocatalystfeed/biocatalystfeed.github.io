@@ -6,7 +6,7 @@ import test from "node:test";
 import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
-import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, assignLead, breakingBoost, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
+import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
 import { echoesHeadline, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
@@ -1625,6 +1625,101 @@ test("Huberman Lab and Peter Diamandis accounts are allowed", () => {
   for (const host of ["hubermanlab.com", "diamandis.com"]) assert.ok(allow.linkedHosts.includes(host), host);
   assert.equal(hostAllowed("https://www.hubermanlab.com/episode/x"), true);
   assert.equal(hostAllowed("https://www.diamandis.com/blog/x"), true);
+});
+
+test("Latent Space is passive and Handshake AI accounts are allowed", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  assert.equal(allow.handles.length, 63);
+  for (const handle of ["latentspacepod", "joinHandshakeAI", "GarrettLord"]) assert.ok(allow.handles.includes(handle), handle);
+  for (const host of ["latent.space", "joinhandshake.com"]) assert.ok(allow.linkedHosts.includes(host), host);
+  assert.equal(allow.linkedHosts.includes("handshake.ai"), false);
+  assert.deepEqual(allow.passiveHandles, ["latentspacepod"]);
+  assert.equal(hostAllowed("https://www.latent.space/p/x"), true);
+  assert.equal(hostAllowed("https://joinhandshake.com/ai/labs/"), true);
+  assert.equal(hostAllowed("https://joinhandshake.com/ai/"), true);
+  assert.equal(hostAllowed("https://handshake.ai/"), false);
+  const pick = (handle, status, headline, blurb, linkedUrl, postedAt = "2026-11-28") => ({
+    handle,
+    postUrl: `https://x.com/${handle}/status/${status}`,
+    linkedUrl,
+    postedAt,
+    headline,
+    blurb,
+    kind: "other",
+    blurbSource: "page-description",
+  });
+  const dropped = xPickItems({
+    enabled: true,
+    picks: [pick("latentspacepod", "2128100000000000001", "A new episode on compiler kernels", "The show talks about software tools for engineers.", "https://www.latent.space/p/kernels")],
+  });
+  assert.equal(dropped.length, 0);
+  const kept = xPickItems({
+    enabled: true,
+    picks: [pick("latentspacepod", "2128100000000000002", "A clinical trial for a cancer drug", "The page describes a protein therapy study.", "https://www.latent.space/p/trial")],
+  });
+  assert.equal(kept.length, 1);
+  assert.equal(kept[0].passive, true);
+  assert.equal(kept[0].deferTop, true);
+  assert.equal(kept[0].x_handle, "latentspacepod");
+  for (const handle of ["joinHandshakeAI", "GarrettLord"]) {
+    const plain = xPickItems({
+      enabled: true,
+      picks: [pick(handle, handle === "GarrettLord" ? "2128100000000000004" : "2128100000000000003", "A note on expert evaluations", "The page describes a data project for model labs.", "https://joinhandshake.com/ai/")],
+    });
+    assert.equal(plain.length, 1, handle);
+    assert.equal(plain[0].passive, undefined, handle);
+  }
+  const now = new Date("2026-11-29T12:00:00.000Z");
+  const passiveItem = (id, significance, published_at) => ({
+    id,
+    headline: `Clinical cancer note ${id}`,
+    blurb: "A protein therapy.",
+    source_url: `https://x.com/latentspacepod/status/${id}`,
+    linked_url: `https://www.latent.space/p/${id}`,
+    published_at,
+    significance,
+    scout_source: "x",
+    x_handle: "latentspacepod",
+    passive: true,
+    deferTop: true,
+    drop: false,
+  });
+  const higher = passiveItem("old", 100, "2026-11-28T10:00:00.000Z");
+  const lower = passiveItem("new", 80, "2026-11-29T11:00:00.000Z");
+  const fillers = [
+    ["fill-a", "fda-press"],
+    ["fill-b", "nih-news"],
+    ["fill-c", "deepmind"],
+    ["fill-d", "openai-news"],
+  ].map(([id, scout_source]) => ({
+    id,
+    headline: `Other headline ${id}`,
+    blurb: "A note.",
+    source_url: `https://example.com/${id}`,
+    published_at: "2026-11-28T12:00:00.000Z",
+    significance: 50,
+    scout_source,
+    drop: false,
+  }));
+  const page = selectHeadlines([higher, lower, ...fillers], now);
+  const passiveOnPage = page.filter((item) => item.x_handle === "latentspacepod");
+  assert.equal(passiveOnPage.length, 1);
+  assert.equal(passiveOnPage[0].id, "old");
+  assert.equal(page.slice(0, 4).some((item) => item.x_handle === "latentspacepod"), false);
+  const tied = capPassiveItems([
+    passiveItem("tied-old", 90, "2026-11-20T12:00:00.000Z"),
+    passiveItem("tied-new", 90, "2026-11-28T12:00:00.000Z"),
+  ]);
+  assert.equal(tied.filter((item) => item.x_handle === "latentspacepod").length, 1);
+  assert.equal(tied.find((item) => item.x_handle === "latentspacepod").id, "tied-new");
+  assert.equal(capPassiveItems([higher, lower], []).length, 2);
+  const fresh = "2026-11-29T11:00:00.000Z";
+  const passiveScore = rankScore({ significance: 100, published_at: fresh, passive: true, scout_source: "x", x_handle: "latentspacepod" }, now);
+  assert.equal(passiveScore, 100 * recencyFactor(fresh, now));
+  assert.ok(rankScore({ significance: 100, published_at: fresh, scout_source: "fda-press" }, now) > passiveScore);
+  const placed = assignLead(page, {}, now);
+  assert.equal(placed.items.slice(0, 4).some((item) => item.x_handle === "latentspacepod"), false);
+  assert.notEqual(placed.items[0]?.x_handle, "latentspacepod");
 });
 
 test("Searching stays hidden once a search result is shown", () => {

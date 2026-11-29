@@ -59,7 +59,10 @@
     "lifebiosciences",
     "JoinLifespan",
     "hubermanlab",
-    "PeterDiamandis"
+    "PeterDiamandis",
+    "latentspacepod",
+    "joinHandshakeAI",
+    "GarrettLord"
   ],
   "linkedHosts": [
     "doi.org",
@@ -105,6 +108,11 @@
     "lifebiosciences.com",
     "sinclair.hms.harvard.edu",
     "hubermanlab.com",
-    "diamandis.com"
+    "diamandis.com",
+    "latent.space",
+    "joinhandshake.com"
+  ],
+  "passiveHandles": [
+    "latentspacepod"
   ]
 }
