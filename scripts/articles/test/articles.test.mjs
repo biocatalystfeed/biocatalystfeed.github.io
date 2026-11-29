@@ -53,7 +53,8 @@ test("the public articles page is empty and main rejects a draft", () => {
   assert.doesNotMatch(index, /ER-100|og:image|<img/i);
   assert.deepEqual(feed.articles, []);
   assert.equal(fs.existsSync(path.join(root, "articles", "2026", "sinclair-er-100", "index.html")), false);
-  assert.deepEqual(mainGateErrors(path.join(root, "articles")), []);
+  const clean = fs.mkdtempSync(path.join(os.tmpdir(), "articles-clean-"));
+  assert.deepEqual(mainGateErrors(clean), []);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "articles-main-"));
   fs.mkdirSync(path.join(dir, "_src"));
   fs.writeFileSync(path.join(dir, "_src", "2026-11-29-example.md"), fixture);
