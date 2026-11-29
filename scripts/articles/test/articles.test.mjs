@@ -46,13 +46,20 @@ sources:
 The speaker said "a short quote" in the episode [1].
 `;
 
-test("the public articles page is empty and main rejects a draft", () => {
+test("the published Sinclair explainer is public and main rejects a draft", () => {
   const index = fs.readFileSync(path.join(root, "articles", "index.html"), "utf8");
+  const page = fs.readFileSync(path.join(root, "articles", "2026", "sinclair-er-100", "index.html"), "utf8");
   const feed = JSON.parse(fs.readFileSync(path.join(root, "articles", "feed.json"), "utf8"));
-  assert.match(index, /No articles yet\./);
-  assert.doesNotMatch(index, /ER-100|og:image|<img/i);
-  assert.deepEqual(feed.articles, []);
-  assert.equal(fs.existsSync(path.join(root, "articles", "2026", "sinclair-er-100", "index.html")), false);
+  assert.match(index, /\/articles\/2026\/sinclair-er-100\//);
+  assert.match(page, /Where the evidence stands: In human trials — ER-100 is in a registered Phase 1 safety trial/);
+  assert.match(page, /Informational only, not medical advice\./);
+  assert.match(page, /Age reversal is in humans now\./);
+  assert.doesNotMatch(page, /og:image|Reviewer notes|<img/i);
+  assert.equal(feed.articles.length, 1);
+  assert.equal(feed.articles[0].url, "/articles/2026/sinclair-er-100/");
+  assert.equal(feed.articles[0].status, "approved");
+  assert.equal(fs.readdirSync(path.join(root, "articles", "_src")).some((name) => name.endsWith(".review.md")), false);
+  assert.deepEqual(mainGateErrors(path.join(root, "articles")), []);
   const clean = fs.mkdtempSync(path.join(os.tmpdir(), "articles-clean-"));
   assert.deepEqual(mainGateErrors(clean), []);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "articles-main-"));
@@ -64,8 +71,55 @@ test("the public articles page is empty and main rejects a draft", () => {
   assert.ok(blocked.some((error) => /\.review\.md/.test(error)));
   const doc = splitDocument(fixture);
   assert.deepEqual(articleErrors(doc), []);
-  doc.data.status = "approved";
-  assert.ok(articleErrors(doc).some((error) => /audio_checked/.test(error)));
+});
+
+test("an approved article needs an audio check or an accepted official transcript", () => {
+  const audio = splitDocument(fixture);
+  audio.data.status = "approved";
+  audio.data.claim.audio_checked = true;
+  assert.deepEqual(articleErrors(audio), []);
+
+  const transcript = splitDocument(fixture);
+  transcript.data.status = "approved";
+  transcript.data.quote_verification = "official_transcript_accepted_by_publisher";
+  transcript.data.quote_verification_date = "2026-11-29";
+  assert.equal(transcript.data.claim.audio_checked, false);
+  assert.deepEqual(articleErrors(transcript), []);
+
+  const refused = (mutate) => {
+    const doc = splitDocument(fixture);
+    doc.data.status = "approved";
+    mutate(doc.data);
+    return articleErrors(doc);
+  };
+  for (const errors of [
+    refused(() => {}),
+    refused((data) => {
+      data.quote_verification = "publisher_notes";
+      data.quote_verification_date = "2026-11-29";
+    }),
+    refused((data) => {
+      data.quote_verification = "official_transcript_accepted_by_publisher";
+    }),
+    refused((data) => {
+      data.quote_verification = "official_transcript_accepted_by_publisher";
+      data.quote_verification_date = "November 29, 2026";
+    }),
+  ]) {
+    assert.ok(errors.some((error) => /audio_checked: true or quote_verification/.test(error)));
+  }
+
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "articles-approval-"));
+  fs.mkdirSync(path.join(dir, "_src"));
+  const unverified = fixture.replace("status: draft", "status: approved");
+  fs.writeFileSync(path.join(dir, "_src", "2026-11-29-example.md"), unverified);
+  assert.ok(mainGateErrors(dir).some((error) => /quote_verification/.test(error)));
+  const accepted = unverified.replace(
+    "audio_checked: false",
+    "audio_checked: false\nquote_verification: official_transcript_accepted_by_publisher\nquote_verification_date: 2026-11-29",
+  );
+  fs.writeFileSync(path.join(dir, "_src", "2026-11-29-example.md"), accepted);
+  assert.deepEqual(mainGateErrors(dir), []);
 });
 
 test("the builder renders an approved article and skips a draft", () => {
@@ -79,6 +133,12 @@ test("the builder renders an approved article and skips a draft", () => {
   fs.writeFileSync(path.join(src, "2026-11-28-kept.md"), approved.replace("date: 2026-11-29", "date: 2026-11-28"));
   assert.deepEqual(checkDirectory(src), []);
   const articles = buildArticles({ srcDir: src, outDir: out });
+  const draftOnly = path.join(dir, "draft-only");
+  const emptyOut = path.join(dir, "empty");
+  fs.mkdirSync(draftOnly);
+  fs.writeFileSync(path.join(draftOnly, "2026-11-29-example.md"), fixture);
+  assert.equal(buildArticles({ srcDir: draftOnly, outDir: emptyOut }).length, 0);
+  assert.match(fs.readFileSync(path.join(emptyOut, "index.html"), "utf8"), /No articles yet\./);
   assert.equal(articles.length, 1);
   assert.equal(fs.existsSync(path.join(out, "2026", "example", "index.html")), false);
   const html = fs.readFileSync(path.join(out, "2026", "kept", "index.html"), "utf8");
