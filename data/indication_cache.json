@@ -1,0 +1,19 @@
+{
+  "schema": "biocat-indication-cache/1",
+  "entries": {
+    "NDA221283": {
+      "applicationNumber": "NDA221283",
+      "brand": "Ekitna",
+      "generic": "bezuclastinib",
+      "indication": "adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib",
+      "classPhrase": "a KIT inhibitor",
+      "combo": "sunitinib",
+      "source": "fda-label-document",
+      "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221283Orig1s000ltr.pdf",
+      "labelUrl": "https://www.cogentbio.com/wp-content/uploads/ekitna-label.pdf",
+      "fdaNoticeUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
+      "tried": ["openfda-label-application", "openfda-label-name", "fda-label-document"],
+      "unpublished": false
+    }
+  }
+}

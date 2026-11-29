@@ -603,7 +603,7 @@ export function enforceTopSlots(items, now = new Date()) {
   const deferred = [];
   const rest = [];
   for (const item of items || []) {
-    if (youngEnough(item, now) && top.length < TOP_SLOT_COUNT) top.push(item);
+    if (!item?.deferTop && youngEnough(item, now) && top.length < TOP_SLOT_COUNT) top.push(item);
     else if (top.length < TOP_SLOT_COUNT) deferred.push(item);
     else rest.push(item);
   }

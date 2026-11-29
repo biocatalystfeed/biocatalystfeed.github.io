@@ -339,8 +339,8 @@
   "items": [
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "FDA approves Cogent Biosciences' Ekitna (bezuclastinib), a new molecular entity",
-      "blurb": "Cogent Biosciences Inc received approval of a new molecular entity on Nov 24. Application NDA 221283.",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
       "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
       "source_type": "regulator",
       "source_name": "FDA Drugs@FDA (openFDA)",

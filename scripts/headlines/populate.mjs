@@ -84,7 +84,7 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
     user_agent: USER_AGENT,
     ranking: "scripts/headlines/ranking.mjs",
     sources,
-    items: placed.items.map(({ drop, dedupe_key, x_handle, doi, ...item }) => item),
+    items: placed.items.map(({ drop, dedupe_key, x_handle, doi, deferTop, ...item }) => item),
     leadState: placed.state,
   };
 }

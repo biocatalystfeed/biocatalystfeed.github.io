@@ -3,6 +3,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { promisify } from "node:util";
+import { fileURLToPath } from "node:url";
 import {
   adcomCopy,
   areaFromClass,
@@ -10,7 +11,6 @@ import {
   emaCopy,
   fdaApprovalCopy,
   healthCanadaCopy,
-  indicationPhrase,
   orangeCopy,
   metaDescription,
   natureNewsTrial,
@@ -19,10 +19,12 @@ import {
   safeItems,
   trialCopy,
 } from "./copy.mjs";
+import { applicationKey, loadIndicationCache, lookupIndication, saveIndicationCache } from "./indication.mjs";
 import { MORE_SOURCES } from "./more-sources.mjs";
 import { addDays, isoFromDmy, isoFromMdy, isoFromUs, isoFromYmd, parseCsv, titleCaseCaps } from "./text.mjs";
 
 const execFileAsync = promisify(execFile);
+const moduleRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
 const OPENFDA = "https://api.fda.gov";
 const DRUGSFDA = "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=";
@@ -68,7 +70,7 @@ function namesOf(application, labels) {
   }
   const brand = titleCaseCaps(brands[0] || "");
   const ingredient = titleCaseCaps(ingredients[0] || "");
-  const key = String(application.application_number || "").replace(/\s+/g, "");
+  const key = applicationKey(application.application_number);
   const extra = labels?.get?.(key) || {};
   const epc = areaFromClass((application.openfda?.pharm_class_epc || [])[0] || "");
   return {
@@ -79,6 +81,11 @@ function namesOf(application, labels) {
     dosage,
     indication: extra.indication || "",
     area: extra.area || epc,
+    classPhrase: extra.classPhrase || "",
+    combo: extra.combo || "",
+    mechanism: extra.mechanism || "",
+    moa: extra.moa || "",
+    epc: extra.epc || epc,
   };
 }
 
@@ -123,6 +130,11 @@ export function drugsfdaItems(applications, today, labels = new Map()) {
         published,
         indication: named.indication,
         area: named.area,
+        classPhrase: named.classPhrase,
+        combo: named.combo,
+        mechanism: named.mechanism,
+        moa: named.moa,
+        epc: named.epc,
         route: named.route,
         dosage: named.dosage,
       });
@@ -134,6 +146,7 @@ export function drugsfdaItems(applications, today, labels = new Map()) {
         id,
         headline: copy.headline,
         blurb: copy.blurb,
+        ...(copy.deferTop ? { deferTop: true } : {}),
         source_url: drugsFdaUrl(application.application_number),
         source_type: "regulator",
         source_name: "FDA Drugs@FDA (openFDA)",
@@ -651,28 +664,54 @@ async function openFdaSearch(polite, pathName, search, { pages = 8, limit = 100 
   return out;
 }
 
-async function labelFacts(polite, applicationNumbers) {
+async function labelFacts(polite, applications, cache) {
   const map = new Map();
-  const apps = [...new Set(applicationNumbers.map((value) => String(value || "").replace(/\s+/g, "")).filter(Boolean))].slice(0, 40);
-  for (let i = 0; i < apps.length; i += 4) {
-    const chunk = apps.slice(i, i + 4);
-    const search = `(${chunk.map((value) => `openfda.application_number:${value}`).join("+OR+")})`;
-    const url = `${OPENFDA}/drug/label.json?search=${search}&limit=${chunk.length}`;
-    let payload = null;
-    try {
-      payload = await polite.getJson(url);
-    } catch {
-      continue;
-    }
-    for (const rec of payload?.results || []) {
-      const indication = indicationPhrase((rec.indications_and_usage || [])[0] || "");
-      const area = areaFromClass((rec.openfda?.pharm_class_epc || [])[0] || "");
-      for (const num of rec.openfda?.application_number || []) {
-        map.set(String(num).replace(/\s+/g, ""), { indication, area });
-      }
+  const rows = applications.slice(0, 40);
+  let documentFetches = 0;
+  for (const row of rows) {
+    const found = await lookupIndication({
+      applicationNumber: row.number,
+      brand: row.brand,
+      generic: row.generic,
+    }, {
+      cache,
+      fetchJson: async (url) => {
+        try {
+          return await polite.getJson(url);
+        } catch {
+          return null;
+        }
+      },
+      fetchText: async (step) => {
+        if (documentFetches >= 2) return null;
+        documentFetches += 1;
+        return fetchApprovalDocument(polite, step);
+      },
+    });
+    if (found?.indication) {
+      map.set(applicationKey(row.number), {
+        indication: found.indication,
+        area: found.classPhrase || "",
+        classPhrase: found.classPhrase || "",
+        combo: found.combo || "",
+      });
     }
   }
   return map;
+}
+
+async function fetchApprovalDocument(polite, step) {
+  const number = String(step.applicationNumber || "").replace(/\D/g, "");
+  if (!number || step.kind === "sponsor-press") return null;
+  const url = `https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=${number}`;
+  let html = "";
+  try {
+    const buf = await polite.getBuffer(url, { timeout: 45000 });
+    html = buf ? buf.toString("utf8") : "";
+  } catch {
+    return null;
+  }
+  return html ? { text: html.replace(/<[^>]+>/g, " "), url } : null;
 }
 
 async function fetchDrugsfda(ctx) {
@@ -683,25 +722,34 @@ async function fetchDrugsfda(ctx) {
   const prelim = drugsfdaItems(applications, ctx.today);
   const byDate = [...prelim].sort((a, b) => (a.published_at < b.published_at ? 1 : a.published_at > b.published_at ? -1 : 0));
   const preferred = byDate.filter((row) => row.rule === "fda-nme" || row.rule === "fda-bla");
-  const numbers = [];
+  const queries = [];
   const seen = new Set();
   for (const row of [...preferred, ...byDate]) {
-    const num = String(row.id.split(":")[1] || "").replace(/\s+/g, "");
+    const num = applicationKey(row.id.split(":")[1] || "");
     if (!num || seen.has(num)) continue;
     seen.add(num);
-    numbers.push(num);
-    if (numbers.length >= 40) break;
+    const application = applications.find((item) => applicationKey(item.application_number) === num) || {};
+    const product = (application.products || [])[0] || {};
+    queries.push({
+      number: num,
+      brand: product.brand_name || "",
+      generic: (product.active_ingredients || [])[0]?.name || "",
+    });
+    if (queries.length >= 40) break;
   }
+  const cacheFile = path.join(moduleRoot, "data", "indication_cache.json");
+  const cache = loadIndicationCache(cacheFile);
   let labels = new Map();
   try {
-    labels = await labelFacts(ctx.polite, numbers);
+    labels = await labelFacts(ctx.polite, queries, cache);
+    saveIndicationCache(cacheFile, cache);
   } catch {
     labels = new Map();
   }
   const withLabels = labels.size ? drugsfdaItems(applications, ctx.today, labels) : prelim;
   return {
     items: withLabels,
-    note: `openFDA drugsfda applications with an approval dated ${from} to ${to}, filtered locally to the matching submission. Indication text is copied only when an openFDA label indications_and_usage field, or an EPC class, is present (${labels.size} labels matched).`,
+    note: `openFDA drugsfda applications with an approval dated ${from} to ${to}, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (${labels.size} labels matched). An approval with no indication is kept below the top slots.`,
   };
 }
 
