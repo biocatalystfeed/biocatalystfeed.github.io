@@ -55,9 +55,14 @@ test("the published Sinclair explainer is public and main rejects a draft", () =
   assert.match(page, /Informational only, not medical advice\./);
   assert.match(page, /Age reversal is in humans now\./);
   assert.doesNotMatch(page, /og:image|Reviewer notes|<img/i);
-  assert.equal(feed.articles.length, 1);
-  assert.equal(feed.articles[0].url, "/articles/2026/sinclair-er-100/");
-  assert.equal(feed.articles[0].status, "approved");
+  const sinclair = feed.articles.find((article) => article.url === "/articles/2026/sinclair-er-100/");
+  assert.ok(sinclair);
+  assert.equal(sinclair.status, "approved");
+  assert.ok(feed.articles.every((article) => article.status === "approved"));
+  const handshake = fs.readFileSync(path.join(root, "articles", "2026", "handshake-ai-wet-lab-data", "index.html"), "utf8");
+  assert.match(handshake, /Where the evidence stands: Unverified — The model scores come from Handshake AI(?:'|&#39;)s own VIALS benchmark/);
+  assert.match(handshake, /Informational only, not medical advice\./);
+  assert.doesNotMatch(handshake, /og:image|Reviewer notes|<img/i);
   assert.equal(fs.readdirSync(path.join(root, "articles", "_src")).some((name) => name.endsWith(".review.md")), false);
   assert.deepEqual(mainGateErrors(path.join(root, "articles")), []);
   const clean = fs.mkdtempSync(path.join(os.tmpdir(), "articles-clean-"));

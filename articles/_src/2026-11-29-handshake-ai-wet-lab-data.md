@@ -17,8 +17,9 @@ claim:
   audio_checked: false
 evidence_stage: "Unverified"
 evidence_note: "The model scores come from Handshake AI's own VIALS benchmark, posted as a preprint that has not been peer reviewed, and the data-supply details are the company's own description on the episode."
-status: draft
-quote_verification: unverified
+status: approved
+quote_verification: official_transcript_accepted_by_publisher
+quote_verification_date: 2026-11-29
 corrections: []
 sources:
   - id: 1

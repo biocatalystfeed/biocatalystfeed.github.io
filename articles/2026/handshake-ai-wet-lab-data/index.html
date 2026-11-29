@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="On a Nov 9 Latent Space episode, Handshake AI&#39;s life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.">
+<link rel="canonical" href="https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Why AI models still struggle to read lab gels, plasmid maps and tissue slides</title>
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/headlines/headlines.css">
+</head>
+<body>
+<header class="mast">
+  <p class="dek"><a href="/articles/">Articles</a></p>
+  <h1>Why AI models still struggle to read lab gels, plasmid maps and tissue slides</h1>
+  <p class="dek">On a Nov 9 Latent Space episode, Handshake AI&#39;s life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.</p>
+  <p class="dek">BioCatalyst Feed staff · 2026-11-29</p>
+</header>
+<main>
+<h3>The claim</h3>
+<p>On the Nov 9, 2026 episode of <em>Latent Space</em>, &quot;What Frontier Labs Buy: A Data Deep Dive with Handshake AI,&quot; two members of Handshake AI&#39;s life sciences team, Nick Magazine and Jonas Mueller, showed examples from VIALS, the company&#39;s benchmark of lab images <a href="#source-1">[1]</a><a href="#source-2">[2]</a>. Their main point was that today&#39;s AI models often misread the everyday images scientists work with, such as protein gels, plasmid maps and tissue slides <a href="#source-2">[2]</a>. Handshake AI is the AI training-data business of Handshake, the career network <a href="#source-1">[1]</a><a href="#source-3">[3]</a>.</p>
+<p>Walking through a gel example, Magazine said these tasks &quot;look very noisy and very complicated, but when you fundamentally understand just what the question is asking, they simplify quite quickly.&quot; (49:12) <a href="#source-2">[2]</a> The team said that even the top models score around 50% or lower on the benchmark <a href="#source-2">[2]</a>.</p>
+<h3>Why it&#39;s interesting</h3>
+<p>Lab work produces a lot of pictures. Scientists read gels to see which proteins are present, read plasmid maps (circular diagrams of a ring of DNA used to make proteins in the lab) to plan experiments, and read stained tissue slides to judge damage <a href="#source-2">[2]</a>. VIALS collects 161 of these interpretation tasks, drawn from the kinds of images used in biotech work rather than polished figures from papers and textbooks <a href="#source-3">[3]</a><a href="#source-4">[4]</a>.</p>
+<p>The team said the tasks are not especially advanced. They described the topics as upper-undergraduate to graduate level and said the experts who help build the tasks typically take under a minute per task <a href="#source-2">[2]</a>. The benchmark&#39;s authors write that frontier vision-language models &quot;are unable to accurately interpret these scientific images,&quot; while scientists with the right expertise find them straightforward <a href="#source-4">[4]</a>. On the benchmark&#39;s public leaderboard, the highest-scoring of 14 models listed is just under 50% accurate <a href="#source-3">[3]</a>. The paper is a preprint and has not been peer reviewed <a href="#source-4">[4]</a>.</p>
+<h3>What the models get wrong</h3>
+<p>In the gel example, an expert counts a faint band as real, and the correct answer follows from that. The model on screen treated the faint band as absent and gave a different answer <a href="#source-2">[2]</a>. Magazine described the problem as a mix of human judgment, knowing where to look, and visual noise, which he called &quot;a human taste element&quot; (49:57) <a href="#source-2">[2]</a>. In a brain-tumor tissue task, the question asked which two of nine slides showed the most advanced disease state. The team said an expert would pick two slides, while the model picked those two plus a third <a href="#source-1">[1]</a><a href="#source-2">[2]</a>.</p>
+<p>For the plasmid map, the team said one problem sits in how a model turns a picture into something it can reason about. When the team had models first write a description of the image and then answer from that description alone, the descriptions often left out the most important details, for example describing the map as a series of rings without the proportions of each segment <a href="#source-2">[2]</a>. Giving models Python tools for image analysis helped, the team said, but accuracy was still under 60% <a href="#source-2">[2]</a>. They also said models tend to report high confidence even when their answer is wrong <a href="#source-2">[2]</a>.</p>
+<p>Why don&#39;t models learn this from the scientific literature? Magazine said published papers show only a few representative images out of the hundreds or thousands of experiments behind them, so the training data models see is narrow <a href="#source-2">[2]</a>. He said the know-how for reading these images is something &quot;passed down almost by oral tradition by scientists.&quot; (55:02) <a href="#source-2">[2]</a> A Handshake AI team member added that synthetic data made by models was rarely useful for this, because it was &quot;almost never realistic and hard&quot; (1:04:54) <a href="#source-2">[2]</a>.</p>
+<h3>How Handshake AI says it supplies the data</h3>
+<p>Asked how a biology-focused AI lab would get data from Handshake AI, a team member described two routes <a href="#source-2">[2]</a>. The first is wet-lab work: &quot;we&#39;re able to procure, create, um, work with partners to get wet lab work&quot; (1:06:56), which the team said is usually custom and arranged case by case. The short version, in the team member&#39;s words: &quot;if you want it, we can build it.&quot; (1:07:09) <a href="#source-2">[2]</a></p>
+<p>The second route is ready-made material created by experts in Handshake&#39;s network: image artifacts, professional artifacts and text prompts built at large scale to train a specific skill, such as one step of drug discovery or medical imaging work <a href="#source-2">[2]</a>. The benchmark tasks themselves, the team said, are made with experts from the pharmaceutical industry <a href="#source-2">[2]</a>.</p>
+<p>On why a lab would not simply hire a contract research organization (CRO), the team member pointed to volume, trust and expertise. &quot;We work in thousands, if not tens of thousands typically,&quot; they said (1:08:27), adding that labs&#39; needs change weekly or even daily <a href="#source-2">[2]</a>. Their answer was the company&#39;s structure: &quot;the way that Handshake is built is from the ground up. It&#39;s an expert network.&quot; (1:08:51) <a href="#source-2">[2]</a> Handshake&#39;s AI program page describes a community of more than 750,000 students, professionals and experts, including people with PhDs in fields such as chemistry, medicine and cell and molecular biology <a href="#source-5">[5]</a>.</p>
+<h3>What to watch</h3>
+<p>The episode spent about 40 minutes on life sciences, but only a few minutes on how the wet-lab data is actually produced. It did not name partners, describe specific wet-lab datasets, or give figures for the custom work <a href="#source-1">[1]</a><a href="#source-2">[2]</a>. The VIALS dataset and code are public, so outside researchers can test models on it themselves <a href="#source-3">[3]</a><a href="#source-4">[4]</a>. Independent results on the benchmark, and any peer-reviewed version of the paper, would show how well these findings hold up <a href="#source-3">[3]</a><a href="#source-4">[4]</a>.</p>
+<section class="sources">
+  <h2>Sources</h2>
+  <ol>
+<li id="source-1">Latent Space. What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord &amp; Team. <a href="https://latent.space/p/handshake/">https://latent.space/p/handshake/</a></li>
+<li id="source-2">Latent Space. Episode transcript (VTT). <a href="https://rss.beehiiv.com/podcasts/transcriptions/01a1c104-0c36-7bb0-9cd9-d552c4d789a7.vtt">https://rss.beehiiv.com/podcasts/transcriptions/01a1c104-0c36-7bb0-9cd9-d552c4d789a7.vtt</a></li>
+<li id="source-3">Handshake. ATLAS Visual Life Sciences (VIALS) Benchmark. <a href="https://joinhandshake.com/research/benchmarks/vials/">https://joinhandshake.com/research/benchmarks/vials/</a></li>
+<li id="source-4">arXiv. VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences. <a href="https://arxiv.org/abs/2608.21357">https://arxiv.org/abs/2608.21357</a></li>
+<li id="source-5">Handshake. Handshake AI Program. <a href="https://joinhandshake.com/ai/">https://joinhandshake.com/ai/</a></li>
+  </ol>
+</section>
+</main>
+<footer class="foot">
+  <p>Where the evidence stands: Unverified — The model scores come from Handshake AI&#39;s own VIALS benchmark, posted as a preprint that has not been peer reviewed, and the data-supply details are the company&#39;s own description on the episode.</p>
+  <p>Informational only, not medical advice.</p>
+  <p>Corrections: none.</p>
+  <p><a href="mailto:contact@biocat.ai">contact@biocat.ai</a></p>
+</footer>
+</body>
+</html>
