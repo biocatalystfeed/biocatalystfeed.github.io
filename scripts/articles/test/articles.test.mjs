@@ -4,28 +4,67 @@ import os from "node:os";
 import path from "node:path";
 import test from "node:test";
 import { buildArticles } from "../build.mjs";
-import { checkDirectory, checkFile } from "../check.mjs";
+import { checkDirectory, mainGateErrors } from "../check.mjs";
 import { articleErrors, splitDocument } from "../front-matter.mjs";
 import { linkPlan } from "../links.mjs";
 import { buildHeadlines } from "../../headlines/populate.mjs";
 import { eligibleExplainers, explainerItem, explainersFromFeed, placeExplainers } from "../../headlines/bcf-articles.mjs";
 
 const root = path.resolve(import.meta.dirname, "../../..");
-const draftPath = path.join(root, "articles", "_src", "2026-11-29-sinclair-er-100.md");
+const fixture = `---
+type: explainer
+title: "Example explainer"
+dek: "A short dek for the test."
+date: 2026-11-29
+updated: 2026-11-29
+author: "BioCatalyst Feed staff"
+tags: [explainer, example]
+claim:
+  speaker: "A speaker"
+  show: "Huberman Lab"
+  episode_title: "An episode"
+  episode_date: 2026-11-25
+  timestamps: ["01:00"]
+  url: "https://example.com/episode"
+  transcript_source: official
+  audio_checked: false
+evidence_stage: "In human trials"
+evidence_note: "This is a registered test sentence."
+status: draft
+corrections: []
+sources:
+  - id: 1
+    title: "A paper"
+    publisher: "Nature"
+    url: "https://doi.org/10.1000/example"
+    type: paper
+    fetched_at: 2026-11-29
+---
 
-test("the Sinclair draft checks and is not published", () => {
-  assert.deepEqual(checkFile(draftPath), []);
-  assert.equal(fs.existsSync(path.join(root, "articles", "2026", "sinclair-er-100", "index.html")), false);
-  assert.equal(fs.existsSync(path.join(root, "articles", "_src", "2026-11-29-sinclair-er-100.review.md")), true);
+## The claim
+
+The speaker said "a short quote" in the episode [1].
+`;
+
+test("the public articles page is empty and main rejects a draft", () => {
   const index = fs.readFileSync(path.join(root, "articles", "index.html"), "utf8");
   const feed = JSON.parse(fs.readFileSync(path.join(root, "articles", "feed.json"), "utf8"));
   assert.match(index, /No articles yet\./);
   assert.doesNotMatch(index, /ER-100|og:image|<img/i);
   assert.deepEqual(feed.articles, []);
-  const doc = splitDocument(fs.readFileSync(draftPath, "utf8"));
+  assert.equal(fs.existsSync(path.join(root, "articles", "2026", "sinclair-er-100", "index.html")), false);
+  assert.deepEqual(mainGateErrors(path.join(root, "articles")), []);
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "articles-main-"));
+  fs.mkdirSync(path.join(dir, "_src"));
+  fs.writeFileSync(path.join(dir, "_src", "2026-11-29-example.md"), fixture);
+  fs.writeFileSync(path.join(dir, "_src", "2026-11-29-example.review.md"), "notes");
+  const blocked = mainGateErrors(dir);
+  assert.ok(blocked.some((error) => /not approved|is draft/.test(error)));
+  assert.ok(blocked.some((error) => /\.review\.md/.test(error)));
+  const doc = splitDocument(fixture);
+  assert.deepEqual(articleErrors(doc), []);
   doc.data.status = "approved";
-  const errors = articleErrors(doc);
-  assert.ok(errors.some((error) => /audio_checked/.test(error)));
+  assert.ok(articleErrors(doc).some((error) => /audio_checked/.test(error)));
 });
 
 test("the builder renders an approved article and skips a draft", () => {
@@ -33,25 +72,24 @@ test("the builder renders an approved article and skips a draft", () => {
   const src = path.join(dir, "src");
   const out = path.join(dir, "out");
   fs.mkdirSync(src);
-  const draft = fs.readFileSync(draftPath, "utf8");
-  fs.writeFileSync(path.join(src, "2026-11-29-sinclair-er-100.md"), draft);
-  fs.writeFileSync(path.join(src, "2026-11-29-sinclair-er-100.review.md"), "not an article");
-  const approved = draft.replace("status: draft", "status: approved").replace("audio_checked: false", "audio_checked: true").replace("2026-11-29-sinclair-er-100", "kept");
+  fs.writeFileSync(path.join(src, "2026-11-29-example.md"), fixture);
+  fs.writeFileSync(path.join(src, "2026-11-29-example.review.md"), "not an article");
+  const approved = fixture.replace("status: draft", "status: approved").replace("audio_checked: false", "audio_checked: true");
   fs.writeFileSync(path.join(src, "2026-11-28-kept.md"), approved.replace("date: 2026-11-29", "date: 2026-11-28"));
   assert.deepEqual(checkDirectory(src), []);
   const articles = buildArticles({ srcDir: src, outDir: out });
   assert.equal(articles.length, 1);
-  assert.equal(fs.existsSync(path.join(out, "2026", "sinclair-er-100", "index.html")), false);
+  assert.equal(fs.existsSync(path.join(out, "2026", "example", "index.html")), false);
   const html = fs.readFileSync(path.join(out, "2026", "kept", "index.html"), "utf8");
-  assert.match(html, /Where the evidence stands: In human trials — ER-100 is in a registered Phase 1 safety trial/);
+  assert.match(html, /Where the evidence stands: In human trials — This is a registered test sentence\./);
   assert.match(html, /Informational only, not medical advice\./);
   assert.match(html, /mailto:contact@biocat\.ai/);
   assert.doesNotMatch(html, /og:image|Reviewer notes|<img/i);
-  assert.match(fs.readFileSync(path.join(out, "index.html"), "utf8"), /Sinclair says age reversal/);
+  assert.match(fs.readFileSync(path.join(out, "index.html"), "utf8"), /Example explainer/);
 });
 
 test("the checker rejects a missing citation, a long quote, and a banned phrase", () => {
-  const doc = splitDocument(fs.readFileSync(draftPath, "utf8"));
+  const doc = splitDocument(fixture);
   const missing = { ...doc, body: `${doc.body}\n\nThis paragraph names no source.\n` };
   assert.ok(articleErrors(missing).some((error) => /no citation/.test(error)));
   const longQuote = { ...doc, body: `${doc.body}\n\nA speaker said "${"word ".repeat(26).trim()}" in the interview [1].\n` };

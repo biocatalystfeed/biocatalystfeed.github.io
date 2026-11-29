@@ -27,7 +27,11 @@ jobs:
           node-version: "22"
       - name: Check and build articles
         run: |
-          node scripts/articles/check.mjs
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            node scripts/articles/check.mjs --main
+          else
+            node scripts/articles/check.mjs
+          fi
           node scripts/articles/build.mjs
           node --test scripts/articles/test/*.test.mjs
       - name: Commit articles output
