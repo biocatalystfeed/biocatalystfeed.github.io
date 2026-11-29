@@ -12,8 +12,522 @@
       "sourceUrl": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/221283Orig1s000ltr.pdf",
       "labelUrl": "https://www.cogentbio.com/wp-content/uploads/ekitna-label.pdf",
       "fdaNoticeUrl": "https://www.fda.gov/drugs/cancer-approvals/fda-approves-bezuclastinib-combination-sunitinib-advanced-gastrointestinal-stromal-tumors",
-      "tried": ["openfda-label-application", "openfda-label-name", "fda-label-document"],
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document"
+      ],
       "unpublished": false
+    },
+    "NDA220905": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA221325": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA221144": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA221251": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA220936": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA220996": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA220791": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761488": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761501": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA221291": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761298": {
+      "indication": "patients with: Neovascular (Wet) Age-Related Macular Degeneration (AMD) ( 1",
+      "classPhrase": "a vascular endothelial growth factor inhibitor",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "BLA761378": {
+      "indication": "patients with: Neovascular (Wet) Age-Related Macular Degeneration (AMD) (1",
+      "classPhrase": "a these highlights do not include all the information needed to use ahzantive safely and effectively. see full prescribing information for ahzantive. initial u.s. approval: 2024 1 indications and usage ahzantive is indicated for the treatment of: 1.1 neovascular (wet) age-related macular degeneration (amd) 1.2 macular edema following retinal vein occlusion (rvo) 1.3 diabetic macular edema (dme) 1.4 diabetic retinopathy (dr) ahzantive is a vascular endothelial growth factor (vegf) inhibitor indicated for the treatment of patients with: neovascular (wet) age-related macular degeneration (amd) (1.1) macular edema following retinal vein occlusion (rvo) (1.2) diabetic macular edema (dme) (1.3) diabetic retinopathy (dr) (1.4)",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "BLA761382": {
+      "indication": "patients with: • Neovascular (Wet) Age-Related Macular Degeneration (AMD) ( 1",
+      "classPhrase": "a vascular endothelial growth factor inhibitor",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA221276": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA221154": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA220963": {
+      "indication": "peripheral thyrotoxicosis in adults and pediatric patients with monocarboxylate transporter 8 (MCT8)",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA221198": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761481": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761408": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761497": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761463": {
+      "indication": "spinal muscular atrophy (SMA) in adults and pediatric patients 2 years of age and older who are currently",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA218592": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA220359": {
+      "indication": "adults with hormone receptor (HR)-positive, human epidermal growth factor receptor 2 (HER2)-negative, locally",
+      "classPhrase": "a 1 indications and usage etcamah in combination with a cdk4/6 inhibitor (abemaciclib, palbociclib, or ribociclib) is indicated for the treatment of adult patients with hormone receptor (hr)-positive, human epidermal growth factor receptor 2 (her2)-negative, locally advanced or metastatic breast cancer upon detection of esr1 mutation during aromatase inhibitor and cdk4/6 inhibitor therapy, based on an fda-authorized test [see dosage and administration ( 2.1 )] . this indication is approved under accelerated approval based on progression-free survival as measured from detection of esr1 mutation [see clinical studies ( 14 )] . continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s). etcamah is an estrogen receptor antagonist indicated: • in combination with a cdk4/6 inhibitor (abemaciclib, palbociclib, or ribociclib) for the treatment of adult patients with hormone receptor (hr) positive, human epidermal growth factor receptor 2 (her2) negative, locally advanced or metastatic breast cancer upon detection of esr1 mutation during aromatase inhibitor and cdk4/6 inhibitor therapy, based on an fda authorized test. ( 1 , 2.1 ) this indication is approved under accelerated approval based on progression-free survival as measured from detection of esr1 mutation. continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s). ( 1 )",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA220210": {
+      "indication": "alexander disease in pediatric and adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA220605": {
+      "indication": "erythrocytosis in adults with polycythemia vera (PV)",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA220106": {
+      "indication": "dermatomyositis in adults",
+      "classPhrase": "a 1 indications and usage lisraya is indicated for the treatment of dermatomyositis in adult patients. lisraya is a janus kinase (jak) and tyrosine kinase 2 (tyk2) inhibitor indicated for the treatment of dermatomyositis in adult patients. ( 1 ) limitations of use lisraya is not recommended for use in combination with other jak inhibitor, other tyk2 inhibitors, or biologic dmards. limitations of use lisraya is not recommended for use in combination with other jak inhibitors, other tyk2 inhibitors, or biologic dmards.",
+      "combo": "other",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA220910": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA217545": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA216644": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA216288": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA218405": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA220740": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA218441": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA214685": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA218486": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA214700": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA212338": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA214784": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA216057": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
     }
   }
 }

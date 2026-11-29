@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-11-29T07:10:55.295Z",
+  "generated_at": "2026-11-29T13:07:52.546Z",
   "event_date": "2026-11-29",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -11,7 +11,7 @@
       "enabled": true,
       "status": "ok",
       "fetched": 271,
-      "note": "openFDA drugsfda applications with an approval dated 20260821 to 20261129, filtered locally to the matching submission. Indication text is copied only when an openFDA label indications_and_usage field, or an EPC class, is present (19 labels matched)."
+      "note": "openFDA drugsfda applications with an approval dated 20260821 to 20261129, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (10 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -350,18 +350,18 @@
       "tier": 5,
       "scout_source": "openfda-drugsfda",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Biosciences_complex_-_University_of_Ottawa.jpg/960px-Biosciences_complex_-_University_of_Ottawa.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Biosciences_complex_-_University_of_Ottawa.jpg",
-        "credit": "Jeangagnon",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Cogent_Analytics%2C_LLC.jpg/500px-Cogent_Analytics%2C_LLC.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cogent_Analytics%2C_LLC.jpg",
+        "credit": "CogentAnalyticsLLC",
         "licence": "CC BY-SA 4.0",
         "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Biosciences complex, 20 & 30 Marie Curie, Ottawa Building codes: CRG, BSC, GNN https://www.uottawa.ca/maps/building/bioscience-test.html uottawa.ca",
-        "width": 960,
-        "height": 720,
+        "alt": "Home office in Greensboro, North Carolina",
+        "width": 500,
+        "height": 334,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Biosciences\"",
+        "reason": "org \"Cogent\"",
         "provider": "commons"
       }
     },
@@ -906,10 +906,10 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "x:https://x.com/fwhealthtech/status/2126135231564628223",
-      "headline": "AI screens chest X-rays for lung cancers hiding in plain sight: study",
-      "blurb": "Across 41 hospitals in four central European countries, a chest X-ray flagging system helped find over 200 previously undiagnosed lung cancers. https://firstwordhealthtech.com/story/8495162",
-      "source_url": "https://x.com/fwhealthtech/status/2126135231564628223",
+      "id": "x:https://x.com/JoinLifespan/status/2126353319022968880",
+      "headline": "I'm fine with dying; not with declining: an interview with Alex Zhavoronkov",
+      "blurb": "Lifespan Magazine profiles the Insilico Medicine founder, who moved from high-performance computing into biotechnology and applies artificial intelligence to drug discovery and the question of staying healthy longer. https://lifespan.com/blogs/magazine/im-fine-with-dying-not-with-declining-an-interview-with-alex-zhavoronkov",
+      "source_url": "https://x.com/JoinLifespan/status/2126353319022968880",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-11-27",
@@ -917,13 +917,40 @@
       "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
       "tier": 3,
       "scout_source": "x",
-      "linked_url": "https://firstwordhealthtech.com/story/8495162"
+      "linked_url": "https://lifespan.com/blogs/magazine/im-fine-with-dying-not-with-declining-an-interview-with-alex-zhavoronkov"
     },
     {
       "id": "biorxiv:10.64898/2026.11.19.767866",
       "headline": "SpliceVarMech: A causal generative framework for mechanistic interpretation of non-canonical splicing variants",
       "blurb": "Support further evaluation of paired-sequence generative modeling and Bayesian inference for mechanistic. Posted on bioRxiv. Preprint, not peer-reviewed.",
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.19.767866",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-11-23",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "tier": 3,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "x:https://x.com/davidasinclair/status/2126369891066474597",
+      "headline": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
+      "blurb": "The authors present an AI platform that combines single-target knowledge transfer with dual-target reinforcement to design peptides that act on two therapeutic targets with high potency. https://www.nature.com/articles/s41586-026-11338-1",
+      "source_url": "https://x.com/davidasinclair/status/2126369891066474597",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-11-27",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s41586-026-11338-1"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.11.20.768015",
+      "headline": "Machine Learning-based Transcriptomic Data Analysis of Long COVID Patients: Generating Hypotheses for Molecular Signatures",
+      "blurb": "Furthermore, four HICs including CLCN3, KCNQ3, RYR1, and ZACN interacted with 30 approved drugs. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768015",
       "source_type": "paper",
       "source_name": "bioRxiv",
       "published_at": "2026-11-23",
@@ -945,33 +972,6 @@
       "tier": 3,
       "scout_source": "x",
       "linked_url": "https://firstwordhealthtech.com/story/8497626"
-    },
-    {
-      "id": "biorxiv:10.64898/2026.11.20.768015",
-      "headline": "Machine Learning-based Transcriptomic Data Analysis of Long COVID Patients: Generating Hypotheses for Molecular Signatures",
-      "blurb": "Furthermore, four HICs including CLCN3, KCNQ3, RYR1, and ZACN interacted with 30 approved drugs. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.20.768015",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-11-23",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
-      "tier": 3,
-      "scout_source": "biorxiv"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2126250665823334622",
-      "headline": "Montana's 'right to try' law makes patients responsible for bearing costs and risks",
-      "blurb": "Montana's SB 535 is described as the first state law of its kind, and it leaves patients to cover the expenses and risks themselves. https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/",
-      "source_url": "https://x.com/statnews/status/2126250665823334622",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-11-27",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/"
     },
     {
       "id": "biorxiv:10.64898/2026.11.20.768033",
