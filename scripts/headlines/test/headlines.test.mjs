@@ -1619,6 +1619,14 @@ test("Sinclair accounts and longevity terms are allowed", () => {
   assert.equal(picked.length, 1);
 });
 
+test("Huberman Lab and Peter Diamandis accounts are allowed", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  for (const handle of ["hubermanlab", "PeterDiamandis"]) assert.ok(allow.handles.includes(handle), handle);
+  for (const host of ["hubermanlab.com", "diamandis.com"]) assert.ok(allow.linkedHosts.includes(host), host);
+  assert.equal(hostAllowed("https://www.hubermanlab.com/episode/x"), true);
+  assert.equal(hostAllowed("https://www.diamandis.com/blog/x"), true);
+});
+
 test("Searching stays hidden once a search result is shown", () => {
   assert.equal(searchStatusNote(0, { loading: true }), "Searching…");
   assert.equal(searchStatusNote(1, { loading: true }), "");
