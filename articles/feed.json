@@ -2,6 +2,69 @@
   "schema": "biocat-articles/1",
   "articles": [
     {
+      "title": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
+      "dek": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
+      "date": "2026-11-29",
+      "url": "/articles/2026/handshake-ai-wet-lab-data/",
+      "slug": "handshake-ai-wet-lab-data",
+      "status": "approved",
+      "show": "Latent Space",
+      "tags": [
+        "explainer",
+        "AI",
+        "life sciences",
+        "benchmarks",
+        "training data",
+        "Handshake AI",
+        "VIALS"
+      ],
+      "related_headline_id": "",
+      "evidence_stage": "Unverified",
+      "primary_source_url": "https://joinhandshake.com/research/benchmarks/vials/",
+      "sources": [
+        {
+          "id": "1",
+          "title": "What Frontier Labs Buy: A Data Deep Dive with Handshake AI — Garrett Lord & Team",
+          "publisher": "Latent Space",
+          "url": "https://latent.space/p/handshake/",
+          "type": "transcript",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "2",
+          "title": "Episode transcript (VTT)",
+          "publisher": "Latent Space",
+          "url": "https://rss.beehiiv.com/podcasts/transcriptions/01a1c104-0c36-7bb0-9cd9-d552c4d789a7.vtt",
+          "type": "transcript",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "3",
+          "title": "ATLAS Visual Life Sciences (VIALS) Benchmark",
+          "publisher": "Handshake",
+          "url": "https://joinhandshake.com/research/benchmarks/vials/",
+          "type": "company-statement",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "4",
+          "title": "VIALS: A Benchmark for Visual Interpretation of Artifacts in the Life Sciences",
+          "publisher": "arXiv",
+          "url": "https://arxiv.org/abs/2608.21357",
+          "type": "paper",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "5",
+          "title": "Handshake AI Program",
+          "publisher": "Handshake",
+          "url": "https://joinhandshake.com/ai/",
+          "type": "company-statement",
+          "fetched_at": "2026-11-29"
+        }
+      ]
+    },
+    {
       "title": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
       "dek": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100. Here is the science behind it and what the public trial record and company updates say.",
       "date": "2026-11-29",
