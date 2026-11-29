@@ -79,6 +79,7 @@ export const RULES = {
     "mhra-news": 74,
     "x-pick": 58,
     "science-news": 64,
+    "bcf-explainer": 58,
   },
   labels: {
     "fda-nme": "Original FDA approval classed Type 1 (new molecular entity).",
@@ -126,6 +127,7 @@ export const RULES = {
     "mhra-news": "UK MHRA news item from the GOV.UK atom feed.",
     "x-pick": "Curated X post. The post text is not copied. The item links to the post and to a primary source.",
     "science-news": "Science or mainstream news item from an official public feed.",
+    "bcf-explainer": "Published BioCat explainer. The headline is the article title and the blurb is its dek.",
   },
   adjustments: {
     "priority-review": 8,
@@ -182,6 +184,7 @@ export const RULES = {
     "openai-news": 3,
     "nvidia-blog": 2,
     x: 8,
+    "bcf-articles": 8,
   },
   ruleCaps: {
     "fda-anda": 3,
@@ -231,6 +234,16 @@ export const UNKNOWN_AGE_HOURS = 24;
 // The lead and the next three slots stay under two days old.
 export const TOP_SLOTS_MAX_AGE_HOURS = 48;
 export const TOP_SLOT_COUNT = 4;
+// BioCat explainers compete in the normal list. 1.35 lifts a fresh explainer
+// (rule base 58, plus the usual +6 while it is under a week old, so significance
+// 64) to rankScore 43.2 once the date-only recency of 0.5 is applied. That sits
+// just under an 87-point item (43.5) and above an 85-point item (42.5), so on
+// the 29 Nov 2026 edition it lands around slots 5–6, behind a 100-point lead.
+// The boost changes order only. It does not raise the significance tier, and
+// bcf-articles stays out of the lead. Explainers also leave the page after 14
+// days (ARTICLE_MAX_AGE_DAYS in bcf-articles.mjs).
+export const ARTICLE_BOOST = 1.35;
+export const ARTICLE_MAX_AGE_DAYS = 14;
 
 export function tierFor(score) {
   const n = Number(score);
@@ -619,7 +632,8 @@ export function recencyFactor(publishedAt, now = new Date()) {
 export function rankScore(item, now = new Date()) {
   const base = Number(item?.significance) || 0;
   const boost = !itemIsPassive(item) && base >= LEAD_WORTHY_FLOOR ? breakingBoost(item?.published_at, now) : 0;
-  return base * recencyFactor(item?.published_at, now) * (1 + boost);
+  const article = item?.scout_source === "bcf-articles" ? ARTICLE_BOOST : 1;
+  return base * recencyFactor(item?.published_at, now) * (1 + boost) * article;
 }
 
 function youngEnough(item, now) {

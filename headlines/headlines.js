@@ -9,6 +9,7 @@ function article(item) {
   const nodes = [];
   const shot = figureFor(item);
   if (shot) nodes.push(shot);
+  if (item.label) nodes.push(el("p", { class: "badge", text: item.label }));
   nodes.push(itemLink(item, "hed"));
   const post = tweetEmbed(item);
   if (post) nodes.push(post);

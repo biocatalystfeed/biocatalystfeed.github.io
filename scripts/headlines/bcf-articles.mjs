@@ -1,9 +1,16 @@
 import fs from "node:fs";
+import { canonUrl } from "./x-picks.mjs";
 
 export const EXPLAINER_MAX = 2;
 export const EXPLAINER_MAX_AGE_HOURS = 72;
 export const EXPLAINER_MATCH_DAYS = 7;
 export const EXPLAINER_MATCH_SCORE = 75;
+export const ARTICLE_ORIGIN = "https://biocat.ai";
+export const ARTICLE_LABEL = "BioCat explainer";
+// Calendar days, inclusive. A 29 Nov article is still eligible on 13 Dec and
+// is gone on 14 Dec. Inside the window, rankScore recency ages it like any
+// other date-only item.
+export const ARTICLE_MAX_AGE_DAYS = 14;
 
 function hoursBetween(date, now) {
   const start = Date.parse(`${String(date || "").slice(0, 10)}T00:00:00.000Z`);
@@ -85,4 +92,47 @@ export function explainersFromFeed(feedFile, headlines, today, showsFile) {
   const now = new Date(`${today}T00:00:00.000Z`);
   const shows = readShows(showsFile || new URL("../articles/shows.json", import.meta.url));
   return eligibleExplainers(readFeed(feedFile), { headlines, shows, now }).map(explainerItem);
+}
+
+export function articleAgeDays(date, now = new Date()) {
+  const start = Date.parse(`${String(date || "").slice(0, 10)}T00:00:00.000Z`);
+  const clock = now instanceof Date ? now : new Date(now || Date.now());
+  const end = Date.parse(`${clock.toISOString().slice(0, 10)}T00:00:00.000Z`);
+  if (!Number.isFinite(start) || !Number.isFinite(end)) return Number.POSITIVE_INFINITY;
+  return (end - start) / 864e5;
+}
+
+export function absoluteArticleUrl(url) {
+  const value = String(url || "");
+  if (/^https?:\/\//i.test(value)) return value;
+  return `${ARTICLE_ORIGIN}${value.startsWith("/") ? value : `/${value}`}`;
+}
+
+export function articleCandidates(articles, now = new Date(), maxAgeDays = ARTICLE_MAX_AGE_DAYS) {
+  return (articles || []).filter((article) => {
+    if (article?.status !== "approved") return false;
+    return articleAgeDays(article.date, now) <= maxAgeDays;
+  }).map((article) => {
+    const sourceUrl = absoluteArticleUrl(article.url);
+    return {
+      id: `bcf-articles:${article.slug || article.url}`,
+      headline: article.title,
+      blurb: article.dek || "",
+      source_url: sourceUrl,
+      source_type: "explainer",
+      source_name: "BioCat",
+      published_at: article.date,
+      scout_source: "bcf-articles",
+      rule: "bcf-explainer",
+      adjustments: [],
+      label: ARTICLE_LABEL,
+      dedupe_key: `article:${sourceUrl}`,
+    };
+  });
+}
+
+export function withoutArticleDuplicates(picks, articles) {
+  const urls = new Set((articles || []).map((article) => canonUrl(article.source_url)).filter(Boolean));
+  if (!urls.size) return picks || [];
+  return (picks || []).filter((item) => !urls.has(canonUrl(item.linked_url || "")));
 }

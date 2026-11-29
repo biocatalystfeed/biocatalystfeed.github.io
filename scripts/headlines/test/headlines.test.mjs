@@ -6,7 +6,7 @@ import test from "node:test";
 import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
-import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
+import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
 import { echoesHeadline, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
@@ -16,6 +16,7 @@ import { IMAGE_SOURCES } from "../image-sources/terms.mjs";
 import { LOOKUP_ORDER, factsFromLabel, lookupIndication, summarizeClass, summarizeIndication } from "../indication.mjs";
 import { BIO_TOPIC } from "../lab-feeds.mjs";
 import { canonUrl, dedupeByCanonUrl, hostAllowed, xAccountHandle, xPickItems } from "../x-picks.mjs";
+import { ARTICLE_LABEL, ARTICLE_MAX_AGE_DAYS, articleCandidates, readFeed, withoutArticleDuplicates } from "../bcf-articles.mjs";
 import { xStatusUrl, tweetAuthor, tweetFallbackText, TWEET_RENDER_MS, formatDay, formatLocalDay, formatStamp, formatUpdatedTime, keepLastToken } from "../../../headlines/render.js";
 import { SEARCH_ROUTES, searchStatusNote, searchUrls } from "../../../headlines/search.js";
 import { accountsFromAllowlist, applyTrackedAccountFilter, bindTrackedDisclosure, markTrackedOpen, matchTrackedAccounts, rememberTrackedToggle, setTrackedSummary, trackedSearchRows, trackedSummaryText } from "../../../headlines/tracked-accounts.js";
@@ -1721,6 +1722,62 @@ test("Latent Space is passive and Handshake AI accounts are allowed", () => {
   const placed = assignLead(page, {}, now);
   assert.equal(placed.items.slice(0, 4).some((item) => item.x_handle === "latentspacepod"), false);
   assert.notEqual(placed.items[0]?.x_handle, "latentspacepod");
+});
+
+test("approved BioCat explainers mix into headlines with a ranking boost", () => {
+  const now = new Date("2026-11-29T12:00:00.000Z");
+  const feed = [
+    { status: "draft", title: "A draft", dek: "Not public.", date: "2026-11-29", url: "/articles/2026/draft/", slug: "draft" },
+    { status: "approved", title: "A fresh explainer", dek: "The published dek.", date: "2026-11-29", url: "/articles/2026/fresh/", slug: "fresh" },
+    { status: "approved", title: "An old explainer", dek: "Too old to keep.", date: "2026-11-14", url: "/articles/2026/old/", slug: "old" },
+  ];
+  const articles = articleCandidates(feed, now);
+  assert.equal(articles.length, 1);
+  assert.equal(articles[0].headline, "A fresh explainer");
+  assert.equal(articles[0].blurb, "The published dek.");
+  assert.equal(articles[0].source_url, "https://biocat.ai/articles/2026/fresh/");
+  assert.equal(articles[0].source_name, "BioCat");
+  assert.equal(articles[0].label, ARTICLE_LABEL);
+  assert.equal(articles[0].published_at, "2026-11-29");
+  assert.equal(articles[0].scout_source, "bcf-articles");
+  assert.equal("image" in articles[0] || "image_entity" in articles[0], false);
+  const edge = articleCandidates([{ status: "approved", title: "Still in", dek: "Yes.", date: "2026-11-15", url: "/articles/2026/edge/", slug: "edge" }], now);
+  assert.equal(edge.length, 1);
+  assert.equal(ARTICLE_MAX_AGE_DAYS, 14);
+  const live = articleCandidates(readFeed(path.join(root, "articles", "feed.json")), now);
+  assert.equal(live.length, 2);
+  assert.ok(live.every((item) => item.source_url.startsWith("https://biocat.ai/articles/") && item.label === ARTICLE_LABEL && !("image" in item)));
+  const scored = scoreItem(articles[0], "2026-11-29", new Map());
+  assert.ok(scored.significance < LEAD_WORTHY_FLOOR);
+  const plain = rankScore({ significance: scored.significance, published_at: "2026-11-29", scout_source: "fda-press" }, now);
+  const boosted = rankScore({ significance: scored.significance, published_at: "2026-11-29", scout_source: "bcf-articles" }, now);
+  assert.equal(boosted, plain * ARTICLE_BOOST);
+  assert.equal(ARTICLE_BOOST, 1.35);
+  const major = { id: "lead", headline: "FDA approves a major medicine", blurb: "A breaking approval.", source_url: "https://www.fda.gov/news/major", source_type: "regulator", source_name: "FDA", published_at: "2026-11-29T11:00:00.000Z", significance: 100, scout_source: "openfda-drugsfda", drop: false };
+  const mid = [1, 2, 3, 4].map((n) => ({ id: `mid-${n}`, headline: `Mid headline ${n}`, blurb: "A note.", source_url: `https://example.com/mid-${n}`, source_type: "news", source_name: "Example", published_at: "2026-11-28", significance: 87, scout_source: `source-${n}`, drop: false }));
+  const low = { id: "low", headline: "A smaller item", blurb: "Lower.", source_url: "https://example.com/low", source_type: "news", source_name: "Example", published_at: "2026-11-20", significance: 40, scout_source: "nih-news", drop: false };
+  const article = { ...articles[0], significance: scored.significance, tier: scored.tier, drop: false };
+  const page = selectHeadlines([low, article, major, ...mid], now);
+  const articleAt = page.findIndex((item) => item.id === article.id);
+  const majorAt = page.findIndex((item) => item.id === "lead");
+  assert.ok(articleAt > majorAt);
+  assert.ok(articleAt > 0 && articleAt < page.findIndex((item) => item.id === "low"));
+  assert.notEqual(articleAt, 4);
+  const xPick = { id: "x:article", headline: "A post about the explainer", blurb: "See the article.", source_url: "https://x.com/latentspacepod/status/9", linked_url: "https://biocat.ai/articles/2026/fresh/", scout_source: "x", x_handle: "latentspacepod", significance: 90, drop: false };
+  assert.equal(withoutArticleDuplicates([xPick], articles).length, 0);
+  const keptPick = withoutArticleDuplicates([{ ...xPick, linked_url: "https://www.nature.com/articles/example" }], articles);
+  assert.equal(keptPick.length, 1);
+  const capped = selectHeadlines([
+    article,
+    ...[1, 2, 3, 4].map((n) => ({ id: `x-${n}`, headline: `X item ${n}`, blurb: "A note.", source_url: `https://x.com/statnews/status/${n}`, linked_url: `https://www.statnews.com/${n}`, published_at: "2026-11-28", significance: 70, scout_source: "x", x_handle: "statnews", drop: false })),
+  ], now);
+  assert.equal(capped.filter((item) => item.x_handle === "statnews").length, 3);
+  assert.ok(capped.some((item) => item.id === article.id));
+  const pageJs = fs.readFileSync(path.join(root, "headlines", "headlines.js"), "utf8");
+  const css = fs.readFileSync(path.join(root, "headlines", "headlines.css"), "utf8");
+  assert.match(pageJs, /item\.label/);
+  assert.match(pageJs, /class: "badge"/);
+  assert.match(css, /\.badge\s*\{[^}]*font-size:\s*11px/s);
 });
 
 test("Searching stays hidden once a search result is shown", () => {
