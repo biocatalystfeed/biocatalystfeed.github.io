@@ -1125,6 +1125,7 @@ test("tracked X account search matches names and handles", () => {
   assert.match(html, /id="tracked-accounts"/);
   assert.match(pageJs, /renderTrackedAccounts/);
   const live = accountsFromAllowlist(JSON.parse(fs.readFileSync(path.join(root, "data", "ai-discovery-allowlist.json"), "utf8")));
+  assert.equal(live.length, 63);
   for (const handle of ["bryan_johnson", "_katetolo", "demishassabis"]) {
     const account = live.find((row) => row.handle === handle);
     assert.ok(account, handle);
@@ -1187,7 +1188,7 @@ test("tracked accounts stay inline and separators follow visible entries", () =>
   const html = fs.readFileSync(path.join(root, "headlines", "index.html"), "utf8");
   assert.doesNotMatch(html, /<details open>/);
   assert.match(html, /<p class="tracked-jump"><a href="#tracked-accounts">Tracked X accounts ↓<\/a><\/p>/);
-  assert.equal(trackedSummaryText(52), "Tracked X accounts (52)");
+  assert.equal(trackedSummaryText(63), "Tracked X accounts (63)");
   assert.equal(trackedSummaryText(0), "Tracked X accounts");
 
   const accounts = [

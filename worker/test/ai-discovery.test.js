@@ -103,17 +103,31 @@ test("search filters the curated seed and keeps Hydrogen first when it matches",
   assert.equal(blocked.length, 0);
 });
 
+function parseCsvLine(line) {
+  const parts = [];
+  let cur = "";
+  let quoted = false;
+  for (let i = 0; i < line.length; i++) {
+    const ch = line[i];
+    if (quoted) {
+      if (ch === "\"" && line[i + 1] === "\"") {
+        cur += "\"";
+        i += 1;
+      } else if (ch === "\"") quoted = false;
+      else cur += ch;
+    } else if (ch === "\"") quoted = true;
+    else if (ch === ",") {
+      parts.push(cur);
+      cur = "";
+    } else cur += ch;
+  }
+  parts.push(cur);
+  return parts;
+}
+
 function parseXCsv(text) {
   return text.trim().split(/\r?\n/).slice(1).filter(Boolean).map((line) => {
-    const parts = [];
-    let rest = line;
-    for (let i = 0; i < 6; i++) {
-      const idx = rest.indexOf(",");
-      parts.push(rest.slice(0, idx));
-      rest = rest.slice(idx + 1);
-    }
-    parts.push(rest);
-    const [handle, display_name, type, affiliation, , verified_on] = parts;
+    const [handle, display_name, type, affiliation, , verified_on] = parseCsvLine(line);
     return { handle, display_name, type, affiliation, verified_on };
   });
 }

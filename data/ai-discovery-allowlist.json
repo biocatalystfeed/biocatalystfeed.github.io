@@ -518,6 +518,46 @@
         "verified_on": "2026-11-19",
         "profile_url": "https://x.com/embl",
         "notes": "Synced from the headlines X picks allowlist. X user id 1513221576."
+      },
+      {
+        "handle": "neuralink",
+        "display_name": "Neuralink",
+        "affiliation": "Neuralink",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/neuralink",
+        "notes": "Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "lifebiosciences",
+        "display_name": "Life Biosciences",
+        "affiliation": "Life Biosciences",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/lifebiosciences",
+        "notes": "Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "JoinLifespan",
+        "display_name": "Lifespan",
+        "affiliation": "Lifespan",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/JoinLifespan",
+        "notes": "Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "latentspacepod",
+        "display_name": "Latent.Space",
+        "affiliation": "Latent Space",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/latentspacepod",
+        "notes": "Synced from the headlines X picks allowlist. X user id 1670869422733393966."
+      },
+      {
+        "handle": "joinHandshakeAI",
+        "display_name": "Handshake AI",
+        "affiliation": "Handshake AI",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/joinHandshakeAI",
+        "notes": "Synced from the headlines X picks allowlist. X user id 2094688425412898816."
       }
     ],
     "researcher_handles": [
@@ -632,6 +672,54 @@
         "verified_on": "2026-11-19",
         "profile_url": "https://x.com/EricTopol",
         "notes": "role: researcher; X user id 86626845; Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "ModdedQuad",
+        "display_name": "Noland Arbaugh",
+        "affiliation": "Neuralink",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/ModdedQuad",
+        "notes": "role: researcher; Neuralink trial participant. Closest existing category is researcher. Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "elonmusk",
+        "display_name": "Elon Musk",
+        "affiliation": "Neuralink",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/elonmusk",
+        "notes": "role: researcher; Tracked for Neuralink posts only. Closest existing category is researcher. Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "davidasinclair",
+        "display_name": "David Sinclair",
+        "affiliation": "Harvard Medical School / Life Biosciences",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/davidasinclair",
+        "notes": "role: researcher; Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "hubermanlab",
+        "display_name": "Andrew D. Huberman, Ph.D.",
+        "affiliation": "Huberman Lab",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/hubermanlab",
+        "notes": "role: researcher; X user id 4416456732; Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "PeterDiamandis",
+        "display_name": "Peter H. Diamandis, MD",
+        "affiliation": "XPRIZE",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/PeterDiamandis",
+        "notes": "role: researcher; X user id 14710129; Synced from the headlines X picks allowlist."
+      },
+      {
+        "handle": "GarrettLord",
+        "display_name": "Garrett Lord",
+        "affiliation": "Handshake AI",
+        "verified_on": "2026-11-29",
+        "profile_url": "https://x.com/GarrettLord",
+        "notes": "role: researcher; X user id 406483063; Handshake CEO. Synced from the headlines X picks allowlist."
       }
     ]
   },
