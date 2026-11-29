@@ -1,0 +1,24 @@
+name: Alias worker tests
+
+on:
+  pull_request:
+    paths:
+      - alias-worker/**
+      - .github/workflows/alias-worker.yml
+  push:
+    branches: [main]
+    paths:
+      - alias-worker/**
+      - .github/workflows/alias-worker.yml
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run alias worker tests
+        run: node --test alias-worker/test/*.test.js
