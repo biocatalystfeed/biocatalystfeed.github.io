@@ -1,3 +1,4 @@
+import { combinationPartner, summarizeClass, summarizeIndication } from "./indication.mjs";
 import { assertFactual, clip, factualViolation, httpUrl } from "./text.mjs";
 
 export const OUTCOME_CLAIM = /\b(effective|efficacy|superior|improved|benefit|success|safe and well)\b/i;
@@ -614,42 +615,75 @@ function fitLead(options) {
   return ready[0] || sentenceCase(options[options.length - 1] || "");
 }
 
+function approvalClassPhrase(facts) {
+  const given = String(facts.classPhrase || "").trim();
+  if (given) return given;
+  const fromSource = summarizeClass({
+    epc: facts.epc || facts.area || "",
+    moa: facts.moa || "",
+    mechanism: facts.mechanism || "",
+    usage: facts.indication || "",
+  });
+  if (fromSource && !/new molecular entity/i.test(fromSource)) return fromSource;
+  return "";
+}
+
+function shortIndication(phrase) {
+  const text = String(phrase || "").replace(/\s+/g, " ").trim();
+  if (!text) return "";
+  if (wordCount(text) <= 6) return text;
+  const gist = /\badvanced gastrointestinal stromal tumors(?:\s*\(GIST\))?/i.exec(text);
+  if (gist && /\badults\b/i.test(text)) return "adults with advanced GIST";
+  const cut = text.split(/\s+/).slice(0, 6).join(" ");
+  return danglingEnd(cut) ? text.split(/\s+/).slice(0, 5).join(" ") : cut;
+}
+
 export function fdaApprovalCopy(id, facts) {
   const inn = String(facts.ingredient || "").toLowerCase();
   const who = facts.brand ? (inn ? `${facts.brand} (${inn})` : facts.brand) : (inn || "");
-  const owner = possessive(facts.sponsor);
+  const owner = possessive(String(facts.sponsor || "").split(/\s+/)[0]);
   const named = owner && facts.brand ? `${owner} ${who}` : who;
-  const focus = facts.indication ? plainCondition(facts.indication) : "";
-  const nme = /new molecular entity|\btype\s*1\b/i.test(facts.desc || "");
-  const classBit = nme ? ", a new molecular entity" : "";
+  const focus = facts.indication ? summarizeApprovalUse(facts.indication) : "";
+  const combo = facts.combo || combinationPartner(facts.indication);
+  const klass = approvalClassPhrase(facts);
+  const classBit = klass ? `, ${klass}` : "";
   const when = facts.published ? humanDate(facts.published) : "";
-  const why = focus
-    ? `The labeled use is ${facts.indication.replace(/\.$/, "")}${facts.sponsor ? `, from ${facts.sponsor}` : ""}${when ? `, approved ${when}` : ""}`
-    : (nme
-      ? `${facts.sponsor || "The sponsor"} received approval of a new molecular entity${when ? ` on ${when}` : ""}`
-      : `${facts.sponsor || "The sponsor"} received this FDA approval${when ? ` on ${when}` : ""}`);
-  const tail = facts.app ? `Application ${facts.app}` : "";
-  const blurb = sentences(why, tail);
-  const templates = [];
   const product = facts.brand || who;
-  if (named && focus) {
-    templates.push(() => ({ headline: fitLead([`FDA approves ${named} for ${focus}`, `FDA approves ${product} for ${focus}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${owner ? `${owner} ${product}` : product} wins FDA approval for ${focus}`, `FDA approves ${product} for ${focus}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`FDA approves ${named}${classBit} for ${focus}`, `FDA approves ${product} for ${focus}`]), blurb }));
-  } else if (named && nme) {
-    templates.push(() => ({ headline: fitLead([`FDA approves ${named}${classBit}`, `FDA approves ${facts.brand || who}, a new molecular entity`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`FDA approves ${named}${classBit}`, `FDA approves ${facts.brand || who}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${owner || "The sponsor"} gets FDA approval for ${facts.brand || who}${classBit}`, `FDA approves ${facts.brand || who}`]), blurb }));
-  } else if (named) {
-    templates.push(() => ({ headline: fitLead([`FDA approves ${named}`, `FDA approves ${facts.brand || who}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${facts.brand || who} clears an FDA review`, `FDA approves ${facts.brand || who}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${owner || "A sponsor"} gets FDA approval for ${facts.brand || who}`, `FDA approves ${facts.brand || who}`]), blurb }));
-  } else {
-    templates.push(() => ({ headline: "FDA approves a new medicine with no brand listed", blurb }));
-    templates.push(() => ({ headline: "New FDA approval has no brand name yet", blurb }));
-    templates.push(() => ({ headline: "FDA posts an approval before the brand name", blurb }));
+  const stamp = [facts.sponsor, facts.app ? `application ${facts.app}` : "", facts.published ? `approved ${facts.published}` : ""].filter(Boolean).join(", ");
+  if (!focus) {
+    const blurb = sentences("Indication not yet published", stamp || (when ? `approved ${when}` : ""));
+    const templates = named
+      ? [
+        () => ({ headline: fitLead([`FDA approves ${named}`, `FDA approves ${product || named}`]), blurb }),
+        () => ({ headline: fitLead([`${product || named} receives FDA approval`, `FDA approves ${product || named}`]), blurb }),
+        () => ({ headline: fitLead([`FDA lists an approval for ${product || named}`, `FDA approves ${product || named}`]), blurb }),
+      ]
+      : [
+        () => ({ headline: "FDA approves a new medicine with no brand listed", blurb }),
+        () => ({ headline: "New FDA approval has no brand name yet", blurb }),
+        () => ({ headline: "FDA posts an approval before the brand name", blurb }),
+      ];
+    const made = compose(id, templates);
+    return made ? { ...made, deferTop: true } : null;
   }
+  const headlineFocus = shortIndication(focus);
+  const use = combo ? `${focus}, with ${combo}` : focus;
+  const second = facts.secondIndication ? `Also labeled for ${facts.secondIndication}` : "";
+  const blurbs = [
+    sentences(`Approved ${when || facts.published || "on the FDA record"} for ${use}`, stamp),
+    sentences(stamp, second || `Labeled for ${use}`),
+    sentences(`The FDA record is for ${use}`, stamp),
+  ];
+  const templates = [
+    () => ({ headline: fitLead([`FDA approves ${named}${classBit} for ${headlineFocus}`, `FDA approves ${product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]), blurb: blurbs[0] }),
+    () => ({ headline: fitLead([`${named} wins FDA approval${classBit} for ${headlineFocus}`, `FDA approves ${product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]), blurb: blurbs[1] }),
+    () => ({ headline: fitLead([`FDA approves ${who || product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]), blurb: blurbs[2] }),
+  ];
   return compose(id, templates);
+}
+
+function summarizeApprovalUse(raw) {
+  return summarizeIndication(raw) || "";
 }
 
 export function crlCopy(id, facts) {

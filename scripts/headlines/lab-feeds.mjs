@@ -1,7 +1,7 @@
 import { rssEntries, isoFromRfc822, preferHttps, safeItems, offTopicText, condenseFact, sentenceCase, stripVenue } from "./copy.mjs";
 import { addDays } from "./text.mjs";
 
-export const BIO_TOPIC = /genom|protein|\bdrug|\bdna\b|\brna\b|\bcells?\b|disease|molecul|chemist|cheminform|antibod|vaccin|therap|clinical|pharma|\bcancer\b|virus|peptide|\bfold|alzheimer|diabet|obes|hepatitis|wet-lab|\bhealth(?:care)?\b|medical|\bpatients?\b|\bmedicin|neuralink|brain-computer interface|\bBCI\b|telepathy|blindsight|neural implant/i;
+export const BIO_TOPIC = /genom|protein|\bdrug|\bdna\b|\brna\b|\bcells?\b|disease|molecul|chemist|cheminform|antibod|vaccin|therap|clinical|pharma|\bcancer\b|virus|peptide|\bfold|alzheimer|diabet|obes|hepatitis|wet-lab|\bhealth(?:care)?\b|medical|\bpatients?\b|\bmedicin|neuralink|brain-computer interface|\bBCI\b|telepathy|blindsight|neural implant|\blongevity\b|\baging\b|\bageing\b|epigenetic reprogramming|partial reprogramming|cellular rejuvenation|epigenetic restoration|\bhealthspan\b|biological age|\bsirtuin\b|(?<![A-Za-z0-9])NAD\+(?![A-Za-z0-9])|\bNMN\b|\bOSK\b|\bER-100\b/i;
 const ADMIN = /\b(outage|services during|office closure|vacancy|recruitment)\b/i;
 
 export const LAB_FEEDS = [

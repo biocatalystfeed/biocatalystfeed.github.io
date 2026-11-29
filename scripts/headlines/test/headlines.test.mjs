@@ -6,13 +6,14 @@ import test from "node:test";
 import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
-import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, assignLead, breakingBoost, capXAccounts, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
+import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, assignLead, breakingBoost, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
 import { echoesHeadline, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
 import { openverseImage } from "../image-sources/openverse.mjs";
 import { IMAGE_SOURCES } from "../image-sources/terms.mjs";
+import { LOOKUP_ORDER, factsFromLabel, lookupIndication, summarizeClass, summarizeIndication } from "../indication.mjs";
 import { BIO_TOPIC } from "../lab-feeds.mjs";
 import { canonUrl, dedupeByCanonUrl, hostAllowed, xAccountHandle, xPickItems } from "../x-picks.mjs";
 import { xStatusUrl, tweetAuthor, tweetFallbackText, TWEET_RENDER_MS, formatDay, formatLocalDay, formatStamp, formatUpdatedTime, keepLastToken } from "../../../headlines/render.js";
@@ -1305,7 +1306,7 @@ test("lead constants match the tier-5 floor and the workflow commits lead state"
   assert.equal(BREAKING_FULL_HOURS, 2);
   assert.equal(BREAKING_ZERO_HOURS, 12);
   const workflow = fs.readFileSync(path.join(root, ".github", "workflows", "headlines.yml"), "utf8");
-  assert.match(workflow, /git add data\/headlines\.json data\/lead_state\.json index\.html headlines\/index\.html/);
+  assert.match(workflow, /git add data\/headlines\.json data\/lead_state\.json data\/indication_cache\.json index\.html headlines\/index\.html/);
   assert.deepEqual(readLeadState(path.join(os.tmpdir(), "missing-lead-state.json")), { schema: "biocat-lead-state/1", leads: [] });
 });
 
@@ -1531,6 +1532,91 @@ test("a neuralink.com post from @neuralink passes the picks allowlist", () => {
   assert.equal(picked.length, 1);
   assert.equal(picked[0].x_handle, "neuralink");
   assert.match(picked[0].linked_url, /^https:\/\/neuralink\.com\//);
+});
+
+test("approval labels condense to a patient group and a drug class", () => {
+  const label = "EKITNA, in combination with sunitinib, is indicated for the treatment of adult patients with advanced gastrointestinal stromal tumors (GIST) who have received prior treatment with imatinib. The trial showed a statistically significant improvement in progression-free survival.";
+  assert.equal(summarizeIndication(label), "adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib");
+  assert.equal(summarizeIndication("is indicated for the treatment of adults with advanced systemic mastocytosis."), "adults with advanced systemic mastocytosis");
+  assert.equal(summarizeIndication("This cure is a breakthrough indicated for the treatment of adults with example disease."), "");
+  const mechanism = "Bezuclastinib is a kinase inhibitor that inhibits mutated KIT proto-oncogene receptor tyrosine kinase (KIT).";
+  assert.equal(summarizeClass({ mechanism, usage: label }), "a KIT inhibitor");
+  assert.equal(summarizeClass({ epc: "Kinase Inhibitor [EPC]" }), "a kinase inhibitor");
+  assert.equal(factsFromLabel({ indications_and_usage: [label], mechanism_of_action: [mechanism] }).classPhrase, "a KIT inhibitor");
+});
+
+test("indication lookup tries the label API, then the name, then the document, then the sponsor", async () => {
+  const calls = [];
+  const label = { indications_and_usage: ["Example is indicated for the treatment of adults with example disease."], openfda: { pharm_class_epc: ["Kinase Inhibitor [EPC]"] } };
+  const byName = await lookupIndication({ applicationNumber: "NDA1", brand: "Example" }, {
+    fetchJson: async (url) => {
+      calls.push(url);
+      return url.includes("application_number") ? { results: [] } : { results: [label] };
+    },
+    fetchText: async () => { throw new Error("should not fetch a document"); },
+  });
+  assert.equal(byName.source, "openfda-label-name");
+  assert.equal(byName.indication, "adults with example disease");
+  assert.deepEqual(byName.tried, ["openfda-label-application", "openfda-label-name"]);
+  const docs = [];
+  const fromLetter = await lookupIndication({ applicationNumber: "NDA2", brand: "Missing" }, {
+    fetchJson: async () => null,
+    fetchText: async (step) => {
+      docs.push(step.kind);
+      if (step.kind === "fda-label-document") return { text: "The drug is indicated for the treatment of adults with rare disease.", url: "https://www.accessdata.fda.gov/label.pdf" };
+      return null;
+    },
+  });
+  assert.equal(fromLetter.source, "fda-label-document");
+  assert.deepEqual(docs, ["fda-label-document"]);
+  assert.equal(fromLetter.sourceUrl, "https://www.accessdata.fda.gov/label.pdf");
+  const none = await lookupIndication({ applicationNumber: "NDA3", brand: "Unknown" }, {
+    fetchJson: async () => null,
+    fetchText: async () => null,
+  });
+  assert.equal(none.unpublished, true);
+  assert.equal(none.indication, "");
+  assert.deepEqual(none.tried, LOOKUP_ORDER);
+  const copy = fdaApprovalCopy("openfda-drugsfda:NDA3:2026-11-24:ORIG:1", {
+    brand: "Ekitna", ingredient: "bezuclastinib", sponsor: "Cogent Biosciences", app: "NDA 221283", published: "2026-11-24", desc: "Type 1 - New Molecular Entity",
+  });
+  assert.equal(copy.deferTop, true);
+  assert.match(copy.blurb, /Indication not yet published/);
+  assert.doesNotMatch(`${copy.headline} ${copy.blurb}`, /new molecular entity/i);
+  const page = enforceTopSlots([
+    { id: "missing", deferTop: true, significance: 100, published_at: "2026-11-28T12:00:00.000Z" },
+    ...[1, 2, 3, 4].map((n) => ({ id: `kept-${n}`, significance: 40, published_at: "2026-11-28T12:00:00.000Z" })),
+  ], new Date("2026-11-28T18:00:00.000Z"));
+  assert.equal(page.slice(0, 4).some((item) => item.id === "missing"), false);
+  assert.equal(page.at(-1).id, "missing");
+});
+
+test("Sinclair accounts and longevity terms are allowed", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  for (const handle of ["davidasinclair", "lifebiosciences", "JoinLifespan"]) assert.ok(allow.handles.includes(handle), handle);
+  for (const host of ["lifespan.com", "lifebiosciences.com", "sinclair.hms.harvard.edu"]) assert.ok(allow.linkedHosts.includes(host), host);
+  assert.equal(hostAllowed("https://www.lifespan.com/research"), true);
+  assert.equal(hostAllowed("https://news.lifebiosciences.com/story"), true);
+  assert.equal(hostAllowed("https://lab.sinclair.hms.harvard.edu/paper"), true);
+  for (const term of ["longevity", "aging", "ageing", "epigenetic reprogramming", "partial reprogramming", "cellular rejuvenation", "epigenetic restoration", "healthspan", "biological age", "sirtuin", "NAD+", "NMN", "OSK", "ER-100"]) {
+    assert.equal(BIO_TOPIC.test(term), true, term);
+  }
+  assert.equal(BIO_TOPIC.test("packaging the samples"), false);
+  assert.equal(BIO_TOPIC.test("managing a trial"), false);
+  const picked = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "davidasinclair",
+      postUrl: "https://x.com/davidasinclair/status/2127000000000000001",
+      linkedUrl: "https://sinclair.hms.harvard.edu/research/aging",
+      postedAt: "2026-11-28",
+      headline: "A note on partial reprogramming",
+      blurb: "The lab page describes epigenetic restoration work.",
+      kind: "other",
+      blurbSource: "page-description",
+    }],
+  });
+  assert.equal(picked.length, 1);
 });
 
 test("Searching stays hidden once a search result is shown", () => {
