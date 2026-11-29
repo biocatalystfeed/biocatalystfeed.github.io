@@ -37,6 +37,11 @@ MHRAgovuk,MHRA,org,Medicines and Healthcare products Regulatory Agency,,2026-11-
 broadinstitute,Broad Institute,org,Broad Institute,,2026-11-19,Synced from the headlines X picks allowlist. X user id 35306978.
 czbiohub,CZ Biohub,org,Chan Zuckerberg Biohub,,2026-11-19,Synced from the headlines X picks allowlist. X user id 885553444232278017.
 embl,EMBL,org,European Molecular Biology Laboratory,,2026-11-19,Synced from the headlines X picks allowlist. X user id 1513221576.
+neuralink,Neuralink,org,Neuralink,,2026-11-29,Synced from the headlines X picks allowlist.
+lifebiosciences,Life Biosciences,org,Life Biosciences,,2026-11-29,Synced from the headlines X picks allowlist.
+JoinLifespan,Lifespan,org,Lifespan,,2026-11-29,Synced from the headlines X picks allowlist.
+latentspacepod,Latent.Space,org,Latent Space,,2026-11-29,Synced from the headlines X picks allowlist. X user id 1670869422733393966.
+joinHandshakeAI,Handshake AI,org,Handshake AI,,2026-11-29,Synced from the headlines X picks allowlist. X user id 2094688425412898816.
 demishassabis,Demis Hassabis,researcher,Google DeepMind / Isomorphic Labs,1956873,2026-11-06,Live-fetched; verified blue; Nobel Laureate; Co-Founder & Chair DeepMind; CEO Isomorphic Labs
 pushmeet,Pushmeet Kohli,researcher,Google DeepMind / Google Cloud,30072,2026-11-06,Live-fetched; verified blue; Chief Scientist Google Cloud; VP DeepMind; AlphaFold/Co-Scientist X user id 40661455
 pdhsu,Patrick Hsu,researcher,Arc Institute / Stanford,88384,2026-11-06,Live-fetched; verified blue; Arc co-founder; Stanford professor; biology and ML
@@ -51,3 +56,9 @@ bryan_johnson,Bryan Johnson,researcher,Blueprint and Kernel,,2026-11-18,X user i
 _katetolo,Kate Tolo,researcher,Immortals,,2026-11-18,X user id 965992202605355009; bio: Works with Bryan Johnson on Immortals.
 RLCscienceboss,Ryan Cross,researcher,Endpoints News,,2026-11-19,"role: journalist; X user id 3056932372; Ryan Cross, Endpoints News"
 EricTopol,Eric Topol,researcher,,,2026-11-19,role: researcher; X user id 86626845; Synced from the headlines X picks allowlist.
+ModdedQuad,Noland Arbaugh,researcher,Neuralink,,2026-11-29,role: researcher; Neuralink trial participant. Closest existing category is researcher. Synced from the headlines X picks allowlist.
+elonmusk,Elon Musk,researcher,Neuralink,,2026-11-29,role: researcher; Tracked for Neuralink posts only. Closest existing category is researcher. Synced from the headlines X picks allowlist.
+davidasinclair,David Sinclair,researcher,Harvard Medical School / Life Biosciences,,2026-11-29,role: researcher; Synced from the headlines X picks allowlist.
+hubermanlab,"Andrew D. Huberman, Ph.D.",researcher,Huberman Lab,,2026-11-29,role: researcher; X user id 4416456732; Synced from the headlines X picks allowlist.
+PeterDiamandis,"Peter H. Diamandis, MD",researcher,XPRIZE,,2026-11-29,role: researcher; X user id 14710129; Synced from the headlines X picks allowlist.
+GarrettLord,Garrett Lord,researcher,Handshake AI,,2026-11-29,role: researcher; X user id 406483063; Handshake CEO. Synced from the headlines X picks allowlist.
