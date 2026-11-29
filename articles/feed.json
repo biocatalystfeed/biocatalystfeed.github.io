@@ -1,4 +1,67 @@
 {
   "schema": "biocat-articles/1",
-  "articles": []
+  "articles": [
+    {
+      "title": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
+      "dek": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100. Here is the science behind it and what the public trial record and company updates say.",
+      "date": "2026-11-29",
+      "url": "/articles/2026/sinclair-er-100/",
+      "slug": "sinclair-er-100",
+      "status": "approved",
+      "show": "RIDEOUT: The Other Side of Hard (Ken Rideout)",
+      "tags": [
+        "explainer",
+        "longevity",
+        "epigenetic reprogramming",
+        "ER-100",
+        "glaucoma",
+        "Life Biosciences"
+      ],
+      "related_headline_id": "",
+      "evidence_stage": "In human trials",
+      "primary_source_url": "https://clinicaltrials.gov/study/NCT07290244",
+      "sources": [
+        {
+          "id": "1",
+          "title": "The Harvard Scientist Testing Age Reversal in Humans",
+          "publisher": "RIDEOUT: The Other Side of Hard",
+          "url": "https://www.thekenrideout.com/podcast/dr-david-sinclair-the-harvard-scientist-testing-age-reversal-in-humans",
+          "type": "transcript",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "2",
+          "title": "Evaluating ER-100 for Safety in People With Glaucoma or Non-Arteritic Anterior Ischemic Optic Neuropathy",
+          "publisher": "ClinicalTrials.gov",
+          "url": "https://clinicaltrials.gov/study/NCT07290244",
+          "type": "registry",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "3",
+          "title": "Life Biosciences Announces First Patient Dosed in Phase 1 Trial of ER-100 for Optic Neuropathies",
+          "publisher": "Life Biosciences",
+          "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-patient-dosed-in-phase-1-trial-of-er-100-for-optic-neuropathies/",
+          "type": "company-statement",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "4",
+          "title": "Life Biosciences Announces First-in-Human Data from Ongoing Phase 1 Trial Evaluating ER-100 in Optic Neuropathies",
+          "publisher": "Life Biosciences",
+          "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/",
+          "type": "company-statement",
+          "fetched_at": "2026-11-29"
+        },
+        {
+          "id": "5",
+          "title": "Reprogramming to recover youthful epigenetic information and restore vision",
+          "publisher": "Nature",
+          "url": "https://doi.org/10.1038/s41586-020-2975-4",
+          "type": "paper",
+          "fetched_at": "2026-11-29"
+        }
+      ]
+    }
+  ]
 }

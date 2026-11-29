@@ -5,6 +5,19 @@ const STAGES = new Set([
   "Unverified",
 ]);
 const SOURCE_TYPES = new Set(["regulator", "label", "registry", "paper", "meeting-abstract", "company-statement", "transcript"]);
+const OFFICIAL_TRANSCRIPT = "official_transcript_accepted_by_publisher";
+
+export function isIsoDate(value) {
+  return /^\d{4}-\d{2}-\d{2}$/.test(String(value || ""));
+}
+
+export function approvalErrors(data) {
+  if (data?.status !== "approved") return [];
+  const claim = data.claim || {};
+  if (claim.audio_checked === true) return [];
+  if (data.quote_verification === OFFICIAL_TRANSCRIPT && isIsoDate(data.quote_verification_date)) return [];
+  return ["approved articles require claim.audio_checked: true or quote_verification: official_transcript_accepted_by_publisher with a quote_verification_date"];
+}
 
 export function splitDocument(text) {
   const match = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(String(text || ""));
@@ -111,13 +124,13 @@ export function articleErrors(doc) {
     errors.push("evidence_note must be one sentence");
   }
   if (data.status !== "draft" && data.status !== "approved") errors.push("status must be draft or approved");
+  errors.push(...approvalErrors(data));
   const claim = data.claim || {};
   for (const key of ["speaker", "show", "episode_title", "episode_date", "url", "transcript_source"]) {
     if (!claim[key]) errors.push(`claim.${key} is required`);
   }
   if (!Array.isArray(claim.timestamps) || !claim.timestamps.length) errors.push("claim.timestamps is required");
   if (typeof claim.audio_checked !== "boolean") errors.push("claim.audio_checked must be true or false");
-  if (data.status === "approved" && claim.audio_checked !== true) errors.push("approved articles require claim.audio_checked: true");
   if (!Array.isArray(data.sources) || !data.sources.length) errors.push("sources are required");
   const ids = new Set();
   for (const source of data.sources || []) {

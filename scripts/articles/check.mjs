@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { articleErrors, slugFromFilename, splitDocument } from "./front-matter.mjs";
+import { approvalErrors, articleErrors, slugFromFilename, splitDocument } from "./front-matter.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
@@ -52,6 +52,7 @@ export function mainGateErrors(articlesDir) {
     for (const name of sourceFiles(src)) {
       const doc = splitDocument(fs.readFileSync(path.join(src, name), "utf8"));
       if (doc.data.status !== "approved") errors.push(`${name} is ${doc.data.status || "unmarked"}; only approved articles can be on main`);
+      else for (const error of approvalErrors(doc.data)) errors.push(`${name}: ${error}`);
     }
   }
   return errors;
@@ -62,7 +63,11 @@ if (invoked) {
   const mainGate = process.argv.includes("--main") || process.env.GITHUB_REF === "refs/heads/main";
   const dir = process.argv.filter((arg) => !arg.startsWith("--"))[2] || path.join(root, "articles", "_src");
   const problems = checkDirectory(dir);
-  if (mainGate) problems.push(...mainGateErrors(path.join(root, "articles")));
+  if (mainGate) {
+    for (const error of mainGateErrors(path.join(root, "articles"))) {
+      if (!problems.includes(error)) problems.push(error);
+    }
+  }
   if (problems.length) {
     console.error(problems.join("\n"));
     process.exit(1);
