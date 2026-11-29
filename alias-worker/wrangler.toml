@@ -1,0 +1,9 @@
+name = "biocatnews-alias"
+main = "src/index.js"
+compatibility_date = "2026-11-29"
+workers_dev = false
+
+routes = [
+  { pattern = "biocatnews.com", custom_domain = true },
+  { pattern = "www.biocatnews.com", custom_domain = true },
+]
