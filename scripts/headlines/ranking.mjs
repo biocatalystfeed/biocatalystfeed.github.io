@@ -1,4 +1,4 @@
-import { canonUrl, xAccountHandle } from "./x-picks.mjs";
+import { canonUrl, isPassiveHandle, xAccountHandle } from "./x-picks.mjs";
 
 /**
  * Significance ranking for the headlines test page.
@@ -368,10 +368,34 @@ function capSourceShare(items) {
   return out;
 }
 
+export function capPassiveItems(items, handles) {
+  const list = items || [];
+  const set = handles == null
+    ? null
+    : new Set((handles instanceof Set ? [...handles] : handles).map((handle) => String(handle).replace(/^@/, "").trim().toLowerCase()));
+  if (set && !set.size) return list;
+  const passiveOf = (item) => {
+    const handle = xAccountHandle(item);
+    return Boolean(handle) && (set ? set.has(handle) : isPassiveHandle(handle));
+  };
+  if (!list.some(passiveOf)) return list;
+  let kept = false;
+  const chosen = [];
+  for (const item of [...list].sort(cmp)) {
+    if (passiveOf(item)) {
+      if (kept) continue;
+      kept = true;
+    }
+    chosen.push(item);
+  }
+  return chosen;
+}
+
 export function selectHeadlines(items, now = new Date()) {
+  const pool = capPassiveItems(items);
   const order = (a, b) => rankCmp(a, b, now);
   const groups = new Map();
-  for (const item of items) {
+  for (const item of pool) {
     if (item.drop || item.significance < RULES.minScore) continue;
     const list = groups.get(item.scout_source) || [];
     list.push(item);
@@ -567,9 +591,13 @@ export function breakingBoost(publishedAt, now = new Date()) {
   return BREAKING_MAX_BOOST * (1 - (ageHours - BREAKING_FULL_HOURS) / span);
 }
 
+export function itemIsPassive(item) {
+  return Boolean(item?.passive) || isPassiveHandle(xAccountHandle(item));
+}
+
 export function leadScore(item, now = new Date()) {
   const base = Number(item?.significance) || 0;
-  if (base < LEAD_WORTHY_FLOOR) return base;
+  if (base < LEAD_WORTHY_FLOOR || itemIsPassive(item)) return base;
   return base * (1 + breakingBoost(item?.published_at, now));
 }
 
@@ -590,7 +618,7 @@ export function recencyFactor(publishedAt, now = new Date()) {
 
 export function rankScore(item, now = new Date()) {
   const base = Number(item?.significance) || 0;
-  const boost = base >= LEAD_WORTHY_FLOOR ? breakingBoost(item?.published_at, now) : 0;
+  const boost = !itemIsPassive(item) && base >= LEAD_WORTHY_FLOOR ? breakingBoost(item?.published_at, now) : 0;
   return base * recencyFactor(item?.published_at, now) * (1 + boost);
 }
 
@@ -603,7 +631,7 @@ export function enforceTopSlots(items, now = new Date()) {
   const deferred = [];
   const rest = [];
   for (const item of items || []) {
-    if (!item?.deferTop && youngEnough(item, now) && top.length < TOP_SLOT_COUNT) top.push(item);
+    if (!item?.deferTop && !itemIsPassive(item) && youngEnough(item, now) && top.length < TOP_SLOT_COUNT) top.push(item);
     else if (top.length < TOP_SLOT_COUNT) deferred.push(item);
     else rest.push(item);
   }
@@ -667,7 +695,7 @@ function itemClockOpen(item, records, now) {
 }
 
 function leadWorthy(item) {
-  return Boolean(item) && !item.drop && !item.deferTop && item.scout_source !== "bcf-articles" && Number(item.significance) >= LEAD_WORTHY_FLOOR;
+  return Boolean(item) && !item.drop && !item.deferTop && !itemIsPassive(item) && item.scout_source !== "bcf-articles" && Number(item.significance) >= LEAD_WORTHY_FLOOR;
 }
 
 function byLeadScore(now) {

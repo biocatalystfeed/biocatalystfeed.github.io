@@ -69,6 +69,7 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
       ...(candidate.linked_url ? { linked_url: candidate.linked_url } : {}),
       ...(candidate.x_handle ? { x_handle: candidate.x_handle } : {}),
       ...(candidate.doi ? { doi: candidate.doi } : {}),
+      ...(candidate.passive ? { passive: true, deferTop: true } : {}),
     };
     const key = item.dedupe_key || item.id;
     const prev = deduped.get(key);
@@ -85,7 +86,7 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
     user_agent: USER_AGENT,
     ranking: "scripts/headlines/ranking.mjs",
     sources,
-    items: placed.items.map(({ drop, dedupe_key, x_handle, doi, deferTop, ...item }) => item),
+    items: placed.items.map(({ drop, dedupe_key, x_handle, doi, deferTop, passive, ...item }) => item),
     leadState: placed.state,
   };
 }
