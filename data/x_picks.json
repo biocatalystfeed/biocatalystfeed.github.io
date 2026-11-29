@@ -3,6 +3,27 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2126369891066474597",
+      "linkedUrl": "https://www.nature.com/articles/s41586-026-11338-1",
+      "postedAt": "2026-11-27",
+      "headline": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
+      "blurb": "The authors present an AI platform that combines single-target knowledge transfer with dual-target reinforcement to design peptides that act on two therapeutic targets with high potency.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41586-026-11338-1"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2126353319022968880",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/im-fine-with-dying-not-with-declining-an-interview-with-alex-zhavoronkov",
+      "postedAt": "2026-11-27",
+      "headline": "I'm fine with dying; not with declining: an interview with Alex Zhavoronkov",
+      "blurb": "Lifespan Magazine profiles the Insilico Medicine founder, who moved from high-performance computing into biotechnology and applies artificial intelligence to drug discovery and the question of staying healthy longer.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2126716466242400764",
       "linkedUrl": "https://doi.org/10.1126/science.aei6252",
@@ -51,26 +72,6 @@
       "headline": "Contractile function maintains cardiomyocyte differentiation and inhibits cell cycle activity",
       "blurb": "In human cardiac organoids, briefly halting heart-cell contraction reactivated the cell cycle in a reversible way, the authors report.",
       "kind": "paper",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2126135231564628223",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8495162",
-      "postedAt": "2026-11-27",
-      "headline": "AI screens chest X-rays for lung cancers hiding in plain sight: study",
-      "blurb": "Across 41 hospitals in four central European countries, a chest X-ray flagging system helped find over 200 previously undiagnosed lung cancers.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2126250665823334622",
-      "linkedUrl": "https://www.statnews.com/2026/11/27/montana-sb-535-right-to-try-questions-risks-costs-insurance/",
-      "postedAt": "2026-11-27",
-      "headline": "Montana's 'right to try' law makes patients responsible for bearing costs and risks",
-      "blurb": "Montana's SB 535 is described as the first state law of its kind, and it leaves patients to cover the expenses and risks themselves.",
-      "kind": "other",
       "blurbSource": "page-description"
     },
     {
