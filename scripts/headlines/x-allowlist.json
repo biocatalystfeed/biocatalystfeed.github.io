@@ -57,7 +57,9 @@
     "elonmusk",
     "davidasinclair",
     "lifebiosciences",
-    "JoinLifespan"
+    "JoinLifespan",
+    "hubermanlab",
+    "PeterDiamandis"
   ],
   "linkedHosts": [
     "doi.org",
@@ -101,6 +103,8 @@
     "neuralink.com",
     "lifespan.com",
     "lifebiosciences.com",
-    "sinclair.hms.harvard.edu"
+    "sinclair.hms.harvard.edu",
+    "hubermanlab.com",
+    "diamandis.com"
   ]
 }
