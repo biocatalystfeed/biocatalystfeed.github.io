@@ -667,7 +667,7 @@ function itemClockOpen(item, records, now) {
 }
 
 function leadWorthy(item) {
-  return Boolean(item) && !item.drop && Number(item.significance) >= LEAD_WORTHY_FLOOR;
+  return Boolean(item) && !item.drop && !item.deferTop && item.scout_source !== "bcf-articles" && Number(item.significance) >= LEAD_WORTHY_FLOOR;
 }
 
 function byLeadScore(now) {

@@ -1,0 +1,53 @@
+name: Articles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths:
+      - articles/_src/**
+      - scripts/articles/**
+      - .github/workflows/articles.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: articles-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check and build articles
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            node scripts/articles/check.mjs --main
+          else
+            node scripts/articles/check.mjs
+          fi
+          node scripts/articles/build.mjs
+          node --test scripts/articles/test/*.test.mjs
+      - name: Commit articles output
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add articles
+          if git diff --cached --name-only | grep -v '^articles/'; then
+            echo "Articles workflow staged a file outside articles/."
+            exit 1
+          fi
+          if git diff --cached --quiet; then
+            echo "No article output changes."
+            exit 0
+          fi
+          git commit -m "Update articles"
+          git pull --rebase --autostash origin main
+          git push
