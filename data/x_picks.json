@@ -45,31 +45,11 @@
     },
     {
       "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2126069731870535692",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8494782",
-      "postedAt": "2026-11-26",
-      "headline": "Neuralink gets FDA nod for pivotal ALS brain implant trial",
-      "blurb": "The company says the cleared LINK study is the first pivotal U.S. trial of an implantable brain-computer interface, and it will assess safety and effectiveness.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
       "postUrl": "https://x.com/fwhealthtech/status/2126135231564628223",
       "linkedUrl": "https://firstwordhealthtech.com/story/8495162",
       "postedAt": "2026-11-27",
       "headline": "AI screens chest X-rays for lung cancers hiding in plain sight: study",
       "blurb": "Across 41 hospitals in four central European countries, a chest X-ray flagging system helped find over 200 previously undiagnosed lung cancers.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2126032326534496560",
-      "linkedUrl": "https://www.statnews.com/2026/11/26/fertility-advance-engineered-protein-stabilizes-chromosomes-in-aging-eggs/",
-      "postedAt": "2026-11-26",
-      "headline": "In a fertility advance, engineered molecular glue stabilizes chromosomes in aging eggs",
-      "blurb": "A mouse study tests a protein-based approach aimed at chromosome errors in older eggs, a leading cause of pregnancy loss, with possible relevance to IVF down the line.",
       "kind": "other",
       "blurbSource": "page-description"
     },
