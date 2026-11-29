@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { loadFeedback } from "./feedback.mjs";
 import { Polite, USER_AGENT } from "./http.mjs";
 import { attachImages } from "./images.mjs";
-import { explainersFromFeed, placeExplainers } from "./bcf-articles.mjs";
+import { articleCandidates, readFeed, withoutArticleDuplicates } from "./bcf-articles.mjs";
 import { assignLead, scoreItem, selectHeadlines } from "./ranking.mjs";
 import { SOURCES } from "./sources.mjs";
 import { formatLocalDay, formatUpdatedTime } from "../../headlines/render.js";
@@ -70,6 +70,7 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
       ...(candidate.x_handle ? { x_handle: candidate.x_handle } : {}),
       ...(candidate.doi ? { doi: candidate.doi } : {}),
       ...(candidate.passive ? { passive: true, deferTop: true } : {}),
+      ...(candidate.label ? { label: candidate.label } : {}),
     };
     const key = item.dedupe_key || item.id;
     const prev = deduped.get(key);
@@ -122,7 +123,9 @@ async function main() {
     }
   }
   const picks = readXPicks(path.join(root, "data", "x_picks.json"));
-  candidates.push(...xPickItems(picks, candidates.map((item) => item.source_url)));
+  const articles = articleCandidates(readFeed(path.join(root, "articles", "feed.json")), new Date());
+  const xPicks = withoutArticleDuplicates(xPickItems(picks, candidates.map((item) => item.source_url)), articles);
+  candidates.push(...xPicks, ...articles);
   const statePath = path.join(root, "data", "lead_state.json");
   const built = buildHeadlines({ candidates, today, feedback, sources, now: new Date(), leadState: readLeadState(statePath) });
   const { leadState, ...payload } = built;
@@ -132,8 +135,6 @@ async function main() {
   } catch (error) {
     console.error(`images: ${error instanceof Error ? error.message : error}`);
   }
-  const explainers = explainersFromFeed(path.join(root, "articles", "feed.json"), payload.items, today, path.join(root, "scripts", "articles", "shows.json"));
-  if (explainers.length) payload.items = placeExplainers(payload.items, explainers);
   const out = path.join(root, "data", "headlines.json");
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, `${JSON.stringify(payload, null, 2)}\n`);
