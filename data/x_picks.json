@@ -34,6 +34,16 @@
       "blurbSource": "page-description"
     },
     {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2126381847206576612",
+      "linkedUrl": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/",
+      "postedAt": "2026-11-27",
+      "headline": "Pregnancy is the 'perfect storm' for eating disorders, but doctors keep missing them",
+      "blurb": "STAT reports that anorexia, binge eating and related disorders can emerge before and after childbirth, and clinicians often fail to screen for them.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2126340427045622001",
       "linkedUrl": "https://www.nature.com/articles/s44161-026-00901-8",
