@@ -1,0 +1,59 @@
+{
+  "shows": [
+    {
+      "name": "Joe Rogan Experience",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+    },
+    {
+      "name": "Huberman Lab",
+      "tier": "A",
+      "feed": "https://feeds.megaphone.fm/hubermanlab"
+    },
+    {
+      "name": "Diary of a CEO",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+    },
+    {
+      "name": "The Drive",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+    },
+    {
+      "name": "60 Minutes",
+      "tier": "A",
+      "feed": "https://rss.art19.com/60-minutes"
+    },
+    {
+      "name": "Today",
+      "tier": "A",
+      "feed": null
+    },
+    {
+      "name": "CBS Mornings",
+      "tier": "A",
+      "feed": null
+    },
+    {
+      "name": "Lifespan with David Sinclair",
+      "tier": "B",
+      "feed": "https://lifespanpodcast.com/feed/"
+    },
+    {
+      "name": "FoundMyFitness",
+      "tier": "B",
+      "feed": null
+    },
+    {
+      "name": "Bryan Johnson",
+      "tier": "B",
+      "feed": null
+    },
+    {
+      "name": "Modern Wisdom",
+      "tier": "B",
+      "feed": "https://feeds.megaphone.fm/modernwisdom"
+    }
+  ]
+}

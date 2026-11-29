@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { loadFeedback } from "./feedback.mjs";
 import { Polite, USER_AGENT } from "./http.mjs";
 import { attachImages } from "./images.mjs";
+import { explainersFromFeed, placeExplainers } from "./bcf-articles.mjs";
 import { assignLead, scoreItem, selectHeadlines } from "./ranking.mjs";
 import { SOURCES } from "./sources.mjs";
 import { formatLocalDay, formatUpdatedTime } from "../../headlines/render.js";
@@ -130,6 +131,8 @@ async function main() {
   } catch (error) {
     console.error(`images: ${error instanceof Error ? error.message : error}`);
   }
+  const explainers = explainersFromFeed(path.join(root, "articles", "feed.json"), payload.items, today, path.join(root, "scripts", "articles", "shows.json"));
+  if (explainers.length) payload.items = placeExplainers(payload.items, explainers);
   const out = path.join(root, "data", "headlines.json");
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, `${JSON.stringify(payload, null, 2)}\n`);
