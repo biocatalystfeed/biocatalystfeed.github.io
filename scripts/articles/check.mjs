@@ -6,6 +6,7 @@ import { articleErrors, slugFromFilename, splitDocument } from "./front-matter.m
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 
 export function sourceFiles(dir) {
+  if (!fs.existsSync(dir)) return [];
   return fs.readdirSync(dir)
     .filter((name) => slugFromFilename(name) && !name.endsWith(".review.md"))
     .sort();
