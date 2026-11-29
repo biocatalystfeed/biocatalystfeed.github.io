@@ -3,107 +3,15 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2126369891066474597",
-      "linkedUrl": "https://www.nature.com/articles/s41586-026-11338-1",
-      "postedAt": "2026-11-27",
-      "headline": "De novo design of high-potency dual-target therapeutic peptides with ORIDTP",
-      "blurb": "The authors present an AI platform that combines single-target knowledge transfer with dual-target reinforcement to design peptides that act on two therapeutic targets with high potency.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41586-026-11338-1"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2126353319022968880",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/im-fine-with-dying-not-with-declining-an-interview-with-alex-zhavoronkov",
-      "postedAt": "2026-11-27",
-      "headline": "I'm fine with dying; not with declining: an interview with Alex Zhavoronkov",
-      "blurb": "Lifespan Magazine profiles the Insilico Medicine founder, who moved from high-performance computing into biotechnology and applies artificial intelligence to drug discovery and the question of staying healthy longer.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2126716466242400764",
-      "linkedUrl": "https://doi.org/10.1126/science.aei6252",
+      "postUrl": "https://x.com/EricTopol/status/2126704452451373100",
+      "linkedUrl": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00405-3",
       "postedAt": "2026-11-28",
-      "headline": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer",
-      "blurb": "Using digital pathology and spatial multi-omics, the authors identify five tumor-border ecosystems, three tied to prognosis, and report that targeting one endothelial niche slowed tumor progression.",
+      "headline": "The clonal landscape of human hematopoiesis throughout life",
+      "blurb": "A Developmental Cell review of how clonal expansion of blood stem cells unfolds across the human lifespan.",
       "kind": "paper",
       "blurbSource": "crossref",
-      "doi": "10.1126/science.aei6252"
-    },
-    {
-      "handle": "IEEESpectrum",
-      "postUrl": "https://x.com/IEEESpectrum/status/2126696467486130407",
-      "linkedUrl": "https://spectrum.ieee.org/telesurgery-stroke",
-      "postedAt": "2026-11-28",
-      "headline": "Can telesurgery revolutionize stroke treatment?",
-      "blurb": "Remedy Robotics is testing whether specialists could treat stroke patients remotely with robotic tools, though major hurdles remain, the article says.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2126346716509004115",
-      "linkedUrl": "https://www.statnews.com/2026/11/27/fda-vertex-povetacicept-kidney-capricor-duchenne-readout-newsletter/",
-      "postedAt": "2026-11-27",
-      "headline": "FDA extends assessment of experimental Vertex kidney drug",
-      "blurb": "The agency is taking more time on the investigational medicine while the company answers questions about possible safety concerns.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2126381847206576612",
-      "linkedUrl": "https://www.statnews.com/2026/11/27/pregnancy-eating-disorders-expanded-doctor-screening-needed/",
-      "postedAt": "2026-11-27",
-      "headline": "Pregnancy is the 'perfect storm' for eating disorders, but doctors keep missing them",
-      "blurb": "STAT reports that anorexia, binge eating and related disorders can emerge before and after childbirth, and clinicians often fail to screen for them.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2126340427045622001",
-      "linkedUrl": "https://www.nature.com/articles/s44161-026-00901-8",
-      "postedAt": "2026-11-27",
-      "headline": "Contractile function maintains cardiomyocyte differentiation and inhibits cell cycle activity",
-      "blurb": "In human cardiac organoids, briefly halting heart-cell contraction reactivated the cell cycle in a reversible way, the authors report.",
-      "kind": "paper",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2126341668425363670",
-      "linkedUrl": "https://doi.org/10.1126/scitranslmed.aei7692",
-      "postedAt": "2026-11-27",
-      "headline": "Elevated G-CSF concentrations promote neutrophilic and type 2 inflammation during asthma exacerbations",
-      "blurb": "Science Translational Medicine paper examining how virus-triggered asthma flare-ups drive lung pathology, and the role granulocyte colony-stimulating factor plays in boosting both inflammatory responses.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/scitranslmed.aei7692"
-    },
-    {
-      "handle": "IEEESpectrum",
-      "postUrl": "https://x.com/IEEESpectrum/status/2126315351071678777",
-      "linkedUrl": "https://spectrum.ieee.org/clinical-ai-engineer-dinesh-rai",
-      "postedAt": "2026-11-27",
-      "headline": "This ER doctor became a hospital's first clinical AI engineer",
-      "blurb": "Dinesh Rai's prompt-engineering job at Boston Children's grew well beyond its original scope, according to the profile of his role.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2126392971348316421",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8497626",
-      "postedAt": "2026-11-27",
-      "headline": "FDA clears Mediwhale's eye scan tech to detect heart disease risk",
-      "blurb": "The 510(k) clearance adds a cardiovascular risk assessment, based on retinal images plus age and sex, to the company's existing diabetic eye screening software.",
-      "kind": "approval",
-      "blurbSource": "page-description"
+      "doi": "10.1016/j.devcel.2026.11.002"
     }
   ]
 }
