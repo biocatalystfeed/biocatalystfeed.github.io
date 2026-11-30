@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-11-30T07:15:32.799Z",
+  "generated_at": "2026-11-30T10:53:10.361Z",
   "event_date": "2026-11-30",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 34,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -671,17 +671,17 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43104024",
-      "headline": "Author Correction: Artificial intelligence-enabled clinical phenotyping of human brown fat",
-      "blurb": "Published 2026-11-27 in Nature (MED 43104024).",
-      "source_url": "https://doi.org/10.1038/s41586-026-11411-9",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-27",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator.",
+      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "headline": "Advancing computer-use agents for healthcare teams",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "source_type": "news",
+      "source_name": "OpenAI News",
+      "published_at": "2026-11-16",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 14d old +3 = 71. Official lab blog post on an AI or biology topic.",
       "tier": 3,
-      "scout_source": "europepmc"
+      "scout_source": "openai-news"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-drug-treat-neurological-symptoms-type-3-gaucher-disease",
@@ -697,45 +697,6 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43104079",
-      "headline": "Wastewater sequencing enables scalable measles surveillance",
-      "blurb": "Published 2026-11-27 in Nature medicine (MED 43104079).",
-      "source_url": "https://doi.org/10.1038/s41591-026-04761-4",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-27",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator.",
-      "tier": 3,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "headline": "Advancing computer-use agents for healthcare teams",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-11-16",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 14d old +3 = 71. Official lab blog post on an AI or biology topic.",
-      "tier": 3,
-      "scout_source": "openai-news"
-    },
-    {
-      "id": "europepmc:MED:43104080",
-      "headline": "New drugs for tuberculosis are put to the test",
-      "blurb": "Published 2026-11-27 in Nature medicine (MED 43104080).",
-      "source_url": "https://doi.org/10.1038/d41591-026-00060-0",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-27",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator.",
-      "tier": 3,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "openai-news:https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
       "headline": "More ways to move care forward with ChatGPT for Healthcare",
       "blurb": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
@@ -747,19 +708,6 @@
       "significance_rationale": "ai-news 68; 14d old +3 = 71. Official lab blog post on an AI or biology topic.",
       "tier": 3,
       "scout_source": "openai-news"
-    },
-    {
-      "id": "europepmc:MED:43104103",
-      "headline": "Brain area's mysterious role in speech decoded at last",
-      "blurb": "Published 2026-11-27 in Nature (MED 43104103).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03800-x",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-27",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator.",
-      "tier": 3,
-      "scout_source": "europepmc"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
@@ -788,32 +736,6 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 20d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code.",
-      "tier": 3,
-      "scout_source": "orange-book"
-    },
-    {
-      "id": "deepmind:https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "headline": "Agentic cheminformatics with Google Antigravity",
-      "blurb": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "source_url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-11-03",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 27d old 0 = 68. Official lab blog post on an AI or biology topic.",
-      "tier": 3,
-      "scout_source": "deepmind"
-    },
-    {
       "id": "x:https://x.com/statnews/status/2127138756243210506",
       "headline": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
       "blurb": "A small network of Alaskan hospitals is trying AI tools to triage suspected stroke cases and speed patients toward treatment. https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
@@ -828,17 +750,17 @@
       "linked_url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/"
     },
     {
-      "id": "sec-edgar:0001213900-26-124592",
-      "headline": "60 Degrees Pharmaceuticals, Inc. discloses a Regulation FD disclosure in an 8-K",
-      "blurb": "60 Degrees Pharmaceuticals, Inc. disclosed a Regulation FD disclosure. Accession 0001213900-26-124592.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026124592/0001213900-26-124592-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-27",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 3d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
+      "id": "deepmind:https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "headline": "Agentic cheminformatics with Google Antigravity",
+      "blurb": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+      "source_url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-11-03",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 27d old 0 = 68. Official lab blog post on an AI or biology topic.",
       "tier": 3,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "deepmind"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2126704452451373100",
@@ -855,17 +777,17 @@
       "linked_url": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00405-3"
     },
     {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 15d old +3 = 63. NIH RePORTER project with a start date in the window.",
+      "id": "sec-edgar:0001213900-26-124592",
+      "headline": "60 Degrees Pharmaceuticals, Inc. discloses a Regulation FD disclosure in an 8-K",
+      "blurb": "60 Degrees Pharmaceuticals, Inc. disclosed a Regulation FD disclosure. Accession 0001213900-26-124592.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1946563/000121390026124592/0001213900-26-124592-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-27",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 3d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
       "tier": 3,
-      "scout_source": "nih-reporter"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2126716466242400764",
@@ -880,6 +802,19 @@
       "tier": 3,
       "scout_source": "x",
       "linked_url": "https://www.science.org/doi/10.1126/science.aei6252"
+    },
+    {
+      "id": "nih-reporter:11388995",
+      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
+      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
+      "source_url": "https://reporter.nih.gov/project-details/11388995",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-11-15",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 15d old +3 = 63. NIH RePORTER project with a start date in the window.",
+      "tier": 3,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "bcf-papers:MED:43102055",
@@ -934,15 +869,15 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "bcf-papers:MED:43102476",
-      "headline": "FIB-4 performance and spectrum bias in evaluating machine learning models",
-      "blurb": "Published 2026-11-25 in Eur J Gastroenterol Hepatol (MED 43102476).",
-      "source_url": "https://doi.org/10.1097/meg.0000000000003283",
+      "id": "bcf-papers:MED:43106868",
+      "headline": "Paraptosis-related gene UQCRC1 downregulation in clear cell renal cell carcinoma: an integrated machine learning",
+      "blurb": "Published 2026-11-27 in Cytotechnology (MED 43106868).",
+      "source_url": "https://doi.org/10.1007/s10616-026-01131-3",
       "source_type": "paper",
       "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-25",
+      "published_at": "2026-11-27",
       "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "significance_rationale": "paper-ai 56; 3d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
       "scout_source": "bcf-papers"
     },
