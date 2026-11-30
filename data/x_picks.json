@@ -23,26 +23,14 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2126716466242400764",
-      "linkedUrl": "https://www.science.org/doi/10.1126/science.aei6252",
-      "postedAt": "2026-11-28",
-      "headline": "AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer",
-      "blurb": "Researchers combined slide imaging with spatial multi-omics to classify five tumor-border patterns, three of them linked to prognosis, and describe immune and stromal niches at the margin.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/science.aei6252"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2126704452451373100",
-      "linkedUrl": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00405-3",
-      "postedAt": "2026-11-28",
-      "headline": "The clonal landscape of human hematopoiesis throughout life",
-      "blurb": "A Developmental Cell review of how clonal expansion of blood stem cells unfolds across the human lifespan.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.devcel.2026.11.002"
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2127452560793428067",
+      "linkedUrl": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
+      "postedAt": "2026-11-30",
+      "headline": "Novartis pill posts mixed results against tough-to-treat skin disease",
+      "blurb": "Two late-stage trials of Novartis' Rhapsido in hidradenitis suppurativa gave mixed readouts, raising questions about approval prospects in that indication, the outlet reports.",
+      "kind": "other",
+      "blurbSource": "page-description"
     },
     {
       "handle": "statnews",
