@@ -23,6 +23,16 @@
       "kind": "paper",
       "blurbSource": "crossref",
       "doi": "10.1016/j.devcel.2026.11.002"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2127138756243210506",
+      "linkedUrl": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
+      "postedAt": "2026-11-29",
+      "headline": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
+      "blurb": "A small network of Alaskan hospitals is trying AI tools to triage suspected stroke cases and speed patients toward treatment.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
