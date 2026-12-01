@@ -111,6 +111,26 @@
       "blurb": "A global trial showed ivonescimab plus chemotherapy delayed disease progression versus Keytruda plus chemotherapy, according to BioPharma Dive.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "embl",
+      "postUrl": "https://x.com/embl/status/2127717700331855885",
+      "linkedUrl": "https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/",
+      "postedAt": "2026-12-01",
+      "headline": "Computer simulations of cellular membranes offer a step towards the virtual cell",
+      "blurb": "EMBL scientists built a method for generating simulation-ready models of cell membranes, which the institute describes as progress toward a computational virtual cell.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2127417405156524257",
+      "linkedUrl": "https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader",
+      "postedAt": "2026-11-30",
+      "headline": "CBER, CDER directors work to right the ship as FDA awaits a permanent leader",
+      "blurb": "With the commissioner nominee out of the running, the agency's newly permanent center directors are trying to steady operations while a new pick remains unnamed, BioSpace reports.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
