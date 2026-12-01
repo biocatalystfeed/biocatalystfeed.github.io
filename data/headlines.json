@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-01T04:26:14.753Z",
+  "generated_at": "2026-12-01T13:08:02.065Z",
   "event_date": "2026-12-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 271,
-      "note": "openFDA drugsfda applications with an approval dated 20260823 to 20261201, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (9 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 256,
+      "note": "openFDA drugsfda applications with an approval dated 20260823 to 20261201, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (11 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 5,
+      "fetched": 1,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -338,30 +338,30 @@
   ],
   "items": [
     {
-      "id": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
-      "headline": "Welgemda receives FDA approval",
-      "blurb": "Indication not yet published. Ml Bio Solutions Inc, application NDA 220905, approved 2026-11-23.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
       "source_type": "regulator",
       "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-23",
+      "published_at": "2026-11-24",
       "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 8d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity).",
+      "significance_rationale": "fda-nme 90; priority-review +8; 7d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity).",
       "tier": 5,
       "scout_source": "openfda-drugsfda",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Ribitol-planar-stereo.png/500px-Ribitol-planar-stereo.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Ribitol-planar-stereo.png",
-        "credit": "Tomaxer at English Wikipedia",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Author: Tomaxer 10:35, 14 April 2007 (UTC) Created using: ACD/ChemSketch",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Cogent_Analytics%2C_LLC.jpg/500px-Cogent_Analytics%2C_LLC.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cogent_Analytics%2C_LLC.jpg",
+        "credit": "CogentAnalyticsLLC",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Home office in Greensboro, North Carolina",
         "width": 500,
-        "height": 147,
+        "height": 334,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Ribitol\"",
+        "reason": "org \"Cogent\"",
         "provider": "commons"
       }
     },
@@ -632,6 +632,19 @@
       "scout_source": "mhra"
     },
     {
+      "id": "nvidia-blog:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "headline": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "blurb": "Life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.",
+      "source_url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source_type": "news",
+      "source_name": "NVIDIA Blog",
+      "published_at": "2026-12-01",
+      "significance": 74,
+      "significance_rationale": "ai-news 68; in 0d +6 = 74. Official lab blog post on an AI or biology topic.",
+      "tier": 3,
+      "scout_source": "nvidia-blog"
+    },
+    {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
@@ -736,15 +749,15 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "europepmc:MED:43104110",
-      "headline": "Audio long read: The world's most precious brain samples - and what they teach",
-      "blurb": "Published 2026-11-27 in Nature (MED 43104110).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03900-8",
+      "id": "europepmc:MED:43113787",
+      "headline": "Biologists are learning to love quantum computers. Here's why",
+      "blurb": "Published 2026-12-01 in Nature (MED 43113787).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03882-7",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-11-27",
+      "published_at": "2026-12-01",
       "significance": 72,
-      "significance_rationale": "paper-journal 66; 4d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator.",
+      "significance_rationale": "paper-journal 66; in 0d +6 = 72. Europe PMC record from a journal on the high-impact list in the populator.",
       "tier": 3,
       "scout_source": "europepmc"
     },
@@ -760,19 +773,6 @@
       "significance_rationale": "ai-news 68; 15d old +3 = 71. Official lab blog post on an AI or biology topic.",
       "tier": 3,
       "scout_source": "openai-news"
-    },
-    {
-      "id": "nvidia-blog:https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
-      "headline": "AI Is Helping Care Teams Get Patients the Right Care, Sooner",
-      "blurb": "From pediatric research to smart hospitals, AI is helping care teams spend less time on routine tasks and more time with patients.",
-      "source_url": "https://blogs.nvidia.com/blog/how-ai-is-helping-care-teams/",
-      "source_type": "news",
-      "source_name": "NVIDIA Blog",
-      "published_at": "2026-11-13",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 18d old +3 = 71. Official lab blog post on an AI or biology topic.",
-      "tier": 3,
-      "scout_source": "nvidia-blog"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
@@ -814,6 +814,20 @@
       "scout_source": "deepmind"
     },
     {
+      "id": "x:https://x.com/embl/status/2127717700331855885",
+      "headline": "Computer simulations of cellular membranes offer a step towards the virtual cell",
+      "blurb": "EMBL scientists built a method for generating simulation-ready models of cell membranes, which the institute describes as progress toward a computational virtual cell. https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/",
+      "source_url": "https://x.com/embl/status/2127717700331855885",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/"
+    },
+    {
       "id": "sec-edgar:0001185185-26-005675",
       "headline": "GeoVax Labs, Inc. reports a director or officer change",
       "blurb": "GeoVax Labs, Inc. disclosed a director or officer change and financial statements and exhibits. Accession 0001185185-26-005675.",
@@ -825,6 +839,33 @@
       "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
       "tier": 3,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2127606108684501136",
+      "headline": "MAHA ally Sara Brenner named acting commissioner of the FDA",
+      "blurb": "Health Secretary Robert F. Kennedy Jr. announced Monday night that the preventive medicine physician will lead the agency on an acting basis. https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+      "source_url": "https://x.com/statnews/status/2127606108684501136",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/"
+    },
+    {
+      "id": "nih-reporter:11388995",
+      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
+      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
+      "source_url": "https://reporter.nih.gov/project-details/11388995",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-11-15",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 16d old +3 = 63. NIH RePORTER project with a start date in the window.",
+      "tier": 3,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "x:https://x.com/BioPharmaDive/status/2127452560793428067",
@@ -841,17 +882,71 @@
       "linked_url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/"
     },
     {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 16d old +3 = 63. NIH RePORTER project with a start date in the window.",
+      "id": "bcf-papers:MED:43102055",
+      "headline": "CRISPR-Cas in translational research: From molecular mechanisms to therapeutic applications in human disease (Review)",
+      "blurb": "Published 2026-11-27 in Int J Mol Med (MED 43102055).",
+      "source_url": "https://doi.org/10.3892/ijmm.2026.6061",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-27",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
-      "scout_source": "nih-reporter"
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/BioPharmaDive/status/2127484851154784596",
+      "headline": "Summit shares rebound with frontline lung cancer data",
+      "blurb": "A global trial showed ivonescimab plus chemotherapy delayed disease progression versus Keytruda plus chemotherapy, according to BioPharma Dive. https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+      "source_url": "https://x.com/BioPharmaDive/status/2127484851154784596",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-11-30",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/"
+    },
+    {
+      "id": "bcf-papers:MED:43102068",
+      "headline": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion",
+      "blurb": "Published 2026-11-27 in Mol Med Rep (MED 43102068).",
+      "source_url": "https://doi.org/10.3892/mmr.2026.14087",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-27",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "tier": 3,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/biospace/status/2127417405156524257",
+      "headline": "CBER, CDER directors work to right the ship as FDA awaits a permanent leader",
+      "blurb": "With the commissioner nominee out of the running, the agency's newly permanent center directors are trying to steady operations while a new pick remains unnamed, BioSpace reports. https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader",
+      "source_url": "https://x.com/biospace/status/2127417405156524257",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-11-30",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.02.18.26346543",
+      "headline": "Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature",
+      "blurb": "Guidelines and its manual extraction is a major bottleneck in clinical variant curation. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.02.18.26346543",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-11-27",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "tier": 3,
+      "scout_source": "medrxiv"
     },
     {
       "id": "x:https://x.com/biospace/status/2127424911475937711",
@@ -868,17 +963,17 @@
       "linked_url": "https://www.biospace.com/drug-development/incyte-and-revmed-go-head-to-head-in-pancreatic-cancer-as-others-close-in"
     },
     {
-      "id": "bcf-papers:MED:43102055",
-      "headline": "CRISPR-Cas in translational research: From molecular mechanisms to therapeutic applications in human disease (Review)",
-      "blurb": "Published 2026-11-27 in Int J Mol Med (MED 43102055).",
-      "source_url": "https://doi.org/10.3892/ijmm.2026.6061",
+      "id": "medrxiv:10.64898/2026.11.25.26368956",
+      "headline": "Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models",
+      "blurb": "Routine local evaluation, including pre-deployment baseline testing and post-deployment monitoring, remains limited by manual data curation. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368956",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-27",
+      "source_name": "medRxiv",
+      "published_at": "2026-11-26",
       "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "x:https://x.com/biospace/status/2127440012908097627",
@@ -895,87 +990,6 @@
       "linked_url": "https://www.biospace.com/drug-development/vertexs-kidney-era-delayed-as-fda-extends-povetacicept-review-by-3-months"
     },
     {
-      "id": "bcf-papers:MED:43102068",
-      "headline": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion",
-      "blurb": "Published 2026-11-27 in Mol Med Rep (MED 43102068).",
-      "source_url": "https://doi.org/10.3892/mmr.2026.14087",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-27",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
-      "tier": 3,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2127335582787313994",
-      "headline": "In blocking deramiocel, the FDA betrayed the rare disease community",
-      "blurb": "A Duchenne advocate argues in an opinion piece that the agency's rejection of the cell therapy conflicts with its own Rare Disease Framework Initiative. https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/",
-      "source_url": "https://x.com/statnews/status/2127335582787313994",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.02.18.26346543",
-      "headline": "Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature",
-      "blurb": "Guidelines and its manual extraction is a major bottleneck in clinical variant curation. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.02.18.26346543",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-27",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
-      "tier": 3,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2127389340800008259",
-      "headline": "Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
-      "blurb": "The company reports that its investigational antibody ivonescimab outperformed Merck's pembrolizumab in a randomized lung cancer study run outside China, per STAT's coverage. https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/",
-      "source_url": "https://x.com/statnews/status/2127389340800008259",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.25.26368956",
-      "headline": "Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models",
-      "blurb": "Routine local evaluation, including pre-deployment baseline testing and post-deployment monitoring, remains limited by manual data curation. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368956",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-26",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
-      "tier": 3,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2127138756243210506",
-      "headline": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
-      "blurb": "A small network of Alaskan hospitals is trying AI tools to triage suspected stroke cases and speed patients toward treatment. https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
-      "source_url": "https://x.com/statnews/status/2127138756243210506",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-11-29",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/"
-    },
-    {
       "id": "bcf-papers:MED:43102476",
       "headline": "FIB-4 performance and spectrum bias in evaluating machine learning models",
       "blurb": "Published 2026-11-25 in Eur J Gastroenterol Hepatol (MED 43102476).",
@@ -987,6 +1001,20 @@
       "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
       "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/endpts/status/2127462216689418674",
+      "headline": "'Prof Oak' is now lending his expertise to Anthropic",
+      "blurb": "Anthropic acquired a one-person biotech with a LAMA2 muscular dystrophy candidate, Endpoints reports. https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/",
+      "source_url": "https://x.com/endpts/status/2127462216689418674",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-11-30",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/"
     },
     {
       "id": "biorxiv:10.64898/2026.11.24.768941",
@@ -1054,49 +1082,10 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2611.38486v1",
-      "headline": "PACK*: Probably Approximately Correct Partition Function Estimation for Ensemble-Based Protein Design",
-      "blurb": "Ensemble-based protein design algorithms rank sequences by binding scores computed from partition functions of the bound complex, receptor, and ligand. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2611.38486v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-28",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed.",
-      "tier": 3,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "nih-reporter:11296981",
       "headline": "Gene therapy using Reelin fragments in mouse brain",
       "blurb": "Henry Ford Health + Michigan State University Health Sciences received $654,111 in NIH funding (R01). Project start Sep 30.",
       "source_url": "https://reporter.nih.gov/project-details/11296981",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-09-30",
-      "significance": 54,
-      "significance_rationale": "nih-grant 60; 62d old -6 = 54. NIH RePORTER project with a start date in the window.",
-      "tier": 2,
-      "scout_source": "nih-reporter"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2611.37665v1",
-      "headline": "Scaling charge-aware machine learning molecular dynamics through memory-bounded GPU streaming",
-      "blurb": "Charge-aware machine learning interatomic potentials (MLIPs) capture long-range electrostatics and electrical response, but retaining neural activations across the global electrostatic solve creates an activation memory. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2611.37665v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-27",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 4d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed.",
-      "tier": 3,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "nih-reporter:11405186",
-      "headline": "Development of OPGx-RDH12 as a gene therapy for RDH12 deficiency",
-      "blurb": "Opus Genetics Inc. received $1,004,925 in NIH funding (R44). Project start Sep 30.",
-      "source_url": "https://reporter.nih.gov/project-details/11405186",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-09-30",
@@ -1117,6 +1106,19 @@
       "significance_rationale": "hc-ands 34; 4d old +6 = 40. Health Canada abbreviated (generic) notice of compliance.",
       "tier": 2,
       "scout_source": "health-canada-noc"
+    },
+    {
+      "id": "nih-reporter:11405186",
+      "headline": "Development of OPGx-RDH12 as a gene therapy for RDH12 deficiency",
+      "blurb": "Opus Genetics Inc. received $1,004,925 in NIH funding (R44). Project start Sep 30.",
+      "source_url": "https://reporter.nih.gov/project-details/11405186",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-09-30",
+      "significance": 54,
+      "significance_rationale": "nih-grant 60; 62d old -6 = 54. NIH RePORTER project with a start date in the window.",
+      "tier": 2,
+      "scout_source": "nih-reporter"
     }
   ]
 }
