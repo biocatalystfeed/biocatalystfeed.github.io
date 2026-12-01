@@ -2,6 +2,303 @@
   "schema": "biocat-articles/1",
   "articles": [
     {
+      "title": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "dek": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "date": "2026-12-01",
+      "url": "/articles/2026/viren-jain-brain-not-ram/",
+      "slug": "viren-jain-brain-not-ram",
+      "status": "approved",
+      "show": "Latent Space",
+      "tags": [
+        "explainer",
+        "connectome",
+        "connectomics",
+        "fruit fly",
+        "Drosophila",
+        "brain mapping",
+        "Google Research",
+        "GLP-1",
+        "neuroscience"
+      ],
+      "related_headline_id": "",
+      "evidence_stage": "Early-stage (lab/animal)",
+      "primary_source_url": "https://virenjain.org/",
+      "sources": [
+        {
+          "id": "1",
+          "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "2",
+          "title": "Your Brain Is Not RAM: episode page, show notes and official transcript",
+          "publisher": "Latent Space",
+          "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "3",
+          "title": "Viren Jain: About",
+          "publisher": "Viren Jain (virenjain.org)",
+          "url": "https://virenjain.org/",
+          "type": "company-statement",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "4",
+          "title": "A connectomics milestone: Mapping the complete male fruit fly brain",
+          "publisher": "Google Research",
+          "url": "https://research.google/blog/a-connectomics-milestone-mapping-the-complete-male-fruit-fly-brain/",
+          "type": "company-statement",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "5",
+          "title": "Sexual dimorphism in the complete Drosophila male central nervous system connectome",
+          "publisher": "Cell",
+          "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)00942-6",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "6",
+          "title": "Male CNS Connectome",
+          "publisher": "HHMI Janelia Research Campus",
+          "url": "https://www.janelia.org/project-team/flyem/male-cns-connectome",
+          "type": "company-statement",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "7",
+          "title": "Neuronal wiring diagram of an adult brain",
+          "publisher": "Nature",
+          "url": "https://doi.org/10.1038/s41586-024-07558-y",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "8",
+          "title": "A petavoxel fragment of human cerebral cortex reconstructed at nanoscale resolution",
+          "publisher": "Science",
+          "url": "https://doi.org/10.1126/science.adk4858",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "9",
+          "title": "Light-microscopy-based connectomic reconstruction of mammalian brain tissue",
+          "publisher": "Nature",
+          "url": "https://doi.org/10.1038/s41586-025-08985-1",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "10",
+          "title": "Accelerating Neuron Reconstruction with PATHFINDER (preprint)",
+          "publisher": "bioRxiv",
+          "url": "https://doi.org/10.1101/2025.05.16.654254",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "11",
+          "title": "Scaling up connectomics",
+          "publisher": "Wellcome",
+          "url": "https://wellcome.org/insights/reports/scaling-connectomics",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "12",
+          "title": "Building an allocentric travelling direction signal via vector computation",
+          "publisher": "Nature",
+          "url": "https://doi.org/10.1038/s41586-021-04067-0",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "13",
+          "title": "Fish Fire&Wire: A whole-brain dense connectome with function, behavior, and structure",
+          "publisher": "HHMI Janelia Research Campus",
+          "url": "https://www.janelia.org/fish-firewire",
+          "type": "company-statement",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "14",
+          "title": "Neural mapping (including ZAPBench and zebrafish datasets)",
+          "publisher": "Google Research",
+          "url": "https://sites.research.google/gr/neural-mapping/",
+          "type": "company-statement",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "15",
+          "title": "Functional connectomics spanning multiple areas of mouse visual cortex",
+          "publisher": "Nature",
+          "url": "https://doi.org/10.1038/s41586-025-08790-w",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "16",
+          "title": "Once-Weekly Semaglutide in Adults With Alcohol Use Disorder: A Randomized Clinical Trial",
+          "publisher": "JAMA Psychiatry",
+          "url": "https://doi.org/10.1001/jamapsychiatry.2024.4789",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "17",
+          "title": "Response of Gambling Disorder to Semaglutide",
+          "publisher": "Journal of Clinical Psychopharmacology (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41410610/",
+          "type": "paper",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "18",
+          "title": "Video at 1:25: the viral fly brain post",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=85s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "19",
+          "title": "Video at 3:12: viral projects are not brain simulations",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=192s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "20",
+          "title": "Video at 5:32: what the fly map was for",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=332s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "21",
+          "title": "Video at 11:06: human proofreading",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=666s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "22",
+          "title": "Video at 17:40: how a fly steers",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=1060s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "23",
+          "title": "Video at 21:41: a static snapshot",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=1301s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "24",
+          "title": "Video at 24:30: the brain is not RAM",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=1470s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "25",
+          "title": "Video at 28:24: what current maps miss",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=1704s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "26",
+          "title": "Video at 39:23: light microscopy versus electron microscopy",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=2363s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "27",
+          "title": "Video at 43:06: the cost of a mouse brain map",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=2586s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "28",
+          "title": "Video at 44:54: the scale of a human connectome",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=2694s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "29",
+          "title": "Video at 47:55: GLP-1s as neuroscience drugs",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=2875s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "30",
+          "title": "Video at 48:55: the missing map",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=2935s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "31",
+          "title": "Video at 50:27: male and female fly brains",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=3027s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "32",
+          "title": "Video at 57:22: the zebrafish connectome",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=3442s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "33",
+          "title": "Video at 1:06:40: unusually strong connections in human tissue",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=4000s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        },
+        {
+          "id": "34",
+          "title": "Video at 1:16:29: uploading and consciousness",
+          "publisher": "Latent Space (YouTube)",
+          "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0&t=4589s",
+          "type": "transcript",
+          "fetched_at": "2026-12-01"
+        }
+      ]
+    },
+    {
       "title": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
       "dek": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
       "date": "2026-11-29",
