@@ -33,6 +33,17 @@
       "headline": "FDA approves Cogent Biosciences' Ekitna (bezuclastinib), a new molecular entity",
       "doi": "",
       "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283"
+    },
+    {
+      "itemId": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
+      "canonicalUrl": "https://accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+      "eventKey": "reg:NDA220905",
+      "firstLeadAt": "2026-12-01T01:12:27.947Z",
+      "eventFirstLeadAt": "2026-12-01T01:12:27.947Z",
+      "publishedAt": "2026-11-23",
+      "headline": "Welgemda receives FDA approval",
+      "doi": "",
+      "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905"
     }
   ]
 }
