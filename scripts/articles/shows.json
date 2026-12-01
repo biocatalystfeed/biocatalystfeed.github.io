@@ -54,6 +54,11 @@
       "name": "Modern Wisdom",
       "tier": "B",
       "feed": "https://feeds.megaphone.fm/modernwisdom"
+    },
+    {
+      "name": "Patrick Kelly (YouTube)",
+      "tier": "B",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXGtJRfZ_pmJgKKE67PeCEA"
     }
   ]
 }
