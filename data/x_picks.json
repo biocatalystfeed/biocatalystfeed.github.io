@@ -13,32 +13,12 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2127335582787313994",
-      "linkedUrl": "https://www.statnews.com/2026/11/30/deramiocel-capricor-duchenne-muscular-dystrophy-fda-betrayal/",
-      "postedAt": "2026-11-30",
-      "headline": "In blocking deramiocel, the FDA betrayed the rare disease community",
-      "blurb": "A Duchenne advocate argues in an opinion piece that the agency's rejection of the cell therapy conflicts with its own Rare Disease Framework Initiative.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "BioPharmaDive",
       "postUrl": "https://x.com/BioPharmaDive/status/2127452560793428067",
       "linkedUrl": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
       "postedAt": "2026-11-30",
       "headline": "Novartis pill posts mixed results against tough-to-treat skin disease",
       "blurb": "Two late-stage trials of Novartis' Rhapsido in hidradenitis suppurativa gave mixed readouts, raising questions about approval prospects in that indication, the outlet reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2127138756243210506",
-      "linkedUrl": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/",
-      "postedAt": "2026-11-29",
-      "headline": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
-      "blurb": "A small network of Alaskan hospitals is trying AI tools to triage suspected stroke cases and speed patients toward treatment.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -59,6 +39,76 @@
       "postedAt": "2026-11-30",
       "headline": "Incyte and RevMed go head-to-head in pancreatic cancer as others close in",
       "blurb": "Revolution Medicines and Incyte lead pancreatic cancer drug development, while several other companies are also advancing programs in the disease.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2127606108684501136",
+      "linkedUrl": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
+      "postedAt": "2026-12-01",
+      "headline": "MAHA ally Sara Brenner named acting commissioner of the FDA",
+      "blurb": "Health Secretary Robert F. Kennedy Jr. announced Monday night that the preventive medicine physician will lead the agency on an acting basis.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2127491365072244742",
+      "linkedUrl": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/",
+      "postedAt": "2026-11-30",
+      "headline": "Deaths in Congo's Ebola outbreak reach 6,000 as health workers endure attacks",
+      "blurb": "STAT reports the toll in eastern Congo has passed 6,000 while responders contend with violence and misinformation.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2127509480917418155",
+      "linkedUrl": "https://endpoints.news/zenas-reports-ph2-miss-in-lupus-touts-subgroup-results/",
+      "postedAt": "2026-11-30",
+      "headline": "Zenas reports Phase 2 miss in lupus, touts subgroup results",
+      "blurb": "Obexelimab did not meet the primary endpoint in a lupus trial, per Endpoints, though the company highlights subgroup data and has a separate FDA decision pending.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2127494561253736699",
+      "linkedUrl": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
+      "postedAt": "2026-11-30",
+      "headline": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
+      "blurb": "The agency told the company its application data are insufficient because of missing biopsies, and Candel says it plans to refile in mid-2027.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2127462216689418674",
+      "linkedUrl": "https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/",
+      "postedAt": "2026-11-30",
+      "headline": "'Prof Oak' is now lending his expertise to Anthropic",
+      "blurb": "Anthropic acquired a one-person biotech with a LAMA2 muscular dystrophy candidate, Endpoints reports.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "fwhealthtech",
+      "postUrl": "https://x.com/fwhealthtech/status/2127541552670998679",
+      "linkedUrl": "https://firstwordhealthtech.com/story/8505296",
+      "postedAt": "2026-11-30",
+      "headline": "Reflection teams up with OneLondon to test AI for NHS cancer trial recruitment",
+      "blurb": "London's NHS will pilot the AI lab's technology to see whether it helps clinical teams identify candidates for cancer trials.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2127484851154784596",
+      "linkedUrl": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
+      "postedAt": "2026-11-30",
+      "headline": "Summit shares rebound with frontline lung cancer data",
+      "blurb": "A global trial showed ivonescimab plus chemotherapy delayed disease progression versus Keytruda plus chemotherapy, according to BioPharma Dive.",
       "kind": "other",
       "blurbSource": "page-description"
     }
