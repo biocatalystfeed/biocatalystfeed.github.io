@@ -41,6 +41,26 @@
       "blurb": "A small network of Alaskan hospitals is trying AI tools to triage suspected stroke cases and speed patients toward treatment.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2127440012908097627",
+      "linkedUrl": "https://www.biospace.com/drug-development/vertexs-kidney-era-delayed-as-fda-extends-povetacicept-review-by-3-months",
+      "postedAt": "2026-11-30",
+      "headline": "Vertex's kidney era delayed as FDA extends povetacicept review by 3 months",
+      "blurb": "The FDA pushed back its expected decision on Vertex's kidney drug by three months, and analysts are speculating about safety monitoring or manufacturing questions.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2127424911475937711",
+      "linkedUrl": "https://www.biospace.com/drug-development/incyte-and-revmed-go-head-to-head-in-pancreatic-cancer-as-others-close-in",
+      "postedAt": "2026-11-30",
+      "headline": "Incyte and RevMed go head-to-head in pancreatic cancer as others close in",
+      "blurb": "Revolution Medicines and Incyte lead pancreatic cancer drug development, while several other companies are also advancing programs in the disease.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
