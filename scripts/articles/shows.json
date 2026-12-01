@@ -28,12 +28,12 @@
     {
       "name": "Today",
       "tier": "A",
-      "feed": null
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
       "tier": "A",
-      "feed": null
+      "feed": "https://www.cbsnews.com/latest/rss/cbs-mornings"
     },
     {
       "name": "Lifespan with David Sinclair",
@@ -43,17 +43,22 @@
     {
       "name": "FoundMyFitness",
       "tier": "B",
-      "feed": null
+      "feed": "https://rss.libsyn.com/shows/51714/destinations/184296.xml"
     },
     {
       "name": "Bryan Johnson",
       "tier": "B",
-      "feed": null
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
     },
     {
       "name": "Modern Wisdom",
       "tier": "B",
       "feed": "https://feeds.megaphone.fm/modernwisdom"
+    },
+    {
+      "name": "Latent Space",
+      "tier": "B",
+      "feed": "https://api.substack.com/feed/podcast/1084089.rss"
     }
   ]
 }

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Channel</title>
+  <entry>
+    <id>yt:video:HWi3BFFD1tI</id>
+    <yt:videoId>HWi3BFFD1tI</yt:videoId>
+    <title>Are Hair Loss Drugs the Next GLP-1s?</title>
+    <link rel="self" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCXGtJRfZ_pmJgKKE67PeCEA"/>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=HWi3BFFD1tI&amp;t=10s"/>
+    <published>2026-11-28T18:39:36+00:00</published>
+    <updated>2026-12-01T12:00:00+00:00</updated>
+    <media:group>
+      <media:title>Are Hair Loss Drugs the Next GLP-1s?</media:title>
+      <media:content url="https://www.youtube.com/v/HWi3BFFD1tI?version=3" type="application/x-shockwave-flash" width="640" height="390" duration="1404"/>
+      <media:description>A clinical trial of a hair loss drug, and what the FDA label says.</media:description>
+    </media:group>
+  </entry>
+  <entry>
+    <title>Old upload</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=oldvideo01"/>
+    <published>2026-01-01T00:00:00+00:00</published>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <media:group>
+      <media:description>Nothing about health.</media:description>
+    </media:group>
+  </entry>
+</feed>

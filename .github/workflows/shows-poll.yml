@@ -1,0 +1,49 @@
+name: Poll shows
+
+on:
+  schedule:
+    # Every six hours, off the hour. The poller waits between hosts itself.
+    - cron: "35 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shows-poll
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Poll show feeds
+        run: node scripts/shows/poll.mjs
+      - name: Commit data/show_candidates.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/show_candidates.json
+          if git diff --cached --name-only | grep -v '^data/show_candidates.json$'; then
+            echo "Shows poll staged a file other than data/show_candidates.json."
+            exit 1
+          fi
+          if git diff --cached --quiet; then
+            echo "No show candidate changes."
+            exit 0
+          fi
+          git commit -m "Update show candidates from public feeds"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main
+            if git push; then
+              exit 0
+            fi
+            echo "Push rejected (attempt ${attempt} of 3)."
+          done
+          echo "Push failed after 3 attempts."
+          exit 1
