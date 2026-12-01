@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-01T13:08:02.065Z",
+  "generated_at": "2026-12-01T19:13:35.505Z",
   "event_date": "2026-12-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 256,
-      "note": "openFDA drugsfda applications with an approval dated 20260823 to 20261201, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (11 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 263,
+      "note": "openFDA drugsfda applications with an approval dated 20260823 to 20261201, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -45,7 +45,7 @@
       "id": "ema",
       "enabled": true,
       "status": "ok",
-      "fetched": 20,
+      "fetched": 14,
       "note": "EMA daily medicines JSON. Variation decisions are not used; European Commission decision dates on already-authorised medicines are ignored. Source: European Medicines Agency."
     },
     {
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 1,
+      "fetched": 5,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -129,7 +129,7 @@
       "id": "deepmind",
       "enabled": true,
       "status": "ok",
-      "fetched": 3,
+      "fetched": 4,
       "note": "Official DeepMind blog RSS. robots.txt allows /. We store the title, link, date, and a one-sentence blurb, not the post."
     },
     {
@@ -394,6 +394,48 @@
       }
     },
     {
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; in 0d +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek.",
+      "tier": 3,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Google_Cheque_epayservice.jpg/500px-Google_Cheque_epayservice.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Google_Cheque_epayservice.jpg",
+        "credit": "J.Archer",
+        "licence": "CC BY 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
+        "alt": "Cheque from Google AdSense",
+        "width": 500,
+        "height": 209,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "org \"Google\"",
+        "provider": "commons"
+      }
+    },
+    {
+      "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
+      "headline": "Europe backs Fortvita Biologics' Zybrivo for a common form of lung cancer in adults",
+      "blurb": "The European record covers treatment of non-squamous non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant Fortvita Biologics (Ireland) Limited, product number EMEA/H/C/006743.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zybrivo",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-11-12",
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 19d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export.",
+      "tier": 4,
+      "scout_source": "ema"
+    },
+    {
       "id": "bcf-articles:handshake-ai-wet-lab-data",
       "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
       "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
@@ -408,10 +450,10 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
-      "headline": "Europe backs Fortvita Biologics' Zybrivo for a common form of lung cancer in adults",
-      "blurb": "The European record covers treatment of non-squamous non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant Fortvita Biologics (Ireland) Limited, product number EMEA/H/C/006743.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zybrivo",
+      "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
+      "headline": "Europe recommends SFL Deutschland's Aumseqa for a common form of lung cancer in adults",
+      "blurb": "The European record covers treatment of non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant SFL Pharmaceuticals Deutschland GmbH, product number EMEA/H/C/007167.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aumseqa",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-11-12",
@@ -432,35 +474,7 @@
       "significance_rationale": "bcf-explainer 58; 2d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek.",
       "tier": 3,
       "scout_source": "bcf-articles",
-      "label": "BioCat explainer",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Here_by_Norie_Sato_01%2C_Oct_16.jpg/960px-Here_by_Norie_Sato_01%2C_Oct_16.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Here_by_Norie_Sato_01%2C_Oct_16.jpg",
-        "credit": "An Errant Knight",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Part of Here by Norie Sato at the Gallivan Plaza station in Salt Lake City, Utah, October 2016",
-        "width": 960,
-        "height": 720,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "org \"Here\"",
-        "provider": "commons"
-      }
-    },
-    {
-      "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
-      "headline": "Europe recommends SFL Deutschland's Aumseqa for a common form of lung cancer in adults",
-      "blurb": "The European record covers treatment of non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant SFL Pharmaceuticals Deutschland GmbH, product number EMEA/H/C/007167.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aumseqa",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-11-12",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 19d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export.",
-      "tier": 4,
-      "scout_source": "ema"
+      "label": "BioCat explainer"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -632,6 +646,19 @@
       "scout_source": "mhra"
     },
     {
+      "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-01",
+      "significance": 74,
+      "significance_rationale": "ai-news 68; in 0d +6 = 74. Official lab blog post on an AI or biology topic.",
+      "tier": 3,
+      "scout_source": "deepmind"
+    },
+    {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
       "headline": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
       "blurb": "Life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.",
@@ -801,17 +828,31 @@
       "scout_source": "orange-book"
     },
     {
-      "id": "deepmind:https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
-      "headline": "Agentic cheminformatics with Google Antigravity",
-      "blurb": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
-      "source_url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+      "id": "x:https://x.com/EricTopol/status/2127815287693353001",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "blurb": "Google DeepMind describes a model that estimates how human cells respond to candidate treatments, aimed at helping researchers prioritize cancer therapy strategies. https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source_url": "https://x.com/EricTopol/status/2127815287693353001",
       "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-11-03",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 28d old 0 = 68. Official lab blog post on an AI or biology topic.",
+      "source_name": "X",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
       "tier": 3,
-      "scout_source": "deepmind"
+      "scout_source": "x",
+      "linked_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    },
+    {
+      "id": "sec-edgar:0001185185-26-005675",
+      "headline": "GeoVax Labs, Inc. reports a director or officer change",
+      "blurb": "GeoVax Labs, Inc. disclosed a director or officer change and financial statements and exhibits. Accession 0001185185-26-005675.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-30",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
+      "tier": 3,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/embl/status/2127717700331855885",
@@ -828,17 +869,17 @@
       "linked_url": "https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/"
     },
     {
-      "id": "sec-edgar:0001185185-26-005675",
-      "headline": "GeoVax Labs, Inc. reports a director or officer change",
-      "blurb": "GeoVax Labs, Inc. disclosed a director or officer change and financial statements and exhibits. Accession 0001185185-26-005675.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
+      "id": "nih-reporter:11388995",
+      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
+      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
+      "source_url": "https://reporter.nih.gov/project-details/11388995",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-11-15",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 16d old +3 = 63. NIH RePORTER project with a start date in the window.",
       "tier": 3,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "nih-reporter"
     },
     {
       "id": "x:https://x.com/statnews/status/2127606108684501136",
@@ -855,17 +896,17 @@
       "linked_url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/"
     },
     {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 16d old +3 = 63. NIH RePORTER project with a start date in the window.",
+      "id": "bcf-papers:MED:43102055",
+      "headline": "CRISPR-Cas in translational research: From molecular mechanisms to therapeutic applications in human disease (Review)",
+      "blurb": "Published 2026-11-27 in Int J Mol Med (MED 43102055).",
+      "source_url": "https://doi.org/10.3892/ijmm.2026.6061",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-27",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
-      "scout_source": "nih-reporter"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "x:https://x.com/BioPharmaDive/status/2127452560793428067",
@@ -882,10 +923,10 @@
       "linked_url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/"
     },
     {
-      "id": "bcf-papers:MED:43102055",
-      "headline": "CRISPR-Cas in translational research: From molecular mechanisms to therapeutic applications in human disease (Review)",
-      "blurb": "Published 2026-11-27 in Int J Mol Med (MED 43102055).",
-      "source_url": "https://doi.org/10.3892/ijmm.2026.6061",
+      "id": "bcf-papers:MED:43102068",
+      "headline": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion",
+      "blurb": "Published 2026-11-27 in Mol Med Rep (MED 43102068).",
+      "source_url": "https://doi.org/10.3892/mmr.2026.14087",
       "source_type": "paper",
       "source_name": "Europe PMC via BioCatalystFeed papers API",
       "published_at": "2026-11-27",
@@ -909,17 +950,17 @@
       "linked_url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/"
     },
     {
-      "id": "bcf-papers:MED:43102068",
-      "headline": "Targeting bromodomain plant homeodomain finger transcription factor reverses melanoma immune evasion",
-      "blurb": "Published 2026-11-27 in Mol Med Rep (MED 43102068).",
-      "source_url": "https://doi.org/10.3892/mmr.2026.14087",
+      "id": "medrxiv:10.64898/2026.02.18.26346543",
+      "headline": "Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature",
+      "blurb": "We compared guideline-informed and minimal baseline prompts, categorized errors by blinded dual review, and assessed model performance, reproducibility, cost, and latency. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.02.18.26346543",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "source_name": "medRxiv",
       "published_at": "2026-11-27",
       "significance": 62,
       "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "x:https://x.com/biospace/status/2127417405156524257",
@@ -936,15 +977,15 @@
       "linked_url": "https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader"
     },
     {
-      "id": "medrxiv:10.64898/2026.02.18.26346543",
-      "headline": "Performance Characteristics of Reasoning Large Language Models for Evidence Extraction from Clinical Genomics Literature",
-      "blurb": "Guidelines and its manual extraction is a major bottleneck in clinical variant curation. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.02.18.26346543",
+      "id": "medrxiv:10.64898/2026.11.25.26368956",
+      "headline": "Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models",
+      "blurb": "Routine local evaluation, including pre-deployment baseline testing and post-deployment monitoring, remains limited by manual data curation. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368956",
       "source_type": "paper",
       "source_name": "medRxiv",
-      "published_at": "2026-11-27",
+      "published_at": "2026-11-26",
       "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
       "scout_source": "medrxiv"
     },
@@ -963,17 +1004,17 @@
       "linked_url": "https://www.biospace.com/drug-development/incyte-and-revmed-go-head-to-head-in-pancreatic-cancer-as-others-close-in"
     },
     {
-      "id": "medrxiv:10.64898/2026.11.25.26368956",
-      "headline": "Scalable frameworks for local evaluation of AI-enabled imaging devices using PACS-integrated large language models",
-      "blurb": "Routine local evaluation, including pre-deployment baseline testing and post-deployment monitoring, remains limited by manual data curation. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.25.26368956",
+      "id": "bcf-papers:MED:43102476",
+      "headline": "FIB-4 performance and spectrum bias in evaluating machine learning models",
+      "blurb": "Published 2026-11-25 in Eur J Gastroenterol Hepatol (MED 43102476).",
+      "source_url": "https://doi.org/10.1097/meg.0000000000003283",
       "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-26",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-25",
       "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
       "tier": 3,
-      "scout_source": "medrxiv"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "x:https://x.com/biospace/status/2127440012908097627",
@@ -988,33 +1029,6 @@
       "tier": 3,
       "scout_source": "x",
       "linked_url": "https://www.biospace.com/drug-development/vertexs-kidney-era-delayed-as-fda-extends-povetacicept-review-by-3-months"
-    },
-    {
-      "id": "bcf-papers:MED:43102476",
-      "headline": "FIB-4 performance and spectrum bias in evaluating machine learning models",
-      "blurb": "Published 2026-11-25 in Eur J Gastroenterol Hepatol (MED 43102476).",
-      "source_url": "https://doi.org/10.1097/meg.0000000000003283",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-25",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology.",
-      "tier": 3,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "x:https://x.com/endpts/status/2127462216689418674",
-      "headline": "'Prof Oak' is now lending his expertise to Anthropic",
-      "blurb": "Anthropic acquired a one-person biotech with a LAMA2 muscular dystrophy candidate, Endpoints reports. https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/",
-      "source_url": "https://x.com/endpts/status/2127462216689418674",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://endpoints.news/prof-oak-is-now-lending-his-expertise-to-anthropic/"
     },
     {
       "id": "biorxiv:10.64898/2026.11.24.768941",
@@ -1082,17 +1096,17 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "nih-reporter:11296981",
-      "headline": "Gene therapy using Reelin fragments in mouse brain",
-      "blurb": "Henry Ford Health + Michigan State University Health Sciences received $654,111 in NIH funding (R01). Project start Sep 30.",
-      "source_url": "https://reporter.nih.gov/project-details/11296981",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-09-30",
-      "significance": 54,
-      "significance_rationale": "nih-grant 60; 62d old -6 = 54. NIH RePORTER project with a start date in the window.",
-      "tier": 2,
-      "scout_source": "nih-reporter"
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2611.40257v1",
+      "headline": "Expert-Guided Bayesian Optimization for Sustainable Protein Design",
+      "blurb": "Agentic laboratories give LLM agents control of experiments, alongside scientific tools such as optimizers and code execution. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2611.40257v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-11-30",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed.",
+      "tier": 3,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "health-canada:38755",
@@ -1106,19 +1120,6 @@
       "significance_rationale": "hc-ands 34; 4d old +6 = 40. Health Canada abbreviated (generic) notice of compliance.",
       "tier": 2,
       "scout_source": "health-canada-noc"
-    },
-    {
-      "id": "nih-reporter:11405186",
-      "headline": "Development of OPGx-RDH12 as a gene therapy for RDH12 deficiency",
-      "blurb": "Opus Genetics Inc. received $1,004,925 in NIH funding (R44). Project start Sep 30.",
-      "source_url": "https://reporter.nih.gov/project-details/11405186",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-09-30",
-      "significance": 54,
-      "significance_rationale": "nih-grant 60; 62d old -6 = 54. NIH RePORTER project with a start date in the window.",
-      "tier": 2,
-      "scout_source": "nih-reporter"
     }
   ]
 }

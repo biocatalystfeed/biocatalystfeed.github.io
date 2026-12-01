@@ -660,6 +660,69 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "NDA021588": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA215133": {
+      "indication": "the following [see Clinical Studies ( 14 )] : Major depressive disorder (MDD) in adults Obsessive-compulsive",
+      "classPhrase": "a selective serotonin reuptake inhibitor",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA216886": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA219041": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA218621": {
+      "indication": "clinically important hypotension occurring in the setting of anesthesia",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
     }
   }
 }
