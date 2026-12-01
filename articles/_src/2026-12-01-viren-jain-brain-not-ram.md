@@ -17,7 +17,9 @@ claim:
   audio_checked: false
 evidence_stage: "Early-stage (lab/animal)"
 evidence_note: "The complete fly brain maps Jain described are peer-reviewed, but his view that memory and identity live mainly in physical wiring, and his idea that brain maps could guide new drugs, have not been tested in people."
-status: draft
+status: approved
+quote_verification: official_transcript_accepted_by_publisher
+quote_verification_date: 2026-12-01
 corrections: []
 sources:
   - id: 1
