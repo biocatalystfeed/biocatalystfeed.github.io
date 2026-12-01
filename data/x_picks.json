@@ -131,6 +131,16 @@
       "blurb": "With the commissioner nominee out of the running, the agency's newly permanent center directors are trying to steady operations while a new pick remains unnamed, BioSpace reports.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2127815287693353001",
+      "linkedUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "postedAt": "2026-12-01",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "blurb": "Google DeepMind describes a model that estimates how human cells respond to candidate treatments, aimed at helping researchers prioritize cancer therapy strategies.",
+      "kind": "model",
+      "blurbSource": "page-description"
     }
   ]
 }
