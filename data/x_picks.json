@@ -162,6 +162,36 @@
       "blurb": "Fiber supplements improved satiety and gut-health markers in a randomized trial, with cardiometabolic markers unchanged overall and individual responses tied to microbial pathways.",
       "kind": "paper",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "IEEESpectrum",
+      "postUrl": "https://x.com/IEEESpectrum/status/2127787882723074333",
+      "linkedUrl": "https://spectrum.ieee.org/40-hz-therapy-alzheimers",
+      "postedAt": "2026-12-01",
+      "headline": "Cognito's 40-Hz therapy shows promise for mild Alzheimer's",
+      "blurb": "A wearable headset delivering pulsed light and sound missed its main trial endpoint, though results hinted at slower cognitive decline in people with mild disease.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2127880117372248106",
+      "linkedUrl": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "postedAt": "2026-12-01",
+      "headline": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+      "blurb": "Bexicaserin, inherited through the Longboard purchase, beat placebo at lowering monthly seizure counts in a trial of patients with a rare epilepsy type, per the report.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "RLCscienceboss",
+      "postUrl": "https://x.com/RLCscienceboss/status/2127804937057017997",
+      "linkedUrl": "https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/",
+      "postedAt": "2026-12-01",
+      "headline": "Roche bets big on NLRP3 inflammasome inhibitor for Alzheimer's",
+      "blurb": "Roche is preparing its largest trial yet of the idea that runaway brain inflammation drives Alzheimer's, testing a drug that blocks the NLRP3 pathway.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
