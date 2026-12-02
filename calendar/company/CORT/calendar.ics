@@ -9,26 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:88b7b9fce7aec5af3f95@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:CORT P2 readout (est.): Extension Study to Evaluate the Safety of L
- ong-Term Use of Relacorilant in Patients With Cushing Syndrome
-DESCRIPTION:Extension Study to Evaluate the Safety of Long-Term Use of Rela
- corilant in Patients With Cushing Syndrome\nNCT03604198 | PHASE2 | ACTIVE_
- NOT_RECRUITING | sponsor: Corcept Therapeutics\nPrimary completion date (E
- STIMATED)\; top-line results usually follow later.\nDate precision: month 
- (shown on the first day)\nTicker CORT (confidence 0.9)\nSource: https://cl
- inicaltrials.gov/study/NCT03604198\nScheduling/reference data from public 
- records\; dates can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT03604198
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:ee09726c0178267aea2b@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:CORT P2 readout (est.): DAZALS
@@ -44,7 +26,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:341f60e32dd4bd47639c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20260325
 DTEND;VALUE=DATE:20260326
 SUMMARY:CORT APPROVAL: LIFYORLI (COPACKAGED)
@@ -60,7 +42,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:8b99b2d2a9aec18ecb7d@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20260128
 DTEND;VALUE=DATE:20260129
 SUMMARY:CORT CRL: relacorilant capsules

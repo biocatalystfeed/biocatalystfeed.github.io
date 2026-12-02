@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:2da32381153fb21da13c@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:ONC P3 readout (est.): A Study to Evaluate Long-term Safety of Zanu
@@ -28,8 +28,25 @@ URL:https://clinicaltrials.gov/study/NCT04170283
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:46cd6caa5783629b1c5c@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ONC P1/P2 readout (est.): CaDAnCe-101
+DESCRIPTION:A Dose-Escalation and Expansion Study of Tacabrutideg (BGB-1667
+ 3) in Participants With B-Cell Malignancies\nNCT05006716 | PHASE1/PHASE2 |
+  RECRUITING | sponsor: BeOne Medicines\nPrimary completion date (ESTIMATED
+ )\; top-line results usually follow later.\nDate precision: month (shown o
+ n the first day)\nTicker ONC (confidence 0.9)\nSource: https://clinicaltri
+ als.gov/study/NCT05006716\nScheduling/reference data from public records\;
+  dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05006716
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:287ca78599c658cf0bce@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260513
 DTEND;VALUE=DATE:20260514
 SUMMARY:ONC APPROVAL: BEQALZI

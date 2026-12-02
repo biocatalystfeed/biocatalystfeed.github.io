@@ -9,44 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:814df84ba8fa9cdf8c03@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:BHVN P2/P3 readout (est.): RISE 2
-DESCRIPTION:A Study to Determine if BHV-7000 is Effective and Safe in Adult
- s With Refractory Focal Onset Epilepsy\nNCT06132893 | PHASE2/PHASE3 | ACTI
- VE_NOT_RECRUITING | sponsor: Biohaven Therapeutics Ltd.\nPrimary completio
- n date (ESTIMATED)\; top-line results usually follow later.\nDate precisio
- n: month (shown on the first day)\nTicker BHVN (confidence 0.9)\nSource: h
- ttps://clinicaltrials.gov/study/NCT06132893\nScheduling/reference data fro
- m public records\; dates can move. Not investment\, legal or medical advic
- e.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06132893
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:fa958720115f9ed5c629@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:BHVN P2 readout (est.): Long-term Safety and Tolerability of BHV-70
- 00
-DESCRIPTION:Long-term Safety and Tolerability of BHV-7000\nNCT06443463 | PH
- ASE2 | ENROLLING_BY_INVITATION | sponsor: Biohaven Therapeutics Ltd.\nPrim
- ary completion date (ESTIMATED)\; top-line results usually follow later.\n
- Date precision: month (shown on the first day)\nTicker BHVN (confidence 0.
- 9)\nSource: https://clinicaltrials.gov/study/NCT06443463\nScheduling/refer
- ence data from public records\; dates can move. Not investment\, legal or 
- medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06443463
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:9e2ec8e40c40b33e01b9@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:BHVN PDUFA (company-disclosed): PDUFA first quarter of 2027 - Bioha

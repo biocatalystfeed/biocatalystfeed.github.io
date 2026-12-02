@@ -8,20 +8,4 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:8d58991657cb1ced8275@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:NPCE P2 readout (est.): RNS System LGS Feasibility Study
-DESCRIPTION:RNS System LGS Feasibility Study\nNCT05339126 | PHASE2 | ACTIVE
- _NOT_RECRUITING | sponsor: NeuroPace\nPrimary completion date (ESTIMATED)\
- ; top-line results usually follow later.\nTicker NPCE (confidence 0.9)\nSo
- urce: https://clinicaltrials.gov/study/NCT05339126\nScheduling/reference d
- ata from public records\; dates can move. Not investment\, legal or medica
- l advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05339126
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
 END:VCALENDAR

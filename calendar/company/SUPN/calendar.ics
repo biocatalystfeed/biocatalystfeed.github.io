@@ -9,27 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:79fe13acb117a5bfac06@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:SUPN P3 readout (est.): Open-label Study to Evaluate Long-term Safe
- ty and Efficacy of SPN-812 (Viloxazine Extended-release Capsule)
-DESCRIPTION:Open-label Study to Evaluate Long-term Safety and Efficacy of S
- PN-812 (Viloxazine Extended-release Capsule)\nNCT02736656 | PHASE3 | ACTIV
- E_NOT_RECRUITING | sponsor: Supernus Pharmaceuticals\, Inc.\nPrimary compl
- etion date (ESTIMATED)\; top-line results usually follow later.\nDate prec
- ision: month (shown on the first day)\nTicker SUPN (confidence 0.9)\nSourc
- e: https://clinicaltrials.gov/study/NCT02736656\nScheduling/reference data
-  from public records\; dates can move. Not investment\, legal or medical a
- dvice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT02736656
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:fb53bcf1084afcf1336c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:SUPN P1/P2 readout (est.): FIAS
@@ -46,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:279e2b5bfa3e39923e37@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:SUPN P2 readout (est.): Double-blind\, Placebo-controlled Study in 

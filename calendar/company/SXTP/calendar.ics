@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:fc48530af6a77ed8102c@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:SXTP P2 readout (est.): TQ-BA-2024-3
@@ -22,6 +22,24 @@ DESCRIPTION:B-FREE Chronic Babesiosis Study\nNCT06656351 | PHASE2 | RECRUIT
  ecords\; dates can move. Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT06656351
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:14bd0140f0c0824b05ef@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:SXTP P2 readout (est.): Oral Tafenoquine Plus Standard of Care Vers
+ us Placebo Plus Standard of Care for Babesiosis
+DESCRIPTION:Oral Tafenoquine Plus Standard of Care Versus Placebo Plus Stan
+ dard of Care for Babesiosis\nNCT06207370 | PHASE2 | RECRUITING | sponsor: 
+ 60 Degrees Pharmaceuticals LLC\nPrimary completion date (ESTIMATED)\; top-
+ line results usually follow later.\nTicker SXTP (confidence 0.9)\nSource: 
+ https://clinicaltrials.gov/study/NCT06207370\nScheduling/reference data fr
+ om public records\; dates can move. Not investment\, legal or medical advi
+ ce.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06207370
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 END:VCALENDAR

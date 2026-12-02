@@ -8,4 +8,39 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:177ee888e3f5bd15dd2e@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ARGX P2/P3 readout (est.): ADAPT Jr
+DESCRIPTION:Evaluating the Pharmacokinetics\, Pharmacodynamics\, and Safety
+  of Efgartigimod Administered Intravenously in Children With Generalized M
+ yasthenia Gravis\nNCT04833894 | PHASE2/PHASE3 | ACTIVE_NOT_RECRUITING | sp
+ onsor: argenx\nPrimary completion date (ESTIMATED)\; top-line results usua
+ lly follow later.\nDate precision: month (shown on the first day)\nTicker 
+ ARGX (confidence 0.6)\nSource: https://clinicaltrials.gov/study/NCT0483389
+ 4\nScheduling/reference data from public records\; dates can move. Not inv
+ estment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT04833894
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:e39df88a2001f989f089@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ARGX P2 readout (est.): eSScape
+DESCRIPTION:A Study to Assess the Efficacy and Safety of Efgartigimod PH20 
+ SC in Adults With Systemic Sclerosis\nNCT06655155 | PHASE2 | ACTIVE_NOT_RE
+ CRUITING | sponsor: argenx\nPrimary completion date (ESTIMATED)\; top-line
+  results usually follow later.\nDate precision: month (shown on the first 
+ day)\nTicker ARGX (confidence 0.6)\nSource: https://clinicaltrials.gov/stu
+ dy/NCT06655155\nScheduling/reference data from public records\; dates can 
+ move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06655155
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
 END:VCALENDAR

@@ -9,30 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b4769f6cb19d0227657f@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GNLX P3 readout (est.): Efficacy & Safety of Olvi-Vec and Platinum-
- doublet + Bevacizumab Compared to Physician's Choice of Chemotherapy and B
- evacizumab in Platinum-Resistant/Refractory Ovarian Cancer (PRROC) (OnPrim
- e\, GOG-3076)
-DESCRIPTION:Efficacy & Safety of Olvi-Vec and Platinum-doublet + Bevacizuma
- b Compared to Physician's Choice of Chemotherapy and Bevacizumab in Platin
- um-Resistant/Refractory Ovarian Cancer (PRROC) (OnPrime\, GOG-3076)\nNCT05
- 281471 | PHASE3 | RECRUITING | sponsor: Genelux Corporation\nPrimary compl
- etion date (ESTIMATED)\; top-line results usually follow later.\nDate prec
- ision: month (shown on the first day)\nTicker GNLX (confidence 0.9)\nSourc
- e: https://clinicaltrials.gov/study/NCT05281471\nScheduling/reference data
-  from public records\; dates can move. Not investment\, legal or medical a
- dvice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05281471
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:6f4e0c6a29a8257106a5@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:GNLX P2 readout (est.): VIRO-25

@@ -9,66 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:75f8452e85f5848e823f@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ABBV P2/P3 readout (est.): ATMOSPHERE
-DESCRIPTION:Pivotal 1 Study of ABBV-RGX-314 (Also Known as RGX-314) Gene Th
- erapy Administered Via Subretinal Delivery One Time in Participants With n
- AMD\nNCT04704921 | PHASE2/PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: AbbVie
- \nPrimary completion date (ESTIMATED)\; top-line results usually follow la
- ter.\nDate precision: month (shown on the first day)\nTicker ABBV (confide
- nce 0.9)\nSource: https://clinicaltrials.gov/study/NCT04704921\nScheduling
- /reference data from public records\; dates can move. Not investment\, leg
- al or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT04704921
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:1817f81049549aaae5ca@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ABBV P2 readout (est.): Study to Assess Adverse Events and Change i
- n Disease Activity in Previously Treated Adult Participants Receiving Intr
- avenous (IV) ABBV-400 With Unresectable Metastatic Colorectal Cancer in Co
- mbination With IV Fluorouracil\, Folinic Acid\, and Bevacizumab
-DESCRIPTION:Study to Assess Adverse Events and Change in Disease Activity i
- n Previously Treated Adult Participants Receiving Intravenous (IV) ABBV-40
- 0 With Unresectable Metastatic Colorectal Cancer in Combination With IV Fl
- uorouracil\, Folinic Acid\, and Bevacizumab\nNCT06107413 | PHASE2 | ACTIVE
- _NOT_RECRUITING | sponsor: AbbVie\nPrimary completion date (ESTIMATED)\; t
- op-line results usually follow later.\nDate precision: month (shown on the
-  first day)\nTicker ABBV (confidence 0.9)\nSource: https://clinicaltrials.
- gov/study/NCT06107413\nScheduling/reference data from public records\; dat
- es can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06107413
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:36ec4c88770f8ba5b331@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:ABBV P3 readout (est.): Intrepid
-DESCRIPTION:A Study to Assess Disease Activity and Safety of Lutikizumab in
-  Adult and Adolescent Participants With Moderate to Severe Hidradenitis Su
- ppurativa\nNCT06468228 | PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: AbbVie\
- nPrimary completion date (ESTIMATED)\; top-line results usually follow lat
- er.\nDate precision: month (shown on the first day)\nTicker ABBV (confiden
- ce 0.9)\nSource: https://clinicaltrials.gov/study/NCT06468228\nScheduling/
- reference data from public records\; dates can move. Not investment\, lega
- l or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06468228
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:70fc1810224f51ad694f@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:ABBV P2/P3 readout (est.): LIVIGNO-2
@@ -87,7 +29,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:ceffe596572998f04918@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:ABBV P3 readout (est.): Start Up Japan
@@ -105,7 +47,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:0ac13bf6c4c9def48651@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ABBV P1/P2 readout (est.): IMGN632 as Monotherapy or With Venetocla
@@ -125,7 +67,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:551825c4dd9982bcf29a@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ABBV P2 readout (est.): A Study of Ocular Toxicity Evaluation and M
@@ -145,7 +87,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:74646cc7e9eb523707be@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ABBV P2 readout (est.): A Study to Assess Molecular Changes in Adul
@@ -166,7 +108,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:f26e5d68487d43e703f2@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ABBV P2 readout (est.): AURORA
@@ -183,7 +125,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c89fa51f5bd090122b1@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:ABBV P2 readout (est.): A Study to Evaluate Different Targeted Ther
@@ -200,8 +142,118 @@ URL:https://clinicaltrials.gov/study/NCT06972446
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:e00cdd6ff9bb40cf90b7@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ABBV P3 readout (est.): 3112 Ped BPD
+DESCRIPTION:A Study to Assess Change in Disease Activity and Adverse Events
+  (AEs) With Cariprazine in the Treatment of Depressive Episodes in Pediatr
+ ic Participants Participants (10 to 17 Years of Age) With Bipolar I Disord
+ er.\nNCT04777357 | PHASE3 | RECRUITING | sponsor: AbbVie\nPrimary completi
+ on date (ESTIMATED)\; top-line results usually follow later.\nDate precisi
+ on: month (shown on the first day)\nTicker ABBV (confidence 0.9)\nSource: 
+ https://clinicaltrials.gov/study/NCT04777357\nScheduling/reference data fr
+ om public records\; dates can move. Not investment\, legal or medical advi
+ ce.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT04777357
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:34f7172dbbfe80122acd@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ABBV P3 readout (est.): SELECT-SLE
+DESCRIPTION:Program to Assess Adverse Events and Change in Disease Activity
+  of Oral Upadacitinib in Adult Participants With Moderate to Severe System
+ ic Lupus Erythematosus\nNCT05843643 | PHASE3 | ACTIVE_NOT_RECRUITING | spo
+ nsor: AbbVie\nPrimary completion date (ESTIMATED)\; top-line results usual
+ ly follow later.\nDate precision: month (shown on the first day)\nTicker A
+ BBV (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT05843643
+ \nScheduling/reference data from public records\; dates can move. Not inve
+ stment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05843643
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:396dc159653c5c160926@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ABBV P3 readout (est.): AFFIRM
+DESCRIPTION:A Study to Assess Adverse Events and Change in Disease Activity
+  of Risankizumab Subcutaneous Induction Treatment for Moderately to Severe
+ ly Active Crohn's Disease.\nNCT06063967 | PHASE3 | ACTIVE_NOT_RECRUITING |
+  sponsor: AbbVie\nPrimary completion date (ESTIMATED)\; top-line results u
+ sually follow later.\nDate precision: month (shown on the first day)\nTick
+ er ABBV (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT0606
+ 3967\nScheduling/reference data from public records\; dates can move. Not 
+ investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06063967
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:ad8280c7d410f0a6beb5@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ABBV P2 readout (est.): LIVIGNO-3
+DESCRIPTION:Study to Evaluate Adverse Events and Change in Disease Activity
+  When Intravenously (IV) Infused Livmoniplimab is Used in Combination With
+  IV Infused Budigalimab in Adult Participants With Urothelial Carcinoma (U
+ C)\nNCT06632951 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: AbbVie\nPrimar
+ y completion date (ESTIMATED)\; top-line results usually follow later.\nDa
+ te precision: month (shown on the first day)\nTicker ABBV (confidence 0.9)
+ \nSource: https://clinicaltrials.gov/study/NCT06632951\nScheduling/referen
+ ce data from public records\; dates can move. Not investment\, legal or me
+ dical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06632951
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:af4fff93f5137dee49fa@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ABBV P2 readout (est.): Study to Assess the Adverse Events of Oral 
+ ABBV-932 in Adult Participants With Depressive Episodes Associated With Bi
+ polar I or II Disorder
+DESCRIPTION:Study to Assess the Adverse Events of Oral ABBV-932 in Adult Pa
+ rticipants With Depressive Episodes Associated With Bipolar I or II Disord
+ er\nNCT07220460 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: AbbVie\nPrimar
+ y completion date (ESTIMATED)\; top-line results usually follow later.\nDa
+ te precision: month (shown on the first day)\nTicker ABBV (confidence 0.9)
+ \nSource: https://clinicaltrials.gov/study/NCT07220460\nScheduling/referen
+ ce data from public records\; dates can move. Not investment\, legal or me
+ dical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07220460
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:4f1266d5be27eca49629@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:ABBV APPROVAL: RINVOQ
+DESCRIPTION:Approved 2026-11-23: RINVOQ (NDA211675 SUPPL32)\nConfidence: co
+ nfirmed\nTicker ABBV (confidence 0.9)\nSource: https://www.accessdata.fda.
+ gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211675\nSched
+ uling/reference data from public records\; dates can move. Not investment\
+ , legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=211675
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:1ad6806cdfe7e8902280@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261023
 DTEND;VALUE=DATE:20261024
 SUMMARY:ABBV APPROVAL: SKYRIZI
@@ -217,7 +269,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:67a32cde24cd6d0a733f@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260925
 DTEND;VALUE=DATE:20260926
 SUMMARY:ABBV APPROVAL: JUVMO\; JUVMO (COPACKAGED)
@@ -233,7 +285,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:065bf5fb095e08945760@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260626
 DTEND;VALUE=DATE:20260627
 SUMMARY:ABBV APPROVAL: SKYRIZI
@@ -249,7 +301,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:f8b906b24898eba9e353@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:ABBV APPROVAL: SKYRIZI
@@ -265,7 +317,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:ccb5086da2f9bff3389a@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:ABBV APPROVAL: DECNUPAZ
@@ -281,7 +333,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:808d65b9cd864f6d0915@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260521
 DTEND;VALUE=DATE:20260522
 SUMMARY:ABBV APPROVAL: LINZESS
@@ -297,7 +349,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:4bbd3f35d24ba5a03f5d@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260520
 DTEND;VALUE=DATE:20260521
 SUMMARY:ABBV APPROVAL: VENCLEXTA
@@ -313,7 +365,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:4cae5fe722c4294b87db@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:ABBV CRL: AGN-151586 for injection
@@ -328,7 +380,7 @@ CATEGORIES:crl,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:43e4905bc0eb168afe9c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:ABBV APPROVAL: SKYRIZI
@@ -344,7 +396,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:9531bb224d3f70baa348@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260219
 DTEND;VALUE=DATE:20260220
 SUMMARY:ABBV APPROVAL: VENCLEXTA
@@ -360,7 +412,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:bb3a035d1ccd8c62c33b@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:ABBV APPROVAL: VRAYLAR
@@ -376,7 +428,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:0e738d99bfd31f28ac5e@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:ABBV APPROVAL: VRAYLAR
@@ -392,7 +444,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:729e068fb378ac754c03@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:ABBV APPROVAL: VRAYLAR
@@ -408,7 +460,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:cddca98787a02c93c8f1@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20251218
 DTEND;VALUE=DATE:20251219
 SUMMARY:ABBV APPROVAL: VRAYLAR

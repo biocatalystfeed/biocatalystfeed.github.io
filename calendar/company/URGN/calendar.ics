@@ -9,8 +9,26 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:9cabce75e4da83f279f8@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:URGN P3 readout (est.): A Phase 3 Single-arm Study of UGN-104 for t
+ he Treatment of Low-grade Upper Tract Urothelial Cancer
+DESCRIPTION:A Phase 3 Single-arm Study of UGN-104 for the Treatment of Low-
+ grade Upper Tract Urothelial Cancer\nNCT06774131 | PHASE3 | RECRUITING | s
+ ponsor: UroGen Pharma Ltd.\nPrimary completion date (ESTIMATED)\; top-line
+  results usually follow later.\nDate precision: month (shown on the first 
+ day)\nTicker URGN (confidence 0.9)\nSource: https://clinicaltrials.gov/stu
+ dy/NCT06774131\nScheduling/reference data from public records\; dates can 
+ move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06774131
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:467b48df6af8afe9a570@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:URGN PDUFA (company-disclosed): PDUFA June 14\, 2027 - UroGen Pharm

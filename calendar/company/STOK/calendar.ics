@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed STOK catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7bcac815a5fe4445d053@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:STOK P3 readout (est.): A Double-blind Study Evaluating the Efficac
+ y\, Safety\, and Tolerability of Zorevunersen in Patients With Dravet Synd
+ rome
+DESCRIPTION:A Double-blind Study Evaluating the Efficacy\, Safety\, and Tol
+ erability of Zorevunersen in Patients With Dravet Syndrome\nNCT06872125 | 
+ PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Stoke Therapeutics\, Inc\nPrimar
+ y completion date (ESTIMATED)\; top-line results usually follow later.\nDa
+ te precision: month (shown on the first day)\nTicker STOK (confidence 0.9)
+ \nSource: https://clinicaltrials.gov/study/NCT06872125\nScheduling/referen
+ ce data from public records\; dates can move. Not investment\, legal or me
+ dical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06872125
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

@@ -9,25 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ef6352b71eab813dca64@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:PHAR P3 readout (est.): Pediatric Patients Aged 4 to 11 Years With 
- APDS
-DESCRIPTION:Pediatric Patients Aged 4 to 11 Years With APDS\nNCT05438407 | 
- PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Pharming Technologies B.V.\nPrim
- ary completion date (ESTIMATED)\; top-line results usually follow later.\n
- Ticker PHAR (confidence 0.6)\nSource: https://clinicaltrials.gov/study/NCT
- 05438407\nScheduling/reference data from public records\; dates can move. 
- Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05438407
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:904820ef2f4c805b9518@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:PHAR APPROVAL: JOENJA

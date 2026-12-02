@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:af1468c7faa540f78bcb@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:OCUL P3 readout (est.): Study to Evaluate the Efficacy and Safety o
@@ -25,6 +25,24 @@ DESCRIPTION:Study to Evaluate the Efficacy and Safety of Intravitreal OTX-T
  ecords\; dates can move. Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT06495918
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:c32245a221ef70ea7147@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:OCUL P3 readout (est.): HELIOS-3
+DESCRIPTION:A Study to Evaluate the Efficacy and Safety of OTX-TKI (Axitini
+ b Implant) in Participants With Non-Proliferative Diabetic Retinopathy\nNC
+ T07235085 | PHASE3 | RECRUITING | sponsor: Ocular Therapeutix\, Inc.\nPrim
+ ary completion date (ESTIMATED)\; top-line results usually follow later.\n
+ Date precision: month (shown on the first day)\nTicker OCUL (confidence 0.
+ 9)\nSource: https://clinicaltrials.gov/study/NCT07235085\nScheduling/refer
+ ence data from public records\; dates can move. Not investment\, legal or 
+ medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07235085
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 END:VCALENDAR

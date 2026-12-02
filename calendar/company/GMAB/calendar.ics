@@ -9,8 +9,30 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:d860f5ddbe3560d91b20@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:GMAB P2 readout (est.): A Study to Evaluate Adverse Events of Subcu
+ taneous (SC) Epcoritamab Administered in the Outpatient Setting in Adult P
+ articipants With Relapsed or Refractory Diffuse Large B-Cell Lymphoma and 
+ Classic Follicular Lymphoma
+DESCRIPTION:A Study to Evaluate Adverse Events of Subcutaneous (SC) Epcorit
+ amab Administered in the Outpatient Setting in Adult Participants With Rel
+ apsed or Refractory Diffuse Large B-Cell Lymphoma and Classic Follicular L
+ ymphoma\nNCT05451810 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Genmab\nP
+ rimary completion date (ESTIMATED)\; top-line results usually follow later
+ .\nDate precision: month (shown on the first day)\nTicker GMAB (confidence
+  0.9)\nSource: https://clinicaltrials.gov/study/NCT05451810\nScheduling/re
+ ference data from public records\; dates can move. Not investment\, legal 
+ or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05451810
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:3adc3ff924cd2776e1c8@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260328
 SUMMARY:GMAB APPROVAL: EPKINLY

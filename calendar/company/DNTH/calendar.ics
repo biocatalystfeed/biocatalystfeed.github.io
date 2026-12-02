@@ -8,21 +8,4 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:1585a7c7ec9f9fb7763d@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:DNTH P2 readout (est.): MOMENTUM
-DESCRIPTION:A Clinical Study to Evaluate DNTH103 in Adults With Multifocal 
- Motor Neuropathy\nNCT06537999 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: 
- Dianthus Therapeutics\nPrimary completion date (ESTIMATED)\; top-line resu
- lts usually follow later.\nDate precision: month (shown on the first day)\
- nTicker DNTH (confidence 0.6)\nSource: https://clinicaltrials.gov/study/NC
- T06537999\nScheduling/reference data from public records\; dates can move.
-  Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06537999
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
 END:VCALENDAR

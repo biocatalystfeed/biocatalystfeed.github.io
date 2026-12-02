@@ -8,4 +8,21 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:82fb5065ece900bbee33@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:DBVT PDUFA (company-disclosed): PDUFA September 29\, 2027 - DBV Tec
+ hnologies S.A.
+DESCRIPTION:PDUFA September 29\, 2027 - DBV Technologies S.A.\nConfidence: 
+ company-disclosed\nTicker DBVT (confidence 1.0)\nSource: https://www.sec.g
+ ov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm\nSched
+ uling/reference data from public records\; dates can move. Not investment\
+ , legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149
+ 498dex991.htm
+CATEGORIES:pdufa,company-disclosed
+END:VEVENT
 END:VCALENDAR

@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6ee31ec3b7174c3e2b3f@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:EWTX P2 readout (est.): A Study of EDG-5506 in Children With Duchen
@@ -24,6 +24,24 @@ DESCRIPTION:A Study of EDG-5506 in Children With Duchenne Muscular Dystroph
  Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT05540860
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:3ee364bcfb52d0fa66b2@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:EWTX P2 readout (est.): FOX
+DESCRIPTION:Phase 2 Study of EDG-5506 in Children and Adolescents With Duch
+ enne Muscular Dystrophy Previously Treated With Gene Therapy\nNCT06100887 
+ | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Edgewise Therapeutics\, Inc.\n
+ Primary completion date (ESTIMATED)\; top-line results usually follow late
+ r.\nDate precision: month (shown on the first day)\nTicker EWTX (confidenc
+ e 0.9)\nSource: https://clinicaltrials.gov/study/NCT06100887\nScheduling/r
+ eference data from public records\; dates can move. Not investment\, legal
+  or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06100887
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 END:VCALENDAR

@@ -9,26 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1162ccf184da7abada18@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GILD P3 readout (est.): Asian Study of Sacituzumab Govitecan (IMMU-
- 132) in HR+/HER2- Metastatic Breast Cancer (MBC)
-DESCRIPTION:Asian Study of Sacituzumab Govitecan (IMMU-132) in HR+/HER2- Me
- tastatic Breast Cancer (MBC)\nNCT04639986 | PHASE3 | ACTIVE_NOT_RECRUITING
-  | sponsor: Gilead Sciences\nPrimary completion date (ESTIMATED)\; top-lin
- e results usually follow later.\nDate precision: month (shown on the first
-  day)\nTicker GILD (confidence 0.9)\nSource: https://clinicaltrials.gov/st
- udy/NCT04639986\nScheduling/reference data from public records\; dates can
-  move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT04639986
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:9ee860ce0c0025306744@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GILD P2 readout (est.): PALEKONA
@@ -45,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:51d330b198526f63033c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:GILD P3 readout (est.): ASCENT-04
@@ -63,8 +45,62 @@ URL:https://clinicaltrials.gov/study/NCT05382286
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:3545faff2034f198a5a6@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:GILD P2 readout (est.): EVOKE-02
+DESCRIPTION:Study of Sacituzumab Govitecan Combinations in First-line Treat
+ ment of Participants With Advanced or Metastatic Non-Small-Cell Lung Cance
+ r (NSCLC)\nNCT05186974 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Gilead 
+ Sciences\nPrimary completion date (ESTIMATED)\; top-line results usually f
+ ollow later.\nDate precision: month (shown on the first day)\nTicker GILD 
+ (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT05186974\nSc
+ heduling/reference data from public records\; dates can move. Not investme
+ nt\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05186974
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:898bd096471aa25840f9@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:GILD P2 readout (est.): VELOCITY-HNSCC
+DESCRIPTION:Study of Novel Treatment Combination Therapies in Participants 
+ With Head and Neck Squamous Cell Carcinoma Regardless of PD-L1 Expression 
+ Status\; Substudy-01\nNCT06727565 | PHASE2 | ACTIVE_NOT_RECRUITING | spons
+ or: Gilead Sciences\nPrimary completion date (ESTIMATED)\; top-line result
+ s usually follow later.\nDate precision: month (shown on the first day)\nT
+ icker GILD (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT0
+ 6727565\nScheduling/reference data from public records\; dates can move. N
+ ot investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06727565
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:bfb86c52873abc818bbf@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:GILD P2 readout (est.): Evaluation of Long-Acting Lenacapavir for t
+ he Treatment of HIV-1 in Treatment-experienced Adolescents and Children
+DESCRIPTION:Evaluation of Long-Acting Lenacapavir for the Treatment of HIV-
+ 1 in Treatment-experienced Adolescents and Children\nNCT06749054 | PHASE2 
+ | RECRUITING | sponsor: Gilead Sciences\nPrimary completion date (ESTIMATE
+ D)\; top-line results usually follow later.\nDate precision: month (shown 
+ on the first day)\nTicker GILD (confidence 0.9)\nSource: https://clinicalt
+ rials.gov/study/NCT06749054\nScheduling/reference data from public records
+ \; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06749054
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:367d8b0a437877c77703@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:GILD APPROVAL: BIXLENVO
@@ -80,7 +116,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:ee3083ae65a1c90becf5@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:GILD APPROVAL: SUNLENCA
@@ -96,7 +132,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:bdc44aaece0fc0fe64cb@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:GILD APPROVAL: SUNLENCA
@@ -112,7 +148,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:14370f43179cb92a78d6@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:GILD APPROVAL: BIXLENVO SUNLENCA STARTER PACK (COPACKAGED)
@@ -128,7 +164,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:fb40689059f224aac192@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:GILD APPROVAL: HEPCLUDEX
