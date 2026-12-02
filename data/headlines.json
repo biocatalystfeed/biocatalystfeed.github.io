@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-02T04:42:02.377Z",
+  "generated_at": "2026-12-02T13:12:04.142Z",
   "event_date": "2026-12-02",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 263,
-      "note": "openFDA drugsfda applications with an approval dated 20260824 to 20261202, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 268,
+      "note": "openFDA drugsfda applications with an approval dated 20260824 to 20261202, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (12 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -45,7 +45,7 @@
       "id": "ema",
       "enabled": true,
       "status": "ok",
-      "fetched": 14,
+      "fetched": 20,
       "note": "EMA daily medicines JSON. Variation decisions are not used; European Commission decision dates on already-authorised medicines are ignored. Source: European Medicines Agency."
     },
     {
@@ -581,15 +581,15 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
-      "headline": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
-      "blurb": "The Medicines and Healthcare products Regulatory Agency MHRA has approved linvoseltamab Lynozyfic a cancer medicine used.",
-      "source_url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
+      "id": "mhra:https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+      "headline": "Are you accidentally doubling up on your cold and flu medicines?",
+      "blurb": "UK medicines regulator suggests it’s time for a medicine cabinet check.",
+      "source_url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
       "source_type": "regulator",
       "source_name": "UK MHRA",
-      "published_at": "2026-11-27",
+      "published_at": "2026-12-02",
       "significance": 80,
-      "significance_rationale": "mhra-news 74; 5d old +6 = 80. UK MHRA news item from the GOV.UK atom feed.",
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed.",
       "tier": 4,
       "scout_source": "mhra"
     },
@@ -607,10 +607,10 @@
       "scout_source": "purple-book"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
-      "headline": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
-      "blurb": "The Medicines and Healthcare products Regulatory Agency MHRA has today 27 November 2026 approved a variation to the existing authorisation.",
-      "source_url": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
+      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
+      "headline": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
+      "blurb": "The Medicines and Healthcare products Regulatory Agency MHRA has approved linvoseltamab Lynozyfic a cancer medicine used.",
+      "source_url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
       "source_type": "regulator",
       "source_name": "UK MHRA",
       "published_at": "2026-11-27",
@@ -633,15 +633,15 @@
       "scout_source": "federal-register-adcom"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient",
-      "headline": "MHRA authorises obicetrapib and ezetimibe for adults with high cholesterol when current treatments are",
-      "blurb": "As with any medicine, the MHRA will keep the safety and effectiveness of obicetrapib and ezetimibe under close review.",
-      "source_url": "https://www.gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient",
+      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
+      "headline": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
+      "blurb": "The Medicines and Healthcare products Regulatory Agency MHRA has today 27 November 2026 approved a variation to the existing authorisation.",
+      "source_url": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
       "source_type": "regulator",
       "source_name": "UK MHRA",
-      "published_at": "2026-11-26",
+      "published_at": "2026-11-27",
       "significance": 80,
-      "significance_rationale": "mhra-news 74; 6d old +6 = 80. UK MHRA news item from the GOV.UK atom feed.",
+      "significance_rationale": "mhra-news 74; 5d old +6 = 80. UK MHRA news item from the GOV.UK atom feed.",
       "tier": 4,
       "scout_source": "mhra"
     },
@@ -828,6 +828,60 @@
       "scout_source": "orange-book"
     },
     {
+      "id": "x:https://x.com/embl/status/2128052115507740850",
+      "headline": "We are EMBL: Angelika Svetlove on the power and versatility of X-ray imaging",
+      "blurb": "An EMBL Hamburg specialist describes how biological X-ray imaging can visualize tissues and whole organisms, and how AI changed her approach to analyzing the data. https://www.embl.org/news/people-perspectives/we-are-embl-angelika-svetlove-on-the-power-and-versatility-of-x-ray-imaging/",
+      "source_url": "https://x.com/embl/status/2128052115507740850",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.embl.org/news/people-perspectives/we-are-embl-angelika-svetlove-on-the-power-and-versatility-of-x-ray-imaging/"
+    },
+    {
+      "id": "sec-edgar:0001185185-26-005675",
+      "headline": "GeoVax Labs, Inc. reports a director or officer change",
+      "blurb": "GeoVax Labs, Inc. disclosed a director or officer change and financial statements and exhibits. Accession 0001185185-26-005675.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-30",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 2d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
+      "tier": 3,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "x:https://x.com/BioPharmaDive/status/2127880117372248106",
+      "headline": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal",
+      "blurb": "Bexicaserin, inherited through the Longboard purchase, beat placebo at lowering monthly seizure counts in a trial of patients with a rare epilepsy type, per the report. https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+      "source_url": "https://x.com/BioPharmaDive/status/2127880117372248106",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "tier": 3,
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/"
+    },
+    {
+      "id": "sec-edgar:0001193125-26-482061",
+      "headline": "Candel Therapeutics, Inc. discloses other events in an 8-K",
+      "blurb": "Candel Therapeutics, Inc. disclosed other events. Accession 0001193125-26-482061.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526482061/0001193125-26-482061-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-30",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 2d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
+      "tier": 3,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
       "id": "x:https://x.com/EricTopol/status/2127815287693353001",
       "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "blurb": "Google DeepMind describes a model that estimates how human cells respond to candidate treatments, aimed at helping researchers prioritize cancer therapy strategies. https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
@@ -842,17 +896,17 @@
       "linked_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
     },
     {
-      "id": "sec-edgar:0001185185-26-005675",
-      "headline": "GeoVax Labs, Inc. reports a director or officer change",
-      "blurb": "GeoVax Labs, Inc. disclosed a director or officer change and financial statements and exhibits. Accession 0001185185-26-005675.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/832489/000118518526005675/0001185185-26-005675-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 2d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
+      "id": "nih-reporter:11388995",
+      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
+      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
+      "source_url": "https://reporter.nih.gov/project-details/11388995",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-11-15",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 17d old +3 = 63. NIH RePORTER project with a start date in the window.",
       "tier": 3,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "nih-reporter"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2127847226173243694",
@@ -869,60 +923,6 @@
       "linked_url": "https://www.science.org/doi/full/10.1126/scisignal.aee6142"
     },
     {
-      "id": "sec-edgar:0001193125-26-482061",
-      "headline": "Candel Therapeutics, Inc. discloses other events in an 8-K",
-      "blurb": "Candel Therapeutics, Inc. disclosed other events. Accession 0001193125-26-482061.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526482061/0001193125-26-482061-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 2d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json.",
-      "tier": 3,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "x:https://x.com/embl/status/2127717700331855885",
-      "headline": "Computer simulations of cellular membranes offer a step towards the virtual cell",
-      "blurb": "EMBL scientists built a method for generating simulation-ready models of cell membranes, which the institute describes as progress toward a computational virtual cell. https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/",
-      "source_url": "https://x.com/embl/status/2127717700331855885",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/"
-    },
-    {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 17d old +3 = 63. NIH RePORTER project with a start date in the window.",
-      "tier": 3,
-      "scout_source": "nih-reporter"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2127606108684501136",
-      "headline": "MAHA ally Sara Brenner named acting commissioner of the FDA",
-      "blurb": "Health Secretary Robert F. Kennedy Jr. announced Monday night that the preventive medicine physician will lead the agency on an acting basis. https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
-      "source_url": "https://x.com/statnews/status/2127606108684501136",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
-      "tier": 3,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/"
-    },
-    {
       "id": "medrxiv:10.64898/2026.11.10.26367711",
       "headline": "Automating postmarketing pharmacovigilance with large language model agents",
       "blurb": "Across the benchmark, MedCheckpoint outperformed two coding-agent baselines in report quality across five dimensions rated by three independent LLM judges. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -936,18 +936,18 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/BioPharmaDive/status/2127452560793428067",
-      "headline": "Novartis pill posts mixed results against tough-to-treat skin disease",
-      "blurb": "Two late-stage trials of Novartis' Rhapsido in hidradenitis suppurativa gave mixed readouts, raising questions about approval prospects in that indication, the outlet reports. https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/",
-      "source_url": "https://x.com/BioPharmaDive/status/2127452560793428067",
+      "id": "x:https://x.com/IEEESpectrum/status/2127787882723074333",
+      "headline": "Cognito's 40-Hz therapy shows promise for mild Alzheimer's",
+      "blurb": "A wearable headset delivering pulsed light and sound missed its main trial endpoint, though results hinted at slower cognitive decline in people with mild disease. https://spectrum.ieee.org/40-hz-therapy-alzheimers",
+      "source_url": "https://x.com/IEEESpectrum/status/2127787882723074333",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-11-30",
+      "published_at": "2026-12-01",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
       "tier": 3,
       "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/novartis-remibrutinib-rhapsido-hidradentitis-suppurativa-study-results/875846/"
+      "linked_url": "https://spectrum.ieee.org/40-hz-therapy-alzheimers"
     },
     {
       "id": "medrxiv:10.64898/2026.11.17.26368300",
@@ -963,18 +963,18 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/BioPharmaDive/status/2127484851154784596",
-      "headline": "Summit shares rebound with frontline lung cancer data",
-      "blurb": "A global trial showed ivonescimab plus chemotherapy delayed disease progression versus Keytruda plus chemotherapy, according to BioPharma Dive. https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-      "source_url": "https://x.com/BioPharmaDive/status/2127484851154784596",
+      "id": "x:https://x.com/RLCscienceboss/status/2127804937057017997",
+      "headline": "Roche bets big on NLRP3 inflammasome inhibitor for Alzheimer's",
+      "blurb": "Roche is preparing its largest trial yet of the idea that runaway brain inflammation drives Alzheimer's, testing a drug that blocks the NLRP3 pathway. https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/",
+      "source_url": "https://x.com/RLCscienceboss/status/2127804937057017997",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-11-30",
+      "published_at": "2026-12-01",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
       "tier": 3,
       "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/"
+      "linked_url": "https://endpoints.news/roche-bets-big-on-nlrp3-inflammasome-inhibitor-for-alzheimers/"
     },
     {
       "id": "bcf-papers:MED:43102055",
@@ -990,18 +990,18 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2127437427430318514",
-      "headline": "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized trial",
-      "blurb": "Fiber supplements improved satiety and gut-health markers in a randomized trial, with cardiometabolic markers unchanged overall and individual responses tied to microbial pathways. https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00471-3",
-      "source_url": "https://x.com/EricTopol/status/2127437427430318514",
+      "id": "x:https://x.com/biospace/status/2127802400903688448",
+      "headline": "Lilly strikes up to $1B AI partnership with Biolojic to find new multi-specifics",
+      "blurb": "Biolojic Design, already partnered with Merck, Teva and Nektar, focuses on autoimmune conditions and oncology; the deal with Lilly centers on AI-driven discovery. https://www.biospace.com/business/lilly-strikes-up-to-1b-ai-partnership-with-biolojic-to-find-new-multi-specifics",
+      "source_url": "https://x.com/biospace/status/2127802400903688448",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-11-30",
+      "published_at": "2026-12-01",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
       "tier": 3,
       "scout_source": "x",
-      "linked_url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00471-3"
+      "linked_url": "https://www.biospace.com/business/lilly-strikes-up-to-1b-ai-partnership-with-biolojic-to-find-new-multi-specifics"
     },
     {
       "id": "bcf-papers:MED:43102068",
@@ -1017,18 +1017,18 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "x:https://x.com/biospace/status/2127417405156524257",
-      "headline": "CBER, CDER directors work to right the ship as FDA awaits a permanent leader",
-      "blurb": "With the commissioner nominee out of the running, the agency's newly permanent center directors are trying to steady operations while a new pick remains unnamed, BioSpace reports. https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader",
-      "source_url": "https://x.com/biospace/status/2127417405156524257",
+      "id": "x:https://x.com/embl/status/2127717700331855885",
+      "headline": "Computer simulations of cellular membranes offer a step towards the virtual cell",
+      "blurb": "EMBL scientists built a method for generating simulation-ready models of cell membranes, which the institute describes as progress toward a computational virtual cell. https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/",
+      "source_url": "https://x.com/embl/status/2127717700331855885",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-11-30",
+      "published_at": "2026-12-01",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source.",
       "tier": 3,
       "scout_source": "x",
-      "linked_url": "https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader"
+      "linked_url": "https://www.embl.org/news/science-technology/computer-simulations-of-cellular-membranes-offer-a-step-towards-the-virtual-cell/"
     },
     {
       "id": "medrxiv:10.64898/2026.02.18.26346543",
