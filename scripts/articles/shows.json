@@ -59,6 +59,11 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss"
+    },
+    {
+      "name": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "feed": "https://feeds.megaphone.fm/DVVTS2890392624"
     }
   ]
 }

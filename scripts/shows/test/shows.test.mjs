@@ -41,6 +41,18 @@ test("rss fixtures keep title, link, date, duration, and show notes", () => {
   ]);
 });
 
+test("an rss item with no webpage link keeps the audio enclosure", () => {
+  const xml = `<?xml version="1.0"?><rss><channel><item>
+    <title>Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair</title>
+    <guid isPermaLink="false">8e5a46da-e932-11f1-82ed-63952dc62396</guid>
+    <enclosure url="https://traffic.megaphone.fm/DVVTS4358873203.mp3" length="0" type="audio/mpeg"/>
+    <pubDate>Sat, 28 Nov 2026 16:00:00 -0000</pubDate>
+  </item></channel></rss>`;
+  const [entry] = parseFeed(xml);
+  assert.equal(entry.link, "https://traffic.megaphone.fm/DVVTS4358873203.mp3");
+  assert.equal(entry.published, "2026-11-28T16:00:00.000Z");
+});
+
 test("atom fixtures prefer the alternate link, published date, and media description", () => {
   const entries = parseFeed(fs.readFileSync(path.join(fixtureDir, "youtube.atom"), "utf8"));
   assert.equal(entries.length, 2);

@@ -78,13 +78,26 @@ function atomLink(body) {
   return fallback;
 }
 
+function enclosureUrl(body) {
+  const tag = /<enclosure\b([^>]*)\/?>/i.exec(body);
+  if (!tag) return "";
+  const url = /url=["']([^"']+)["']/i.exec(tag[1] || "");
+  return url ? decodeXml(url[1]) : "";
+}
+
 function entryLink(body) {
   const text = decodeXml(tagText(body, "link"));
   if (/^https?:\/\//i.test(text)) return text;
   const atom = atomLink(body);
   if (/^https?:\/\//i.test(atom)) return atom;
-  const guid = decodeXml(tagText(body, "guid"));
-  if (/^https?:\/\//i.test(guid)) return guid;
+  const guidTag = /<guid\b([^>]*)>([\s\S]*?)<\/guid>/i.exec(body);
+  if (guidTag) {
+    const perma = /isPermaLink=["']([^"']+)["']/i.exec(guidTag[1] || "");
+    const guid = decodeXml(guidTag[2]);
+    if (/^https?:\/\//i.test(guid) && (!perma || perma[1].toLowerCase() !== "false")) return guid;
+  }
+  const enclosure = enclosureUrl(body);
+  if (/^https?:\/\//i.test(enclosure)) return enclosure;
   return text || atom || "";
 }
 
