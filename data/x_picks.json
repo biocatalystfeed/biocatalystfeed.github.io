@@ -123,16 +123,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2127417405156524257",
-      "linkedUrl": "https://www.biospace.com/fda/cber-cder-directors-work-to-right-the-ship-as-fda-awaits-a-permanent-leader",
-      "postedAt": "2026-11-30",
-      "headline": "CBER, CDER directors work to right the ship as FDA awaits a permanent leader",
-      "blurb": "With the commissioner nominee out of the running, the agency's newly permanent center directors are trying to steady operations while a new pick remains unnamed, BioSpace reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2127815287693353001",
       "linkedUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
@@ -190,6 +180,26 @@
       "postedAt": "2026-12-01",
       "headline": "Roche bets big on NLRP3 inflammasome inhibitor for Alzheimer's",
       "blurb": "Roche is preparing its largest trial yet of the idea that runaway brain inflammation drives Alzheimer's, testing a drug that blocks the NLRP3 pathway.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "embl",
+      "postUrl": "https://x.com/embl/status/2128052115507740850",
+      "linkedUrl": "https://www.embl.org/news/people-perspectives/we-are-embl-angelika-svetlove-on-the-power-and-versatility-of-x-ray-imaging/",
+      "postedAt": "2026-12-02",
+      "headline": "We are EMBL: Angelika Svetlove on the power and versatility of X-ray imaging",
+      "blurb": "An EMBL Hamburg specialist describes how biological X-ray imaging can visualize tissues and whole organisms, and how AI changed her approach to analyzing the data.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2127802400903688448",
+      "linkedUrl": "https://www.biospace.com/business/lilly-strikes-up-to-1b-ai-partnership-with-biolojic-to-find-new-multi-specifics",
+      "postedAt": "2026-12-01",
+      "headline": "Lilly strikes up to $1B AI partnership with Biolojic to find new multi-specifics",
+      "blurb": "Biolojic Design, already partnered with Merck, Teva and Nektar, focuses on autoimmune conditions and oncology; the deal with Lilly centers on AI-driven discovery.",
       "kind": "other",
       "blurbSource": "page-description"
     }
