@@ -62,6 +62,8 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
       significance: scored.significance,
       significance_rationale: scored.significance_rationale,
       tier: scored.tier,
+      topic_tier: scored.topic_tier,
+      topic_weight: scored.topic_weight,
       scout_source: candidate.scout_source,
       drop: scored.drop,
       dedupe_key: candidate.dedupe_key,

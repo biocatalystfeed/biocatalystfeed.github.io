@@ -4,10 +4,11 @@ import worker, { buildDispatchRequest, isFresh } from "../src/index.js";
 
 const TOKEN = "timer-secret-do-not-log";
 
-test("isFresh is true only when generated_at is under 3 hours old", () => {
+test("isFresh is true only when generated_at is under 1.75 hours old", () => {
   const now = new Date("2026-11-19T04:00:00Z");
-  assert.equal(isFresh("2026-11-19T01:01:00Z", now), true);
-  assert.equal(isFresh("2026-11-19T01:00:00Z", now), false);
+  assert.equal(isFresh("2026-11-19T02:16:00Z", now), true);
+  assert.equal(isFresh("2026-11-19T02:15:00Z", now), false);
+  assert.equal(isFresh("2026-11-19T01:01:00Z", now), false);
   assert.equal(isFresh("2026-11-18T21:31:00Z", now), false);
   assert.equal(isFresh("", now), false);
   assert.equal(isFresh("not-a-date", now), false);

@@ -1,6 +1,7 @@
 const HEADLINES_URL = "https://biocat.ai/data/headlines.json";
 const DISPATCH_URL = "https://api.github.com/repos/biocatalystfeed/biocatalystfeed.github.io/actions/workflows/headlines.yml/dispatches";
-const FRESH_MS = 3 * 60 * 60 * 1000;
+export const FRESH_HOURS = 1.75;
+const FRESH_MS = FRESH_HOURS * 60 * 60 * 1000;
 
 export function isFresh(generatedAt, now) {
   const generated = Date.parse(String(generatedAt || ""));

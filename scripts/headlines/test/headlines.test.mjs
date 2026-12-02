@@ -6,7 +6,7 @@ import test from "node:test";
 import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
-import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
+import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
 import { echoesHeadline, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
@@ -650,11 +650,13 @@ test("headlines search hits every worker route and the review page stays noindex
   for (const pick of picks.picks) {
     assert.equal(xPickItems({ enabled: true, picks: [pick] }).length, 1);
   }
-  assert.match(workflow, /cron: "20 1,7,13,19 \* \* \*"/);
-  assert.match(workflow, /cron: "0 2,8,14,20 \* \* \*"/);
+  assert.match(workflow, /cron: "20 \*\/2 \* \* \*"/);
+  assert.match(workflow, /cron: "0 1,3,5,7,9,11,13,15,17,19,21,23 \* \* \*"/);
   assert.match(workflow, /group: headlines-update/);
   assert.match(workflow, /cancel-in-progress: false/);
-  assert.match(workflow, /age < 3/);
+  assert.match(workflow, /age < 1\.75/);
+  const timer = fs.readFileSync(path.join(root, "worker-timer/wrangler.toml"), "utf8");
+  assert.match(timer, /crons = \["20 \*\/2 \* \* \*"\]/);
   assert.match(workflow, /git diff --cached --quiet/);
   const urls = searchUrls("GLP-1");
   assert.equal(urls.length, SEARCH_ROUTES.length);
@@ -1312,6 +1314,7 @@ function leadFixture(over = {}) {
     published_at: leadHoursAgo(1),
     significance: 99,
     tier: 5,
+    topic_tier: 1,
     scout_source: "openfda-drugsfda",
     doi: "10.1000/lead-item",
     ...over,
@@ -1320,7 +1323,10 @@ function leadFixture(over = {}) {
 
 test("lead constants match the tier-5 floor and the workflow commits lead state", () => {
   assert.equal(LEAD_WORTHY_FLOOR, RULES.tiers[0].min);
-  assert.equal(LEAD_MAX_ITEM_HOURS, 12);
+  assert.equal(LEAD_MAX_ITEM_HOURS, 6);
+  assert.equal(LEAD_ROTATION_BUCKET_HOURS, 2);
+  assert.equal(LEAD_ROTATION_POOL, 5);
+  assert.equal(LEAD_SIMILAR_RATIO, 0.15);
   assert.equal(LEAD_EVENT_WINDOW_HOURS, 24);
   assert.equal(BREAKING_MAX_BOOST, 0.35);
   assert.equal(BREAKING_FULL_HOURS, 2);
@@ -1330,7 +1336,7 @@ test("lead constants match the tier-5 floor and the workflow commits lead state"
   assert.deepEqual(readLeadState(path.join(os.tmpdir(), "missing-lead-state.json")), { schema: "biocat-lead-state/1", leads: [] });
 });
 
-test("a lead expires after 12 hours and the next item takes the slot", () => {
+test("a lead stays in its time bucket and the next item takes the slot at the cap", () => {
   const incumbent = leadFixture();
   const next = leadFixture({
     id: "next-item",
@@ -1343,10 +1349,11 @@ test("a lead expires after 12 hours and the next item takes the slot", () => {
   const first = assignLead([incumbent, next], {}, LEAD_NOW);
   assert.equal(first.items[0].id, "lead-item");
   assert.equal(first.state.leads[0].canonicalUrl, "https://example.com/lead-item");
-  const still = assignLead(first.items, first.state, new Date(LEAD_NOW.getTime() + 11 * 36e5));
+  const sameBucketAt = [15, 30, 45, -15, -30].map((minutes) => new Date(LEAD_NOW.getTime() + minutes * 60 * 1000)).find((candidate) => rotationBucket(candidate) === rotationBucket(LEAD_NOW));
+  const still = assignLead(first.items, first.state, sameBucketAt);
   assert.equal(still.items[0].id, "lead-item");
   assert.equal(still.state.leads.find((row) => row.itemId === "lead-item").firstLeadAt, first.state.leads[0].firstLeadAt);
-  const expired = assignLead(first.items, first.state, new Date(LEAD_NOW.getTime() + 12 * 36e5));
+  const expired = assignLead(first.items, first.state, new Date(LEAD_NOW.getTime() + LEAD_MAX_ITEM_HOURS * 36e5));
   assert.equal(expired.items[0].id, "next-item");
   assert.equal(expired.items[1].id, "lead-item");
   assert.equal(expired.items[1].significance, 99);
@@ -1490,8 +1497,10 @@ test("recency halves every 24 hours and unknown times count as one day", () => {
   assert.equal(recencyFactor(at(24), now), 0.5);
   assert.equal(recencyFactor(at(48), now), 0.25);
   assert.equal(recencyFactor(at(96), now), 0.25);
-  assert.equal(recencyFactor("2026-11-27", now), 0.5);
+  assert.equal(recencyFactor("2026-11-27", now), 0.5 ** (12 / 24));
+  assert.equal(recencyFactor("2026-11-28", now), 0.5);
   assert.equal(recencyFactor("", now), 0.5);
+  assert.equal(TOPIC_TOP_SLOT_MAX_AGE_HOURS, 168);
 });
 
 test("a three-day-old headline cannot occupy the top four slots", () => {
