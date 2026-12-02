@@ -9,23 +9,24 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:6cbd8d480fe792c38dce@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:MDGL P3 readout (est.): A Phase 3 Study to Evaluate the Effect of R
- esmetirom on Clinical Outcomes in Patients With Well-compensated NASH Cirr
- hosis (MAESTRO-NASH-OUTCOMES)
-DESCRIPTION:A Phase 3 Study to Evaluate the Effect of Resmetirom on Clinica
- l Outcomes in Patients With Well-compensated NASH Cirrhosis (MAESTRO-NASH-
- OUTCOMES)\nNCT05500222 | PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Madriga
- l Pharmaceuticals\, Inc.\nPrimary completion date (ESTIMATED)\; top-line r
- esults usually follow later.\nDate precision: month (shown on the first da
- y)\nTicker MDGL (confidence 0.95)\nSource: https://clinicaltrials.gov/stud
- y/NCT05500222\nScheduling/reference data from public records\; dates can m
- ove. Not investment\, legal or medical advice.
+UID:3282a149bf9a7237dcf6@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:MDGL P3 readout (est.): A Phase 3 Study to Evaluate Safety and Biom
+ arkers of Resmetirom (MGL-3196) in Patients With Non-alcoholic Fatty Liver
+  Disease (NAFLD)\, MAESTRO-NAFLD-Open-Label-Extension (MAESTRO-NAFLD-OLE)
+DESCRIPTION:A Phase 3 Study to Evaluate Safety and Biomarkers of Resmetirom
+  (MGL-3196) in Patients With Non-alcoholic Fatty Liver Disease (NAFLD)\, M
+ AESTRO-NAFLD-Open-Label-Extension (MAESTRO-NAFLD-OLE)\nNCT04951219 | PHASE
+ 3 | ACTIVE_NOT_RECRUITING | sponsor: Madrigal Pharmaceuticals\, Inc.\nPrim
+ ary completion date (ESTIMATED)\; top-line results usually follow later.\n
+ Date precision: month (shown on the first day)\nTicker MDGL (confidence 0.
+ 95)\nSource: https://clinicaltrials.gov/study/NCT04951219\nScheduling/refe
+ rence data from public records\; dates can move. Not investment\, legal or
+  medical advice.
 TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05500222
+URL:https://clinicaltrials.gov/study/NCT04951219
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 END:VCALENDAR

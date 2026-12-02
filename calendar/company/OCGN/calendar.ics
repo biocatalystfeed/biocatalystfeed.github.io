@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ddf08bfcdc4cb27e6e3d@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:OCGN P3 readout (est.): liMeliGhT
@@ -22,6 +22,24 @@ DESCRIPTION:A Phase 3 Study Of OCU400 Gene Therapy for the Treatment Of Ret
  es can move. Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT06388200
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:02b37bc6080fe28db013@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:OCGN P1/P2 readout (est.): Study to Assess the Safety and Efficacy 
+ of OCU400 for Retinitis Pigmentosa and Leber Congenital Amaurosis
+DESCRIPTION:Study to Assess the Safety and Efficacy of OCU400 for Retinitis
+  Pigmentosa and Leber Congenital Amaurosis\nNCT05203939 | PHASE1/PHASE2 | 
+ ACTIVE_NOT_RECRUITING | sponsor: Ocugen\nPrimary completion date (ESTIMATE
+ D)\; top-line results usually follow later.\nDate precision: month (shown 
+ on the first day)\nTicker OCGN (confidence 0.9)\nSource: https://clinicalt
+ rials.gov/study/NCT05203939\nScheduling/reference data from public records
+ \; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05203939
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed CGEN catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4f8ab31146fe088ba598@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:CGEN P1/P2 readout (est.): MAIA-ovarian
+DESCRIPTION:A Clinical Trial to Evaluate the Safety and Efficacy of COM701 
+ in Relapsed Platinum Sensitive Ovarian Cancer\nNCT06888921 | PHASE1/PHASE2
+  | ACTIVE_NOT_RECRUITING | sponsor: Compugen Ltd\nPrimary completion date 
+ (ESTIMATED)\; top-line results usually follow later.\nDate precision: mont
+ h (shown on the first day)\nTicker CGEN (confidence 0.9)\nSource: https://
+ clinicaltrials.gov/study/NCT06888921\nScheduling/reference data from publi
+ c records\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06888921
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

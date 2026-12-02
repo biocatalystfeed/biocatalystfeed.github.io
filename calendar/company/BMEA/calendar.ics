@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed BMEA catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4f86d8053dba586d96bb@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:BMEA P2 readout (est.): Phase 2 Trial of Icovamenib in Participants
+  With Type 2 Diabetes Who Are Not Achieving Glycemic Targets
+DESCRIPTION:Phase 2 Trial of Icovamenib in Participants With Type 2 Diabete
+ s Who Are Not Achieving Glycemic Targets\nNCT07502495 | PHASE2 | ACTIVE_NO
+ T_RECRUITING | sponsor: Biomea Fusion Inc.\nPrimary completion date (ESTIM
+ ATED)\; top-line results usually follow later.\nDate precision: month (sho
+ wn on the first day)\nTicker BMEA (confidence 0.9)\nSource: https://clinic
+ altrials.gov/study/NCT07502495\nScheduling/reference data from public reco
+ rds\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07502495
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed SPTX catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:e2b1a55f5a59906d9858@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:SPTX P2 readout (est.): A Study to Evaluate the Efficacy and Safety
+  of SPT-300 (GlyphAllo) in Participants With Major Depressive Disorder\, W
+ ith or Without Anxious Distress (BUOY-1 Study)
+DESCRIPTION:A Study to Evaluate the Efficacy and Safety of SPT-300 (GlyphAl
+ lo) in Participants With Major Depressive Disorder\, With or Without Anxio
+ us Distress (BUOY-1 Study)\nNCT07065240 | PHASE2 | RECRUITING | sponsor: S
+ eaport Therapeutics\nPrimary completion date (ESTIMATED)\; top-line result
+ s usually follow later.\nDate precision: month (shown on the first day)\nT
+ icker SPTX (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT0
+ 7065240\nScheduling/reference data from public records\; dates can move. N
+ ot investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07065240
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

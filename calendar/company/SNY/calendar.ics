@@ -9,83 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:604e4bf714d2a397e82b@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:SNY P3 readout (est.): Rilzabrutinib for the Adult Participants Wit
- h Chronic ITP Who Have Completed Phase 3 Study in Japan
-DESCRIPTION:Rilzabrutinib for the Adult Participants With Chronic ITP Who H
- ave Completed Phase 3 Study in Japan\nNCT07216079 | PHASE3 | ACTIVE_NOT_RE
- CRUITING | sponsor: Sanofi\nPrimary completion date (ESTIMATED)\; top-line
-  results usually follow later.\nTicker SNY (confidence 0.9)\nSource: https
- ://clinicaltrials.gov/study/NCT07216079\nScheduling/reference data from pu
- blic records\; dates can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT07216079
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:d8be294892c00b45b0fb@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:SNY P3 readout (est.): A Phase III Control Study of the Safety and 
- Immunogenicity of vYF in Pediatric Population
-DESCRIPTION:A Phase III Control Study of the Safety and Immunogenicity of v
- YF in Pediatric Population\nNCT07103148 | PHASE3 | ACTIVE_NOT_RECRUITING |
-  sponsor: Sanofi\nPrimary completion date (ESTIMATED)\; top-line results u
- sually follow later.\nTicker SNY (confidence 0.9)\nSource: https://clinica
- ltrials.gov/study/NCT07103148\nScheduling/reference data from public recor
- ds\; dates can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT07103148
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:cb1838763378c489d340@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:SNY P3 readout (est.): Study of the Safety and Immunogenicity of Ca
- tch-up Vaccination With a 21-valent Pneumococcal Conjugate Vaccine (PCV21)
-  in Healthy Infants\, Toddlers\, Children\, and Adolescents
-DESCRIPTION:Study of the Safety and Immunogenicity of Catch-up Vaccination 
- With a 21-valent Pneumococcal Conjugate Vaccine (PCV21) in Healthy Infants
- \, Toddlers\, Children\, and Adolescents\nNCT06838000 | PHASE3 | ACTIVE_NO
- T_RECRUITING | sponsor: Sanofi Pasteur\, a Sanofi Company\nPrimary complet
- ion date (ESTIMATED)\; top-line results usually follow later.\nTicker SNY 
- (confidence 0.6)\nSource: https://clinicaltrials.gov/study/NCT06838000\nSc
- heduling/reference data from public records\; dates can move. Not investme
- nt\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06838000
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:2148e4c16fa472142ead@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:SNY P1/P2 readout (est.): Study to Evaluate the Safety and the Immu
- nogenicity of a Second Generation Structurally Designed mRNA Vaccine Candi
- date Against Pandemic Influenza H5 HA Strain in Healthy Adult Participants
-  Aged 18 Years and Older
-DESCRIPTION:Study to Evaluate the Safety and the Immunogenicity of a Second
-  Generation Structurally Designed mRNA Vaccine Candidate Against Pandemic 
- Influenza H5 HA Strain in Healthy Adult Participants Aged 18 Years and Old
- er\nNCT06907511 | PHASE1/PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Sanofi\
- nPrimary completion date (ESTIMATED)\; top-line results usually follow lat
- er.\nTicker SNY (confidence 0.9)\nSource: https://clinicaltrials.gov/study
- /NCT06907511\nScheduling/reference data from public records\; dates can mo
- ve. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06907511
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:c5d8b40d2db2836e7ab2@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:SNY P2 readout (est.): COLOR UC
@@ -102,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:0837292088d2a5268f7a@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:SNY P2 readout (est.): RESULT
@@ -120,7 +45,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:6c28a105bc902b367217@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:SNY P3 readout (est.): Study of a Single Dose of a 21-valent Pneumo
@@ -139,7 +64,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:612a064f24bcf2e0bafa@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:SNY P1/P2 readout (est.): Study of a Human Metapneumovirus/Respirat
@@ -159,7 +84,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:031dd87b97a6dad3298a@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:SNY P1/P2 readout (est.): A First-in-human\, Dose Escalation and Do
@@ -177,8 +102,27 @@ URL:https://clinicaltrials.gov/study/NCT05584670
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:9d1d254415142481a5ee@biocat.ai
+DTSTAMP:20261202T180104Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:SNY P3 readout (est.): AQUA
+DESCRIPTION:A Study to Evaluate the Efficacy and Safety of Subcutaneous Aml
+ itelimab on Background Topical Corticosteroids Therapy in Participants Age
+ d 12 Years and Older With Moderate-to-severe AD Who Have Had an Inadequate
+  Response to Prior Biologic Therapy or an Oral JAK Inhibitor\nNCT06241118 
+ | PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Sanofi\nPrimary completion dat
+ e (ESTIMATED)\; top-line results usually follow later.\nTicker SNY (confid
+ ence 0.9)\nSource: https://clinicaltrials.gov/study/NCT06241118\nSchedulin
+ g/reference data from public records\; dates can move. Not investment\, le
+ gal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06241118
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:eee39d78132f5a0ff5a6@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:SNY P2 readout (est.): BRIGHTEN
@@ -194,7 +138,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:33e9b61fda0e4a12418d@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:SNY P2 readout (est.): A Study to Investigate the Efficacy and Safe
@@ -211,8 +155,25 @@ URL:https://clinicaltrials.gov/study/NCT06984627
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:bca1e14ebd966764924f@biocat.ai
+DTSTAMP:20261202T180104Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:SNY P2 readout (est.): ATLANTIS
+DESCRIPTION:Open Label\, Long-term Study Evaluating Safety and Efficacy of 
+ Subcutaneous Amlitelimab in Participants Aged 12 Years and Older With Mode
+ rate to Severe Atopic Dermatitis\nNCT05769777 | PHASE2 | ACTIVE_NOT_RECRUI
+ TING | sponsor: Sanofi\nPrimary completion date (ESTIMATED)\; top-line res
+ ults usually follow later.\nTicker SNY (confidence 0.9)\nSource: https://c
+ linicaltrials.gov/study/NCT05769777\nScheduling/reference data from public
+  records\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05769777
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:ece23fd306cbd2d851de@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:SNY P3 readout (est.): CEREN-3
@@ -230,7 +191,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:cb41063c032ae150571f@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261017
 SUMMARY:SNY APPROVAL: AYVAKIT
@@ -246,7 +207,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:abd8e578e95d7da066c2@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20260709
 DTEND;VALUE=DATE:20260710
 SUMMARY:SNY APPROVAL: SARCLISA ESCENA

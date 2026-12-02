@@ -9,26 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:92563cdae9f8ffdf3b7c@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:NTHI P1/P2 readout (est.): Safety and Efficacy Study in Recurrent o
- r Progressive Grade III or IV IDH1 Mutated Glioma
-DESCRIPTION:Safety and Efficacy Study in Recurrent or Progressive Grade III
-  or IV IDH1 Mutated Glioma\nNCT02704858 | PHASE1/PHASE2 | ACTIVE_NOT_RECRU
- ITING | sponsor: Neonc Technologies\, Inc.\nPrimary completion date (ESTIM
- ATED)\; top-line results usually follow later.\nTicker NTHI (confidence 0.
- 9)\nSource: https://clinicaltrials.gov/study/NCT02704858\nScheduling/refer
- ence data from public records\; dates can move. Not investment\, legal or 
- medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT02704858
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:0ac1a280ed5fe4425e95@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:NTHI P2 readout (est.): NEO100 and High-Grade Meningioma
@@ -40,6 +22,25 @@ DESCRIPTION:NEO100 and High-Grade Meningioma\nNCT05023018 | PHASE2 | RECRUI
  edical advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT05023018
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:9fff0795d60af8d06390@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:NTHI P1/P2 readout (est.): Safety and Efficacy of NEO212 in Patient
+ s With Astrocytoma IDH-mutant\, Glioblastoma IDH-wildtype or Brain Metasta
+ sis
+DESCRIPTION:Safety and Efficacy of NEO212 in Patients With Astrocytoma IDH-
+ mutant\, Glioblastoma IDH-wildtype or Brain Metastasis\nNCT06047379 | PHAS
+ E1/PHASE2 | RECRUITING | sponsor: Neonc Technologies\, Inc.\nPrimary compl
+ etion date (ESTIMATED)\; top-line results usually follow later.\nTicker NT
+ HI (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT06047379\
+ nScheduling/reference data from public records\; dates can move. Not inves
+ tment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06047379
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 END:VCALENDAR

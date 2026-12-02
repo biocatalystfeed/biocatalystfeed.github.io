@@ -8,22 +8,4 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:5abc0ae15bd9a54357e4@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:CNTB P2 readout (est.): Rademikibart IV for Acute Asthma and COPD E
- xacerbation
-DESCRIPTION:Rademikibart IV for Acute Asthma and COPD Exacerbation\nNCT0770
- 5737 | PHASE2 | RECRUITING | sponsor: Connect Biopharm LLC\nPrimary comple
- tion date (ESTIMATED)\; top-line results usually follow later.\nDate preci
- sion: month (shown on the first day)\nTicker CNTB (confidence 0.6)\nSource
- : https://clinicaltrials.gov/study/NCT07705737\nScheduling/reference data 
- from public records\; dates can move. Not investment\, legal or medical ad
- vice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT07705737
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
 END:VCALENDAR

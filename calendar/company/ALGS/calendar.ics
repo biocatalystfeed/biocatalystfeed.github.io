@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed ALGS catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:012730244b771e9b7a17@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ALGS P2 readout (est.): B-SUPREME
+DESCRIPTION:A Study Evaluating the Efficacy and Safety of ALG-000184 Compar
+ ed With Tenofovir Disoproxil Fumarate in Untreated HBeAg-Positive and HBeA
+ g- Negative Adult Subjects With Chronic Hepatitis B (B-SUPREME)\nNCT069637
+ 10 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Aligos Therapeutics\nPrimar
+ y completion date (ESTIMATED)\; top-line results usually follow later.\nDa
+ te precision: month (shown on the first day)\nTicker ALGS (confidence 0.9)
+ \nSource: https://clinicaltrials.gov/study/NCT06963710\nScheduling/referen
+ ce data from public records\; dates can move. Not investment\, legal or me
+ dical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06963710
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

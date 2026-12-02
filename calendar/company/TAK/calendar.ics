@@ -9,42 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:93ae2e1696fefea94c3a@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:TAK P2 readout (est.): A Study of TAK-360 in Adults With Idiopathic
-  Hypersomnia
-DESCRIPTION:A Study of TAK-360 in Adults With Idiopathic Hypersomnia\nNCT06
- 812078 | PHASE2 | RECRUITING | sponsor: Takeda\nPrimary completion date (E
- STIMATED)\; top-line results usually follow later.\nTicker TAK (confidence
-  0.9)\nSource: https://clinicaltrials.gov/study/NCT06812078\nScheduling/re
- ference data from public records\; dates can move. Not investment\, legal 
- or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06812078
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
-UID:3b255bf0ca27963550bf@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:TAK P2 readout (est.): A Study of TAK-360 in Adults With Narcolepsy
-  Without Cataplexy (NT2)
-DESCRIPTION:A Study of TAK-360 in Adults With Narcolepsy Without Cataplexy 
- (NT2)\nNCT06952699 | PHASE2 | RECRUITING | sponsor: Takeda\nPrimary comple
- tion date (ESTIMATED)\; top-line results usually follow later.\nTicker TAK
-  (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT06952699\nS
- cheduling/reference data from public records\; dates can move. Not investm
- ent\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06952699
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:5706de3fb54b2e0f8981@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:TAK P3 readout (est.): A Trial of TAK-861 for the Treatment of Narc
@@ -61,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:1b7e1d97f0940c50819c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:TAK P3 readout (est.): A Study to Evaluate the Safety and Tolerabil
@@ -84,7 +50,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4b33593894ecbcdad1@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:TAK P2 readout (est.): A Study of Zasocitinib in Adults With Hidrad
@@ -101,7 +67,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:9daab703f82916dfc778@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:TAK P3 readout (est.): A Study of Teduglutide in Chinese Adults Wit
@@ -118,7 +84,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ba6eb5f7e8d50cfe63@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:TAK P2 readout (est.): A Study on the Safety of TAK-279 and Whether
@@ -137,7 +103,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:d231270d89944eaf7f57@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:TAK APPROVAL: MIMRYLO
@@ -153,7 +119,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:1a55b1c8a3bad1fb3e36@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180104Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:TAK APPROVAL: ORZEYFUL

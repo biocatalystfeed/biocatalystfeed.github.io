@@ -8,4 +8,22 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:df3b86cdbeb4f01c466f@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:IBRX P2 readout (est.): A Study to Examine Anktiva for the Treatmen
+ t of COVID-19.
+DESCRIPTION:A Study to Examine Anktiva for the Treatment of COVID-19.\nNCT0
+ 7123727 | PHASE2 | RECRUITING | sponsor: ImmunityBio\, Inc.\nPrimary compl
+ etion date (ESTIMATED)\; top-line results usually follow later.\nDate prec
+ ision: month (shown on the first day)\nTicker IBRX (confidence 0.9)\nSourc
+ e: https://clinicaltrials.gov/study/NCT07123727\nScheduling/reference data
+  from public records\; dates can move. Not investment\, legal or medical a
+ dvice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07123727
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
 END:VCALENDAR

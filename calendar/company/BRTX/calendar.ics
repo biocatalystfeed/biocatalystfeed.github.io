@@ -8,22 +8,4 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:88fb613407aa0023e1aa@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:BRTX P2 readout (est.): A Single Dose of BRTX 100 for Patients With
-  Chronic Lumbar Disc Disease (cLDD)
-DESCRIPTION:A Single Dose of BRTX 100 for Patients With Chronic Lumbar Disc
-  Disease (cLDD)\nNCT04042844 | PHASE2 | RECRUITING | sponsor: BioRestorati
- ve Therapies\nPrimary completion date (ESTIMATED)\; top-line results usual
- ly follow later.\nDate precision: month (shown on the first day)\nTicker B
- RTX (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT04042844
- \nScheduling/reference data from public records\; dates can move. Not inve
- stment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT04042844
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
 END:VCALENDAR

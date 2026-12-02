@@ -8,4 +8,22 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:8e16ec2462dabe50c6cd@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:FDMT P1/P2 readout (est.): 4D-150 in Patients With Neovascular (Wet
+ ) Age-Related Macular Degeneration
+DESCRIPTION:4D-150 in Patients With Neovascular (Wet) Age-Related Macular D
+ egeneration\nNCT05197270 | PHASE1/PHASE2 | RECRUITING | sponsor: 4D Molecu
+ lar Therapeutics\nPrimary completion date (ESTIMATED)\; top-line results u
+ sually follow later.\nDate precision: month (shown on the first day)\nTick
+ er FDMT (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT0519
+ 7270\nScheduling/reference data from public records\; dates can move. Not 
+ investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05197270
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
 END:VCALENDAR

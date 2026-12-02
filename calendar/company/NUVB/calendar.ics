@@ -9,8 +9,26 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:32b7c803b1b7800af683@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:NUVB P1/P2 readout (est.): Safety and Efficacy Study of NUV-1511 in
+  Adult Patients With Advanced Solid Tumors
+DESCRIPTION:Safety and Efficacy Study of NUV-1511 in Adult Patients With Ad
+ vanced Solid Tumors\nNCT06334432 | PHASE1/PHASE2 | ACTIVE_NOT_RECRUITING |
+  sponsor: Nuvation Bio Inc.\nPrimary completion date (ESTIMATED)\; top-lin
+ e results usually follow later.\nDate precision: month (shown on the first
+  day)\nTicker NUVB (confidence 0.9)\nSource: https://clinicaltrials.gov/st
+ udy/NCT06334432\nScheduling/reference data from public records\; dates can
+  move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06334432
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:35aa0b45b06e68147be2@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260916
 DTEND;VALUE=DATE:20260917
 SUMMARY:NUVB APPROVAL: IBTROZI

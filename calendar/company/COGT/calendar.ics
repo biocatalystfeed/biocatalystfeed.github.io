@@ -9,8 +9,27 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:9de2dd1e25daed0a5595@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:COGT P1/P2 readout (est.): A Study of an FGFR2/3 Inhibitor (CGT4859
+ ) in Patients With Cholangiocarcinoma and Other Advanced Solid Tumors
+DESCRIPTION:A Study of an FGFR2/3 Inhibitor (CGT4859) in Patients With Chol
+ angiocarcinoma and Other Advanced Solid Tumors\nNCT06777316 | PHASE1/PHASE
+ 2 | ACTIVE_NOT_RECRUITING | sponsor: Cogent Biosciences\, Inc.\nPrimary co
+ mpletion date (ESTIMATED)\; top-line results usually follow later.\nDate p
+ recision: month (shown on the first day)\nTicker COGT (confidence 0.9)\nSo
+ urce: https://clinicaltrials.gov/study/NCT06777316\nScheduling/reference d
+ ata from public records\; dates can move. Not investment\, legal or medica
+ l advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06777316
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:a0f06b3d1c83a3223745@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:COGT PDUFA (company-disclosed): bezuclastinib
@@ -23,5 +42,21 @@ TRANSP:TRANSPARENT
 URL:https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt
  -ex99_1.htm
 CATEGORIES:pdufa,company-disclosed
+END:VEVENT
+BEGIN:VEVENT
+UID:82c8693f9308bd071a82@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:COGT APPROVAL: EKITNA
+DESCRIPTION:Approved 2026-11-24: EKITNA (NDA221283 ORIG1)\nConfidence: conf
+ irmed\nTicker COGT (confidence 0.9)\nSource: https://www.accessdata.fda.go
+ v/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283\nSchedul
+ ing/reference data from public records\; dates can move. Not investment\, 
+ legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=221283
+CATEGORIES:approval,confirmed
 END:VEVENT
 END:VCALENDAR

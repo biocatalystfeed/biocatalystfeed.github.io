@@ -9,8 +9,26 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:c2afdeb810e9d8d8cab2@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:VNDA P1/P2 readout (est.): Treatment of Charcot-Marie-Tooth Disease
+ \, Axonal\, Type 2S (CMT2S) in an Individual Patient
+DESCRIPTION:Treatment of Charcot-Marie-Tooth Disease\, Axonal\, Type 2S (CM
+ T2S) in an Individual Patient\nNCT07223632 | PHASE1/PHASE2 | ACTIVE_NOT_RE
+ CRUITING | sponsor: Vanda Pharmaceuticals\nPrimary completion date (ESTIMA
+ TED)\; top-line results usually follow later.\nDate precision: month (show
+ n on the first day)\nTicker VNDA (confidence 0.9)\nSource: https://clinica
+ ltrials.gov/study/NCT07223632\nScheduling/reference data from public recor
+ ds\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07223632
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:f6b2e9cda2fe8dfb571e@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:VNDA PDUFA (company-disclosed): imsidolimab
@@ -26,7 +44,7 @@ CATEGORIES:pdufa,company-disclosed
 END:VEVENT
 BEGIN:VEVENT
 UID:253fefd9948e88080a93@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260220
 DTEND;VALUE=DATE:20260221
 SUMMARY:VNDA APPROVAL: BYSANTI
@@ -42,7 +60,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:86ebdf81aa6afc446bc5@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20251230
 DTEND;VALUE=DATE:20251231
 SUMMARY:VNDA APPROVAL: NEREUS

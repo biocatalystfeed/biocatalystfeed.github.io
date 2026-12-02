@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed VOR catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:b0ca530945a8885ccab9@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:VOR P3 readout (est.): A Study of Telitacicept for the Treatment of
+  Generalized Myasthenia Gravis (UPSTREAM MG)
+DESCRIPTION:A Study of Telitacicept for the Treatment of Generalized Myasth
+ enia Gravis (UPSTREAM MG)\nNCT06456580 | PHASE3 | ACTIVE_NOT_RECRUITING | 
+ sponsor: Vor Biopharma\nPrimary completion date (ESTIMATED)\; top-line res
+ ults usually follow later.\nDate precision: month (shown on the first day)
+ \nTicker VOR (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NC
+ T06456580\nScheduling/reference data from public records\; dates can move.
+  Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06456580
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed ALLR catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:6dc46b79802d00107f01@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:ALLR P2 readout (est.): Investigation of the Anti-tumor Effect of 2
+ X-121 in Patients With Recurrent\, Advanced Ovarian Cancer
+DESCRIPTION:Investigation of the Anti-tumor Effect of 2X-121 in Patients Wi
+ th Recurrent\, Advanced Ovarian Cancer\nNCT03878849 | PHASE2 | RECRUITING 
+ | sponsor: Allarity Therapeutics\nPrimary completion date (ESTIMATED)\; to
+ p-line results usually follow later.\nDate precision: month (shown on the 
+ first day)\nTicker ALLR (confidence 0.9)\nSource: https://clinicaltrials.g
+ ov/study/NCT03878849\nScheduling/reference data from public records\; date
+ s can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT03878849
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

@@ -9,24 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:7d6b065757fadb90925d@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:RNAC P2 readout (est.): SLE-001
-DESCRIPTION:Descartes-08 for Patients With Systemic Lupus Erythematosus\nNC
- T06038474 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Cartesian Therapeuti
- cs\nPrimary completion date (ESTIMATED)\; top-line results usually follow 
- later.\nTicker RNAC (confidence 0.9)\nSource: https://clinicaltrials.gov/s
- tudy/NCT06038474\nScheduling/reference data from public records\; dates ca
- n move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06038474
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:7d43f95d77d293a7b4b8@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:RNAC P3 readout (est.): Investigating an mRNA CAR T-cell Therapy\, 

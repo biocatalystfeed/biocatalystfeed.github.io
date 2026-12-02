@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed RTSN catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:cef1ce52007c21365c57@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:RTSN P2 readout (est.): A Study of Modified Release RTN-001 In Pati
+ ents With Uncontrolled Hypertension
+DESCRIPTION:A Study of Modified Release RTN-001 In Patients With Uncontroll
+ ed Hypertension\nNCT07142356 | PHASE2 | RECRUITING | sponsor: Retension Ph
+ armaceuticals. Inc.\nPrimary completion date (ESTIMATED)\; top-line result
+ s usually follow later.\nDate precision: month (shown on the first day)\nT
+ icker RTSN (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT0
+ 7142356\nScheduling/reference data from public records\; dates can move. N
+ ot investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07142356
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR

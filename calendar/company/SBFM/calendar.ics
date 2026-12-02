@@ -9,28 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:738e352d10bddeacdb05@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:SBFM P2 readout (est.): A Study to Explore the Therapeutic Effect o
- f HEC585 on Delaying Forced Vital Capacity (FVC) Decline and Tolerance in 
- Progressive Fibrosing Interstitial Lung Disease (PF-ILD) Patients
-DESCRIPTION:A Study to Explore the Therapeutic Effect of HEC585 on Delaying
-  Forced Vital Capacity (FVC) Decline and Tolerance in Progressive Fibrosin
- g Interstitial Lung Disease (PF-ILD) Patients\nNCT05139719 | PHASE2 | RECR
- UITING | sponsor: Sunshine Lake Pharma Co.\, Ltd.\nPrimary completion date
-  (ESTIMATED)\; top-line results usually follow later.\nDate precision: mon
- th (shown on the first day)\nTicker SBFM (confidence 0.6)\nSource: https:/
- /clinicaltrials.gov/study/NCT05139719\nScheduling/reference data from publ
- ic records\; dates can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05139719
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:a9ff61a683325cd1a461@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:SBFM P3 readout (est.): A Study to Evaluate the Efficacy and Safety
@@ -48,7 +28,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:199f0be1f1344fb09b7c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:SBFM P3 readout (est.): Efficacy and Safety Study of 610 in Patient
@@ -66,7 +46,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:4e9e8bce9a4fb2f6855c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:SBFM P2 readout (est.): A Phase IIb Study of 610 in Participants Wi
@@ -84,7 +64,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:780416734ca235b9a390@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260429
 DTEND;VALUE=DATE:20260430
 SUMMARY:SBFM APPROVAL: LANGLARA

@@ -9,8 +9,26 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:5a009e8d24377fa48340@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:GRCE P3 readout (est.): Safety and Efficacy of GS-100 Gene Therapy 
+ in Patients With NGLY1 Deficiency
+DESCRIPTION:Safety and Efficacy of GS-100 Gene Therapy in Patients With NGL
+ Y1 Deficiency\nNCT06199531 | PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Gra
+ ce Science\, LLC\nPrimary completion date (ESTIMATED)\; top-line results u
+ sually follow later.\nDate precision: month (shown on the first day)\nTick
+ er GRCE (confidence 0.6)\nSource: https://clinicaltrials.gov/study/NCT0619
+ 9531\nScheduling/reference data from public records\; dates can move. Not 
+ investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06199531
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:4b937bcf3378c321606f@biocat.ai
-DTSTAMP:20261125T180232Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
 SUMMARY:GRCE CRL: (nimodipine) injection

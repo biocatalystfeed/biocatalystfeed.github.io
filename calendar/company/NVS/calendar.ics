@@ -9,28 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:be3c6f1e8801496601f9@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:NVS P2 readout (est.): An Open-label Study of JSB462 (Luxdegalutami
- de) in Combination With Abiraterone in Adult Male Patients With Metastatic
-  Hormone-sensitive Prostate Cancer (mHSPC)
-DESCRIPTION:An Open-label Study of JSB462 (Luxdegalutamide) in Combination 
- With Abiraterone in Adult Male Patients With Metastatic Hormone-sensitive 
- Prostate Cancer (mHSPC)\nNCT06991556 | PHASE2 | ACTIVE_NOT_RECRUITING | sp
- onsor: Novartis Pharmaceuticals\nPrimary completion date (ESTIMATED)\; top
- -line results usually follow later.\nTicker NVS (confidence 0.9)\nSource: 
- https://clinicaltrials.gov/study/NCT06991556\nScheduling/reference data fr
- om public records\; dates can move. Not investment\, legal or medical advi
- ce.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06991556
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:e83e71bc9fa3edef1880@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:NVS P2 readout (est.): PSMACare
@@ -47,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:3e04c77b7d0e58aee62c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:NVS P2 readout (est.): Iptacopan in Patients With ANCA Associated V
@@ -64,7 +44,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:c2e8e1b3ae4824e4cc1e@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:NVS P3 readout (est.): ACS
@@ -81,7 +61,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:13d3b904d9cc35d67d05@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:NVS P1/P2 readout (est.): KontRASt-01
@@ -98,7 +78,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:2a041b7fae76a9fed45b@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:NVS P3 readout (est.): EPIK-B5
@@ -116,7 +96,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:82cb970664b184f7a02c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:NVS P2 readout (est.): Study Assessing the Efficacy and Safety of T
@@ -136,7 +116,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2ad869b7b783542030@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:NVS P3 readout (est.): APPEAR-C3G
@@ -152,7 +132,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:195c04d7bb3273ef73d6@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:NVS P2 readout (est.): Ribociclib (LEE011) Rollover Study for Conti
@@ -169,7 +149,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:989f6de5256b93567a8a@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:NVS P2 readout (est.): Study of Efficacy and Safety of LXH254 Combi
@@ -188,7 +168,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:f5f01c73af6a21e0d09d@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:NVS P2 readout (est.): PLATINUM
@@ -205,7 +185,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:1a3f1a3d0ea08ace124c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:NVS P3 readout (est.): RECLAIM
@@ -222,8 +202,99 @@ URL:https://clinicaltrials.gov/study/NCT06868212
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:d695701c547b935f53bf@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:NVS P1/P2 readout (est.): Study of LEE011\, BYL719 and Letrozole in
+  Advanced ER+ Breast Cancer
+DESCRIPTION:Study of LEE011\, BYL719 and Letrozole in Advanced ER+ Breast C
+ ancer\nNCT01872260 | PHASE1/PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Nova
+ rtis Pharmaceuticals\nPrimary completion date (ESTIMATED)\; top-line resul
+ ts usually follow later.\nTicker NVS (confidence 0.9)\nSource: https://cli
+ nicaltrials.gov/study/NCT01872260\nScheduling/reference data from public r
+ ecords\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT01872260
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:5a4e25e3287753522a86@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:NVS P3 readout (est.): Roll-over Study to Collect and Assess Long-t
+ erm Safety of Everolimus in Patients With TSC and Refractory Seizures Who 
+ Have Completed the EXIST-3 Study [CRAD001M2304] and Who Are Benefitting Fr
+ om Continued Treatment
+DESCRIPTION:Roll-over Study to Collect and Assess Long-term Safety of Evero
+ limus in Patients With TSC and Refractory Seizures Who Have Completed the 
+ EXIST-3 Study [CRAD001M2304] and Who Are Benefitting From Continued Treatm
+ ent\nNCT02962414 | PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Novartis Phar
+ maceuticals\nPrimary completion date (ESTIMATED)\; top-line results usuall
+ y follow later.\nTicker NVS (confidence 0.9)\nSource: https://clinicaltria
+ ls.gov/study/NCT02962414\nScheduling/reference data from public records\; 
+ dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT02962414
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:95324057c9efdc1812cb@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:NVS P3 readout (est.): EPIK-B2
+DESCRIPTION:Study of Alpelisib (BYL719) in Combination With Trastuzumab and
+  Pertuzumab as Maintenance Therapy in Patients With HER2-positive Advanced
+  Breast Cancer With a PIK3CA Mutation\nNCT04208178 | PHASE3 | ACTIVE_NOT_R
+ ECRUITING | sponsor: Novartis Pharmaceuticals\nPrimary completion date (ES
+ TIMATED)\; top-line results usually follow later.\nTicker NVS (confidence 
+ 0.9)\nSource: https://clinicaltrials.gov/study/NCT04208178\nScheduling/ref
+ erence data from public records\; dates can move. Not investment\, legal o
+ r medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT04208178
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:98e32e6df26f20d862ad@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:NVS P2 readout (est.): Study Assessing the Efficacy and Safety of T
+ reatment With Alpelisib Plus Fulvestrant in Japanese Men and Postmenopausa
+ l Women With Advanced Breast Cancer
+DESCRIPTION:Study Assessing the Efficacy and Safety of Treatment With Alpel
+ isib Plus Fulvestrant in Japanese Men and Postmenopausal Women With Advanc
+ ed Breast Cancer\nNCT04524000 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: 
+ Novartis Pharmaceuticals\nPrimary completion date (ESTIMATED)\; top-line r
+ esults usually follow later.\nTicker NVS (confidence 0.9)\nSource: https:/
+ /clinicaltrials.gov/study/NCT04524000\nScheduling/reference data from publ
+ ic records\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT04524000
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:82c5a7f067ea1fc9de46@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:NVS APPROVAL: GLEEVEC
+DESCRIPTION:Approved 2026-11-27: GLEEVEC (NDA021588 SUPPL68)\nConfidence: c
+ onfirmed\nTicker NVS (confidence 0.9)\nSource: https://www.accessdata.fda.
+ gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=021588\nSched
+ uling/reference data from public records\; dates can move. Not investment\
+ , legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=021588
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:b375aebc308e72ba6aaa@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 SUMMARY:NVS APPROVAL: COSENTYX
@@ -239,7 +310,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:3e87805a3a2875d73c03@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 SUMMARY:NVS APPROVAL: COSENTYX
@@ -255,7 +326,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:66f1a2c70cb2f4646965@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20261006
 DTEND;VALUE=DATE:20261007
 SUMMARY:NVS APPROVAL: RHAPSIDO
@@ -271,7 +342,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:3ae8ed265960024bbafe@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260731
 DTEND;VALUE=DATE:20260801
 SUMMARY:NVS APPROVAL: PLUVICTO
@@ -287,7 +358,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:2167a59f8251e5bfb139@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260716
 DTEND;VALUE=DATE:20260717
 SUMMARY:NVS APPROVAL: FABHALTA
@@ -302,24 +373,8 @@ URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
-UID:5c64100dcbf95854296b@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20260701
-DTEND;VALUE=DATE:20260702
-SUMMARY:NVS APPROVAL: KISQALI FEMARA CO-PACK (COPACKAGED)
-DESCRIPTION:Approved 2026-07-01: KISQALI FEMARA CO-PACK (COPACKAGED) (NDA20
- 9935 SUPPL33)\nConfidence: confirmed\nTicker NVS (confidence 0.9)\nSource:
-  https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.
- process&ApplNo=209935\nScheduling/reference data from public records\; dat
- es can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=209935
-CATEGORIES:approval,confirmed
-END:VEVENT
-BEGIN:VEVENT
 UID:db040a8bf9aed5580703@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:NVS APPROVAL: KISQALI
@@ -334,8 +389,24 @@ URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
+UID:5c64100dcbf95854296b@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20260701
+DTEND;VALUE=DATE:20260702
+SUMMARY:NVS APPROVAL: KISQALI FEMARA CO-PACK (COPACKAGED)
+DESCRIPTION:Approved 2026-07-01: KISQALI FEMARA CO-PACK (COPACKAGED) (NDA20
+ 9935 SUPPL33)\nConfidence: confirmed\nTicker NVS (confidence 0.9)\nSource:
+  https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.
+ process&ApplNo=209935\nScheduling/reference data from public records\; dat
+ es can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=209935
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:39b62ca53c423eedc6d7@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:NVS APPROVAL: COSENTYX
@@ -351,7 +422,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:b4f6104860db361afb3c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260417
 DTEND;VALUE=DATE:20260418
 SUMMARY:NVS APPROVAL: COSENTYX
@@ -367,7 +438,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:852987181c358d561e39@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:NVS APPROVAL: COSENTYX
@@ -383,7 +454,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:c7190944ad667cea883d@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260212
 DTEND;VALUE=DATE:20260213
 SUMMARY:NVS APPROVAL: LEQVIO
@@ -399,7 +470,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:c6d9822a3b1baa8a9c16@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260212
 DTEND;VALUE=DATE:20260213
 SUMMARY:NVS APPROVAL: LEQVIO
@@ -411,22 +482,6 @@ DESCRIPTION:Approved 2026-02-12: LEQVIO (NDA214012 SUPPL17)\nConfidence: co
 TRANSP:TRANSPARENT
 URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
  w.process&ApplNo=214012
-CATEGORIES:approval,confirmed
-END:VEVENT
-BEGIN:VEVENT
-UID:c5404e6f1ff0cf9482e0@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20251125
-DTEND;VALUE=DATE:20251126
-SUMMARY:NVS APPROVAL: SCEMBLIX
-DESCRIPTION:Approved 2025-11-25: SCEMBLIX (NDA215358 SUPPL12)\nConfidence: 
- confirmed\nTicker NVS (confidence 0.9)\nSource: https://www.accessdata.fda
- .gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215358\nSche
- duling/reference data from public records\; dates can move. Not investment
- \, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=215358
 CATEGORIES:approval,confirmed
 END:VEVENT
 END:VCALENDAR

@@ -9,21 +9,19 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:195cceccd83da22a1ae8@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:GOSS P3 readout (est.): Open-label Extension Study of Seralutinib i
- n Adult Subjects With PAH (PROSERA-EXT)
-DESCRIPTION:Open-label Extension Study of Seralutinib in Adult Subjects Wit
- h PAH (PROSERA-EXT)\nNCT06274801 | PHASE3 | RECRUITING | sponsor: Gossamer
-  Bio USA\, Inc.\nPrimary completion date (ESTIMATED)\; top-line results us
- ually follow later.\nDate precision: month (shown on the first day)\nTicke
- r GOSS (confidence 0.6)\nSource: https://clinicaltrials.gov/study/NCT06274
- 801\nScheduling/reference data from public records\; dates can move. Not i
- nvestment\, legal or medical advice.
+UID:22329fd05524d642e6da@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:GOSS PDUFA (company-disclosed): seralutinib
+DESCRIPTION:PDUFA September 17\, 2027 - Gossamer Bio\, Inc. (seralutinib)\n
+ Confidence: company-disclosed\nTicker GOSS (confidence 1.0)\nSource: https
+ ://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-2026113
+ 0.htm\nScheduling/reference data from public records\; dates can move. Not
+  investment\, legal or medical advice.
 TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06274801
-CATEGORIES:readout,ESTIMATED
+URL:https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss
+ -20261130.htm
+CATEGORIES:pdufa,company-disclosed
 END:VEVENT
 END:VCALENDAR

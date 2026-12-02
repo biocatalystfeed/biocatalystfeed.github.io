@@ -9,29 +9,27 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:dcf46a5998ccd7024f7d@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:DNLI P1/P2 readout (est.): A Study to Evaluate the Safety\, Tolerab
- ility\, Pharmacokinetics\, and Pharmacodynamics of DNL593 in Healthy Parti
- cipants and Participants With Frontotemporal Dementia (FTD-GRN)
-DESCRIPTION:A Study to Evaluate the Safety\, Tolerability\, Pharmacokinetic
- s\, and Pharmacodynamics of DNL593 in Healthy Participants and Participant
- s With Frontotemporal Dementia (FTD-GRN)\nNCT05262023 | PHASE1/PHASE2 | AC
- TIVE_NOT_RECRUITING | sponsor: Denali Therapeutics Inc.\nPrimary completio
- n date (ESTIMATED)\; top-line results usually follow later.\nDate precisio
- n: month (shown on the first day)\nTicker DNLI (confidence 0.9)\nSource: h
- ttps://clinicaltrials.gov/study/NCT05262023\nScheduling/reference data fro
- m public records\; dates can move. Not investment\, legal or medical advic
- e.
+UID:2526d5b6314498c2a0a9@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:DNLI P2 readout (est.): Safety and Pharmacodynamic Effects of BIIB1
+ 22 in Participants With LRRK2-Associated Parkinson's Disease (LRRK2-PD)
+DESCRIPTION:Safety and Pharmacodynamic Effects of BIIB122 in Participants W
+ ith LRRK2-Associated Parkinson's Disease (LRRK2-PD)\nNCT06602193 | PHASE2 
+ | ACTIVE_NOT_RECRUITING | sponsor: Denali Therapeutics Inc.\nPrimary compl
+ etion date (ESTIMATED)\; top-line results usually follow later.\nDate prec
+ ision: month (shown on the first day)\nTicker DNLI (confidence 0.9)\nSourc
+ e: https://clinicaltrials.gov/study/NCT06602193\nScheduling/reference data
+  from public records\; dates can move. Not investment\, legal or medical a
+ dvice.
 TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05262023
+URL:https://clinicaltrials.gov/study/NCT06602193
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:acc8a0bcfe8c8cc4853c@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260324
 DTEND;VALUE=DATE:20260325
 SUMMARY:DNLI APPROVAL: AVLAYAH

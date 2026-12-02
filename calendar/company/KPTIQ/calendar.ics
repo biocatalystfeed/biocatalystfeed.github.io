@@ -9,28 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:18a7b528d038f3bff003@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:KPTIQ P2/P3 readout (est.): A Study of Rituximab-Gemcitabine-Dexame
- thasone-Platinum (R-GDP) With or Without Selinexor in Patients With Relaps
- ed/Refractory Diffuse Large B-cell Lymphoma
-DESCRIPTION:A Study of Rituximab-Gemcitabine-Dexamethasone-Platinum (R-GDP)
-  With or Without Selinexor in Patients With Relapsed/Refractory Diffuse La
- rge B-cell Lymphoma\nNCT04442022 | PHASE2/PHASE3 | ACTIVE_NOT_RECRUITING |
-  sponsor: Karyopharm Therapeutics Inc\nPrimary completion date (ESTIMATED)
- \; top-line results usually follow later.\nDate precision: month (shown on
-  the first day)\nTicker KPTIQ (confidence 0.9)\nSource: https://clinicaltr
- ials.gov/study/NCT04442022\nScheduling/reference data from public records\
- ; dates can move. Not investment\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT04442022
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:d81a19c02672ac630166@biocat.ai
-DTSTAMP:20261125T180231Z
+DTSTAMP:20261202T180105Z
 DTSTART;VALUE=DATE:20260423
 DTEND;VALUE=DATE:20260424
 SUMMARY:KPTIQ APPROVAL: XPOVIO

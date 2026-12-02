@@ -8,21 +8,4 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
-BEGIN:VEVENT
-UID:fce4db1dff6998d5f0da@biocat.ai
-DTSTAMP:20261125T180231Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:OCS P2/P3 readout (est.): PREDICT-1
-DESCRIPTION:A Clinical Study Evaluating Licaminlimab for Dry Eye Disease\nN
- CT07548632 | PHASE2/PHASE3 | ACTIVE_NOT_RECRUITING | sponsor: Oculis\nPrim
- ary completion date (ESTIMATED)\; top-line results usually follow later.\n
- Date precision: month (shown on the first day)\nTicker OCS (confidence 0.6
- )\nSource: https://clinicaltrials.gov/study/NCT07548632\nScheduling/refere
- nce data from public records\; dates can move. Not investment\, legal or m
- edical advice.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT07548632
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
 END:VCALENDAR

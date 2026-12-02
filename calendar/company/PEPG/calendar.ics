@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed PEPG catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:5614d1a50596c42f5b9d@biocat.ai
+DTSTAMP:20261202T180105Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:PEPG P2 readout (est.): FREEDOM2-DM1
+DESCRIPTION:A Clinical Study of PGN-EDODM1 in People With Myotonic Dystroph
+ y Type 1\nNCT06667453 | PHASE2 | RECRUITING | sponsor: PepGen Inc\nPrimary
+  completion date (ESTIMATED)\; top-line results usually follow later.\nDat
+ e precision: month (shown on the first day)\nTicker PEPG (confidence 0.9)\
+ nSource: https://clinicaltrials.gov/study/NCT06667453\nScheduling/referenc
+ e data from public records\; dates can move. Not investment\, legal or med
+ ical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06667453
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+END:VCALENDAR
