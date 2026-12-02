@@ -2,6 +2,253 @@
   "schema": "biocat-articles/1",
   "articles": [
     {
+      "title": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
+      "dek": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
+      "date": "2026-12-02",
+      "url": "/articles/2026/sinclair-sl-100-pill-moonshots/",
+      "slug": "sinclair-sl-100-pill-moonshots",
+      "status": "approved",
+      "show": "Moonshots with Peter Diamandis",
+      "tags": [
+        "explainer",
+        "longevity",
+        "epigenetic reprogramming",
+        "SL-100",
+        "ER-100",
+        "Life Biosciences",
+        "Moonshots"
+      ],
+      "related_headline_id": "",
+      "evidence_stage": "Early-stage (lab/animal)",
+      "primary_source_url": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+      "sources": [
+        {
+          "id": "1",
+          "title": "Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317 (video page, description and chapters)",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys",
+          "type": "company-statement",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "2",
+          "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317 (episode page; recorded Nov 17, 2026; published Nov 28, 2026)",
+          "publisher": "Apple Podcasts",
+          "url": "https://podcasts.apple.com/us/podcast/can-the-glp-1-market-outpace-the-ai-market-inside/id1648228034?i=1000804567473",
+          "type": "company-statement",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "3",
+          "title": "Episode #317 audio file from the show's public podcast feed (transcribed locally by BioCatalyst staff; no official transcript exists)",
+          "publisher": "Moonshots with Peter Diamandis (podcast feed)",
+          "url": "https://traffic.megaphone.fm/DVVTS4358873203.mp3",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "4",
+          "title": "Video at 34:10: SL-100 \"a little drink or a pill we give to mice\"; \"live 35% longer\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2050s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "5",
+          "title": "Video at 34:30: \"those molecules could go into humans next year\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2070s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "6",
+          "title": "Video at 39:25: video of treated and untreated fast-aging mice",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2365s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "7",
+          "title": "Video at 39:50: \"no blinding in this experiment\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2390s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "8",
+          "title": "Video at 40:10: \"as soon as next year\"; \"trying this cocktail in people\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2410s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "9",
+          "title": "Video at 41:25: \"we will publish it, of course\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2483s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "10",
+          "title": "Video at 41:32: \"these three molecules target enzymes in the body\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2492s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "11",
+          "title": "Video at 41:47: \"a paper from 2024\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=2507s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "12",
+          "title": "Video at 53:25: cancer cell lines have \"a memory of what they used to be\" (cancer segment)",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3205s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "13",
+          "title": "Video at 54:03: \"we've done mouse experiments too\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3243s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "14",
+          "title": "Video at 54:40: host's \"potential cure for metastatic cancer\" line and \"Potentially, yeah.\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3280s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "15",
+          "title": "Video at 55:00: \"more than half of the cell lines\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3300s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "16",
+          "title": "Video at 56:55: memory restored in mice, \"reproduced now at least two times\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3415s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "17",
+          "title": "Video at 57:22: another lab's work on memory (\"engram\") cells",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3442s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "18",
+          "title": "Video at 18:02: \"I'm not allowed to be excited\" (ER-100)",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=1082s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "19",
+          "title": "Video at 18:22: \"in a safety trial, you start with a very low dose\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=1102s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "20",
+          "title": "Video at 18:35: \"signs of visual improvement\" in \"at least two of the patients\"",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=1115s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "21",
+          "title": "Video at 1:00:42: \"we may already be there\" (longevity escape velocity)",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=3640s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "22",
+          "title": "Video at 4:43: host's disclosure that he donates to Friends of Sinclair Lab and invests in Life Biosciences",
+          "publisher": "Moonshots with Peter Diamandis (YouTube)",
+          "url": "https://www.youtube.com/watch?v=svdww-tW3Ys&t=283s",
+          "type": "transcript",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "23",
+          "title": "Board of Directors: David Sinclair, Chairman & Co-Founder",
+          "publisher": "Life Biosciences",
+          "url": "https://www.lifebiosciences.com/about-us/board-of-directors/",
+          "type": "company-statement",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "24",
+          "title": "David A. Sinclair's Affiliations (page updated Oct 8, 2024)",
+          "publisher": "The Sinclair Lab, Harvard Medical School",
+          "url": "https://sinclair.hms.harvard.edu/david-sinclairs-affiliations",
+          "type": "company-statement",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "25",
+          "title": "Reprogramming to recover youthful epigenetic information and restore vision (competing interests statement)",
+          "publisher": "Nature",
+          "url": "https://doi.org/10.1038/s41586-020-2975-4",
+          "type": "paper",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "26",
+          "title": "Life Biosciences Announces First-in-Human Data from Ongoing Phase 1 Trial Evaluating ER-100 in Optic Neuropathies",
+          "publisher": "Life Biosciences",
+          "url": "https://www.lifebiosciences.com/life-biosciences-announces-first-in-human-data-from-ongoing-phase-1-trial-evaluating-er-100-in-optic-neuropathies/",
+          "type": "company-statement",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "27",
+          "title": "Cognitive rejuvenation through partial reprogramming of engram cells (Berdugo-Vega et al., Gräff lab)",
+          "publisher": "Neuron",
+          "url": "https://doi.org/10.1016/j.neuron.2025.11.028",
+          "type": "paper",
+          "fetched_at": "2026-12-02"
+        },
+        {
+          "id": "28",
+          "title": "News report on the Oct 1, 2026 ARDD conference talk on SL-100 (cites Sinclair's X post and MIT Technology Review's Antonio Regalado)",
+          "publisher": "Eternal Search",
+          "url": "https://eternalsearch.net/news/261003002",
+          "type": "meeting-abstract",
+          "fetched_at": "2026-12-02"
+        }
+      ]
+    },
+    {
       "title": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
       "dek": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
       "date": "2026-12-01",

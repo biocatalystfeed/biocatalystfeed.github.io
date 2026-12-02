@@ -18,8 +18,6 @@ claim:
 evidence_stage: "Early-stage (lab/animal)"
 evidence_note: "SL-100 has no paper, preprint or trial record, and its mouse results come only from Sinclair's own lab and are unverified by anyone else."
 status: approved
-quote_verification: official_transcript_accepted_by_publisher
-quote_verification_date: 2026-12-02
 corrections: []
 sources:
   - id: 1
