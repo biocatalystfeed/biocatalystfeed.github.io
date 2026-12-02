@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseRobots, robotsDecision } from "../headlines/http.mjs";
+import { classifyTopic } from "../headlines/topic-tiers.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const USER_AGENT = "BioCatalystFeed-Shows/0.1 (+https://biocat.ai/; contact@biocat.ai)";
@@ -306,21 +307,51 @@ export function isYouTubeFeed(value) {
   }
 }
 
+function topicFields(row, score) {
+  const hasStoredTier = Number.isFinite(Number(row.topic_tier)) && Number.isFinite(Number(row.topic_weight));
+  const topic = row.description || !hasStoredTier
+    ? classifyTopic(row.title, row.description || "")
+    : { tier: Number(row.topic_tier), weight: Number(row.topic_weight) };
+  return {
+    topic_tier: topic.tier,
+    topic_weight: topic.weight,
+    weighted_score: Math.round(score * topic.weight * 1000) / 1000,
+  };
+}
+
 function episodeRecord(row, firstSeen) {
   const url = canonicalUrl(row.url || row.link || "");
   if (!url) return null;
   const score = Number(row.score);
+  const base = Number.isFinite(score) ? Math.round(score * 1000) / 1000 : 0;
   return {
     show: String(row.show || ""),
     tier: String(row.tier || ""),
     title: String(row.title || ""),
     url,
     published: String(row.published || ""),
-    score: Number.isFinite(score) ? Math.round(score * 1000) / 1000 : 0,
+    score: base,
+    ...topicFields(row, base),
     matched: Array.isArray(row.matched) ? row.matched.map((term) => String(term)) : [],
     verdict: row.verdict === "candidate" ? "candidate" : "skip",
     first_seen: String(firstSeen || ""),
   };
+}
+
+export function orderEpisodes(episodes, limit = 200) {
+  const ranked = [...episodes].sort((a, b) => {
+    const byScore = (b.weighted_score || 0) - (a.weighted_score || 0);
+    if (byScore) return byScore;
+    return (b.published || "").localeCompare(a.published || "") || a.url.localeCompare(b.url);
+  });
+  if (ranked.length && Number(ranked[0].topic_tier) === 4) {
+    const index = ranked.findIndex((episode) => Number(episode.topic_tier) !== 4);
+    if (index > 0) {
+      const [picked] = ranked.splice(index, 1);
+      ranked.unshift(picked);
+    }
+  }
+  return ranked.slice(0, limit);
 }
 
 export function mergeEpisodes(previous, incoming, { generatedAt, limit = 200 } = {}) {
@@ -338,9 +369,7 @@ export function mergeEpisodes(previous, incoming, { generatedAt, limit = 200 } =
     const existing = url ? byUrl.get(url) : null;
     put(row, existing?.first_seen || generatedAt);
   }
-  return [...byUrl.values()]
-    .sort((a, b) => (b.published || "").localeCompare(a.published || "") || a.url.localeCompare(b.url))
-    .slice(0, limit);
+  return orderEpisodes([...byUrl.values()], limit);
 }
 
 function showRow(show, status, error = null) {
@@ -457,6 +486,7 @@ export async function pollShows(shows, {
           show: show.name,
           tier: show.tier,
           title: entry.title,
+          description: entry.description,
           url,
           published: entry.published,
           score: scored.score,
@@ -494,8 +524,8 @@ export function summarize(doc) {
   }
   const candidates = (doc.episodes || []).filter((episode) => episode.verdict === "candidate");
   lines.push(`candidates ${candidates.length} of ${doc.episodes.length}`);
-  const top = [...candidates].sort((a, b) => b.score - a.score || (b.published || "").localeCompare(a.published || "")).slice(0, 5);
-  for (const row of top) lines.push(`- ${row.score.toFixed(3)} [${row.show}] ${row.title}`);
+  const top = [...candidates].sort((a, b) => (b.weighted_score || 0) - (a.weighted_score || 0) || (b.published || "").localeCompare(a.published || "")).slice(0, 5);
+  for (const row of top) lines.push(`- ${row.weighted_score.toFixed(3)} tier ${row.topic_tier} [${row.show}] ${row.title}`);
   return lines.join("\n");
 }
 

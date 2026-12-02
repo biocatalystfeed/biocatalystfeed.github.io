@@ -103,6 +103,64 @@ test("scoring records matched terms and uses the topics threshold", () => {
   assert.equal(containsTerm("clinical trials open", "clinical trial"), true);
 });
 
+test("an older age-reversal episode outranks a newer approval and a newer funding round", () => {
+  const generatedAt = "2026-12-02T00:00:00.000Z";
+  const rows = [
+    {
+      show: "Moonshots with Peter Diamandis",
+      tier: "B",
+      title: "Series B financing closes",
+      description: "Investors completed a financing round.",
+      url: "https://example.com/fund",
+      published: "2026-12-02T12:00:00.000Z",
+      score: 0.8,
+      matched: [],
+      verdict: "candidate",
+    },
+    {
+      show: "The Drive",
+      tier: "A",
+      title: "FDA approval in lung cancer",
+      description: "A single-disease approval.",
+      url: "https://example.com/fda",
+      published: "2026-12-01T12:00:00.000Z",
+      score: 0.8,
+      matched: [],
+      verdict: "candidate",
+    },
+    {
+      show: "Lifespan with David Sinclair",
+      tier: "B",
+      title: "Age reversal and lifespan extension",
+      description: "A longevity study.",
+      url: "https://example.com/age",
+      published: "2026-11-20T12:00:00.000Z",
+      score: 0.8,
+      matched: ["longevity"],
+      verdict: "candidate",
+    },
+  ];
+  const merged = mergeEpisodes([], rows, { generatedAt, limit: 10 });
+  assert.deepEqual(merged.map((episode) => episode.url), [
+    "https://example.com/age",
+    "https://example.com/fda",
+    "https://example.com/fund",
+  ]);
+  assert.equal(merged[0].topic_tier, 1);
+  assert.equal(merged[0].weighted_score, 2.24);
+  assert.equal(merged[1].topic_tier, 3);
+  assert.equal(merged[1].weighted_score, 0.8);
+  assert.equal(merged[2].topic_tier, 4);
+  assert.equal(merged[2].weighted_score, 0.56);
+  const guarded = mergeEpisodes([], [
+    { show: "A", tier: "B", title: "Series B financing closes", url: "https://example.com/only-fund", published: "2026-12-02T00:00:00.000Z", score: 1, matched: [], verdict: "candidate" },
+    { show: "B", tier: "B", title: "Office hours with the team", url: "https://example.com/plain", published: "2026-11-01T00:00:00.000Z", score: 0.2, matched: [], verdict: "skip" },
+  ], { generatedAt, limit: 10 });
+  assert.equal(guarded[0].url, "https://example.com/plain");
+  assert.notEqual(guarded[0].topic_tier, 4);
+  assert.equal(guarded[1].topic_tier, 4);
+});
+
 test("dedupe keeps the first time a url was seen and caps the newest episodes", () => {
   const generatedAt = "2026-12-01T00:00:00.000Z";
   const previous = [
