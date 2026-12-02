@@ -141,6 +141,27 @@
       "blurb": "Google DeepMind describes a model that estimates how human cells respond to candidate treatments, aimed at helping researchers prioritize cancer therapy strategies.",
       "kind": "model",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2127847226173243694",
+      "linkedUrl": "https://www.science.org/doi/full/10.1126/scisignal.aee6142",
+      "postedAt": "2026-12-01",
+      "headline": "PLCγ2 links TREM2 activation to endocannabinoid system but not prostaglandin production in iPSC microglia",
+      "blurb": "Study in human stem-cell-derived microglia finds TREM2 agonists drive anti-inflammatory PLCγ2 signaling that resembles a neuroprotective gene variant.",
+      "kind": "paper",
+      "blurbSource": "page-description",
+      "doi": "10.1126/scisignal.aee6142"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2127437427430318514",
+      "linkedUrl": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00471-3",
+      "postedAt": "2026-11-30",
+      "headline": "Fermentation-independent and microbiome-linked individualized clinical responses to dietary fiber in a randomized trial",
+      "blurb": "Fiber supplements improved satiety and gut-health markers in a randomized trial, with cardiometabolic markers unchanged overall and individual responses tied to microbial pathways.",
+      "kind": "paper",
+      "blurbSource": "page-description"
     }
   ]
 }
