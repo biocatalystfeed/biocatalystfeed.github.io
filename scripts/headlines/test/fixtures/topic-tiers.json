@@ -1,0 +1,28 @@
+{
+  "sl100": {
+    "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
+    "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists.",
+    "tier": 1
+  },
+  "er100": {
+    "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
+    "blurb": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100.",
+    "tier": 1
+  },
+  "gist": {
+    "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+    "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+    "tier": 3
+  },
+  "cases": [
+    { "text": "managing a packaging line for the samples", "tier": 3, "matched": false },
+    { "text": "the agent adjusted the dosage", "tier": 3, "matched": false },
+    { "text": "A senolytics trial reports healthspan gains", "tier": 1, "matched": true },
+    { "text": "Partial reprogramming restored a biological age marker", "tier": 1, "matched": true },
+    { "text": "Phase 3 study of atrial fibrillation reaches its primary completion", "tier": 2, "matched": true },
+    { "text": "Towards large-scale genome editing", "tier": 2, "matched": true },
+    { "text": "FDA approves a kinase inhibitor for Alzheimer's disease", "tier": 3, "matched": true },
+    { "text": "CatalYm raises $153 million to run Phase 2 trials of a cancer drug", "tier": 4, "matched": true },
+    { "text": "Summit shares rebound with frontline lung cancer data", "tier": 4, "matched": true }
+  ]
+}

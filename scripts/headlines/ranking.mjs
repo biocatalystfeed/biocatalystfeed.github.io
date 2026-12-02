@@ -1,3 +1,4 @@
+import { classifyTopic, topicText, topicWeight } from "./topic-tiers.mjs";
 import { canonUrl, isPassiveHandle, xAccountHandle } from "./x-picks.mjs";
 
 /**
@@ -15,12 +16,16 @@ import { canonUrl, isPassiveHandle, xAccountHandle } from "./x-picks.mjs";
  * readout, expiry, index date), not the time the script ran. A future event
  * date is treated as upcoming.
  *
- * Tiers (also written onto each item as `tier`):
+ * Font tiers (also written onto each item as `tier`, from significance):
  *   5  88-100  lead scale
  *   4  75-87   large
  *   3  60-74   medium
  *   2  40-59   small
  *   1   0-39   brief
+ *
+ * Topic tiers (written as `topic_tier`) live in scripts/headlines/topic_tiers.json.
+ * That file is the shared config for this ranker, the podcast poller, and X picks
+ * review. Topic weight multiplies rankScore. It does not change the font tier.
  *
  * After per-source caps, regulator sources are kept to at most about half the
  * selected items when any non-regulator item is available. The returned order
@@ -213,10 +218,16 @@ export const RULES = {
   ],
 };
 
-// A lead item keeps the slot for 12 hours. The event can be updated for 24 hours
+// A lead item keeps the slot through the current 2-hour bucket, and never for
+// a continuous stint longer than 6 hours. The event can be updated for 24 hours
 // after it first became the lead, and then no item of that event can lead again.
-export const LEAD_MAX_ITEM_HOURS = 12;
+export const LEAD_MAX_ITEM_HOURS = 6;
 export const LEAD_EVENT_WINDOW_HOURS = 24;
+// Among the top lead-eligible items whose rankScore is within 15% of the best,
+// the visible lead is the time bucket modulo the pool size (at most 5).
+export const LEAD_ROTATION_BUCKET_HOURS = 2;
+export const LEAD_ROTATION_POOL = 5;
+export const LEAD_SIMILAR_RATIO = 0.15;
 // Breaking boost on the lead-ranking score. Headline tiers stay on base significance.
 export const BREAKING_MAX_BOOST = 0.35;
 export const BREAKING_FULL_HOURS = 2;
@@ -225,23 +236,23 @@ export const BREAKING_ZERO_HOURS = 12;
 // receives the breaking boost, so a fresh low score cannot outrank a strong one.
 export const LEAD_WORTHY_FLOOR = 88;
 // Ordering decay. Half the weight every 24 hours, and never below a quarter.
-// Date-only or missing publish times count as 24 hours old. The day-bucket
-// points inside scoreItem stay in significance for font tiers and this floor;
-// rankScore does not add them a second time.
+// A date-only publish time ages from 00:00 UTC that day. A future date-only
+// value and a missing time count as 24 hours. The day-bucket points inside
+// scoreItem stay in significance for font tiers and the lead floor; rankScore
+// does not add them a second time.
 export const RECENCY_HALF_LIFE_HOURS = 24;
 export const RECENCY_FLOOR = 0.25;
 export const UNKNOWN_AGE_HOURS = 24;
-// The lead and the next three slots stay under two days old.
+// Ordinary items leave the top four slots after two days. Topic tier 1 and 2
+// items can hold a top slot for seven days, so a longevity story is not pushed
+// aside by a newer single-disease notice while its score is still ahead.
 export const TOP_SLOTS_MAX_AGE_HOURS = 48;
+export const TOPIC_TOP_SLOT_MAX_AGE_HOURS = 168;
 export const TOP_SLOT_COUNT = 4;
-// BioCat explainers compete in the normal list. 1.35 lifts a fresh explainer
-// (rule base 58, plus the usual +6 while it is under a week old, so significance
-// 64) to rankScore 43.2 once the date-only recency of 0.5 is applied. That sits
-// just under an 87-point item (43.5) and above an 85-point item (42.5), so on
-// the 29 Nov 2026 edition it lands around slots 5–6, behind a 100-point lead.
-// The boost changes order only. It does not raise the significance tier, and
-// bcf-articles stays out of the lead. Explainers also leave the page after 14
-// days (ARTICLE_MAX_AGE_DAYS in bcf-articles.mjs).
+// BioCat explainers compete in the normal list. 1.35 is the source boost.
+// Topic weight is separate: a tier 1 explainer is multiplied by the tier-1
+// weight in topic_tiers.json as well. A tier 1 or 2 explainer may lead.
+// Explainers leave the page after 14 days (ARTICLE_MAX_AGE_DAYS in bcf-articles.mjs).
 export const ARTICLE_BOOST = 1.35;
 export const ARTICLE_MAX_AGE_DAYS = 14;
 
@@ -317,12 +328,32 @@ export function scoreItem(item, today, feedback) {
   }
   const significance = clamp(total);
   const label = RULES.labels[item.rule] || item.rule;
+  const topic = topicInfo(item);
   return {
     significance,
     tier: tierFor(significance),
+    topic_tier: topic.tier,
+    topic_weight: topic.weight,
     drop,
-    significance_rationale: `${parts.join("; ")} = ${significance}. ${label}`,
+    significance_rationale: `${parts.join("; ")} = ${significance}. ${label} Topic tier ${topic.tier} ×${topic.weight}${topic.phrase ? ` (${topic.phrase})` : ""}.`,
   };
+}
+
+export function topicInfo(item) {
+  const set = Number(item?.topic_tier);
+  if (Number.isInteger(set) && set >= 1 && set <= 4) {
+    return { tier: set, weight: topicWeight(set), phrase: "", matched: true };
+  }
+  const text = topicText(item);
+  return classifyTopic(text.headline, text.blurb);
+}
+
+export function resolveTopicTier(item) {
+  return topicInfo(item).tier;
+}
+
+export function topicWeightOf(item) {
+  return topicInfo(item).weight;
 }
 
 function cmp(a, b) {
@@ -616,6 +647,14 @@ export function leadScore(item, now = new Date()) {
 
 export function ageHours(publishedAt, now = new Date()) {
   const text = String(publishedAt || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(text)) {
+    const ms = Date.parse(`${text}T00:00:00.000Z`);
+    if (!Number.isFinite(ms)) return UNKNOWN_AGE_HOURS;
+    const hours = (asDate(now).getTime() - ms) / 36e5;
+    // A future calendar date is the event, not a publish time.
+    if (!Number.isFinite(hours) || hours < 0) return UNKNOWN_AGE_HOURS;
+    return hours;
+  }
   if (!/T\d{2}:\d{2}/.test(text)) return UNKNOWN_AGE_HOURS;
   const ms = Date.parse(text);
   if (!Number.isFinite(ms)) return UNKNOWN_AGE_HOURS;
@@ -629,15 +668,27 @@ export function recencyFactor(publishedAt, now = new Date()) {
   return Math.max(RECENCY_FLOOR, raw);
 }
 
+function breakingApplies(item) {
+  if (itemIsPassive(item)) return false;
+  if ((Number(item?.significance) || 0) < LEAD_WORTHY_FLOOR) return false;
+  const topic = topicInfo(item);
+  return !(topic.matched && topic.tier >= 3);
+}
+
 export function rankScore(item, now = new Date()) {
   const base = Number(item?.significance) || 0;
-  const boost = !itemIsPassive(item) && base >= LEAD_WORTHY_FLOOR ? breakingBoost(item?.published_at, now) : 0;
+  const boost = breakingApplies(item) ? breakingBoost(item?.published_at, now) : 0;
   const article = item?.scout_source === "bcf-articles" ? ARTICLE_BOOST : 1;
-  return base * recencyFactor(item?.published_at, now) * (1 + boost) * article;
+  return base * recencyFactor(item?.published_at, now) * topicWeightOf(item) * (1 + boost) * article;
+}
+
+export function rotationBucket(now = new Date()) {
+  return Math.floor(asDate(now).getTime() / (LEAD_ROTATION_BUCKET_HOURS * 36e5));
 }
 
 function youngEnough(item, now) {
-  return ageHours(item?.published_at, now) < TOP_SLOTS_MAX_AGE_HOURS;
+  const limit = resolveTopicTier(item) <= 2 ? TOPIC_TOP_SLOT_MAX_AGE_HOURS : TOP_SLOTS_MAX_AGE_HOURS;
+  return ageHours(item?.published_at, now) < limit;
 }
 
 export function enforceTopSlots(items, now = new Date()) {
@@ -702,14 +753,28 @@ function eventLocked(item, records, now) {
   return records.some((record) => sameEventRecord(item, record) && hoursSince(record.eventFirstLeadAt, now) >= LEAD_EVENT_WINDOW_HOURS);
 }
 
+function chosenAt(record) {
+  return String(record?.lastChosenAt || record?.stintStartedAt || record?.firstLeadAt || "");
+}
+
+function currentLead(records) {
+  return [...records].sort((a, b) => chosenAt(b).localeCompare(chosenAt(a)))[0] || null;
+}
+
 function itemClockOpen(item, records, now) {
-  const prior = records.find((record) => record.itemId === item.id);
-  if (!prior) return true;
-  return hoursSince(prior.firstLeadAt, now) < LEAD_MAX_ITEM_HOURS;
+  const current = currentLead(records);
+  if (!current || current.itemId !== item.id) return true;
+  return hoursSince(current.stintStartedAt || current.firstLeadAt, now) < LEAD_MAX_ITEM_HOURS;
+}
+
+function regulatorBlocked(item) {
+  return REGULATOR_SOURCES.has(item?.scout_source) && resolveTopicTier(item) > 2;
 }
 
 function leadWorthy(item) {
-  return Boolean(item) && !item.drop && !item.deferTop && !itemIsPassive(item) && item.scout_source !== "bcf-articles" && Number(item.significance) >= LEAD_WORTHY_FLOOR;
+  if (!item || item.drop || item.deferTop || itemIsPassive(item) || regulatorBlocked(item)) return false;
+  if (item.scout_source === "bcf-articles" && resolveTopicTier(item) <= 2) return true;
+  return Number(item.significance) >= LEAD_WORTHY_FLOOR;
 }
 
 function byLeadScore(now) {
@@ -724,11 +789,15 @@ function rememberLead(item, records, now, eventFirstLeadAt) {
   const nowIso = now.toISOString();
   const priorItem = records.find((record) => record.itemId === item.id);
   const priorEvent = earliestEventRecord(item, records);
+  const current = currentLead(records);
+  const continuing = current?.itemId === item.id;
   const next = {
     itemId: item.id,
     canonicalUrl: storyUrl(item) || canonUrl(item.source_url || ""),
     eventKey: priorEvent?.eventKey || eventKey(item),
     firstLeadAt: priorItem?.firstLeadAt || nowIso,
+    stintStartedAt: continuing ? (current.stintStartedAt || current.firstLeadAt || nowIso) : nowIso,
+    lastChosenAt: nowIso,
     eventFirstLeadAt: eventFirstLeadAt || priorEvent?.eventFirstLeadAt || nowIso,
     publishedAt: item.published_at || "",
     headline: item.headline || "",
@@ -740,20 +809,35 @@ function rememberLead(item, records, now, eventFirstLeadAt) {
   return blankState(leads);
 }
 
+function similarLeadPool(items, now) {
+  const scored = items.map((item) => ({ item, score: rankScore(item, now) }))
+    .sort((a, b) => b.score - a.score || cmp(a.item, b.item));
+  if (!scored.length) return [];
+  const floor = scored[0].score * (1 - LEAD_SIMILAR_RATIO);
+  const similar = scored.filter((row) => row.score >= floor).slice(0, LEAD_ROTATION_POOL);
+  return (similar.length ? similar : scored.slice(0, 1)).map((row) => row.item);
+}
+
+function pickRotated(pool, now) {
+  if (!pool.length) return null;
+  return pool[rotationBucket(now) % pool.length];
+}
+
 export function assignLead(items, state = {}, now = new Date()) {
   const clock = asDate(now);
   const records = leadRecords(state);
   const list = [...(items || [])];
-  const current = [...records].sort((a, b) => String(b.firstLeadAt).localeCompare(String(a.firstLeadAt)))[0] || null;
+  const current = currentLead(records);
   const eligible = list.filter((item) => leadWorthy(item) && youngEnough(item, clock) && !eventLocked(item, records, clock) && itemClockOpen(item, records, clock));
   let chosen = null;
   let eventFirstLeadAt = null;
+  const pool = similarLeadPool(eligible, clock);
 
   if (current) {
     const incumbent = list.find((item) => item.id === current.itemId) || null;
     const eventOpen = hoursSince(current.eventFirstLeadAt, clock) < LEAD_EVENT_WINDOW_HOURS;
-    const incumbentOk = Boolean(incumbent) && eventOpen && leadWorthy(incumbent) && youngEnough(incumbent, clock) && itemClockOpen(incumbent, records, clock)
-      && hoursSince(current.firstLeadAt, clock) < LEAD_MAX_ITEM_HOURS;
+    const incumbentOpen = Boolean(incumbent) && eventOpen && leadWorthy(incumbent) && youngEnough(incumbent, clock) && itemClockOpen(incumbent, records, clock);
+    const sameBucket = rotationBucket(clock) === rotationBucket(new Date(current.stintStartedAt || current.firstLeadAt || 0));
     const priorPublished = parsePublished(current.publishedAt);
     const newer = eventOpen ? list.filter((item) => {
       if (!leadWorthy(item) || !youngEnough(item, clock) || item.id === current.itemId || !itemClockOpen(item, records, clock)) return false;
@@ -764,21 +848,21 @@ export function assignLead(items, state = {}, now = new Date()) {
     if (newer[0]) {
       chosen = newer[0];
       eventFirstLeadAt = current.eventFirstLeadAt;
-    } else if (incumbentOk) {
+    } else if (incumbentOpen && sameBucket && pool.some((item) => item.id === incumbent.id)) {
       chosen = incumbent;
       eventFirstLeadAt = current.eventFirstLeadAt;
     } else {
       const expiredEvent = eventOpen ? recordAsItem(current) : null;
-      chosen = eligible
-        .filter((item) => {
-          if (incumbent && item.id === incumbent.id) return false;
-          if (expiredEvent && sameLeadEvent(item, expiredEvent)) return false;
-          return true;
-        })
-        .sort(byLeadScore(clock))[0] || null;
+      const open = pool.filter((item) => {
+        if (incumbent && !incumbentOpen && item.id === incumbent.id) return false;
+        if (expiredEvent && sameLeadEvent(item, expiredEvent)) return false;
+        return true;
+      });
+      chosen = pickRotated(open, clock);
+      if (chosen && current && sameEventRecord(chosen, current)) eventFirstLeadAt = current.eventFirstLeadAt;
     }
   } else {
-    chosen = eligible.slice().sort(byLeadScore(clock))[0] || null;
+    chosen = pickRotated(pool, clock);
   }
 
   if (!chosen) return { items: enforceTopSlots(list, clock), state: blankState(records) };
