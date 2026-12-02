@@ -1,0 +1,150 @@
+{
+  "principle": "Candidates are about lifespan, healthspan, or quality-of-life improvement through scientific or medical innovation. Episodes aimed mainly at business, markets, investing, stocks, or telehealth marketing are down-weighted unless they also hit a strong science or health-innovation term.",
+  "threshold": 0.5,
+  "window_days": 7,
+  "max_episodes": 200,
+  "topics": [
+    {
+      "id": "lifespan",
+      "strong": true,
+      "weight": 0.8,
+      "terms": [
+        "lifespan",
+        "healthspan",
+        "health span",
+        "life span",
+        "longevity",
+        "quality of life",
+        "biological age",
+        "senescence",
+        "senolytic",
+        "rapamycin",
+        "epigenetic reprogramming",
+        "partial reprogramming",
+        "sirtuin",
+        "nmn",
+        "nad+",
+        "aging",
+        "ageing"
+      ]
+    },
+    {
+      "id": "neuroscience",
+      "strong": true,
+      "weight": 0.8,
+      "terms": [
+        "neuroscience",
+        "neurobiology",
+        "brain",
+        "brain mapping",
+        "brain-mapping",
+        "brain map",
+        "connectome",
+        "connectomics",
+        "neuron",
+        "synapse",
+        "wiring diagram",
+        "cognition",
+        "cognitive",
+        "neuralink"
+      ]
+    },
+    {
+      "id": "medical-innovation",
+      "strong": true,
+      "weight": 0.8,
+      "terms": [
+        "gene therapy",
+        "cell therapy",
+        "gene editing",
+        "crispr",
+        "car-t",
+        "car t",
+        "clinical trial",
+        "clinical trials",
+        "phase 1",
+        "phase 2",
+        "phase 3",
+        "fda",
+        "ema",
+        "alphafold",
+        "protein folding",
+        "ai for biology",
+        "ai-for-biology",
+        "virtual cell",
+        "synthetic biology",
+        "vaccine",
+        "antibody"
+      ]
+    },
+    {
+      "id": "supporting-health",
+      "strong": false,
+      "weight": 0.34,
+      "terms": [
+        "drug",
+        "glp-1",
+        "semaglutide",
+        "hair loss",
+        "disease",
+        "medicine",
+        "medical",
+        "patient",
+        "cancer",
+        "diabetes",
+        "obesity",
+        "cardiovascular",
+        "immune",
+        "metabolic",
+        "hormone",
+        "depression",
+        "mental health",
+        "inflammation",
+        "microbiome",
+        "sleep",
+        "alzheimer",
+        "dementia",
+        "parkinson",
+        "memory"
+      ]
+    }
+  ],
+  "downweight": [
+    {
+      "id": "business",
+      "penalty": 0.45,
+      "unless_strong": true,
+      "penalty_if_strong": 0.15,
+      "terms": [
+        "business",
+        "market",
+        "investing",
+        "investor",
+        "stock",
+        "telehealth",
+        "marketing",
+        "valuation",
+        "ipo",
+        "revenue",
+        "fundraising",
+        "shareholder",
+        "wall street"
+      ]
+    },
+    {
+      "id": "unrelated",
+      "penalty": 0.25,
+      "terms": [
+        "crypto",
+        "bitcoin",
+        "ethereum",
+        "nft",
+        "sports betting",
+        "fantasy football",
+        "celebrity gossip",
+        "red carpet",
+        "box office"
+      ]
+    }
+  ]
+}

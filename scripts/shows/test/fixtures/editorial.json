@@ -1,0 +1,15 @@
+[
+  {
+    "name": "hair-loss-business",
+    "title": "Are hair loss drugs the next GLP-1s?",
+    "description": "Investors see a business in telehealth marketing. The hair-loss drug market looks like the next GLP-1 trade, and the stocks are moving.",
+    "verdict": "skip"
+  },
+  {
+    "name": "connectome",
+    "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware - Viren Jain, Google Research",
+    "description": "Google Research mapped a fly connectome. The episode is about neuroscience and brain mapping: neurons, synapses, and what a wiring diagram cannot predict about behavior.",
+    "verdict": "candidate",
+    "matched": ["connectome", "brain", "neuroscience"]
+  }
+]
