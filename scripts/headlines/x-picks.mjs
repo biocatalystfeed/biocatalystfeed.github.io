@@ -8,7 +8,16 @@ const HOSTS = allowlist.linkedHosts.map((host) => host.toLowerCase());
 export const PASSIVE_HANDLES = new Set(
   (Array.isArray(allowlist.passiveHandles) ? allowlist.passiveHandles : []).map((handle) => String(handle).toLowerCase()),
 );
+export const FIRST_PARTY_HANDLES = new Set(
+  (Array.isArray(allowlist.firstPartyHandles) ? allowlist.firstPartyHandles : []).map((handle) => String(handle).toLowerCase()),
+);
+export const HANDLE_KEYWORDS = new Map(
+  Object.entries(allowlist.handleKeywords && typeof allowlist.handleKeywords === "object" ? allowlist.handleKeywords : {}).map(
+    ([handle, terms]) => [String(handle).toLowerCase(), (Array.isArray(terms) ? terms : []).map((term) => String(term).trim()).filter(Boolean)],
+  ),
+);
 const KINDS = new Set(["paper", "approval", "model", "other"]);
+const X_STATUS = /^https:\/\/(?:www\.)?(?:x|twitter)\.com\/[^/?#]+\/status\/\d+/i;
 const BLURB_SOURCES = new Set(["page-description", "abstract", "crossref"]);
 const DOI = /^10\.\d{4,9}\/\S+$/;
 
@@ -73,6 +82,37 @@ export function isPassiveHandle(handle) {
   return Boolean(key) && PASSIVE_HANDLES.has(key);
 }
 
+export function isFirstPartyHandle(handle) {
+  const key = String(handle || "").replace(/^@/, "").trim().toLowerCase();
+  return Boolean(key) && FIRST_PARTY_HANDLES.has(key);
+}
+
+export function isXStatusUrl(value) {
+  return X_STATUS.test(String(value || ""));
+}
+
+function keywordPresent(text, keyword) {
+  const raw = String(keyword || "").trim();
+  if (!raw) return false;
+  const escaped = raw.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s+/g, "\\s+");
+  const start = /^[A-Za-z0-9]/.test(raw) ? "\\b" : "";
+  const end = /[A-Za-z0-9]$/.test(raw) ? "\\b" : "";
+  return new RegExp(`${start}${escaped}${end}`, "i").test(String(text || ""));
+}
+
+export function handleKeywordMatch(handle, text) {
+  const key = String(handle || "").replace(/^@/, "").trim().toLowerCase();
+  const terms = HANDLE_KEYWORDS.get(key);
+  if (!terms || !terms.length) return true;
+  return terms.some((term) => keywordPresent(text, term));
+}
+
+export function firstPartySourceAllowed(handle, linkedUrl) {
+  if (!isFirstPartyHandle(handle)) return false;
+  const linked = String(linkedUrl || "").trim();
+  return !linked || isXStatusUrl(linked);
+}
+
 export function passiveTopicMatch(headline, blurb) {
   return BIO_TOPIC.test(String(headline || "")) || BIO_TOPIC.test(String(blurb || ""));
 }
@@ -101,8 +141,10 @@ export function xPickItems(file, existingUrls = []) {
     const kind = String(pick.kind || "");
     if ("postText" in pick || "text" in pick) continue;
     if (!HANDLES.has(handleKey)) continue;
-    if (!/^https:\/\/(?:x|twitter)\.com\/[^/]+\/status\/\d+/.test(postUrl)) continue;
-    if (!hostAllowed(linkedUrl) || !KINDS.has(kind)) continue;
+    if (!isXStatusUrl(postUrl)) continue;
+    if (!handleKeywordMatch(handleKey, `${headline} ${blurb}`)) continue;
+    const allowedLink = hostAllowed(linkedUrl);
+    if (!(allowedLink || firstPartySourceAllowed(handleKey, linkedUrl)) || !KINDS.has(kind)) continue;
     if (!/^\d{4}-\d{2}-\d{2}$/.test(postedAt) || !headline || !blurb) continue;
     const passive = isPassiveHandle(handleKey);
     if (passive && !passiveTopicMatch(headline, blurb)) continue;
@@ -110,11 +152,12 @@ export function xPickItems(file, existingUrls = []) {
     if (echoesHeadline(headline, blurb)) continue;
     if (pick.blurbSource != null && !BLURB_SOURCES.has(pick.blurbSource)) continue;
     if (pick.doi != null && !DOI.test(String(pick.doi))) continue;
-    const key = canonUrl(linkedUrl);
+    const resolvedLink = allowedLink ? linkedUrl : postUrl;
+    const key = canonUrl(resolvedLink);
     const pair = `${handleKey}|${key}`;
     if (!key || blocked.has(key) || seenPair.has(pair)) continue;
     seenPair.add(pair);
-    if (!blurb.includes(linkedUrl)) blurb = `${blurb} ${linkedUrl}`;
+    if (!blurb.includes(resolvedLink)) blurb = `${blurb} ${resolvedLink}`;
     out.push({
       id: `x:${postUrl}`,
       headline,
@@ -129,7 +172,7 @@ export function xPickItems(file, existingUrls = []) {
       x_handle: handleKey,
       ...(passive ? { passive: true, deferTop: true } : {}),
       dedupe_key: `linked:${key}:${handleKey}`,
-      linked_url: linkedUrl,
+      linked_url: resolvedLink,
       ...(pick.doi ? { doi: String(pick.doi) } : {}),
       ...(pick.blurbSource ? { blurb_source: pick.blurbSource } : {}),
     });

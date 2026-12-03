@@ -23,6 +23,9 @@
     { "text": "Towards large-scale genome editing", "tier": 2, "matched": true },
     { "text": "FDA approves a kinase inhibitor for Alzheimer's disease", "tier": 3, "matched": true },
     { "text": "CatalYm raises $153 million to run Phase 2 trials of a cancer drug", "tier": 4, "matched": true },
-    { "text": "Summit shares rebound with frontline lung cancer data", "tier": 4, "matched": true }
+    { "text": "Summit shares rebound with frontline lung cancer data", "tier": 4, "matched": true },
+    { "text": "First Neuralink Blindsight implant coming soon", "tier": 2, "matched": true },
+    { "text": "A cortical visual prosthesis study reports vision restoration in a small cohort", "tier": 2, "matched": true },
+    { "text": "A new BCI trial records speech from a neural implant", "tier": 2, "matched": true }
   ]
 }

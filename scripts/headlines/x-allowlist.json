@@ -114,5 +114,19 @@
   ],
   "passiveHandles": [
     "latentspacepod"
-  ]
+  ],
+  "firstPartyHandles": [
+    "neuralink",
+    "elonmusk"
+  ],
+  "handleKeywords": {
+    "elonmusk": [
+      "neuralink",
+      "blindsight",
+      "telepathy",
+      "brain-computer interface",
+      "BCI",
+      "neural implant"
+    ]
+  }
 }
