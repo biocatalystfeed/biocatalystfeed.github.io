@@ -73,6 +73,16 @@
       "blurb": "Health Secretary Robert F. Kennedy Jr. announced Monday night that the preventive medicine physician will lead the agency on an acting basis.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128154126391328947",
+      "linkedUrl": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
+      "postedAt": "2026-12-02",
+      "headline": "Fight to eliminate measles could make vaccine resistance worse",
+      "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
