@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-03T02:24:22.773Z",
+  "generated_at": "2026-12-03T04:24:39.155Z",
   "event_date": "2026-12-03",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -52,7 +52,7 @@
       "id": "health-canada-noc",
       "enabled": true,
       "status": "ok",
-      "fetched": 157,
+      "fetched": 159,
       "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 3,
+      "fetched": 6,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -108,8 +108,8 @@
       "id": "sec-edgar-8k",
       "enabled": true,
       "status": "ok",
-      "fetched": 20,
-      "note": "SEC EDGAR daily index Form 8-K rows for 98 tickers already listed in calendar/calendar.json. 7 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
+      "fetched": 23,
+      "note": "SEC EDGAR daily index Form 8-K rows for 98 tickers already listed in calendar/calendar.json. 6 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
     },
     {
       "id": "fda-press",
@@ -338,67 +338,6 @@
   ],
   "items": [
     {
-      "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
-      "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
-      "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
-      "source_url": "https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 1d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 1 ×2.8 (age-reset).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
-        "credit": "Bill Bertram",
-        "licence": "CC BY-SA 2.5",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
-        "width": 960,
-        "height": 705,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Sinclair\"",
-        "provider": "commons"
-      }
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT06602258:2026-12-03",
-      "headline": "Phase 2 E2814 study in Alzheimer's disease reaches its primary completion Dec 3",
-      "blurb": "Eisai is testing E2814 in alzheimer's disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06602258",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-03",
-      "significance": 58,
-      "significance_rationale": "trial-phase2 52; in 0d +6 = 58. Phase 2 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "clinicaltrials-calendar",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Neuropathological_features_of_Alzheimer%27s_disease.png/960px-Neuropathological_features_of_Alzheimer%27s_disease.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuropathological_features_of_Alzheimer's_disease.png",
-        "credit": "Vidovic, N and Spittau, B",
-        "licence": "CC BY 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
-        "alt": "Diagram showing the pathology of Alzheimer's disease",
-        "width": 960,
-        "height": 756,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
-      }
-    },
-    {
       "id": "bcf-articles:sinclair-er-100",
       "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
       "blurb": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100. Here is the science behind it and what the public trial record and company updates say.",
@@ -428,6 +367,37 @@
         "reason": "org \"Here\"",
         "provider": "commons"
       }
+    },
+    {
+      "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
+      "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
+      "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
+      "source_url": "https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 1d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 1 ×2.8 (age-reset).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT06602258:2026-12-03",
+      "headline": "Phase 2 E2814 study in Alzheimer's disease reaches its primary completion Dec 3",
+      "blurb": "Eisai is testing E2814 in alzheimer's disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06602258",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-03",
+      "significance": 58,
+      "significance_rationale": "trial-phase2 52; in 0d +6 = 58. Phase 2 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "clinicaltrials-calendar:NCT05757869:2026-12-08",
@@ -551,6 +521,36 @@
       "scout_source": "europepmc"
     },
     {
+      "id": "sec-edgar:0001625297-26-000038",
+      "headline": "Supernus, Inc. reports a Regulation FD disclosure",
+      "blurb": "Supernus, Inc. disclosed a Regulation FD disclosure. Accession 0001625297-26-000038.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000038/0001625297-26-000038-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "europepmc:MED:43122822",
+      "headline": "Immunogenicity and safety of co-administered inactivated poliovirus vaccine and porcine circovirus-free human rotavirus vaccine",
+      "blurb": "Immunological non-inferiority was demonstrated for IPV co-administered with Rotarix PCV-free compared to a staggered IPV schedule. Published in Human vaccines & immunotherapeutics.",
+      "source_url": "https://doi.org/10.1080/21645515.2026.2745249",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-02",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "x:https://x.com/BioPharmaDive/status/2128133006967574968",
       "headline": "Icotyde, J&J's blockbuster hopeful, shows 'compelling' potential in Crohn's disease",
       "blurb": "New study results suggest the oral pill could be about as effective as injectable biologics for the autoimmune condition, the outlet reports. https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
@@ -567,19 +567,19 @@
       "linked_url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/"
     },
     {
-      "id": "europepmc:MED:43122822",
-      "headline": "Immunogenicity and safety of co-administered inactivated poliovirus vaccine and porcine circovirus-free human rotavirus vaccine",
-      "blurb": "Immunological non-inferiority was demonstrated for IPV co-administered with Rotarix PCV-free compared to a staggered IPV schedule. Published in Human vaccines & immunotherapeutics.",
-      "source_url": "https://doi.org/10.1080/21645515.2026.2745249",
+      "id": "bcf-papers:MED:43123170",
+      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
+      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
+      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
       "source_type": "paper",
-      "source_name": "Europe PMC",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
       "published_at": "2026-12-02",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "x:https://x.com/biospace/status/2128194988710183277",
@@ -598,19 +598,19 @@
       "linked_url": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error"
     },
     {
-      "id": "bcf-papers:MED:43123170",
-      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
-      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
-      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
+      "id": "europepmc:MED:43122448",
+      "headline": "Predicting the treatment response of candesartan for migraine prophylaxis using drug serum concentrations",
+      "blurb": "With a hold-out test-set AUC of 0.60 (95% CI: 0.40-0.80). Published in Cephalalgia : an international journal of headache.",
+      "source_url": "https://doi.org/10.1177/03331024261511893",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-02",
       "significance": 62,
       "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-papers"
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/endpts/status/2128116023421542806",
@@ -629,10 +629,10 @@
       "linked_url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/"
     },
     {
-      "id": "europepmc:MED:43122448",
-      "headline": "Predicting the treatment response of candesartan for migraine prophylaxis using drug serum concentrations",
-      "blurb": "With a hold-out test-set AUC of 0.60 (95% CI: 0.40-0.80). Published in Cephalalgia : an international journal of headache.",
-      "source_url": "https://doi.org/10.1177/03331024261511893",
+      "id": "europepmc:MED:43123009",
+      "headline": "DeepCSCN: A deep learning framework for robust cell-type-specific gene co-expression inference",
+      "blurb": "It covers we developed DeepCSCN an unsupervised framework for constructing. Published in GigaScience.",
+      "source_url": "https://doi.org/10.1093/gigascience/giag106",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-02",
@@ -642,6 +642,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03103v1",
+      "headline": "Intermittent Target Search on DNA with Broad Sliding-Time Distributions",
+      "blurb": "We investigate the target search process by proteins locating specific target sites along DNA -- a phenomenon fundamental to biological functions such as gene regulation. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.03103v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
@@ -659,19 +674,19 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "europepmc:MED:43123009",
-      "headline": "DeepCSCN: A deep learning framework for robust cell-type-specific gene co-expression inference",
-      "blurb": "It covers we developed DeepCSCN an unsupervised framework for constructing. Published in GigaScience.",
-      "source_url": "https://doi.org/10.1093/gigascience/giag106",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
+      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
+      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.03400v1",
       "source_type": "paper",
-      "source_name": "Europe PMC",
+      "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-02",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -687,6 +702,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
+      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
+      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04210v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
@@ -842,22 +872,6 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128104215151001977",
-      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
-      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
-      "source_url": "https://x.com/statnews/status/2128104215151001977",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
-      "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
-    },
-    {
       "id": "purple-book:125845:new:2026-09-17",
       "headline": "Fayuvi (rebisufligene etisparvovec-hopf) gets a Purple Book license",
       "blurb": "The Purple Book records a new biologics license for Fayuvi (rebisufligene etisparvovec-hopf). BLA 125845, date Sep 17, Ultragenyx Pharmaceutical Inc.",
@@ -931,6 +945,22 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2128104215151001977",
+      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
+      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+      "source_url": "https://x.com/statnews/status/2128104215151001977",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
+      "tier": 3,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
     },
     {
       "id": "adcom:2026-18920:meeting",
@@ -1129,85 +1159,10 @@
       "linked_url": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/"
     },
     {
-      "id": "sec-edgar:0001193125-26-482061",
-      "headline": "Candel Therapeutics, Inc. discloses other events in an 8-K",
-      "blurb": "Candel Therapeutics, Inc. disclosed other events. Accession 0001193125-26-482061.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1841387/000119312526482061/0001193125-26-482061-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-30",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 3d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
       "id": "medrxiv:10.64898/2026.11.26.26368681",
       "headline": "Risk Stratification of Non-Missense KCNH2 Variants Using Deep Generative Models Pretrained on Public Data",
       "blurb": "Long QT syndrome type 2 (LQT2) caused by KCNH2 variants is associated with life-threatening arrhythmias, but prognostic stratification of non-missense variants remains limited. Posted on medRxiv. Preprint, not peer-reviewed.",
       "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26368681",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-29",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "biorxiv:10.64898/2026.11.10.765481",
-      "headline": "A Deep Learning Model for Quantifying and Mapping Human Spiral Ganglion Neurons (SGNs)",
-      "blurb": "IntroductionSpiral ganglion neurons (SGNs) transmit auditory information and are a histological marker that have been quantified for decades to study various hearing loss pathologies. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765481",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-11-27",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.26.26369019",
-      "headline": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits",
-      "blurb": "Were near eosinophilia or neutrophilia cut-offs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-29",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "bcf-ai:hydrogen-1.0",
-      "headline": "Hydrogen-1.0 model release from Deep Principle",
-      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
-      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
-      "source_type": "model",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-06",
-      "significance": 62,
-      "significance_rationale": "ai-model 62; 27d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.26.26369031",
-      "headline": "Development and evaluation of machine learning models for classifying heart failure",
-      "blurb": "Seven classifiers were compared using stratified cross-validation in the training dataset after an 80:20 stratified split. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369031",
       "source_type": "paper",
       "source_name": "medRxiv",
       "published_at": "2026-11-29",
@@ -1232,6 +1187,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "health-canada-noc"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.11.26.26369019",
+      "headline": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits",
+      "blurb": "Were near eosinophilia or neutrophilia cut-offs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-11-29",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "medrxiv"
     }
   ]
 }
