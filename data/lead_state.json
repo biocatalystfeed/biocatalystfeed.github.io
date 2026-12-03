@@ -46,19 +46,6 @@
       "sourceUrl": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905"
     },
     {
-      "itemId": "bcf-articles:sinclair-er-100",
-      "canonicalUrl": "https://biocat.ai/articles/2026/sinclair-er-100",
-      "eventKey": "url:https://biocat.ai/articles/2026/sinclair-er-100",
-      "firstLeadAt": "2026-12-03T04:24:39.095Z",
-      "stintStartedAt": "2026-12-03T04:24:39.095Z",
-      "lastChosenAt": "2026-12-03T04:24:39.095Z",
-      "eventFirstLeadAt": "2026-12-03T04:24:39.095Z",
-      "publishedAt": "2026-11-29",
-      "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
-      "doi": "",
-      "sourceUrl": "https://biocat.ai/articles/2026/sinclair-er-100/"
-    },
-    {
       "itemId": "bcf-articles:sinclair-sl-100-pill-moonshots",
       "canonicalUrl": "https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots",
       "eventKey": "url:https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots",
@@ -70,6 +57,19 @@
       "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
       "doi": "",
       "sourceUrl": "https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots/"
+    },
+    {
+      "itemId": "bcf-articles:sinclair-er-100",
+      "canonicalUrl": "https://biocat.ai/articles/2026/sinclair-er-100",
+      "eventKey": "url:https://biocat.ai/articles/2026/sinclair-er-100",
+      "firstLeadAt": "2026-12-03T04:24:39.095Z",
+      "stintStartedAt": "2026-12-03T12:24:44.324Z",
+      "lastChosenAt": "2026-12-03T12:24:44.324Z",
+      "eventFirstLeadAt": "2026-12-03T04:24:39.095Z",
+      "publishedAt": "2026-11-29",
+      "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
+      "doi": "",
+      "sourceUrl": "https://biocat.ai/articles/2026/sinclair-er-100/"
     }
   ]
 }
