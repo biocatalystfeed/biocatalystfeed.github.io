@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-03T06:23:54.835Z",
+  "generated_at": "2026-12-03T08:24:38.836Z",
   "event_date": "2026-12-03",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 275,
-      "note": "openFDA drugsfda applications with an approval dated 20260825 to 20261203, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (12 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 270,
+      "note": "openFDA drugsfda applications with an approval dated 20260825 to 20261203, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (11 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "fetch failed"
+      "status": "ok",
+      "fetched": 159,
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
@@ -597,19 +597,19 @@
       "linked_url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/"
     },
     {
-      "id": "bcf-papers:MED:43123170",
-      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
-      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
-      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-02",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
+      "headline": "Welgemda receives FDA approval",
+      "blurb": "Indication not yet published. Ml Bio Solutions Inc, application NDA 220905, approved 2026-11-23.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-23",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-papers"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/biospace/status/2128194988710183277",
@@ -628,19 +628,19 @@
       "linked_url": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error"
     },
     {
-      "id": "europepmc:MED:43122448",
-      "headline": "Predicting the treatment response of candesartan for migraine prophylaxis using drug serum concentrations",
-      "blurb": "With a hold-out test-set AUC of 0.60 (95% CI: 0.40-0.80). Published in Cephalalgia : an international journal of headache.",
-      "source_url": "https://doi.org/10.1177/03331024261511893",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-02",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
+      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
+      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-11-09",
+      "significance": 74,
+      "significance_rationale": "mhra-news 74; 24d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/endpts/status/2128116023421542806",
@@ -659,6 +659,67 @@
       "linked_url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/"
     },
     {
+      "id": "bcf-papers:MED:43123170",
+      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
+      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
+      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-02",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2128154126391328947",
+      "headline": "Fight to eliminate measles could make vaccine resistance worse",
+      "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports. https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
+      "source_url": "https://x.com/statnews/status/2128154126391328947",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/"
+    },
+    {
+      "id": "europepmc:MED:43122448",
+      "headline": "Predicting the treatment response of candesartan for migraine prophylaxis using drug serum concentrations",
+      "blurb": "With a hold-out test-set AUC of 0.60 (95% CI: 0.40-0.80). Published in Cephalalgia : an international journal of headache.",
+      "source_url": "https://doi.org/10.1177/03331024261511893",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-02",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
+      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
+      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.03400v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "europepmc:MED:43123009",
       "headline": "DeepCSCN: A deep learning framework for robust cell-type-specific gene co-expression inference",
       "blurb": "It covers we developed DeepCSCN an unsupervised framework for constructing. Published in GigaScience.",
@@ -674,40 +735,10 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
-      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
-      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-11-09",
-      "significance": 74,
-      "significance_rationale": "mhra-news 74; 24d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "mhra"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
-      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
-      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.03400v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
+      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
+      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04210v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-02",
@@ -734,10 +765,10 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
-      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
-      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.04210v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04288v1",
+      "headline": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "blurb": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04288v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-02",
@@ -764,19 +795,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04288v1",
-      "headline": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
-      "blurb": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.04288v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-02",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 2d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
@@ -792,22 +824,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
-    },
-    {
-      "id": "bcf-articles:viren-jain-brain-not-ram",
-      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
-      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
-      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 2d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2127847226173243694",
@@ -1007,22 +1023,6 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128104215151001977",
-      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
-      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
-      "source_url": "https://x.com/statnews/status/2128104215151001977",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
-      "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "blurb": "Details are in the linked post.",
@@ -1143,19 +1143,20 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "deepmind:https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-      "headline": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-      "blurb": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-      "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "id": "x:https://x.com/statnews/status/2128104215151001977",
+      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
+      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+      "source_url": "https://x.com/statnews/status/2128104215151001977",
       "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-11-11",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 22d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "deepmind"
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
     },
     {
       "id": "openai-news:https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
@@ -1171,6 +1172,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
+    },
+    {
+      "id": "deepmind:https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "headline": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "blurb": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "source_url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-11-11",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 22d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "deepmind"
     },
     {
       "id": "x:https://x.com/statnews/status/2127606108684501136",
@@ -1204,34 +1220,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "medrxiv:10.64898/2026.11.26.26369019",
-      "headline": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits",
-      "blurb": "Were near eosinophilia or neutrophilia cut-offs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-29",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "health-canada:38768",
+      "headline": "Lacosamide Injection Usp (Lacosamide): Health Canada abbreviated submission",
+      "blurb": "Notice 38768, date 2026-11-30. Source: Health Canada Notice of Compliance Database, Open Government Licence – Canada.",
+      "source_url": "https://health-products.canada.ca/noc-ac/nocInfo?lang=eng&no=38768",
+      "source_type": "regulator",
+      "source_name": "Health Canada Notice of Compliance Database",
+      "published_at": "2026-11-30",
+      "significance": 40,
+      "significance_rationale": "hc-ands 34; 3d old +6 = 40. Health Canada abbreviated (generic) notice of compliance. Topic tier 3 ×1.",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.26.26369031",
-      "headline": "Development and evaluation of machine learning models for classifying heart failure",
-      "blurb": "Seven classifiers were compared using stratified cross-validation in the training dataset after an 80:20 stratified split. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369031",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-29",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
+      "scout_source": "health-canada-noc"
     }
   ]
 }
