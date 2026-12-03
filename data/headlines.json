@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-03T12:24:44.368Z",
+  "generated_at": "2026-12-03T14:24:34.730Z",
   "event_date": "2026-12-03",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 159,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "status": "error",
+      "fetched": 0,
+      "note": "fetch failed"
     },
     {
       "id": "europepmc",
@@ -86,9 +86,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 10,
+      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
     },
     {
       "id": "bcf-ai-discovery",
@@ -338,37 +338,6 @@
   ],
   "items": [
     {
-      "id": "bcf-articles:sinclair-er-100",
-      "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
-      "blurb": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100. Here is the science behind it and what the public trial record and company updates say.",
-      "source_url": "https://biocat.ai/articles/2026/sinclair-er-100/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-11-29",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 4d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 1 ×2.8 (age reversal).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Here_by_Norie_Sato_01%2C_Oct_16.jpg/960px-Here_by_Norie_Sato_01%2C_Oct_16.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Here_by_Norie_Sato_01%2C_Oct_16.jpg",
-        "credit": "An Errant Knight",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Part of Here by Norie Sato at the Gallivan Plaza station in Salt Lake City, Utah, October 2016",
-        "width": 960,
-        "height": 720,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "org \"Here\"",
-        "provider": "commons"
-      }
-    },
-    {
       "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
       "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
       "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
@@ -382,7 +351,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
+      "label": "BioCat explainer",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+        "credit": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
+        "width": 960,
+        "height": 705,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Sinclair\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT05757869:2026-12-08",
@@ -415,6 +399,37 @@
       }
     },
     {
+      "id": "bcf-articles:sinclair-er-100",
+      "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
+      "blurb": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100. Here is the science behind it and what the public trial record and company updates say.",
+      "source_url": "https://biocat.ai/articles/2026/sinclair-er-100/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-11-29",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 4d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 1 ×2.8 (age reversal).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Here_by_Norie_Sato_01%2C_Oct_16.jpg/960px-Here_by_Norie_Sato_01%2C_Oct_16.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Here_by_Norie_Sato_01%2C_Oct_16.jpg",
+        "credit": "An Errant Knight",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Part of Here by Norie Sato at the Gallivan Plaza station in Salt Lake City, Utah, October 2016",
+        "width": 960,
+        "height": 720,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "org \"Here\"",
+        "provider": "commons"
+      }
+    },
+    {
       "id": "mhra:https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
       "headline": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
       "blurb": "The Medicines and Healthcare products Regulatory Agency (MHRA) has appointed Professor Mary De Silva as its new Chief Strategy Officer, to oversee the delivery.",
@@ -427,22 +442,7 @@
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "mhra",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Wikimedia2030_Strategy_Salon-Uganda.jpg/960px-Wikimedia2030_Strategy_Salon-Uganda.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Wikimedia2030_Strategy_Salon-Uganda.jpg",
-        "credit": "Bukulu Steven",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Wikimedia2030 Strategy Salon in Kampala Uganda for 2018-20 Wikimedia movement strategy process Community Consultations",
-        "width": 960,
-        "height": 720,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Strategy\"",
-        "provider": "commons"
-      }
+      "scout_source": "mhra"
     },
     {
       "id": "clinicaltrials-calendar:NCT06602258:2026-12-03",
@@ -490,19 +490,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43127054",
-      "headline": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
-      "blurb": "Establish the HDR booster as a versatile strategy for precise somatic genome engineering, demonstrated here in the liver, mitigating the cell cycle constraints that have. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11360-3",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-02",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 2 ×1.35 (crispr).",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 17d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "clinicaltrials-calendar:NCT06724809:2026-12-07",
@@ -520,19 +520,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 17d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "id": "europepmc:MED:43127054",
+      "headline": "Enabling CRISPR-mediated homology-directed repair in somatic cells in vivo",
+      "blurb": "Establish the HDR booster as a versatile strategy for precise somatic genome engineering, demonstrated here in the liver, mitigating the cell cycle constraints that have. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11360-3",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-02",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 2 ×1.35 (crispr).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2128160969205694782",
@@ -566,21 +566,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43127045",
-      "headline": "Generation and measurement of rarefaction shock waves in dense vapours",
-      "blurb": "Are repeatable and comply with several theoretical requirements. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11310-z",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-02",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
       "headline": "Welgemda receives FDA approval",
       "blurb": "Indication not yet published. Ml Bio Solutions Inc, application NDA 220905, approved 2026-11-23.",
@@ -594,21 +579,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "europepmc:MED:43127046",
-      "headline": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
-      "blurb": "Establish large ion crystals as a scalable platform for investigating non-equilibrium light-matter dynamics and generating resources for quantum-enhanced sensing5,6. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11346-1",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-02",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -626,10 +596,10 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43127047",
-      "headline": "Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic",
-      "blurb": "Suggest that once environmental conditions favour forests over savannas, biotic interactions, rather than abiotic drivers, shape the transition from savanna to rainforest and lead. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11347-0",
+      "id": "europepmc:MED:43127045",
+      "headline": "Generation and measurement of rarefaction shock waves in dense vapours",
+      "blurb": "Are repeatable and comply with several theoretical requirements. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11310-z",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-02",
@@ -639,37 +609,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "europepmc"
-    },
-    {
-      "id": "sec-edgar:0001625297-26-000038",
-      "headline": "Supernus, Inc. reports a Regulation FD disclosure",
-      "blurb": "Supernus, Inc. disclosed a Regulation FD disclosure. Accession 0001625297-26-000038.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000038/0001625297-26-000038-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "x:https://x.com/BioPharmaDive/status/2128133006967574968",
-      "headline": "Icotyde, J&J's blockbuster hopeful, shows 'compelling' potential in Crohn's disease",
-      "blurb": "New study results suggest the oral pill could be about as effective as injectable biologics for the autoimmune condition, the outlet reports. https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-      "source_url": "https://x.com/BioPharmaDive/status/2128133006967574968",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/"
     },
     {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
@@ -687,20 +626,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/biospace/status/2128194988710183277",
-      "headline": "Capricor CEO vows to 'keep going' after second rejection and 'unacceptable' FDA comms error",
-      "blurb": "On an investor call, the chief executive criticized the agency over a letter it wrongly described and said the company will pursue every available path for its Duchenne cell therapy. https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error",
-      "source_url": "https://x.com/biospace/status/2128194988710183277",
-      "source_type": "news",
-      "source_name": "X",
+      "id": "europepmc:MED:43127046",
+      "headline": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+      "blurb": "Establish large ion crystals as a scalable platform for investigating non-equilibrium light-matter dynamics and generating resources for quantum-enhanced sensing5,6. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11346-1",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error"
+      "scout_source": "europepmc"
     },
     {
       "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
@@ -718,20 +656,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/endpts/status/2128116023421542806",
-      "headline": "Argenx to take immune antibody to regulators after late-stage win",
-      "blurb": "Endpoints reports empasiprubart matched IVIg on grip strength in a Phase 3 multifocal motor neuropathy trial, with regulator filing talks planned next. https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
-      "source_url": "https://x.com/endpts/status/2128116023421542806",
-      "source_type": "news",
-      "source_name": "X",
+      "id": "europepmc:MED:43127047",
+      "headline": "Biotic facilitation drives forest expansion in a Congo Basin rainforest-savanna mosaic",
+      "blurb": "Suggest that once environmental conditions favour forests over savannas, biotic interactions, rather than abiotic drivers, shape the transition from savanna to rainforest and lead. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11347-0",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/"
+      "scout_source": "europepmc"
     },
     {
       "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
@@ -747,22 +684,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2128154126391328947",
-      "headline": "Fight to eliminate measles could make vaccine resistance worse",
-      "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports. https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
-      "source_url": "https://x.com/statnews/status/2128154126391328947",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/"
     },
     {
       "id": "bcf-articles:viren-jain-brain-not-ram",
@@ -843,19 +764,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
-      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
-      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.03400v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "sec-edgar:0001625297-26-000038",
+      "headline": "Supernus, Inc. reports a Regulation FD disclosure",
+      "blurb": "Supernus, Inc. disclosed a Regulation FD disclosure. Accession 0001625297-26-000038.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000038/0001625297-26-000038-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
       "published_at": "2026-12-02",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "openfda-crl:CRL_BLA761524_20261113.pdf",
@@ -873,19 +794,51 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
-      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
-      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.04210v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/BioPharmaDive/status/2128133006967574968",
+      "headline": "Icotyde, J&J's blockbuster hopeful, shows 'compelling' potential in Crohn's disease",
+      "blurb": "New study results suggest the oral pill could be about as effective as injectable biologics for the autoimmune condition, the outlet reports. https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
+      "source_url": "https://x.com/BioPharmaDive/status/2128133006967574968",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-02",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/"
+    },
+    {
+      "id": "bcf-papers:MED:43102055",
+      "headline": "CRISPR-Cas in translational research: From molecular mechanisms to therapeutic applications in human disease (Review)",
+      "blurb": "Published 2026-11-27 in Int J Mol Med (MED 43102055).",
+      "source_url": "https://doi.org/10.3892/ijmm.2026.6061",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-27",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/biospace/status/2128194988710183277",
+      "headline": "Capricor CEO vows to 'keep going' after second rejection and 'unacceptable' FDA comms error",
+      "blurb": "On an investor call, the chief executive criticized the agency over a letter it wrongly described and said the company will pursue every available path for its Duchenne cell therapy. https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error",
+      "source_url": "https://x.com/biospace/status/2128194988710183277",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error"
     },
     {
       "id": "purple-book:125845:new:2026-09-17",
@@ -903,19 +856,51 @@
       "scout_source": "purple-book"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04288v1",
-      "headline": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
-      "blurb": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.04288v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/endpts/status/2128116023421542806",
+      "headline": "Argenx to take immune antibody to regulators after late-stage win",
+      "blurb": "Endpoints reports empasiprubart matched IVIg on grip strength in a Phase 3 multifocal motor neuropathy trial, with regulator filing talks planned next. https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+      "source_url": "https://x.com/endpts/status/2128116023421542806",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-02",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/"
+    },
+    {
+      "id": "bcf-papers:MED:43123170",
+      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
+      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
+      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-02",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2128154126391328947",
+      "headline": "Fight to eliminate measles could make vaccine resistance worse",
+      "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports. https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
+      "source_url": "https://x.com/statnews/status/2128154126391328947",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/"
     },
     {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -948,6 +933,36 @@
       "scout_source": "purple-book"
     },
     {
+      "id": "bcf-papers:MED:43116150",
+      "headline": "Explainable machine learning analyses uncover nonlinear associations between 24-hour movement behavior composition and cardiometabolic",
+      "blurb": "Published 2026-11-19 in J Exerc Sci Fit (MED 43116150).",
+      "source_url": "https://doi.org/10.1016/j.jesf.2026.200550",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-19",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 14d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (cardiometabolic).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
+      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
+      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.03400v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "adcom:2026-18920:meeting",
       "headline": "FDA advisory meeting Nov 19: Microbiology Devices Panel",
       "blurb": "Microbiology Devices Panel of the Medical Devices Advisory Committee. Federal Register publication date 2026-09-16.",
@@ -963,6 +978,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
+      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
+      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04210v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "biorxiv:10.1101/869115",
       "headline": "KRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
       "blurb": "On datasets from three different organisms show that the expected cuts estimated by kRISP-meR from reads agree closely with those computed from reference assemblies. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -976,6 +1006,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04288v1",
+      "headline": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "blurb": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04288v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -1159,22 +1204,6 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128104215151001977",
-      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
-      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
-      "source_url": "https://x.com/statnews/status/2128104215151001977",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
-      "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
-    },
-    {
       "id": "medrxiv:10.64898/2026.11.26.26369019",
       "headline": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits",
       "blurb": "Were near eosinophilia or neutrophilia cut-offs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1190,21 +1219,6 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "biorxiv:10.64898/2026.11.10.765481",
-      "headline": "A Deep Learning Model for Quantifying and Mapping Human Spiral Ganglion Neurons (SGNs)",
-      "blurb": "IntroductionSpiral ganglion neurons (SGNs) transmit auditory information and are a histological marker that have been quantified for decades to study various hearing loss pathologies. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.10.765481",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-11-27",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
       "id": "medrxiv:10.64898/2026.11.26.26369031",
       "headline": "Development and evaluation of machine learning models for classifying heart failure",
       "blurb": "Seven classifiers were compared using stratified cross-validation in the training dataset after an 80:20 stratified split. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1218,21 +1232,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "health-canada:38768",
-      "headline": "Lacosamide Injection Usp (Lacosamide): Health Canada abbreviated submission",
-      "blurb": "Notice 38768, date 2026-11-30. Source: Health Canada Notice of Compliance Database, Open Government Licence – Canada.",
-      "source_url": "https://health-products.canada.ca/noc-ac/nocInfo?lang=eng&no=38768",
-      "source_type": "regulator",
-      "source_name": "Health Canada Notice of Compliance Database",
-      "published_at": "2026-11-30",
-      "significance": 40,
-      "significance_rationale": "hc-ands 34; 3d old +6 = 40. Health Canada abbreviated (generic) notice of compliance. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "health-canada-noc"
     }
   ]
 }
