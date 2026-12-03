@@ -3,6 +3,17 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2127847226173243694",
+      "linkedUrl": "https://www.science.org/doi/full/10.1126/scisignal.aee6142",
+      "postedAt": "2026-12-01",
+      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
+      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/scisignal.aee6142"
+    },
+    {
       "handle": "biospace",
       "postUrl": "https://x.com/biospace/status/2128194988710183277",
       "linkedUrl": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error",
@@ -60,56 +71,6 @@
       "postedAt": "2026-12-01",
       "headline": "MAHA ally Sara Brenner named acting commissioner of the FDA",
       "blurb": "Health Secretary Robert F. Kennedy Jr. announced Monday night that the preventive medicine physician will lead the agency on an acting basis.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2127541552670998679",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8505296",
-      "postedAt": "2026-11-30",
-      "headline": "Reflection teams up with OneLondon to test AI for NHS cancer trial recruitment",
-      "blurb": "London's NHS will pilot the AI lab's technology to see whether it helps clinical teams identify candidates for cancer trials.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2127509480917418155",
-      "linkedUrl": "https://endpoints.news/zenas-reports-ph2-miss-in-lupus-touts-subgroup-results/",
-      "postedAt": "2026-11-30",
-      "headline": "Zenas reports Phase 2 miss in lupus, touts subgroup results",
-      "blurb": "Obexelimab did not meet the primary endpoint in a lupus trial, per Endpoints, though the company highlights subgroup data and has a separate FDA decision pending.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2127494561253736699",
-      "linkedUrl": "https://endpoints.news/candel-plunges-as-fda-flags-incomplete-data-for-prostate-cancer-drug/",
-      "postedAt": "2026-11-30",
-      "headline": "Candel plunges as FDA flags 'incomplete' data for prostate cancer drug",
-      "blurb": "The agency told the company its application data are insufficient because of missing biopsies, and Candel says it plans to refile in mid-2027.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2127491365072244742",
-      "linkedUrl": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/",
-      "postedAt": "2026-11-30",
-      "headline": "Deaths in Congo's Ebola outbreak reach 6,000 as health workers endure attacks",
-      "blurb": "STAT reports the toll in eastern Congo has passed 6,000 while responders contend with violence and misinformation.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2127484851154784596",
-      "linkedUrl": "https://www.biopharmadive.com/news/summit-ivonescimab-harmoni3-lung-cancer-results/875856/",
-      "postedAt": "2026-11-30",
-      "headline": "Summit shares rebound with frontline lung cancer data",
-      "blurb": "A global trial showed ivonescimab plus chemotherapy delayed disease progression versus Keytruda plus chemotherapy, according to BioPharma Dive.",
       "kind": "other",
       "blurbSource": "page-description"
     }
