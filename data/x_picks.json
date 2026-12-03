@@ -3,15 +3,44 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128511611799241201",
+      "linkedUrl": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
+      "postedAt": "2026-12-03",
+      "headline": "Men popularized longevity. Women may be the first to benefit",
+      "blurb": "STAT reports experts think delaying menopause, a growing area of longevity research, could become possible within roughly a decade.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128486238340419756",
+      "linkedUrl": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+      "postedAt": "2026-12-03",
+      "headline": "GSK tests Shingrix in heart attack, stroke trial",
+      "blurb": "The company has begun a Phase 3 study asking whether its shingles vaccine can also lower cardiovascular event risk, STAT reports.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "elonmusk",
+      "postUrl": "https://x.com/elonmusk/status/2128377390011191429",
+      "linkedUrl": "",
+      "postedAt": "2026-12-03",
+      "headline": "Elon Musk said the first Neuralink Blindsight implant is coming soon",
+      "blurb": "The X post quoted a Neuralink video and did not link a paper, trial record or regulator notice, and gave no timeline.",
+      "kind": "other"
+    },
+    {
       "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2127847226173243694",
-      "linkedUrl": "https://www.science.org/doi/full/10.1126/scisignal.aee6142",
-      "postedAt": "2026-12-01",
-      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
-      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production.",
+      "postUrl": "https://x.com/EricTopol/status/2128159343153725920",
+      "linkedUrl": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00494-8",
+      "postedAt": "2026-12-02",
+      "headline": "Muscle acidification links excessive exercise to senescence-associated phenotypes across organs",
+      "blurb": "A Cell Metabolism paper reports that muscle acidification connects very heavy exercise with senescence-like features appearing in other organs.",
       "kind": "paper",
       "blurbSource": "crossref",
-      "doi": "10.1126/scisignal.aee6142"
+      "doi": "10.1016/j.cmet.2026.11.005"
     },
     {
       "handle": "biospace",
@@ -56,26 +85,6 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128104215151001977",
-      "linkedUrl": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
-      "postedAt": "2026-12-02",
-      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
-      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2127606108684501136",
-      "linkedUrl": "https://www.statnews.com/2026/11/30/sara-brenner-new-acting-commissioner-fda-kyle-diamantas-resigns/",
-      "postedAt": "2026-12-01",
-      "headline": "MAHA ally Sara Brenner named acting commissioner of the FDA",
-      "blurb": "Health Secretary Robert F. Kennedy Jr. announced Monday night that the preventive medicine physician will lead the agency on an acting basis.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2128154126391328947",
       "linkedUrl": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
       "postedAt": "2026-12-02",
@@ -83,6 +92,17 @@
       "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2127847226173243694",
+      "linkedUrl": "https://www.science.org/doi/full/10.1126/scisignal.aee6142",
+      "postedAt": "2026-12-01",
+      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
+      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/scisignal.aee6142"
     }
   ]
 }
