@@ -28,10 +28,12 @@ import { assertFactual, factualViolation } from "../text.mjs";
 const root = path.resolve(import.meta.dirname, "../../..");
 
 // Published explainer titles that already exceeded the 14-word cap when they
-// shipped (Sinclair ER-100 and Viren Jain). The cap still applies to every
-// new headline; these slugs stay so the live titles are not rewritten.
+// shipped (Sinclair ER-100, Sinclair SL-100, and Viren Jain). The cap still
+// applies to every new headline; these slugs stay so the live titles are not
+// rewritten. SL-100 is in data/headlines.json now, so the check has to name it.
 const GRANDFATHERED_OVER_LIMIT_SLUGS = new Set([
   "sinclair-er-100",
+  "sinclair-sl-100-pill-moonshots",
   "viren-jain-brain-not-ram",
 ]);
 
@@ -1561,6 +1563,82 @@ test("a neuralink.com post from @neuralink passes the picks allowlist", () => {
   assert.equal(picked.length, 1);
   assert.equal(picked[0].x_handle, "neuralink");
   assert.match(picked[0].linked_url, /^https:\/\/neuralink\.com\//);
+});
+
+test("first-party Neuralink and keyword-limited Elon posts may use the X post as the source", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  assert.deepEqual(allow.firstPartyHandles, ["neuralink", "elonmusk"]);
+  assert.ok(allow.handleKeywords.elonmusk.includes("blindsight"));
+  assert.equal(hostAllowed("https://x.com/elonmusk/status/2128377390011191429"), false);
+
+  const blindsight = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "elonmusk",
+      postUrl: "https://x.com/elonmusk/status/2128377390011191429",
+      postedAt: "2026-12-03",
+      headline: "First Neuralink Blindsight implant coming soon",
+      blurb: "The post is a company-founder notice with no linked paper or trial record.",
+      kind: "other",
+    }],
+  });
+  assert.equal(blindsight.length, 1);
+  assert.equal(blindsight[0].x_handle, "elonmusk");
+  assert.equal(blindsight[0].source_url, "https://x.com/elonmusk/status/2128377390011191429");
+  assert.equal(blindsight[0].linked_url, "https://x.com/elonmusk/status/2128377390011191429");
+
+  const tesla = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "elonmusk",
+      postUrl: "https://x.com/elonmusk/status/1",
+      postedAt: "2026-12-03",
+      headline: "Tesla production update",
+      blurb: "The post is about factory output, not an implant.",
+      kind: "other",
+    }],
+  });
+  assert.equal(tesla.length, 0);
+
+  const teslaWithFdaLink = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "elonmusk",
+      postUrl: "https://x.com/elonmusk/status/2",
+      linkedUrl: "https://www.fda.gov/news",
+      postedAt: "2026-12-03",
+      headline: "Tesla production update",
+      blurb: "The post is about factory output, not an implant.",
+      kind: "other",
+    }],
+  });
+  assert.equal(teslaWithFdaLink.length, 0);
+
+  const company = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "neuralink",
+      postUrl: "https://x.com/neuralink/status/2128202254297497908",
+      postedAt: "2026-12-02",
+      headline: "This is Neuralink 2026",
+      blurb: "The company posted a video progress update with no linked paper.",
+      kind: "other",
+    }],
+  });
+  assert.equal(company.length, 1);
+
+  const outsider = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "EricTopol",
+      postUrl: "https://x.com/EricTopol/status/3",
+      postedAt: "2026-12-03",
+      headline: "A clinic note on a neural implant",
+      blurb: "The post has no link to a primary source page.",
+      kind: "other",
+    }],
+  });
+  assert.equal(outsider.length, 0);
 });
 
 test("approval labels condense to a patient group and a drug class", () => {
