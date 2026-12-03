@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-03T04:24:39.155Z",
+  "generated_at": "2026-12-03T06:23:54.835Z",
   "event_date": "2026-12-03",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 159,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "status": "error",
+      "fetched": 0,
+      "note": "fetch failed"
     },
     {
       "id": "europepmc",
@@ -338,6 +338,67 @@
   ],
   "items": [
     {
+      "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
+      "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
+      "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
+      "source_url": "https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 1d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 1 ×2.8 (age-reset).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+        "credit": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
+        "width": 960,
+        "height": 705,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Sinclair\"",
+        "provider": "commons"
+      }
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT06602258:2026-12-03",
+      "headline": "Phase 2 E2814 study in Alzheimer's disease reaches its primary completion Dec 3",
+      "blurb": "Eisai is testing E2814 in alzheimer's disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06602258",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-03",
+      "significance": 58,
+      "significance_rationale": "trial-phase2 52; in 0d +6 = 58. Phase 2 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "clinicaltrials-calendar",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Neuropathological_features_of_Alzheimer%27s_disease.png/960px-Neuropathological_features_of_Alzheimer%27s_disease.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuropathological_features_of_Alzheimer's_disease.png",
+        "credit": "Vidovic, N and Spittau, B",
+        "licence": "CC BY 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
+        "alt": "Diagram showing the pathology of Alzheimer's disease",
+        "width": 960,
+        "height": 756,
+        "hosting": "hotlink",
+        "type": "diagram",
+        "relevance": 3,
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
+      }
+    },
+    {
       "id": "bcf-articles:sinclair-er-100",
       "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
       "blurb": "On a Nov 25 podcast, David Sinclair described the first human trial of Life Biosciences' ER-100. Here is the science behind it and what the public trial record and company updates say.",
@@ -369,37 +430,6 @@
       }
     },
     {
-      "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
-      "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
-      "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
-      "source_url": "https://biocat.ai/articles/2026/sinclair-sl-100-pill-moonshots/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 1d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 1 ×2.8 (age-reset).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT06602258:2026-12-03",
-      "headline": "Phase 2 E2814 study in Alzheimer's disease reaches its primary completion Dec 3",
-      "blurb": "Eisai is testing E2814 in alzheimer's disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06602258",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-03",
-      "significance": 58,
-      "significance_rationale": "trial-phase2 52; in 0d +6 = 58. Phase 2 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
       "id": "clinicaltrials-calendar:NCT05757869:2026-12-08",
       "headline": "Phase 3 Milvexian study in atrial fibrillation reaches its primary completion Dec 8",
       "blurb": "Janssen Research is testing milvexian in atrial fibrillation.",
@@ -412,6 +442,36 @@
       "tier": 4,
       "topic_tier": 2,
       "topic_weight": 1.35,
+      "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "nih-reporter:11409024",
+      "headline": "RadBot: Next-Generation Drug Discovery for Environmental Stress Resistance Using Longevity Biology",
+      "blurb": "Ora Biomedical, Inc. received $299,783 in NIH funding (R43). Project start Sep 22.",
+      "source_url": "https://reporter.nih.gov/project-details/11409024",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-09-22",
+      "significance": 54,
+      "significance_rationale": "nih-grant 60; 72d old -6 = 54. NIH RePORTER project with a start date in the window. Topic tier 1 ×2.8 (longevity).",
+      "tier": 2,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "nih-reporter"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT06421636:2026-12-03",
+      "headline": "Phase 2 REGN7999 study in non-transfusion dependent beta-thalassemia (NTDT) reaches primary completion Dec 3",
+      "blurb": "Regeneron is the sponsor of this phase 2 study.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06421636",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-03",
+      "significance": 58,
+      "significance_rationale": "trial-phase2 52; in 0d +6 = 58. Phase 2 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
     },
     {
@@ -431,36 +491,6 @@
       "linked_url": "https://www.nature.com/articles/s41586-026-11306-9"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06421636:2026-12-03",
-      "headline": "Phase 2 REGN7999 study in non-transfusion dependent beta-thalassemia (NTDT) reaches primary completion Dec 3",
-      "blurb": "Regeneron is the sponsor of this phase 2 study.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06421636",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-03",
-      "significance": 58,
-      "significance_rationale": "trial-phase2 52; in 0d +6 = 58. Phase 2 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "nih-reporter:11409024",
-      "headline": "RadBot: Next-Generation Drug Discovery for Environmental Stress Resistance Using Longevity Biology",
-      "blurb": "Ora Biomedical, Inc. received $299,783 in NIH funding (R43). Project start Sep 22.",
-      "source_url": "https://reporter.nih.gov/project-details/11409024",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-09-22",
-      "significance": 54,
-      "significance_rationale": "nih-grant 60; 72d old -6 = 54. NIH RePORTER project with a start date in the window. Topic tier 1 ×2.8 (longevity).",
-      "tier": 2,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "nih-reporter"
-    },
-    {
       "id": "clinicaltrials-calendar:NCT06151574:2026-12-10",
       "headline": "Phase 3 LUNG-2 study reaches primary completion Dec 10",
       "blurb": "Boehringer Ingelheim is testing LUNG-2 in lung cancer, non-squamous, non-small cell.",
@@ -476,21 +506,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
-      "headline": "Are you accidentally doubling up on your cold and flu medicines?",
-      "blurb": "UK medicines regulator suggests it’s time for a medicine cabinet check.",
-      "source_url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-02",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (cold and flu).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "orange-book:209569:2026-12-20",
       "headline": "Tissueblue: Orange Book protection date Dec 20",
       "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
@@ -504,6 +519,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "orange-book"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+      "headline": "Are you accidentally doubling up on your cold and flu medicines?",
+      "blurb": "UK medicines regulator suggests it’s time for a medicine cabinet check.",
+      "source_url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-02",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (cold and flu).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "europepmc:MED:43121134",
@@ -644,21 +674,6 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03103v1",
-      "headline": "Intermittent Target Search on DNA with Broad Sliding-Time Distributions",
-      "blurb": "We investigate the target search process by proteins locating specific target sites along DNA -- a phenomenon fundamental to biological functions such as gene regulation. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.03103v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-02",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -672,21 +687,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
-      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
-      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.03400v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-02",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -704,10 +704,10 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
-      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
-      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.04210v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.03400v1",
+      "headline": "TOD-MACE: A Physics-Aware Component-Resolved Equivariant Neural Network for Non-Covalent Interactions",
+      "blurb": "Non-covalent interactions are central to chemistry and biomolecular functions, yet accurate ab initio calculations remain computationally prohibitive. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.03400v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-02",
@@ -734,20 +734,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-articles:viren-jain-brain-not-ram",
-      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
-      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
-      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 2d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04210v1",
+      "headline": "Neural Network-Based Nonparametric Functional Regression under Anchored Tensor Representation",
+      "blurb": "It covers we develop a novel error analysis framework. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04210v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
@@ -765,20 +764,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2127847226173243694",
-      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
-      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production. https://www.science.org/doi/full/10.1126/scisignal.aee6142",
-      "source_url": "https://x.com/EricTopol/status/2127847226173243694",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.04288v1",
+      "headline": "PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale",
+      "blurb": "Accurate prediction of the energies and forces governing biomolecular interactions, which could enable accurate simulations of complex processes such as protein folding and drug-target binding. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.04288v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-02",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/full/10.1126/scisignal.aee6142"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
@@ -794,6 +792,38 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
+    },
+    {
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 2d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
+    },
+    {
+      "id": "x:https://x.com/EricTopol/status/2127847226173243694",
+      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
+      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production. https://www.science.org/doi/full/10.1126/scisignal.aee6142",
+      "source_url": "https://x.com/EricTopol/status/2127847226173243694",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/full/10.1126/scisignal.aee6142"
     },
     {
       "id": "bcf-articles:handshake-ai-wet-lab-data",
@@ -947,22 +977,6 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128104215151001977",
-      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
-      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
-      "source_url": "https://x.com/statnews/status/2128104215151001977",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
-      "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
-    },
-    {
       "id": "adcom:2026-18920:meeting",
       "headline": "FDA advisory meeting Nov 19: Microbiology Devices Panel",
       "blurb": "Microbiology Devices Panel of the Medical Devices Advisory Committee. Federal Register publication date 2026-09-16.",
@@ -991,6 +1005,22 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2128104215151001977",
+      "headline": "CatalYm raises $153 million to run Phase 2 trials of cancer drug",
+      "blurb": "The Munich and San Francisco biotech plans to test its therapy in additional cancers and in cachexia, a metabolic wasting syndrome, STAT reports. https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/",
+      "source_url": "https://x.com/statnews/status/2128104215151001977",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (raises $).",
+      "tier": 3,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/02/catalym-visugromab-fundraising-cancer-drug-trials/"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -1174,25 +1204,25 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "health-canada:38768",
-      "headline": "Lacosamide Injection Usp (Lacosamide): Health Canada abbreviated submission",
-      "blurb": "Notice 38768, date 2026-11-30. Source: Health Canada Notice of Compliance Database, Open Government Licence – Canada.",
-      "source_url": "https://health-products.canada.ca/noc-ac/nocInfo?lang=eng&no=38768",
-      "source_type": "regulator",
-      "source_name": "Health Canada Notice of Compliance Database",
-      "published_at": "2026-11-30",
-      "significance": 40,
-      "significance_rationale": "hc-ands 34; 3d old +6 = 40. Health Canada abbreviated (generic) notice of compliance. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "health-canada-noc"
-    },
-    {
       "id": "medrxiv:10.64898/2026.11.26.26369019",
       "headline": "SputNet: expert-level deep learning differential cell counts across whole respiratory cytospins expose the limits",
       "blurb": "Were near eosinophilia or neutrophilia cut-offs, simulated human subset counts often gave a different determination, even for counts of up to 1000 cells. Posted on medRxiv. Preprint, not peer-reviewed.",
       "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369019",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-11-29",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "medrxiv"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.11.26.26369031",
+      "headline": "Development and evaluation of machine learning models for classifying heart failure",
+      "blurb": "Seven classifiers were compared using stratified cross-validation in the training dataset after an 80:20 stratified split. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.26.26369031",
       "source_type": "paper",
       "source_name": "medRxiv",
       "published_at": "2026-11-29",
