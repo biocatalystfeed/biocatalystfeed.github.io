@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-04T06:24:04.928Z",
+  "generated_at": "2026-12-04T08:23:56.743Z",
   "event_date": "2026-12-04",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -507,10 +507,10 @@
       "scout_source": "orange-book"
     },
     {
-      "id": "x:https://x.com/neuralink/status/2128573152879927715",
-      "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
-      "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2128573152879927715",
-      "source_url": "https://x.com/neuralink/status/2128573152879927715",
+      "id": "x:https://x.com/elonmusk/status/2128381821033279951",
+      "headline": "Elon Musk shared an Ashlee Vance post with the comment \"Neuralink story\"",
+      "blurb": "The quote post added only that short comment on a Neuralink-related story and did not link a paper, trial record or regulator notice. https://x.com/elonmusk/status/2128381821033279951",
+      "source_url": "https://x.com/elonmusk/status/2128381821033279951",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-03",
@@ -520,7 +520,7 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://x.com/neuralink/status/2128573152879927715"
+      "linked_url": "https://x.com/elonmusk/status/2128381821033279951"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
@@ -538,20 +538,20 @@
       "scout_source": "mhra"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128486238340419756",
-      "headline": "GSK tests Shingrix in heart attack, stroke trial",
-      "blurb": "The company has begun a Phase 3 study asking whether its shingles vaccine can also lower cardiovascular event risk, STAT reports. https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
-      "source_url": "https://x.com/statnews/status/2128486238340419756",
+      "id": "x:https://x.com/neuralink/status/2128573152879927715",
+      "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
+      "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2128573152879927715",
+      "source_url": "https://x.com/neuralink/status/2128573152879927715",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-03",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
       "tier": 3,
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/"
+      "linked_url": "https://x.com/neuralink/status/2128573152879927715"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
@@ -567,6 +567,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2128486238340419756",
+      "headline": "GSK tests Shingrix in heart attack, stroke trial",
+      "blurb": "The company has begun a Phase 3 study asking whether its shingles vaccine can also lower cardiovascular event risk, STAT reports. https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
+      "source_url": "https://x.com/statnews/status/2128486238340419756",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -661,52 +677,6 @@
       "linked_url": "https://www.science.org/doi/10.1126/science.aem9861"
     },
     {
-      "id": "europepmc:MED:43128193",
-      "headline": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
-      "blurb": "In addition, we presented a novel point-of-care testing (POCT) platform integrating MRPNE method-assisted label-free SERS and machine learning technology. Published in ACS sensors.",
-      "source_url": "https://doi.org/10.1021/acssensors.6c03670",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/endpts/status/2128559222455717923",
-      "headline": "Four burning questions after Summit's positive global study",
-      "blurb": "Endpoints frames Summit's ivonescimab as a possible challenger to Keytruda, the incumbent immunotherapy, in solid tumors. https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
-      "source_url": "https://x.com/endpts/status/2128559222455717923",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-03",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/"
-    },
-    {
-      "id": "europepmc:MED:43130582",
-      "headline": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype",
-      "blurb": "Establish RadDL-RS as a biologically interpretable marker of early postoperative vulnerability and generate mechanism-informed therapeutic hypotheses targeting the proliferative and immune components of the high-risk. Published in Advanced science (Weinheim, Baden-Wurttemberg, Germany).",
-      "source_url": "https://doi.org/10.1002/advs.79063",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -720,6 +690,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "x:https://x.com/biospace/status/2128564924003528997",
+      "headline": "Arrowhead's early weight loss data improves on Zepbound, but regulatory bar unclear",
+      "blurb": "BioSpace reports an early-stage trial of Arrowhead's RNAi candidate combined with Zepbound showed over double the 24-week weight loss of Zepbound alone. https://www.biospace.com/drug-development/arrowheads-early-weight-loss-data-improves-on-zepbound-but-regulatory-bar-unclear",
+      "source_url": "https://x.com/biospace/status/2128564924003528997",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.biospace.com/drug-development/arrowheads-early-weight-loss-data-improves-on-zepbound-but-regulatory-bar-unclear"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -737,6 +723,21 @@
       "scout_source": "mhra"
     },
     {
+      "id": "europepmc:MED:43128193",
+      "headline": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
+      "blurb": "In addition, we presented a novel point-of-care testing (POCT) platform integrating MRPNE method-assisted label-free SERS and machine learning technology. Published in ACS sensors.",
+      "source_url": "https://doi.org/10.1021/acssensors.6c03670",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-03",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
       "headline": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
       "blurb": "Function-conditioned protein design maps a functional specification to a protein sequence. Posted on arXiv. Preprint, not peer-reviewed.",
@@ -752,20 +753,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2128160969205694782",
-      "headline": "Towards large-scale genome editing",
-      "blurb": "A Nature article on how programmable DNA editing could move beyond single-letter fixes to address repeat expansions and loss of large coding regions. https://www.nature.com/articles/s41586-026-11306-9",
-      "source_url": "https://x.com/EricTopol/status/2128160969205694782",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (genome editing).",
+      "id": "europepmc:MED:43130582",
+      "headline": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype",
+      "blurb": "Establish RadDL-RS as a biologically interpretable marker of early postoperative vulnerability and generate mechanism-informed therapeutic hypotheses targeting the proliferative and immune components of the high-risk. Published in Advanced science (Weinheim, Baden-Wurttemberg, Germany).",
+      "source_url": "https://doi.org/10.1002/advs.79063",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-03",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s41586-026-11306-9"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05361v1",
