@@ -3,6 +3,46 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2128569175190966306",
+      "linkedUrl": "https://www.science.org/doi/10.1126/science.aem9861",
+      "postedAt": "2026-12-03",
+      "headline": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
+      "blurb": "A Science piece argues that treating solid tumors with CAR T cells means engineering the surrounding tumor ecosystem, not only the cell itself.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/science.aem9861"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2128544358547018067",
+      "linkedUrl": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+      "postedAt": "2026-12-03",
+      "headline": "Arrowhead details updated data for RNAi obesity drug",
+      "blurb": "Arrowhead is aiming at the large obesity and diabetes drug market by targeting patients who want higher-quality weight loss, BioPharma Dive reports.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2128559222455717923",
+      "linkedUrl": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
+      "postedAt": "2026-12-03",
+      "headline": "Four burning questions after Summit's positive global study",
+      "blurb": "Endpoints frames Summit's ivonescimab as a possible challenger to Keytruda, the incumbent immunotherapy, in solid tumors.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2128573152879927715",
+      "linkedUrl": "",
+      "postedAt": "2026-12-03",
+      "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
+      "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice.",
+      "kind": "other"
+    },
+    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2128511611799241201",
       "linkedUrl": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
@@ -92,17 +132,6 @@
       "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports.",
       "kind": "other",
       "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2127847226173243694",
-      "linkedUrl": "https://www.science.org/doi/full/10.1126/scisignal.aee6142",
-      "postedAt": "2026-12-01",
-      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
-      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/scisignal.aee6142"
     }
   ]
 }
