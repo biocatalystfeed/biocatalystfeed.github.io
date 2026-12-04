@@ -3,6 +3,34 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2128202254297497908",
+      "linkedUrl": "",
+      "postedAt": "2026-12-02",
+      "headline": "Neuralink posted a video titled \"This is Neuralink 2026\"",
+      "blurb": "The short X video offers an overview of the company's work; the post did not link a paper, trial record or regulator notice.",
+      "kind": "other"
+    },
+    {
+      "handle": "elonmusk",
+      "postUrl": "https://x.com/elonmusk/status/2128381821033279951",
+      "linkedUrl": "",
+      "postedAt": "2026-12-03",
+      "headline": "Elon Musk shared an Ashlee Vance post with the comment \"Neuralink story\"",
+      "blurb": "The quote post added only that short comment on a Neuralink-related story and did not link a paper, trial record or regulator notice.",
+      "kind": "other"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2128564924003528997",
+      "linkedUrl": "https://www.biospace.com/drug-development/arrowheads-early-weight-loss-data-improves-on-zepbound-but-regulatory-bar-unclear",
+      "postedAt": "2026-12-03",
+      "headline": "Arrowhead's early weight loss data improves on Zepbound, but regulatory bar unclear",
+      "blurb": "BioSpace reports an early-stage trial of Arrowhead's RNAi candidate combined with Zepbound showed over double the 24-week weight loss of Zepbound alone.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2128569175190966306",
       "linkedUrl": "https://www.science.org/doi/10.1126/science.aem9861",
