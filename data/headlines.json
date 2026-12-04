@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-04T08:23:56.743Z",
+  "generated_at": "2026-12-04T10:23:31.238Z",
   "event_date": "2026-12-04",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,7 +10,7 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 264,
+      "fetched": 263,
       "note": "openFDA drugsfda applications with an approval dated 20260826 to 20261204, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
@@ -476,6 +476,21 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "x:https://x.com/elonmusk/status/2128377390011191429",
       "headline": "Elon Musk said the first Neuralink Blindsight implant is coming soon",
       "blurb": "The X post quoted a Neuralink video and did not link a paper, trial record or regulator notice, and gave no timeline. https://x.com/elonmusk/status/2128377390011191429",
@@ -492,19 +507,19 @@
       "linked_url": "https://x.com/elonmusk/status/2128377390011191429"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "id": "mhra:https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
+      "headline": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
+      "blurb": "The Medicines and Healthcare products Regulatory Agency (MHRA) has appointed Professor Mary De Silva as its new Chief Strategy Officer, to oversee the delivery.",
+      "source_url": "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
       "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-03",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/elonmusk/status/2128381821033279951",
@@ -523,19 +538,19 @@
       "linked_url": "https://x.com/elonmusk/status/2128381821033279951"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
-      "headline": "MHRA appoints health and life sciences leader as new Chief Strategy Officer",
-      "blurb": "The Medicines and Healthcare products Regulatory Agency (MHRA) has appointed Professor Mary De Silva as its new Chief Strategy Officer, to oversee the delivery.",
-      "source_url": "https://www.gov.uk/government/news/mhra-appoints-health-and-life-sciences-leader-as-new-chief-strategy-officer--2",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "source_type": "news",
+      "source_name": "FDA press releases",
       "published_at": "2026-12-03",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; 1d old +6 = 76. FDA press release. Topic tier 3 ×1 (fda approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "mhra"
+      "scout_source": "fda-press"
     },
     {
       "id": "x:https://x.com/neuralink/status/2128573152879927715",
@@ -554,19 +569,19 @@
       "linked_url": "https://x.com/neuralink/status/2128573152879927715"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "source_type": "news",
-      "source_name": "FDA press releases",
+      "source_name": "NVIDIA Blog",
       "published_at": "2026-12-03",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; 1d old +6 = 76. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 4,
+      "significance": 74,
+      "significance_rationale": "ai-news 68; 1d old +6 = 74. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "fda-press"
+      "scout_source": "nvidia-blog"
     },
     {
       "id": "x:https://x.com/statnews/status/2128486238340419756",
@@ -585,19 +600,34 @@
       "linked_url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/"
     },
     {
-      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
-      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source_type": "news",
-      "source_name": "NVIDIA Blog",
-      "published_at": "2026-12-03",
-      "significance": 74,
-      "significance_rationale": "ai-news 68; 1d old +6 = 74. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "nvidia-blog"
+      "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
+      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
+      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-11-09",
+      "significance": 74,
+      "significance_rationale": "mhra-news 74; 25d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "mhra"
     },
     {
       "id": "europepmc:MED:43130753",
@@ -677,19 +707,19 @@
       "linked_url": "https://www.science.org/doi/10.1126/science.aem9861"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
+      "id": "europepmc:MED:43128193",
+      "headline": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
+      "blurb": "In addition, we presented a novel point-of-care testing (POCT) platform integrating MRPNE method-assisted label-free SERS and machine learning technology. Published in ACS sensors.",
+      "source_url": "https://doi.org/10.1021/acssensors.6c03670",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-03",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/biospace/status/2128564924003528997",
@@ -708,51 +738,6 @@
       "linked_url": "https://www.biospace.com/drug-development/arrowheads-early-weight-loss-data-improves-on-zepbound-but-regulatory-bar-unclear"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
-      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
-      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-11-09",
-      "significance": 74,
-      "significance_rationale": "mhra-news 74; 25d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "mhra"
-    },
-    {
-      "id": "europepmc:MED:43128193",
-      "headline": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
-      "blurb": "In addition, we presented a novel point-of-care testing (POCT) platform integrating MRPNE method-assisted label-free SERS and machine learning technology. Published in ACS sensors.",
-      "source_url": "https://doi.org/10.1021/acssensors.6c03670",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
-      "headline": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
-      "blurb": "Function-conditioned protein design maps a functional specification to a protein sequence. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.05134v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-03",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "europepmc:MED:43130582",
       "headline": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype",
       "blurb": "Establish RadDL-RS as a biologically interpretable marker of early postoperative vulnerability and generate mechanism-informed therapeutic hypotheses targeting the proliferative and immune components of the high-risk. Published in Advanced science (Weinheim, Baden-Wurttemberg, Germany).",
@@ -768,10 +753,10 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05361v1",
-      "headline": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
-      "blurb": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.05361v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
+      "headline": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+      "blurb": "Function-conditioned protein design maps a functional specification to a protein sequence. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05134v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-03",
@@ -799,10 +784,10 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05675v1",
-      "headline": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-      "blurb": "Suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.05675v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05361v1",
+      "headline": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
+      "blurb": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05361v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-03",
@@ -828,6 +813,21 @@
       "topic_weight": 1,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05675v1",
+      "headline": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "blurb": "Suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05675v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-03",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11388995",
