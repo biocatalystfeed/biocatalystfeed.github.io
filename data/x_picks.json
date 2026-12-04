@@ -3,15 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2128202254297497908",
-      "linkedUrl": "",
-      "postedAt": "2026-12-02",
-      "headline": "Neuralink posted a video titled \"This is Neuralink 2026\"",
-      "blurb": "The short X video offers an overview of the company's work; the post did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
       "handle": "elonmusk",
       "postUrl": "https://x.com/elonmusk/status/2128381821033279951",
       "linkedUrl": "",
@@ -71,26 +62,6 @@
       "kind": "other"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128511611799241201",
-      "linkedUrl": "https://www.statnews.com/2026/12/03/longevity-science-delaying-menopause-ovarian-aging/",
-      "postedAt": "2026-12-03",
-      "headline": "Men popularized longevity. Women may be the first to benefit",
-      "blurb": "STAT reports experts think delaying menopause, a growing area of longevity research, could become possible within roughly a decade.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128486238340419756",
-      "linkedUrl": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
-      "postedAt": "2026-12-03",
-      "headline": "GSK tests Shingrix in heart attack, stroke trial",
-      "blurb": "The company has begun a Phase 3 study asking whether its shingles vaccine can also lower cardiovascular event risk, STAT reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "elonmusk",
       "postUrl": "https://x.com/elonmusk/status/2128377390011191429",
       "linkedUrl": "",
@@ -100,84 +71,53 @@
       "kind": "other"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2128159343153725920",
-      "linkedUrl": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00494-8",
-      "postedAt": "2026-12-02",
-      "headline": "Muscle acidification links excessive exercise to senescence-associated phenotypes across organs",
-      "blurb": "A Cell Metabolism paper reports that muscle acidification connects very heavy exercise with senescence-like features appearing in other organs.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.cmet.2026.11.005"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2128194988710183277",
-      "linkedUrl": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error",
-      "postedAt": "2026-12-02",
-      "headline": "Capricor CEO vows to 'keep going' after second rejection and 'unacceptable' FDA comms error",
-      "blurb": "On an investor call, the chief executive criticized the agency over a letter it wrongly described and said the company will pursue every available path for its Duchenne cell therapy.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2128160969205694782",
-      "linkedUrl": "https://www.nature.com/articles/s41586-026-11306-9",
-      "postedAt": "2026-12-02",
-      "headline": "Towards large-scale genome editing",
-      "blurb": "A Nature article on how programmable DNA editing could move beyond single-letter fixes to address repeat expansions and loss of large coding regions.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41586-026-11306-9"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2128133006967574968",
-      "linkedUrl": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-      "postedAt": "2026-12-02",
-      "headline": "Icotyde, J&J's blockbuster hopeful, shows 'compelling' potential in Crohn's disease",
-      "blurb": "New study results suggest the oral pill could be about as effective as injectable biologics for the autoimmune condition, the outlet reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2128116023421542806",
-      "linkedUrl": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
-      "postedAt": "2026-12-02",
-      "headline": "Argenx to take immune antibody to regulators after late-stage win",
-      "blurb": "Endpoints reports empasiprubart matched IVIg on grip strength in a Phase 3 multifocal motor neuropathy trial, with regulator filing talks planned next.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128154126391328947",
-      "linkedUrl": "https://www.statnews.com/2026/12/02/measles-elimination-status-school-vaccine-exemptions/",
-      "postedAt": "2026-12-02",
-      "headline": "Fight to eliminate measles could make vaccine resistance worse",
-      "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2128534937666023590",
-      "linkedUrl": "https://www.biospace.com/drug-development/onos-epigenetic-alzheimers-drug-flunks-phase-2-but-will-move-on-to-pivotal-trial-anyway",
-      "postedAt": "2026-12-03",
-      "headline": "Ono's epigenetic Alzheimer's drug misses Phase 2 criteria but will advance to pivotal trial",
-      "blurb": "BioSpace reports Ono plans a Phase 3 study based on efficacy signals in subgroup analyses, despite the Japanese company's candidate missing its prespecified advancement criteria.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "BioPharmaDive",
       "postUrl": "https://x.com/BioPharmaDive/status/2128532854644592931",
       "linkedUrl": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
       "postedAt": "2026-12-03",
       "headline": "Biogen's lupus drug delivers mixed results in late-stage trials",
       "blurb": "BioPharma Dive reports litifilimab missed in systemic lupus erythematosus but appeared effective in the cutaneous form, which analysts still see as a sizable market.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2128856110698479922",
+      "linkedUrl": "https://www.nature.com/articles/s43587-026-01261-5",
+      "postedAt": "2026-12-04",
+      "headline": "Exercise-derived vesicles improve memory in Alzheimer's mouse models",
+      "blurb": "Nature Aging researchers report that extracellular vesicles from exercised mice, carrying FNDC5/irisin, rescued memory deficits in Alzheimer's models; human serum showed exercise-linked irisin increases.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s43587-026-01261-5"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2128883968229392752",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/how-to-avoid-a-heart-attack-advances-in-measurement-and-medicines",
+      "postedAt": "2026-12-04",
+      "headline": "How to avoid a heart attack: advances in measurement and medicines",
+      "blurb": "A Lifespan magazine essay describes how current cardiovascular testing and medicines, alongside exercise and diet, are used to keep heart health younger than chronological age.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128884548859543767",
+      "linkedUrl": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/",
+      "postedAt": "2026-12-04",
+      "headline": "Jazz reports promising early data from rare epilepsy drug",
+      "blurb": "STAT reports Phase 1 results for Jazz's KCNT1-related epilepsy candidate showing a 96.9% drop in severe seizures, which the company called early promising data.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2128914732476215446",
+      "linkedUrl": "https://www.biospace.com/drug-development/brain-targets-have-been-activated-now-comes-the-tricky-part-for-rna-drugs-clinical-efficacy",
+      "postedAt": "2026-12-04",
+      "headline": "RNA drugs hit brain targets; clinical efficacy is the next test",
+      "blurb": "BioSpace reports that Biogen, Alnylam and Arrowhead now need to show their brain-targeting RNA therapies produce a definitive clinical effect as targets become easier to knock down.",
       "kind": "other",
       "blurbSource": "page-description"
     }
