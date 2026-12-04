@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-04T02:24:09.395Z",
+  "generated_at": "2026-12-04T04:23:12.431Z",
   "event_date": "2026-12-04",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 267,
-      "note": "openFDA drugsfda applications with an approval dated 20260826 to 20261204, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (11 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 264,
+      "note": "openFDA drugsfda applications with an approval dated 20260826 to 20261204, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -52,7 +52,7 @@
       "id": "health-canada-noc",
       "enabled": true,
       "status": "ok",
-      "fetched": 155,
+      "fetched": 161,
       "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 6,
+      "fetched": 4,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -108,8 +108,8 @@
       "id": "sec-edgar-8k",
       "enabled": true,
       "status": "ok",
-      "fetched": 23,
-      "note": "SEC EDGAR daily index Form 8-K rows for 98 tickers already listed in calendar/calendar.json. 7 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
+      "fetched": 28,
+      "note": "SEC EDGAR daily index Form 8-K rows for 98 tickers already listed in calendar/calendar.json. 6 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
     },
     {
       "id": "fda-press",
@@ -539,6 +539,21 @@
       "scout_source": "mhra"
     },
     {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
       "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
       "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
@@ -569,21 +584,6 @@
       "scout_source": "nvidia-blog"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
       "id": "europepmc:MED:43130753",
       "headline": "[Dose escalation with intraoperative radiotherapy in newly diagnosed glioblastoma: results",
       "blurb": "Published 2026-12-03 in Strahlentherapie und Onkologie : Organ der Deutschen Rontgengesellschaft . [et al] (MED 43130753).",
@@ -597,6 +597,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "sec-edgar:0001193125-26-486680",
+      "headline": "Biomea Fusion, Inc. files an 8-K",
+      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001193125-26-486680.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1840439/000119312526486680/0001193125-26-486680-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/BioPharmaDive/status/2128544358547018067",
@@ -615,19 +630,19 @@
       "linked_url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/"
     },
     {
-      "id": "europepmc:MED:43128193",
-      "headline": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
-      "blurb": "In addition, we presented a novel point-of-care testing (POCT) platform integrating MRPNE method-assisted label-free SERS and machine learning technology. Published in ACS sensors.",
-      "source_url": "https://doi.org/10.1021/acssensors.6c03670",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
+      "id": "sec-edgar:0001193125-26-487035",
+      "headline": "Ultragenyx Pharmaceutical Inc. discloses other events in an 8-K",
+      "blurb": "Ultragenyx Pharmaceutical Inc. disclosed other events. Accession 0001193125-26-487035.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526487035/0001193125-26-487035-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
       "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2128569175190966306",
@@ -646,10 +661,10 @@
       "linked_url": "https://www.science.org/doi/10.1126/science.aem9861"
     },
     {
-      "id": "europepmc:MED:43130582",
-      "headline": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype",
-      "blurb": "Establish RadDL-RS as a biologically interpretable marker of early postoperative vulnerability and generate mechanism-informed therapeutic hypotheses targeting the proliferative and immune components of the high-risk. Published in Advanced science (Weinheim, Baden-Wurttemberg, Germany).",
-      "source_url": "https://doi.org/10.1002/advs.79063",
+      "id": "europepmc:MED:43128193",
+      "headline": "Mechanics-Regulated Plasmonic Nanopore Entrapment for Label-Free Surface-Enhanced Raman Scattering Sensing and Machine-Learning-Driven Single-Cell Profiling",
+      "blurb": "In addition, we presented a novel point-of-care testing (POCT) platform integrating MRPNE method-assisted label-free SERS and machine learning technology. Published in ACS sensors.",
+      "source_url": "https://doi.org/10.1021/acssensors.6c03670",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-03",
@@ -677,19 +692,64 @@
       "linked_url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/"
     },
     {
-      "id": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
-      "headline": "Welgemda receives FDA approval",
-      "blurb": "Indication not yet published. Ml Bio Solutions Inc, application NDA 220905, approved 2026-11-23.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+      "id": "europepmc:MED:43130582",
+      "headline": "MRI Radiomics-Deep Learning Associates Post-Resection Survival with a Proliferative, Immune-Attenuated Phenotype",
+      "blurb": "Establish RadDL-RS as a biologically interpretable marker of early postoperative vulnerability and generate mechanism-informed therapeutic hypotheses targeting the proliferative and immune components of the high-risk. Published in Advanced science (Weinheim, Baden-Wurttemberg, Germany).",
+      "source_url": "https://doi.org/10.1002/advs.79063",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-03",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
+      "headline": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+      "blurb": "Function-conditioned protein design maps a functional specification to a protein sequence. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05134v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-03",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
       "source_type": "regulator",
       "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-23",
+      "published_at": "2026-11-24",
       "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 11d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05361v1",
+      "headline": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
+      "blurb": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05361v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-03",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -705,6 +765,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05675v1",
+      "headline": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "blurb": "Suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05675v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-03",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2128160969205694782",
@@ -1100,66 +1175,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "europepmc:MED:43126732",
-      "headline": "Tumor response assessment in a strategy of organ preservation in rectal cancer",
-      "blurb": "This post-hoc analysis evaluated overall best response (OBR) at week 14 (W14), compared with W24, and clinical outcomes according to complete (cCR) or near-complete response. Published in Digestive and liver disease : official journal of the Italian Society of Gastroenterology and the Italian Association for the Study of the Liver.",
-      "source_url": "https://doi.org/10.1016/j.dld.2026.11.008",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-02",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 2d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "sec-edgar:0001625297-26-000038",
-      "headline": "Supernus, Inc. reports a Regulation FD disclosure",
-      "blurb": "Supernus, Inc. disclosed a Regulation FD disclosure. Accession 0001625297-26-000038.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1625297/000162529726000038/0001625297-26-000038-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 2d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "bcf-papers:MED:43123170",
-      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
-      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
-      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-02",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 2d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.27.26369095",
-      "headline": "Identification of Adverse Childhood Experiences Predictors, using Machine Learning techniques",
-      "blurb": "RF also showed the best sensitivity (0.65) and specificity (0.69). Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.27.26369095",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-11-30",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
       "id": "biorxiv:10.64898/2026.11.22.768079",
       "headline": "TW-GMProt: Trust-Weighted Semi-Supervised Gated Modulation Protein Language Model for Antimicrobial Peptide Activity Prediction",
       "blurb": "Correspond to a significant reduction of over 17% lower RMSE (p = 1.95 x 10-3), over 25% higher Kendalls{tau} , over 30% higher R2. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1173,21 +1188,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "bcf-ai:hydrogen-1.0",
-      "headline": "Hydrogen-1.0 model release from Deep Principle",
-      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
-      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
-      "source_type": "model",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-06",
-      "significance": 62,
-      "significance_rationale": "ai-model 62; 28d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "health-canada:38768",
