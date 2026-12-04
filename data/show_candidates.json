@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T01:24:43.720Z",
+  "generated_at": "2026-12-04T15:16:45.261Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -319,6 +319,166 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Exclusive: TODAY Unveils the Most-Liked TikToks of 2026",
+      "url": "https://www.youtube.com/watch?v=9uCtbaj-160",
+      "published": "2026-12-04T15:15:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Judge Pauses Washington State Ban on Transgender Sports",
+      "url": "https://www.youtube.com/watch?v=LHS5S5KYAZw",
+      "published": "2026-12-04T15:00:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "medical",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech!",
+      "url": "https://www.youtube.com/watch?v=zswoIr459Pg",
+      "published": "2026-12-04T14:30:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Troy Aikman to Leave ESPN After 2026 NFL Season",
+      "url": "https://www.youtube.com/watch?v=ziUOzXEoxis",
+      "published": "2026-12-04T14:00:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "California Rocked By Second Earthquake in a Week",
+      "url": "https://www.youtube.com/watch?v=TAZY3dWp-cI",
+      "published": "2026-12-04T13:34:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Fort Hood Shooting Victims Set to Witness Nidal Hasan’s Execution",
+      "url": "https://www.youtube.com/watch?v=XSicOV-oe_I",
+      "published": "2026-12-04T13:34:47.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Bipartisan Lawmakers Grill Jensen Huang Over Chips and Affair",
+      "url": "https://www.youtube.com/watch?v=_cbkHhLxsm4",
+      "published": "2026-12-04T13:34:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Judge Extends Block on Trump’s Arch; Trump Announces Pardons",
+      "url": "https://www.youtube.com/watch?v=H7HbmF-mbGM",
+      "published": "2026-12-04T13:34:40.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "drug",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Headlines | December 4, 2026",
+      "url": "https://www.youtube.com/shorts/FIOAUpLbMag",
+      "published": "2026-12-04T12:25:28.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ricky Martin Performs for Historic TODAY Crowd in 1999",
+      "url": "https://www.youtube.com/watch?v=IvFQO3LGM-A",
+      "published": "2026-12-04T10:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T15:16:45.261Z"
     },
     {
       "show": "Today",
