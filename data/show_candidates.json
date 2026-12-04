@@ -1,0 +1,760 @@
+{
+  "generated_at": "2026-12-04T01:24:43.720Z",
+  "shows": [
+    {
+      "name": "Joe Rogan Experience",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Huberman Lab",
+      "tier": "A",
+      "feed": "https://feeds.megaphone.fm/hubermanlab",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Diary of a CEO",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "The Drive",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "60 Minutes",
+      "tier": "A",
+      "feed": "https://rss.art19.com/60-minutes",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Today",
+      "tier": "A",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "CBS Mornings",
+      "tier": "A",
+      "feed": "https://www.cbsnews.com/latest/rss/cbs-mornings",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Lifespan with David Sinclair",
+      "tier": "B",
+      "feed": "https://lifespanpodcast.com/feed/",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "FoundMyFitness",
+      "tier": "B",
+      "feed": "https://rss.libsyn.com/shows/51714/destinations/184296.xml",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Bryan Johnson",
+      "tier": "B",
+      "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Modern Wisdom",
+      "tier": "B",
+      "feed": "https://feeds.megaphone.fm/modernwisdom",
+      "status": "ok",
+      "error": null
+    },
+    {
+      "name": "Latent Space",
+      "tier": "B",
+      "feed": "https://api.substack.com/feed/podcast/1084089.rss",
+      "status": "error",
+      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
+    },
+    {
+      "name": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "feed": "https://feeds.megaphone.fm/DVVTS2890392624",
+      "status": "ok",
+      "error": null
+    }
+  ],
+  "episodes": [
+    {
+      "show": "The Drive",
+      "tier": "A",
+      "title": "417 ‒ AI in healthcare: the potential to transform patient care and drug discovery, & much more",
+      "url": "https://www.youtube.com/watch?v=iXVNe9yoIX0",
+      "published": "2026-11-30T05:00:20.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "lifespan",
+        "healthspan",
+        "longevity",
+        "cognitive",
+        "clinical trial",
+        "clinical trials",
+        "alphafold",
+        "drug",
+        "patient",
+        "disease",
+        "medicine",
+        "medical",
+        "cancer",
+        "cardiovascular",
+        "mental health",
+        "alzheimer",
+        "market",
+        "investor"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "Jensen Huang Returns, GTA VI & Hailey Bieber’s Rhode Rage - Rabbit Hole #7 - #1182",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7505530686.mp3",
+      "published": "2026-11-28T06:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "longevity",
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "title": "Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom With David Sinclair | #317",
+      "url": "https://traffic.megaphone.fm/DVVTS4358873203.mp3",
+      "published": "2026-11-28T16:00:00.000Z",
+      "score": 0.99,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.772,
+      "matched": [
+        "longevity",
+        "lifespan",
+        "aging",
+        "glp-1",
+        "disease",
+        "medical",
+        "market"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Rufus Sewell on the Longevity of 'Pride and Prejudice'",
+      "url": "https://www.youtube.com/shorts/8zRBMTwFMWM",
+      "published": "2026-12-03T22:01:49.000Z",
+      "score": 0.8,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.24,
+      "matched": [
+        "longevity"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+      "url": "https://www.hubermanlab.com/episode/essentials-how-to-build-physical-fitness-and-endurance-andy-galpin",
+      "published": "2026-12-03T09:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.075,
+      "matched": [
+        "longevity",
+        "cardiovascular",
+        "metabolic"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+      "url": "https://www.hubermanlab.com/episode/male-and-female-differences-in-memory-dr-larry-cahill",
+      "published": "2026-11-30T09:00:00.000Z",
+      "score": 0.86,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.86,
+      "matched": [
+        "neurobiology",
+        "brain",
+        "memory",
+        "drug",
+        "medicine",
+        "hormone",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "Self-Doubt, Irish Shame & The Need To Be Liked - Mike Rice - #1183",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB6279830838.mp3",
+      "published": "2026-11-30T06:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.741,
+      "matched": [
+        "brain",
+        "mental health"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "The Terrifying Reality Of Life In A Medieval Castle - Dan Jones - #1184",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB2743055810.mp3",
+      "published": "2026-12-03T06:00:00.000Z",
+      "score": 0.52,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.52,
+      "matched": [
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "final food 4 hours before sleep",
+      "url": "https://www.youtube.com/shorts/kJ2pTRplYQ4",
+      "published": "2026-12-01T19:39:56.000Z",
+      "score": 0.34,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.34,
+      "matched": [
+        "sleep"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "How Nestlé chefs are making meals to target GLP-1 users",
+      "url": "https://www.cbsnews.com/news/nestle-test-kitchen-glp-1-meals",
+      "published": "2026-11-27T15:25:13.000Z",
+      "score": 0.34,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.34,
+      "matched": [
+        "glp-1"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "title": "Can AI Hack Everything? Inside Cybersecurity’s COVID Moment | EP #318",
+      "url": "https://traffic.megaphone.fm/DVVTS9495870385.mp3",
+      "published": "2026-12-02T19:21:00.000Z",
+      "score": 0.221,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.221,
+      "matched": [
+        "disease",
+        "medical"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "11/29/2026: Ukraine's Stolen Children, One in a Million",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/8685954/8685954_2026-09-24-162554.192.mp3?rssID=5945",
+      "published": "2026-11-30T02:00:00.000Z",
+      "score": 0.221,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.221,
+      "matched": [
+        "medical"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The TODAY Show Anchors Learn About The Internet",
+      "url": "https://www.youtube.com/shorts/9By-ed57_aw",
+      "published": "2026-12-04T01:01:53.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Benito Skinner on Season Two of ‘Overcompensating’",
+      "url": "https://www.youtube.com/shorts/pl7ctdse_SY",
+      "published": "2026-12-04T00:01:56.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ben Marshall is back on TODAY with a new look! 🕶️",
+      "url": "https://www.youtube.com/shorts/5S7qu9xDhLc",
+      "published": "2026-12-03T23:30:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Design Trends: Heritage, Mixing Old and New, More",
+      "url": "https://www.youtube.com/watch?v=0uk-e6i2kIc",
+      "published": "2026-12-03T22:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jack Lowden, Emma Corrin Talk New Spin on ‘Pride and Prejudice’",
+      "url": "https://www.youtube.com/watch?v=8L_eqBfs8Vg",
+      "published": "2026-12-03T22:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "AI Val Kilmer Battles in New Trailer for ‘As Deep as the Grave’",
+      "url": "https://www.youtube.com/watch?v=tosyJ-HC4dI",
+      "published": "2026-12-03T22:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Taylor Swift Talks Future of Touring After ‘Eras’ Concert Success",
+      "url": "https://www.youtube.com/watch?v=juD4L8duxNo",
+      "published": "2026-12-03T21:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Emily in Paris’ Heads to Greece in Season 6 Trailer",
+      "url": "https://www.youtube.com/watch?v=Twz3jcZ55EQ",
+      "published": "2026-12-03T20:00:03.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "hustle culture is a lie",
+      "url": "https://www.youtube.com/shorts/xfUWHfopKsA",
+      "published": "2026-12-03T19:21:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jack Lowden Received an Email From Past Mr. Darcys",
+      "url": "https://www.youtube.com/shorts/gQTasaMQkZw",
+      "published": "2026-12-03T19:01:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ben Marshall Reveals Basketball Ambitions Before Landing ‘SNL’",
+      "url": "https://www.youtube.com/watch?v=HLtxb826NjA",
+      "published": "2026-12-03T19:00:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Stars of ‘Pride and Prejudice’ Series on the Story’s Lasting Legacy",
+      "url": "https://www.youtube.com/watch?v=GfAtOEjzl-o",
+      "published": "2026-12-03T19:00:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Star-Studded NBC100 Special is Just 1 Week Away!",
+      "url": "https://www.youtube.com/watch?v=fiJWjNnJirM",
+      "published": "2026-12-03T18:30:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Olivia Munn, Sen. Mark Kelly Talk Bill for Breast Cancer Detection",
+      "url": "https://www.youtube.com/watch?v=nAIiTSoNij4",
+      "published": "2026-12-03T18:30:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "cancer",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "John Legend and Adrienne Warren On New Musical 'Imitation Of Life'",
+      "url": "https://www.youtube.com/shorts/99ZoyxCFbrI",
+      "published": "2026-12-03T18:02:01.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2591 - Derek, More Plates More Dates",
+      "url": "https://www.youtube.com/watch?v=ffeQ-82vDyk",
+      "published": "2026-12-03T18:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
+      "url": "https://www.youtube.com/watch?v=H09zz0PMOIQ",
+      "published": "2026-12-03T08:00:11.000Z",
+      "score": 0,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0,
+      "matched": [
+        "market",
+        "investor",
+        "stock",
+        "revenue",
+        "wall street",
+        "sports betting"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "HOW CAN PARENTS PROTECT THEIR CHILDREN?",
+      "url": "https://www.youtube.com/shorts/cRLxIzT19Y8",
+      "published": "2026-12-02T21:45:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2590 - Helen Andrews",
+      "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
+      "published": "2026-12-02T18:00:37.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "What to know about e-bike and e-scooter accidents as ER visits soar",
+      "url": "https://www.cbsnews.com/news/er-visits-ebike-escooter-accidents-soaring-what-to-know",
+      "published": "2026-12-02T15:30:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "NEVER JOIN FREE WIFI!",
+      "url": "https://www.youtube.com/shorts/4FmqOi3VPwc",
+      "published": "2026-12-02T15:15:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "YOUR CAMERAS ARE WATCHING YOU",
+      "url": "https://www.youtube.com/shorts/2Be4F8AqnFU",
+      "published": "2026-12-01T20:45:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2589 - Bobby Lee",
+      "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
+      "published": "2026-12-01T18:00:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "WE HAVE 18 MONTHS LEFT...",
+      "url": "https://www.youtube.com/shorts/4CbQQ6dXxrA",
+      "published": "2026-12-01T15:00:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Travel Tuesday offers vacation deals ahead of the holidays",
+      "url": "https://www.cbsnews.com/news/travel-tuesday-vacation-discounts",
+      "published": "2026-12-01T14:05:40.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "Extended Interview: The Inspiring Story of a Quadriplegic Who Defied the Odds",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9111685/9111685_2026-11-30-185425.192.mp3?rssID=5945",
+      "published": "2026-11-30T18:49:53.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
+      "url": "https://www.youtube.com/watch?v=RYn8d5hmKgw",
+      "published": "2026-11-30T08:00:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "marketing"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "YOUR CHARGER IS SPYING ON YOU",
+      "url": "https://www.youtube.com/shorts/BN_Jcb_zF8w",
+      "published": "2026-11-27T19:45:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad",
+      "url": "https://www.youtube.com/watch?v=cf1n4m2TajQ",
+      "published": "2026-11-27T18:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-04T01:24:43.720Z"
+    }
+  ]
+}
