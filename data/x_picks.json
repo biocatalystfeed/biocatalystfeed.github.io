@@ -160,6 +160,26 @@
       "blurb": "Restoring measles elimination status depends on limiting non-medical school exemptions, though tighter mandates risk political backlash, the outlet reports.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2128534937666023590",
+      "linkedUrl": "https://www.biospace.com/drug-development/onos-epigenetic-alzheimers-drug-flunks-phase-2-but-will-move-on-to-pivotal-trial-anyway",
+      "postedAt": "2026-12-03",
+      "headline": "Ono's epigenetic Alzheimer's drug misses Phase 2 criteria but will advance to pivotal trial",
+      "blurb": "BioSpace reports Ono plans a Phase 3 study based on efficacy signals in subgroup analyses, despite the Japanese company's candidate missing its prespecified advancement criteria.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2128532854644592931",
+      "linkedUrl": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+      "postedAt": "2026-12-03",
+      "headline": "Biogen's lupus drug delivers mixed results in late-stage trials",
+      "blurb": "BioPharma Dive reports litifilimab missed in systemic lupus erythematosus but appeared effective in the cutaneous form, which analysts still see as a sizable market.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
