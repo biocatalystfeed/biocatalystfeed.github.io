@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-04T00:23:17.003Z",
+  "generated_at": "2026-12-04T02:24:09.395Z",
   "event_date": "2026-12-04",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -477,6 +477,37 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "x:https://x.com/neuralink/status/2128573152879927715",
+      "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
+      "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2128573152879927715",
+      "source_url": "https://x.com/neuralink/status/2128573152879927715",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://x.com/neuralink/status/2128573152879927715"
+    },
+    {
+      "id": "nih-reporter:11409024",
+      "headline": "RadBot: Next-Generation Drug Discovery for Environmental Stress Resistance Using Longevity Biology",
+      "blurb": "Ora Biomedical, Inc. received $299,783 in NIH funding (R43). Project start Sep 22.",
+      "source_url": "https://reporter.nih.gov/project-details/11409024",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-09-22",
+      "significance": 54,
+      "significance_rationale": "nih-grant 60; 73d old -6 = 54. NIH RePORTER project with a start date in the window. Topic tier 1 ×2.8 (longevity).",
+      "tier": 2,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "nih-reporter"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2128486238340419756",
       "headline": "GSK tests Shingrix in heart attack, stroke trial",
       "blurb": "The company has begun a Phase 3 study asking whether its shingles vaccine can also lower cardiovascular event risk, STAT reports. https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial/",
@@ -506,21 +537,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
-    },
-    {
-      "id": "nih-reporter:11409024",
-      "headline": "RadBot: Next-Generation Drug Discovery for Environmental Stress Resistance Using Longevity Biology",
-      "blurb": "Ora Biomedical, Inc. received $299,783 in NIH funding (R43). Project start Sep 22.",
-      "source_url": "https://reporter.nih.gov/project-details/11409024",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-09-22",
-      "significance": 54,
-      "significance_rationale": "nih-grant 60; 73d old -6 = 54. NIH RePORTER project with a start date in the window. Topic tier 1 ×2.8 (longevity).",
-      "tier": 2,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "nih-reporter"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
@@ -583,19 +599,20 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
-      "headline": "Welgemda receives FDA approval",
-      "blurb": "Indication not yet published. Ml Bio Solutions Inc, application NDA 220905, approved 2026-11-23.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-23",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 11d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
+      "id": "x:https://x.com/BioPharmaDive/status/2128544358547018067",
+      "headline": "Arrowhead details updated data for RNAi obesity drug",
+      "blurb": "Arrowhead is aiming at the large obesity and diabetes drug market by targeting patients who want higher-quality weight loss, BioPharma Dive reports. https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+      "source_url": "https://x.com/BioPharmaDive/status/2128544358547018067",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/"
     },
     {
       "id": "europepmc:MED:43128193",
@@ -613,19 +630,20 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
-      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
-      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-11-09",
-      "significance": 74,
-      "significance_rationale": "mhra-news 74; 25d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
+      "id": "x:https://x.com/EricTopol/status/2128569175190966306",
+      "headline": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
+      "blurb": "A Science piece argues that treating solid tumors with CAR T cells means engineering the surrounding tumor ecosystem, not only the cell itself. https://www.science.org/doi/10.1126/science.aem9861",
+      "source_url": "https://x.com/EricTopol/status/2128569175190966306",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "mhra"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/10.1126/science.aem9861"
     },
     {
       "id": "europepmc:MED:43130582",
@@ -641,6 +659,52 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "x:https://x.com/endpts/status/2128559222455717923",
+      "headline": "Four burning questions after Summit's positive global study",
+      "blurb": "Endpoints frames Summit's ivonescimab as a possible challenger to Keytruda, the incumbent immunotherapy, in solid tumors. https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
+      "source_url": "https://x.com/endpts/status/2128559222455717923",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-03",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/"
+    },
+    {
+      "id": "openfda-drugsfda:NDA220905:2026-11-23:ORIG:1",
+      "headline": "Welgemda receives FDA approval",
+      "blurb": "Indication not yet published. Ml Bio Solutions Inc, application NDA 220905, approved 2026-11-23.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220905",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-23",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 11d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
+      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
+      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-11-09",
+      "significance": 74,
+      "significance_rationale": "mhra-news 74; 25d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2128160969205694782",
@@ -675,20 +739,19 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2127847226173243694",
-      "headline": "PLCγ2 activity links TREM2 activation to the endocannabinoid system in human microglia",
-      "blurb": "Experiments in stem-cell-derived human microglia show how activating a receptor tied to Alzheimer's risk shifts lipid signaling, without raising prostaglandin production. https://www.science.org/doi/full/10.1126/scisignal.aee6142",
-      "source_url": "https://x.com/EricTopol/status/2127847226173243694",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "id": "nih-reporter:11388995",
+      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
+      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
+      "source_url": "https://reporter.nih.gov/project-details/11388995",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-11-15",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 19d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
       "tier": 3,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/full/10.1126/scisignal.aee6142"
+      "scout_source": "nih-reporter"
     },
     {
       "id": "bcf-articles:handshake-ai-wet-lab-data",
@@ -705,21 +768,6 @@
       "topic_weight": 1,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
-    },
-    {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 19d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -1082,22 +1130,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "x:https://x.com/BioPharmaDive/status/2128133006967574968",
-      "headline": "Icotyde, J&J's blockbuster hopeful, shows 'compelling' potential in Crohn's disease",
-      "blurb": "New study results suggest the oral pill could be about as effective as injectable biologics for the autoimmune condition, the outlet reports. https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/",
-      "source_url": "https://x.com/BioPharmaDive/status/2128133006967574968",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/johnson-jnj-icotyde-crohns-disease-study-results/876034/"
-    },
-    {
       "id": "bcf-papers:MED:43123170",
       "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
       "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
@@ -1113,22 +1145,6 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2128159343153725920",
-      "headline": "Muscle acidification links excessive exercise to senescence-associated phenotypes across organs",
-      "blurb": "A Cell Metabolism paper reports that muscle acidification connects very heavy exercise with senescence-like features appearing in other organs. https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00494-8",
-      "source_url": "https://x.com/EricTopol/status/2128159343153725920",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00494-8"
-    },
-    {
       "id": "medrxiv:10.64898/2026.11.27.26369095",
       "headline": "Identification of Adverse Childhood Experiences Predictors, using Machine Learning techniques",
       "blurb": "RF also showed the best sensitivity (0.65) and specificity (0.69). Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1142,22 +1158,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "x:https://x.com/biospace/status/2128194988710183277",
-      "headline": "Capricor CEO vows to 'keep going' after second rejection and 'unacceptable' FDA comms error",
-      "blurb": "On an investor call, the chief executive criticized the agency over a letter it wrongly described and said the company will pursue every available path for its Duchenne cell therapy. https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error",
-      "source_url": "https://x.com/biospace/status/2128194988710183277",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-02",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error"
     },
     {
       "id": "biorxiv:10.64898/2026.11.22.768079",
