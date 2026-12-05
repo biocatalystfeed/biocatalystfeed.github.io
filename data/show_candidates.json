@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T15:16:45.261Z",
+  "generated_at": "2026-12-05T01:17:11.192Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -319,6 +319,271 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Mark Rober Talks Finding the Balance Between Science and Fun",
+      "url": "https://www.youtube.com/watch?v=6_AU30nWYxU",
+      "published": "2026-12-04T21:45:25.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Mark Rober Puts Kids to the Test in New Netflix Competition Show",
+      "url": "https://www.youtube.com/watch?v=WD9Fm1o5Ir4",
+      "published": "2026-12-04T21:00:14.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "anything but that",
+      "url": "https://www.youtube.com/shorts/Wu_37nTmYlo",
+      "published": "2026-12-04T20:37:54.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Dad Bursts into Song on the Subway",
+      "url": "https://www.youtube.com/shorts/7nS1FFUg2Ko",
+      "published": "2026-12-04T20:00:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Stephen Root on Working on ‘GTA VI’",
+      "url": "https://www.youtube.com/shorts/yV2U7E7wSuE",
+      "published": "2026-12-04T19:01:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2592 - Taylor McMahon",
+      "url": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
+      "published": "2026-12-04T18:00:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Get Your Home in Shape for the Winter With These Steps",
+      "url": "https://www.youtube.com/watch?v=svGq5nA_WkU",
+      "published": "2026-12-04T17:30:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "SNL Star Ben Marshall Tried to Impress Jalen Brunson",
+      "url": "https://www.youtube.com/shorts/FUQ_mPqeO_k",
+      "published": "2026-12-04T17:30:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What to Know About the Role Genetics Plays in Common Pains",
+      "url": "https://www.youtube.com/watch?v=kg5l9tMMT6Q",
+      "published": "2026-12-04T17:30:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Stephen Root Talks ‘It’s Florida, Man’ and Voicing Brian in ‘GTA 6’",
+      "url": "https://www.youtube.com/watch?v=CQiZU8WH9HA",
+      "published": "2026-12-04T17:00:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "drug",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
+      "url": "https://www.youtube.com/watch?v=oYdKzT2lc8Y",
+      "published": "2026-12-04T17:00:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "How to watch the 2027 Golden Globes nominations",
+      "url": "https://www.cbsnews.com/news/2027-golden-globes-nominations-what-to-know",
+      "published": "2026-12-04T17:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Wife seeks details after husband went overboard on cruise",
+      "url": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard",
+      "published": "2026-12-04T16:30:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online",
+      "url": "https://www.youtube.com/watch?v=hAsFelk5oH8",
+      "published": "2026-12-04T16:30:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See Michael Fassbender as Joe Kennedy, Sr. in New Netflix Drama",
+      "url": "https://www.youtube.com/watch?v=95IAz76tIZk",
+      "published": "2026-12-04T16:00:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Shines Light on Merriest Main Street in Kennebunkport",
+      "url": "https://www.youtube.com/watch?v=UGku935UeGQ",
+      "published": "2026-12-04T15:45:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Video Shows Crocodile Attack Tourist Near Beach Resort in Mexico",
+      "url": "https://www.youtube.com/watch?v=d9-Gx1nY2FU",
+      "published": "2026-12-04T15:30:28.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T01:17:11.192Z"
     },
     {
       "show": "Today",
