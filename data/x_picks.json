@@ -149,6 +149,16 @@
       "headline": "Neuralink posted a video quoting a participant on regaining \"a sense of normalcy\"",
       "blurb": "The video post carried a participant's own words about life with the implant, and did not link a paper, trial record or regulator notice.",
       "kind": "other"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128911538345877722",
+      "linkedUrl": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
+      "postedAt": "2026-12-04",
+      "headline": "FDA approves Roche's Gazyva, a new treatment for systemic lupus",
+      "blurb": "STAT reports the clearance follows Phase 3 trial results for the B-cell targeted therapy in systemic lupus erythematosus.",
+      "kind": "approval",
+      "blurbSource": "page-description"
     }
   ]
 }
