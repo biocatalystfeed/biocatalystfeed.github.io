@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-05T06:23:42.184Z",
+  "generated_at": "2026-12-05T08:23:42.276Z",
   "event_date": "2026-12-05",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 1,
+      "fetched": 4,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -599,19 +599,19 @@
       "linked_url": "https://www.nature.com/articles/s44360-026-00223-w"
     },
     {
-      "id": "europepmc:MED:43135947",
-      "headline": "A Review on Artificial Intelligence in Nanomedicine: Optimizing Pharmaceutical Formulations and Drug Delivery",
-      "blurb": ": AI has significantly improved nanocarrier design, formulation optimization, drug-delivery performance prediction, and personalized therapy. Published in Drug development and industrial pharmacy.",
-      "source_url": "https://doi.org/10.1080/03639045.2026.2774977",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-04",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 11d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/biospace/status/2128914732476215446",
@@ -630,19 +630,19 @@
       "linked_url": "https://www.biospace.com/drug-development/brain-targets-have-been-activated-now-comes-the-tricky-part-for-rna-drugs-clinical-efficacy"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
+      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
+      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 11d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "source_name": "UK MHRA",
+      "published_at": "2026-11-09",
+      "significance": 74,
+      "significance_rationale": "mhra-news 74; 26d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/statnews/status/2128884548859543767",
@@ -661,19 +661,19 @@
       "linked_url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
-      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
-      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-11-09",
-      "significance": 74,
-      "significance_rationale": "mhra-news 74; 26d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
+      "id": "europepmc:MED:43135947",
+      "headline": "A Review on Artificial Intelligence in Nanomedicine: Optimizing Pharmaceutical Formulations and Drug Delivery",
+      "blurb": ": AI has significantly improved nanocarrier design, formulation optimization, drug-delivery performance prediction, and personalized therapy. Published in Drug development and industrial pharmacy.",
+      "source_url": "https://doi.org/10.1080/03639045.2026.2774977",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "mhra"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/statnews/status/2128929588898127978",
@@ -1220,19 +1220,19 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "bcf-papers:MED:43062005",
-      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
-      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
-      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
+      "headline": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+      "blurb": "Function-conditioned protein design maps a functional specification to a protein sequence. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.05134v1",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-20",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 15d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-03",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-papers"
+      "scout_source": "bcf-ai-discovery"
     }
   ]
 }
