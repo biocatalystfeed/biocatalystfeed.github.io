@@ -3,25 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "elonmusk",
-      "postUrl": "https://x.com/elonmusk/status/2128381821033279951",
-      "linkedUrl": "",
-      "postedAt": "2026-12-03",
-      "headline": "Elon Musk shared an Ashlee Vance post with the comment \"Neuralink story\"",
-      "blurb": "The quote post added only that short comment on a Neuralink-related story and did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2128564924003528997",
-      "linkedUrl": "https://www.biospace.com/drug-development/arrowheads-early-weight-loss-data-improves-on-zepbound-but-regulatory-bar-unclear",
-      "postedAt": "2026-12-03",
-      "headline": "Arrowhead's early weight loss data improves on Zepbound, but regulatory bar unclear",
-      "blurb": "BioSpace reports an early-stage trial of Arrowhead's RNAi candidate combined with Zepbound showed over double the 24-week weight loss of Zepbound alone.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2128569175190966306",
       "linkedUrl": "https://www.science.org/doi/10.1126/science.aem9861",
@@ -33,26 +14,6 @@
       "doi": "10.1126/science.aem9861"
     },
     {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2128544358547018067",
-      "linkedUrl": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-      "postedAt": "2026-12-03",
-      "headline": "Arrowhead details updated data for RNAi obesity drug",
-      "blurb": "Arrowhead is aiming at the large obesity and diabetes drug market by targeting patients who want higher-quality weight loss, BioPharma Dive reports.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2128559222455717923",
-      "linkedUrl": "https://endpoints.news/four-burning-questions-after-summits-positive-global-study/",
-      "postedAt": "2026-12-03",
-      "headline": "Four burning questions after Summit's positive global study",
-      "blurb": "Endpoints frames Summit's ivonescimab as a possible challenger to Keytruda, the incumbent immunotherapy, in solid tumors.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2128573152879927715",
       "linkedUrl": "",
@@ -60,25 +21,6 @@
       "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
       "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice.",
       "kind": "other"
-    },
-    {
-      "handle": "elonmusk",
-      "postUrl": "https://x.com/elonmusk/status/2128377390011191429",
-      "linkedUrl": "",
-      "postedAt": "2026-12-03",
-      "headline": "Elon Musk said the first Neuralink Blindsight implant is coming soon",
-      "blurb": "The X post quoted a Neuralink video and did not link a paper, trial record or regulator notice, and gave no timeline.",
-      "kind": "other"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2128532854644592931",
-      "linkedUrl": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-      "postedAt": "2026-12-03",
-      "headline": "Biogen's lupus drug delivers mixed results in late-stage trials",
-      "blurb": "BioPharma Dive reports litifilimab missed in systemic lupus erythematosus but appeared effective in the cutaneous form, which analysts still see as a sizable market.",
-      "kind": "other",
-      "blurbSource": "page-description"
     },
     {
       "handle": "EricTopol",
@@ -158,6 +100,26 @@
       "headline": "FDA approves Roche's Gazyva, a new treatment for systemic lupus",
       "blurb": "STAT reports the clearance follows Phase 3 trial results for the B-cell targeted therapy in systemic lupus erythematosus.",
       "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2128899882144477418",
+      "linkedUrl": "https://www.biospace.com/policy/almost-every-new-drug-approved-from-2010-24-had-nih-backing-report",
+      "postedAt": "2026-12-04",
+      "headline": "Almost every new drug approved from 2010-24 had NIH backing: report",
+      "blurb": "BioSpace reports a review found NIH funding behind nearly all newly approved drugs of 2010-24, pushing back on criticism that the agency's research spending is wasteful.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2129207162610016298",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/short-sleep-long-sleep-and-the-sweet-spot-in-between",
+      "postedAt": "2026-12-05",
+      "headline": "Short sleep, long sleep, and the sweet spot in between",
+      "blurb": "A Lifespan magazine essay looks at how much sleep adults need and what both too little and too much sleep may say about health.",
+      "kind": "other",
       "blurbSource": "page-description"
     }
   ]
