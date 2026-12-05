@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-05T10:23:54.183Z",
+  "generated_at": "2026-12-05T12:23:36.479Z",
   "event_date": "2026-12-05",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -446,6 +446,36 @@
       }
     },
     {
+      "id": "europepmc:MED:43140331",
+      "headline": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser",
+      "blurb": "Passing-Bablok and Bland-Altman analyses compared Cygnus pre- and post-classification with independent 200-cell manual differentials in 120 single-centre specimens. Published in International journal of laboratory hematology.",
+      "source_url": "https://doi.org/10.1111/ijlh.70298",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-05",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; in 0d +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Red_White_Blood_cells.jpg/500px-Red_White_Blood_cells.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Red_White_Blood_cells.jpg",
+        "credit": "Electron Microscopy Facility at The National Cancer Institute at Frederick (NCI-Frederick)",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Colored Scanning electron microscope (SEM) -picture: erythrocyte, thrombocyte, leukocyte (from left to right:)",
+        "width": 500,
+        "height": 326,
+        "hosting": "hotlink",
+        "type": "micrograph",
+        "relevance": 3,
+        "reason": "drug \"Leukocyte\"",
+        "provider": "commons"
+      }
+    },
+    {
       "id": "clinicaltrials-calendar:NCT07376382:2026-12-12",
       "headline": "Phase 3 SYS6010 study reaches primary completion Dec 12",
       "blurb": "CSPC Megalith is testing SYS6010 in a common form of lung cancer.",
@@ -568,6 +598,21 @@
       "linked_url": "https://x.com/neuralink/status/2128946731383759292"
     },
     {
+      "id": "europepmc:MED:43139873",
+      "headline": "The suns of Jupiter",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139873).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03526-w",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -581,6 +626,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "europepmc:MED:43139874",
+      "headline": "A rare runaway pulsar hurtles away from home",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139874).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03915-1",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -598,18 +658,18 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43132914",
-      "headline": "Author Correction: Multiplexed, precise genome engineering in monocots with twin prime editing systems",
-      "blurb": "Published 2026-12-03 in Nature biotechnology (MED 43132914).",
-      "source_url": "https://doi.org/10.1038/s41587-026-03400-0",
+      "id": "europepmc:MED:43139875",
+      "headline": "What the world's biggest AI research conference reveals about the future of the field",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139875).",
+      "source_url": "https://doi.org/10.1038/d41586-026-02726-8",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-04",
       "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 2 ×1.35 (prime editing).",
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "europepmc"
     },
     {
@@ -644,19 +704,20 @@
       "linked_url": "https://www.nature.com/articles/s44360-026-00223-w"
     },
     {
-      "id": "europepmc:MED:43135947",
-      "headline": "A Review on Artificial Intelligence in Nanomedicine: Optimizing Pharmaceutical Formulations and Drug Delivery",
-      "blurb": ": AI has significantly improved nanocarrier design, formulation optimization, drug-delivery performance prediction, and personalized therapy. Published in Drug development and industrial pharmacy.",
-      "source_url": "https://doi.org/10.1080/03639045.2026.2774977",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-04",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-01",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 4d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "x:https://x.com/biospace/status/2128914732476215446",
@@ -675,19 +736,20 @@
       "linked_url": "https://www.biospace.com/drug-development/brain-targets-have-been-activated-now-comes-the-tricky-part-for-rna-drugs-clinical-efficacy"
     },
     {
-      "id": "europepmc:MED:43132066",
-      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
-      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
-      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-01",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 4d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
+      "id": "bcf-articles:handshake-ai-wet-lab-data",
+      "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
+      "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
+      "source_url": "https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-11-29",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 6d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "x:https://x.com/statnews/status/2128884548859543767",
@@ -706,20 +768,19 @@
       "linked_url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/"
     },
     {
-      "id": "bcf-articles:viren-jain-brain-not-ram",
-      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
-      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
-      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 4d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
+      "id": "nih-reporter:11388995",
+      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
+      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
+      "source_url": "https://reporter.nih.gov/project-details/11388995",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-11-15",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 20d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "x:https://x.com/statnews/status/2128929588898127978",
@@ -738,20 +799,19 @@
       "linked_url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/"
     },
     {
-      "id": "bcf-articles:handshake-ai-wet-lab-data",
-      "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
-      "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
-      "source_url": "https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-11-29",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 6d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
+      "headline": "FDA sends Capricor, Inc. a complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical. Application BL 125842, letter date Nov 20.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
+      "source_type": "regulator",
+      "source_name": "FDA complete response letters (openFDA)",
+      "published_at": "2026-11-20",
+      "significance": 85,
+      "significance_rationale": "fda-crl 82; 15d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
+      "scout_source": "openfda-crl"
     },
     {
       "id": "x:https://x.com/elonmusk/status/2128377390011191429",
@@ -768,36 +828,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://x.com/elonmusk/status/2128377390011191429"
-    },
-    {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 20d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
-    },
-    {
-      "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
-      "headline": "FDA sends Capricor, Inc. a complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical. Application BL 125842, letter date Nov 20.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
-      "source_type": "regulator",
-      "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-11-20",
-      "significance": 85,
-      "significance_rationale": "fda-crl 82; 15d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-crl"
     },
     {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
@@ -1068,21 +1098,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
-    },
-    {
-      "id": "europepmc:MED:43132860",
-      "headline": "Editorial Expression of Concern: The prolyl isomerase Pin1 reveals a mechanism",
-      "blurb": "Published 2026-12-03 in Nature (MED 43132860).",
-      "source_url": "https://doi.org/10.1038/s41586-026-11476-6",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-03",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
