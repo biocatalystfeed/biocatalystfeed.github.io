@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:17:11.192Z",
+  "generated_at": "2026-12-05T15:53:53.791Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -94,6 +94,27 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker - #1185",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB9812538765.mp3",
+      "published": "2026-12-05T06:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "lifespan",
+        "longevity",
+        "brain",
+        "medical",
+        "patient",
+        "mental health"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-05T15:53:53.791Z"
+    },
     {
       "show": "The Drive",
       "tier": "A",
@@ -319,6 +340,36 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kids and Screen Time",
+      "url": "https://www.youtube.com/shorts/y0FCEC4q6Jc",
+      "published": "2026-12-05T13:00:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T15:53:53.791Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Sheinelle Jones Becomes Janet Jackson Backup Dancer in 2023",
+      "url": "https://www.youtube.com/watch?v=plH5T7NW7bE",
+      "published": "2026-12-05T10:00:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-05T15:53:53.791Z"
     },
     {
       "show": "Today",
