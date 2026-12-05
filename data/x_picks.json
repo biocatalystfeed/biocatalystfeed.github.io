@@ -120,6 +120,35 @@
       "blurb": "BioSpace reports that Biogen, Alnylam and Arrowhead now need to show their brain-targeting RNA therapies produce a definitive clinical effect as targets become easier to knock down.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2128858987504505207",
+      "linkedUrl": "https://www.nature.com/articles/s44360-026-00223-w",
+      "postedAt": "2026-12-04",
+      "headline": "Deep learning for kidney cancer screening using non-contrast CT",
+      "blurb": "Nature Health researchers trained an AI framework on 1,300 CT scans, then validated it in 3,999 participants, where it identified all kidney cancers at 93.4% specificity.",
+      "kind": "paper",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128929588898127978",
+      "linkedUrl": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+      "postedAt": "2026-12-04",
+      "headline": "Rhabdomyolysis: What's behind two recent marathoner deaths?",
+      "blurb": "STAT reports that researchers have new questions about the rare muscle condition rhabdomyolysis after two healthy athletes died.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2128946731383759292",
+      "linkedUrl": "",
+      "postedAt": "2026-12-04",
+      "headline": "Neuralink posted a video quoting a participant on regaining \"a sense of normalcy\"",
+      "blurb": "The video post carried a participant's own words about life with the implant, and did not link a paper, trial record or regulator notice.",
+      "kind": "other"
     }
   ]
 }
