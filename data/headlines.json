@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T14:22:00.401Z",
+  "generated_at": "2026-12-06T16:24:04.870Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 36,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -86,9 +86,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 9,
+      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
     },
     {
       "id": "bcf-ai-discovery",
@@ -535,21 +535,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43132066",
-      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
-      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
-      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-01",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 5d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "bcf-articles:viren-jain-brain-not-ram",
       "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
       "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
@@ -564,52 +549,6 @@
       "topic_weight": 1,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
-    },
-    {
-      "id": "europepmc:MED:43143305",
-      "headline": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan)",
-      "blurb": "Lurbinectedin demonstrated antitumor activity in pretreated small cell lung cancer (SCLC) and was approved in several countries. Published in Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer.",
-      "source_url": "https://doi.org/10.1016/j.jtho.2026.106248",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-05",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1 (lung cancer).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "bcf-articles:handshake-ai-wet-lab-data",
-      "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
-      "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
-      "source_url": "https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-11-29",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 7d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
-    },
-    {
-      "id": "europepmc:MED:43141258",
-      "headline": "Association of treatment-induced changes in NT-proBNP with clinical outcomes",
-      "blurb": "Treatment-induced relative changes in NT-proBNP showed nominally significant associations with cardiovascular death. Published in International journal of cardiology. Heart & vasculature.",
-      "source_url": "https://doi.org/10.1016/j.ijcha.2026.102048",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-26",
-      "significance": 63,
-      "significance_rationale": "paper-phase3 60; 10d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
     },
     {
       "id": "nih-reporter:11388995",
@@ -627,19 +566,20 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "europepmc:MED:43085467",
-      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
-      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
-      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-25",
-      "significance": 63,
-      "significance_rationale": "paper-phase3 60; 11d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
+      "id": "bcf-articles:handshake-ai-wet-lab-data",
+      "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
+      "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
+      "source_url": "https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-11-29",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 7d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -1203,6 +1143,21 @@
       "linked_url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/"
     },
     {
+      "id": "bcf-papers:MED:43106868",
+      "headline": "Paraptosis-related gene UQCRC1 downregulation in clear cell renal cell carcinoma: an integrated machine learning",
+      "blurb": "Published 2026-11-27 in Cytotechnology (MED 43106868).",
+      "source_url": "https://doi.org/10.1007/s10616-026-01131-3",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-27",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 9d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
+    },
+    {
       "id": "nih-reporter:11296981",
       "headline": "Gene therapy using Reelin fragments in mouse brain",
       "blurb": "Henry Ford Health + Michigan State University Health Sciences received $654,111 in NIH funding (R01). Project start Sep 30.",
@@ -1218,6 +1173,21 @@
       "scout_source": "nih-reporter"
     },
     {
+      "id": "bcf-papers:MED:43103247",
+      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
+      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
+      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-24",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
+    },
+    {
       "id": "sec-edgar:0001171843-26-007708",
       "headline": "XBiotech Inc. files an 8-K",
       "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001171843-26-007708.",
@@ -1231,6 +1201,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "bcf-papers:MED:43062005",
+      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
+      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
+      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-20",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 16d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA219929:2026-11-30:ORIG:1",
+      "headline": "FDA approves Nintedanib Esylate for adults with idiopathic pulmonary fibrosis (IPF)",
+      "blurb": "The FDA record is for adults with idiopathic pulmonary fibrosis (IPF). Breckenridge, application ANDA 219929, approved 2026-11-30.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219929",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-30",
+      "significance": 36,
+      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     }
   ]
 }
