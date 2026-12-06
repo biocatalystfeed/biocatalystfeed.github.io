@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T00:23:33.947Z",
+  "generated_at": "2026-12-06T02:23:20.925Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -661,22 +661,6 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "x:https://x.com/neuralink/status/2128573152879927715",
-      "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
-      "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2128573152879927715",
-      "source_url": "https://x.com/neuralink/status/2128573152879927715",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-03",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://x.com/neuralink/status/2128573152879927715"
-    },
-    {
       "id": "nih-reporter:11388995",
       "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
       "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
@@ -1203,6 +1187,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "x:https://x.com/endpts/status/2128902981038842149",
+      "headline": "New details on child's death in Capsida gene therapy trial",
+      "blurb": "Endpoints reports new NEJM findings describing fatal brain swelling after a brain-targeting gene therapy, raising questions for companies developing similar viral delivery approaches. https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+      "source_url": "https://x.com/endpts/status/2128902981038842149",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-04",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/"
     },
     {
       "id": "bcf-ai:hydrogen-1.0",
