@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T18:23:08.146Z",
+  "generated_at": "2026-12-06T20:22:57.404Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "401 from https://www.fda.gov/media/76860/download"
+      "status": "ok",
+      "fetched": 8,
+      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
     },
     {
       "id": "purple-book",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 36,
+      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
       "id": "clinicaltrials-calendar",
@@ -101,7 +101,7 @@
       "id": "nih-reporter",
       "enabled": true,
       "status": "ok",
-      "fetched": 14,
+      "fetched": 17,
       "note": "NIH RePORTER project search for titles matching gene therapy, cell therapy, monoclonal antibody, CRISPR, drug discovery with a project start from 2026-09-22 to 2026-12-06. Award amounts and activity codes are the API fields. Abstracts are not copied. The API is the public RePORTER service; project pages are linked."
     },
     {
@@ -114,9 +114,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+      "status": "ok",
+      "fetched": 10,
+      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
     },
     {
       "id": "nih-news",
@@ -475,19 +475,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 12d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 14d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "orange-book"
     },
     {
       "id": "clinicaltrials-calendar:NCT06151574:2026-12-10",
@@ -505,6 +505,21 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 12d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
       "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
       "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
@@ -518,6 +533,67 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
+    },
+    {
+      "id": "europepmc:MED:43132066",
+      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
+      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
+      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-01",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 5d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 66,
+      "significance_rationale": "nih-grant 60; 5d old +6 = 66. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
+      "id": "x:https://x.com/neuralink/status/2128946731383759292",
+      "headline": "Neuralink shares a participant's account of regaining a sense of normalcy",
+      "blurb": "The post quotes a participant describing how the implant affected daily life. It did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2128946731383759292",
+      "source_url": "https://x.com/neuralink/status/2128946731383759292",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-04",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://x.com/neuralink/status/2128946731383759292"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 66,
+      "significance_rationale": "nih-grant 60; 5d old +6 = 66. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "bcf-articles:viren-jain-brain-not-ram",
@@ -536,19 +612,19 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "nih-reporter:11388995",
-      "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
-      "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
-      "source_url": "https://reporter.nih.gov/project-details/11388995",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-11-15",
+      "id": "europepmc:MED:43141258",
+      "headline": "Association of treatment-induced changes in NT-proBNP with clinical outcomes",
+      "blurb": "Treatment-induced relative changes in NT-proBNP showed nominally significant associations with cardiovascular death. Published in International journal of cardiology. Heart & vasculature.",
+      "source_url": "https://doi.org/10.1016/j.ijcha.2026.102048",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-11-26",
       "significance": 63,
-      "significance_rationale": "nih-grant 60; 21d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "significance_rationale": "paper-phase3 60; 10d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
       "tier": 3,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
+      "scout_source": "europepmc"
     },
     {
       "id": "bcf-articles:handshake-ai-wet-lab-data",
@@ -565,6 +641,21 @@
       "topic_weight": 1,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
+    },
+    {
+      "id": "europepmc:MED:43085467",
+      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
+      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
+      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-11-25",
+      "significance": 63,
+      "significance_rationale": "paper-phase3 60; 11d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -762,6 +853,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-03",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; 3d old +6 = 76. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
+    },
+    {
       "id": "biorxiv:10.64898/2026.11.17.767355",
       "headline": "Longitudinal network analysis links multi-omics data with clinical outcomes in Parkinsons disease",
       "blurb": "Link biological processes and proteins to specific clinical domains of PD across repeated observations. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -837,6 +943,36 @@
       "scout_source": "nvidia-blog"
     },
     {
+      "id": "europepmc:MED:43143305",
+      "headline": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan)",
+      "blurb": "Lurbinectedin demonstrated antitumor activity in pretreated small cell lung cancer (SCLC) and was approved in several countries. Published in Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer.",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106248",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-05",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1 (lung cancer).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
+      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-11-23",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 13d old +3 = 73. FDA press release. Topic tier 3 ×1 (breast cancer).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
+    },
+    {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
@@ -850,6 +986,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-11-23",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 13d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
     },
     {
       "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
@@ -912,37 +1063,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "x:https://x.com/endpts/status/2128902981038842149",
-      "headline": "New details on child's death in Capsida gene therapy trial",
-      "blurb": "Endpoints reports new NEJM findings describing fatal brain swelling after a brain-targeting gene therapy, raising questions for companies developing similar viral delivery approaches. https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-      "source_url": "https://x.com/endpts/status/2128902981038842149",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.06.17.26355882",
-      "headline": "GA-SeqNet: Sequential Deep Learning for Predicting Geographic Atrophy Onset and Progression to Central Involvement",
-      "blurb": "GA-SeqNet-Central achieved a peak mean AUC of 0.885 {+/-} 0.136 at 4 years, compared with 0.597 {+/-} 0.200 at 2 years. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.06.17.26355882",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-01",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
       "id": "x:https://x.com/endpts/status/2128954006106231048",
       "headline": "FDA plans to revisit oversight and standards for mRNA vaccines",
       "blurb": "Endpoints reports the agency intends to tighten quality standards for mRNA vaccines as Merck and Moderna prepare to submit their cancer vaccine for approval. https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
@@ -959,19 +1079,19 @@
       "linked_url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/"
     },
     {
-      "id": "biorxiv:10.64898/2026.11.28.769850",
-      "headline": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
-      "blurb": "Protein-ligand recognition is governed by the mutual resolution of steric conflicts as protein and ligand establish compatible interactions within a shared binding environment. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769850",
+      "id": "medrxiv:10.64898/2026.06.17.26355882",
+      "headline": "GA-SeqNet: Sequential Deep Learning for Predicting Geographic Atrophy Onset and Progression to Central Involvement",
+      "blurb": "GA-SeqNet-Central achieved a peak mean AUC of 0.885 {+/-} 0.136 at 4 years, compared with 0.597 {+/-} 0.200 at 2 years. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.06.17.26355882",
       "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-11-30",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-01",
       "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "biorxiv"
+      "scout_source": "medrxiv"
     },
     {
       "id": "x:https://x.com/fwhealthtech/status/2128982647804473376",
@@ -990,6 +1110,21 @@
       "linked_url": "https://firstwordhealthtech.com/story/8525004"
     },
     {
+      "id": "biorxiv:10.64898/2026.11.28.769850",
+      "headline": "Physics-Guided Generative Modeling Reveals that Steric Conflict Resolution Drives Ligand Specificity and Induced-Fit Adaptation",
+      "blurb": "Protein-ligand recognition is governed by the mutual resolution of steric conflicts as protein and ligand establish compatible interactions within a shared binding environment. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769850",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-11-30",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
       "id": "bcf-ai:hydrogen-1.0",
       "headline": "Hydrogen-1.0 model release from Deep Principle",
       "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
@@ -1005,20 +1140,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128884548859543767",
-      "headline": "Jazz reports promising early data from rare epilepsy drug",
-      "blurb": "STAT reports Phase 1 results for Jazz's KCNT1-related epilepsy candidate showing a 96.9% drop in severe seizures, which the company called early promising data. https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/",
-      "source_url": "https://x.com/statnews/status/2128884548859543767",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "bcf-papers:MED:43103247",
+      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
+      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
+      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-24",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
@@ -1036,20 +1170,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128905101569917330",
-      "headline": "FDA approves first drug for primary CNS lymphoma",
-      "blurb": "STAT reports the agency cleared the first drug specifically indicated for primary central nervous system lymphoma, a rare and aggressive cancer. https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
-      "source_url": "https://x.com/statnews/status/2128905101569917330",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1 (narrow approval).",
-      "tier": 3,
+      "id": "bcf-papers:MED:43062005",
+      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
+      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
+      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-20",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 16d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05361v1",
@@ -1067,61 +1200,15 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/statnews/status/2128911538345877722",
-      "headline": "FDA approves Roche's Gazyva, a new treatment for systemic lupus",
-      "blurb": "STAT reports the clearance follows Phase 3 trial results for the B-cell targeted therapy in systemic lupus erythematosus. https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
-      "source_url": "https://x.com/statnews/status/2128911538345877722",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1 (narrow approval).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/"
-    },
-    {
-      "id": "bcf-papers:MED:43106868",
-      "headline": "Paraptosis-related gene UQCRC1 downregulation in clear cell renal cell carcinoma: an integrated machine learning",
-      "blurb": "Published 2026-11-27 in Cytotechnology (MED 43106868).",
-      "source_url": "https://doi.org/10.1007/s10616-026-01131-3",
+      "id": "bcf-papers:MED:43057534",
+      "headline": "Demoralization syndrome in hemodialysis patients: Development and validation",
+      "blurb": "Published 2026-11-19 in J Affect Disord (MED 43057534).",
+      "source_url": "https://doi.org/10.1016/j.jad.2026.122759",
       "source_type": "paper",
       "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-27",
+      "published_at": "2026-11-19",
       "significance": 59,
-      "significance_rationale": "paper-ai 56; 9d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "nih-reporter:11296981",
-      "headline": "Gene therapy using Reelin fragments in mouse brain",
-      "blurb": "Henry Ford Health + Michigan State University Health Sciences received $654,111 in NIH funding (R01). Project start Sep 30.",
-      "source_url": "https://reporter.nih.gov/project-details/11296981",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-09-30",
-      "significance": 54,
-      "significance_rationale": "nih-grant 60; 67d old -6 = 54. NIH RePORTER project with a start date in the window. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "nih-reporter"
-    },
-    {
-      "id": "bcf-papers:MED:43103247",
-      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
-      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
-      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-24",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
+      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -1140,51 +1227,6 @@
       "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "bcf-papers:MED:43062005",
-      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
-      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
-      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-20",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 16d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA219929:2026-11-30:ORIG:1",
-      "headline": "FDA approves Nintedanib Esylate for adults with idiopathic pulmonary fibrosis (IPF)",
-      "blurb": "The FDA record is for adults with idiopathic pulmonary fibrosis (IPF). Breckenridge, application ANDA 219929, approved 2026-11-30.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219929",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-30",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "sec-edgar:0001140361-26-045892",
-      "headline": "Viatris Inc reports a director or officer change",
-      "blurb": "Viatris Inc disclosed a director or officer change. Accession 0001140361-26-045892.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-27",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 9d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
-      "tier": 2,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
       "scout_source": "sec-edgar-8k"
     }
   ]
