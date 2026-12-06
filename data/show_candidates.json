@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:53:53.791Z",
+  "generated_at": "2026-12-06T00:29:09.529Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -340,6 +340,26 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "title": "AI vs. Encryption: Are We Entering the Post-Encryption Era? w/ Dave Friedberg | EP #319",
+      "url": "https://traffic.megaphone.fm/DVVTS1825260612.mp3",
+      "published": "2026-12-05T16:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "disease",
+        "medical",
+        "business",
+        "investor",
+        "bitcoin"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-06T00:29:09.529Z"
     },
     {
       "show": "Today",
