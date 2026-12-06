@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T16:24:04.870Z",
+  "generated_at": "2026-12-06T18:23:08.146Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/media/76860/download"
     },
     {
       "id": "purple-book",
@@ -114,9 +114,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "ok",
-      "fetched": 10,
-      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
       "id": "nih-news",
@@ -475,19 +475,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
       "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 14d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 12d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "clinicaltrials-calendar:NCT06151574:2026-12-10",
@@ -503,21 +503,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 12d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -777,21 +762,6 @@
       "scout_source": "federal-register-adcom"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-03",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; 3d old +6 = 76. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "biorxiv:10.64898/2026.11.17.767355",
       "headline": "Longitudinal network analysis links multi-omics data with clinical outcomes in Parkinsons disease",
       "blurb": "Link biological processes and proteins to specific clinical domains of PD across repeated observations. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -867,21 +837,6 @@
       "scout_source": "nvidia-blog"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
-      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 13d old +3 = 73. FDA press release. Topic tier 3 ×1 (breast cancer).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
@@ -895,21 +850,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 13d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
     },
     {
       "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
@@ -1231,6 +1171,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "sec-edgar:0001140361-26-045892",
+      "headline": "Viatris Inc reports a director or officer change",
+      "blurb": "Viatris Inc disclosed a director or officer change. Accession 0001140361-26-045892.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-27",
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 9d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
+      "tier": 2,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "sec-edgar-8k"
     }
   ]
 }
