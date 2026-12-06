@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T10:22:53.374Z",
+  "generated_at": "2026-12-06T12:24:17.240Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -583,18 +583,18 @@
       "linked_url": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest"
     },
     {
-      "id": "europepmc:MED:43140331",
-      "headline": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser",
-      "blurb": "Passing-Bablok and Bland-Altman analyses compared Cygnus pre- and post-classification with independent 200-cell manual differentials in 120 single-centre specimens. Published in International journal of laboratory hematology.",
-      "source_url": "https://doi.org/10.1111/ijlh.70298",
+      "id": "europepmc:MED:43132066",
+      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
+      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
+      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-12-05",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "published_at": "2026-12-01",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 5d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
       "scout_source": "europepmc"
     },
     {
@@ -614,18 +614,18 @@
       "linked_url": "https://www.nature.com/articles/s43587-026-01261-5"
     },
     {
-      "id": "europepmc:MED:43132066",
-      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
-      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
-      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
+      "id": "europepmc:MED:43140331",
+      "headline": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser",
+      "blurb": "Passing-Bablok and Bland-Altman analyses compared Cygnus pre- and post-classification with independent 200-cell manual differentials in 120 single-centre specimens. Published in International journal of laboratory hematology.",
+      "source_url": "https://doi.org/10.1111/ijlh.70298",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-12-01",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 5d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
+      "published_at": "2026-12-05",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "europepmc"
     },
     {
