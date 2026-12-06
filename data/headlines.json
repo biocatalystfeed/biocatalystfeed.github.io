@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T06:23:29.725Z",
+  "generated_at": "2026-12-06T08:23:51.490Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -537,19 +537,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43140331",
-      "headline": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser",
-      "blurb": "Passing-Bablok and Bland-Altman analyses compared Cygnus pre- and post-classification with independent 200-cell manual differentials in 120 single-centre specimens. Published in International journal of laboratory hematology.",
-      "source_url": "https://doi.org/10.1111/ijlh.70298",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
+      "id": "x:https://x.com/alzforum/status/2129018779799568885",
+      "headline": "Border macrophages clear amyloid-beta during rest in mice",
+      "blurb": "Alzforum reports a mouse study in Immunity where brain-vessel macrophages took up far more amyloid-beta than microglia, peaking in the circadian rest period and dependent on the Bmal1 clock gene. https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
+      "source_url": "https://x.com/alzforum/status/2129018779799568885",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-05",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "x",
+      "linked_url": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest"
     },
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
@@ -582,18 +583,18 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43132066",
-      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
-      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
-      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
+      "id": "europepmc:MED:43140331",
+      "headline": "Deep Learning-Enhanced Leukocyte Differential Analysis: Performance of the Cygnus Fully Automated Cell Morphology Analyser",
+      "blurb": "Passing-Bablok and Bland-Altman analyses compared Cygnus pre- and post-classification with independent 200-cell manual differentials in 120 single-centre specimens. Published in International journal of laboratory hematology.",
+      "source_url": "https://doi.org/10.1111/ijlh.70298",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-12-01",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 5d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
+      "published_at": "2026-12-05",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "europepmc"
     },
     {
@@ -613,20 +614,19 @@
       "linked_url": "https://www.nature.com/articles/s43587-026-01261-5"
     },
     {
-      "id": "bcf-articles:viren-jain-brain-not-ram",
-      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
-      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
-      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
+      "id": "europepmc:MED:43132066",
+      "headline": "Frailty-adjusted dosing versus standard dosing of ixazomib, lenalidomide and dexamethasone induction therapy for patients",
+      "blurb": "Five were as a result of lung infection (n=1 in the standard dosing group and n=4 in the frailty score-adjusted group) and one was due. Published in The Lancet. Haematology.",
+      "source_url": "https://doi.org/10.1016/s2352-3026(26)00276-0",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 5d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 5d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (frailty).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/neuralink/status/2128946731383759292",
@@ -645,15 +645,15 @@
       "linked_url": "https://x.com/neuralink/status/2128946731383759292"
     },
     {
-      "id": "bcf-articles:handshake-ai-wet-lab-data",
-      "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
-      "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
-      "source_url": "https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/",
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
       "source_type": "explainer",
       "source_name": "BioCat",
-      "published_at": "2026-11-29",
+      "published_at": "2026-12-01",
       "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 7d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
+      "significance_rationale": "bcf-explainer 58; 5d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -674,6 +674,22 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "bcf-articles:handshake-ai-wet-lab-data",
+      "headline": "Why AI models still struggle to read lab gels, plasmid maps and tissue slides",
+      "blurb": "On a Nov 9 Latent Space episode, Handshake AI's life sciences team walked through its VIALS benchmark and described how the company supplies wet-lab and expert data to AI labs. Here is what they said.",
+      "source_url": "https://biocat.ai/articles/2026/handshake-ai-wet-lab-data/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-11-29",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 7d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "nih-reporter:11388995",
@@ -1189,20 +1205,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/endpts/status/2128902981038842149",
-      "headline": "New details on child's death in Capsida gene therapy trial",
-      "blurb": "Endpoints reports new NEJM findings describing fatal brain swelling after a brain-targeting gene therapy, raising questions for companies developing similar viral delivery approaches. https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-      "source_url": "https://x.com/endpts/status/2128902981038842149",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "bcf-papers:MED:43103247",
+      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
+      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
+      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-24",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
@@ -1218,21 +1233,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-papers:MED:43103247",
-      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
-      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
-      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-24",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     }
   ]
 }
