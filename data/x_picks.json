@@ -131,6 +131,16 @@
       "blurb": "FirstWord reports a new release of Google's open medical AI model that could underpin agents drawing on a patient's history to carry out clinical tasks.",
       "kind": "model",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2129018779799568885",
+      "linkedUrl": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
+      "postedAt": "2026-12-05",
+      "headline": "Border macrophages clear amyloid-beta during rest in mice",
+      "blurb": "Alzforum reports a mouse study in Immunity where brain-vessel macrophages took up far more amyloid-beta than microglia, peaking in the circadian rest period and dependent on the Bmal1 clock gene.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
