@@ -3,27 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2128856110698479922",
-      "linkedUrl": "https://www.nature.com/articles/s43587-026-01261-5",
-      "postedAt": "2026-12-04",
-      "headline": "Exercise-derived vesicles improve memory in Alzheimer's mouse models",
-      "blurb": "Nature Aging researchers report that extracellular vesicles from exercised mice, carrying FNDC5/irisin, rescued memory deficits in Alzheimer's models; human serum showed exercise-linked irisin increases.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s43587-026-01261-5"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2128883968229392752",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/how-to-avoid-a-heart-attack-advances-in-measurement-and-medicines",
-      "postedAt": "2026-12-04",
-      "headline": "How to avoid a heart attack: advances in measurement and medicines",
-      "blurb": "A Lifespan magazine essay describes how current cardiovascular testing and medicines, alongside exercise and diet, are used to keep heart health younger than chronological age.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2128884548859543767",
       "linkedUrl": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/",
@@ -34,35 +13,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2128914732476215446",
-      "linkedUrl": "https://www.biospace.com/drug-development/brain-targets-have-been-activated-now-comes-the-tricky-part-for-rna-drugs-clinical-efficacy",
-      "postedAt": "2026-12-04",
-      "headline": "RNA drugs hit brain targets; clinical efficacy is the next test",
-      "blurb": "BioSpace reports that Biogen, Alnylam and Arrowhead now need to show their brain-targeting RNA therapies produce a definitive clinical effect as targets become easier to knock down.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2128858987504505207",
-      "linkedUrl": "https://www.nature.com/articles/s44360-026-00223-w",
-      "postedAt": "2026-12-04",
-      "headline": "Deep learning for kidney cancer screening using non-contrast CT",
-      "blurb": "Nature Health researchers trained an AI framework on 1,300 CT scans, then validated it in 3,999 participants, where it identified all kidney cancers at 93.4% specificity.",
-      "kind": "paper",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2128946731383759292",
-      "linkedUrl": "",
-      "postedAt": "2026-12-04",
-      "headline": "Neuralink posted a video quoting a participant on regaining \"a sense of normalcy\"",
-      "blurb": "The video post carried a participant's own words about life with the implant, and did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2128911538345877722",
       "linkedUrl": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
@@ -70,26 +20,6 @@
       "headline": "FDA approves Roche's Gazyva, a new treatment for systemic lupus",
       "blurb": "STAT reports the clearance follows Phase 3 trial results for the B-cell targeted therapy in systemic lupus erythematosus.",
       "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2128899882144477418",
-      "linkedUrl": "https://www.biospace.com/policy/almost-every-new-drug-approved-from-2010-24-had-nih-backing-report",
-      "postedAt": "2026-12-04",
-      "headline": "Almost every new drug approved from 2010-24 had NIH backing: report",
-      "blurb": "BioSpace reports a review found NIH funding behind nearly all newly approved drugs of 2010-24, pushing back on criticism that the agency's research spending is wasteful.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2129207162610016298",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/short-sleep-long-sleep-and-the-sweet-spot-in-between",
-      "postedAt": "2026-12-05",
-      "headline": "Short sleep, long sleep, and the sweet spot in between",
-      "blurb": "A Lifespan magazine essay looks at how much sleep adults need and what both too little and too much sleep may say about health.",
-      "kind": "other",
       "blurbSource": "page-description"
     },
     {
@@ -130,16 +60,6 @@
       "headline": "Google upgrades MedGemma to work with hospital records and clinical tools",
       "blurb": "FirstWord reports a new release of Google's open medical AI model that could underpin agents drawing on a patient's history to carry out clinical tasks.",
       "kind": "model",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2129018779799568885",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
-      "postedAt": "2026-12-05",
-      "headline": "Border macrophages clear amyloid-beta during rest in mice",
-      "blurb": "Alzforum reports a mouse study in Immunity where brain-vessel macrophages took up far more amyloid-beta than microglia, peaking in the circadian rest period and dependent on the Bmal1 clock gene.",
-      "kind": "other",
       "blurbSource": "page-description"
     }
   ]
