@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-06T08:23:51.490Z",
+  "generated_at": "2026-12-06T10:22:53.374Z",
   "event_date": "2026-12-06",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -537,22 +537,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "x:https://x.com/alzforum/status/2129018779799568885",
-      "headline": "Border macrophages clear amyloid-beta during rest in mice",
-      "blurb": "Alzforum reports a mouse study in Immunity where brain-vessel macrophages took up far more amyloid-beta than microglia, peaking in the circadian rest period and dependent on the Bmal1 clock gene. https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
-      "source_url": "https://x.com/alzforum/status/2129018779799568885",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-05",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest"
-    },
-    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -581,6 +565,22 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
+    },
+    {
+      "id": "x:https://x.com/alzforum/status/2129018779799568885",
+      "headline": "Border macrophages clear amyloid-beta during rest in mice",
+      "blurb": "Alzforum reports a mouse study in Immunity where brain-vessel macrophages took up far more amyloid-beta than microglia, peaking in the circadian rest period and dependent on the Bmal1 clock gene. https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
+      "source_url": "https://x.com/alzforum/status/2129018779799568885",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-05",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest"
     },
     {
       "id": "europepmc:MED:43140331",
