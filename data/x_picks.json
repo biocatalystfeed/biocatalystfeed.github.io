@@ -4,26 +4,6 @@
   "picks": [
     {
       "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2128569175190966306",
-      "linkedUrl": "https://www.science.org/doi/10.1126/science.aem9861",
-      "postedAt": "2026-12-03",
-      "headline": "Did CAR T cell therapies for blood cancer teach the wrong lesson?",
-      "blurb": "A Science piece argues that treating solid tumors with CAR T cells means engineering the surrounding tumor ecosystem, not only the cell itself.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/science.aem9861"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2128573152879927715",
-      "linkedUrl": "",
-      "postedAt": "2026-12-03",
-      "headline": "Neuralink shared a video of a PRIME Study participant living with ALS",
-      "blurb": "The post described the participant's own account of joining Neuralink's brain-computer interface clinical study, and did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
-      "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2128856110698479922",
       "linkedUrl": "https://www.nature.com/articles/s43587-026-01261-5",
       "postedAt": "2026-12-04",
@@ -74,16 +54,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128929588898127978",
-      "linkedUrl": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
-      "postedAt": "2026-12-04",
-      "headline": "Rhabdomyolysis: What's behind two recent marathoner deaths?",
-      "blurb": "STAT reports that researchers have new questions about the rare muscle condition rhabdomyolysis after two healthy athletes died.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2128946731383759292",
       "linkedUrl": "",
@@ -120,6 +90,46 @@
       "headline": "Short sleep, long sleep, and the sweet spot in between",
       "blurb": "A Lifespan magazine essay looks at how much sleep adults need and what both too little and too much sleep may say about health.",
       "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2128902981038842149",
+      "linkedUrl": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+      "postedAt": "2026-12-04",
+      "headline": "New details on child's death in Capsida gene therapy trial",
+      "blurb": "Endpoints reports new NEJM findings describing fatal brain swelling after a brain-targeting gene therapy, raising questions for companies developing similar viral delivery approaches.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2128954006106231048",
+      "linkedUrl": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
+      "postedAt": "2026-12-04",
+      "headline": "FDA plans to revisit oversight and standards for mRNA vaccines",
+      "blurb": "Endpoints reports the agency intends to tighten quality standards for mRNA vaccines as Merck and Moderna prepare to submit their cancer vaccine for approval.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2128905101569917330",
+      "linkedUrl": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
+      "postedAt": "2026-12-04",
+      "headline": "FDA approves first drug for primary CNS lymphoma",
+      "blurb": "STAT reports the agency cleared the first drug specifically indicated for primary central nervous system lymphoma, a rare and aggressive cancer.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "fwhealthtech",
+      "postUrl": "https://x.com/fwhealthtech/status/2128982647804473376",
+      "linkedUrl": "https://firstwordhealthtech.com/story/8525004",
+      "postedAt": "2026-12-04",
+      "headline": "Google upgrades MedGemma to work with hospital records and clinical tools",
+      "blurb": "FirstWord reports a new release of Google's open medical AI model that could underpin agents drawing on a patient's history to carry out clinical tasks.",
+      "kind": "model",
       "blurbSource": "page-description"
     }
   ]
