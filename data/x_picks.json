@@ -3,36 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128884548859543767",
-      "linkedUrl": "https://www.statnews.com/2026/12/04/jazz-pharmaceuticals-kcnt1-epilepsy-drug-phase-1-trial-results/",
-      "postedAt": "2026-12-04",
-      "headline": "Jazz reports promising early data from rare epilepsy drug",
-      "blurb": "STAT reports Phase 1 results for Jazz's KCNT1-related epilepsy candidate showing a 96.9% drop in severe seizures, which the company called early promising data.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128911538345877722",
-      "linkedUrl": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/",
-      "postedAt": "2026-12-04",
-      "headline": "FDA approves Roche's Gazyva, a new treatment for systemic lupus",
-      "blurb": "STAT reports the clearance follows Phase 3 trial results for the B-cell targeted therapy in systemic lupus erythematosus.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2128902981038842149",
-      "linkedUrl": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-      "postedAt": "2026-12-04",
-      "headline": "New details on child's death in Capsida gene therapy trial",
-      "blurb": "Endpoints reports new NEJM findings describing fatal brain swelling after a brain-targeting gene therapy, raising questions for companies developing similar viral delivery approaches.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "endpts",
       "postUrl": "https://x.com/endpts/status/2128954006106231048",
       "linkedUrl": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
@@ -40,16 +10,6 @@
       "headline": "FDA plans to revisit oversight and standards for mRNA vaccines",
       "blurb": "Endpoints reports the agency intends to tighten quality standards for mRNA vaccines as Merck and Moderna prepare to submit their cancer vaccine for approval.",
       "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2128905101569917330",
-      "linkedUrl": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/",
-      "postedAt": "2026-12-04",
-      "headline": "FDA approves first drug for primary CNS lymphoma",
-      "blurb": "STAT reports the agency cleared the first drug specifically indicated for primary central nervous system lymphoma, a rare and aggressive cancer.",
-      "kind": "approval",
       "blurbSource": "page-description"
     },
     {
@@ -61,6 +21,15 @@
       "blurb": "FirstWord reports a new release of Google's open medical AI model that could underpin agents drawing on a patient's history to carry out clinical tasks.",
       "kind": "model",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2128946731383759292",
+      "linkedUrl": "",
+      "postedAt": "2026-12-04",
+      "headline": "Neuralink shares a participant's account of regaining a sense of normalcy",
+      "blurb": "The post quotes a participant describing how the implant affected daily life. It did not link a paper, trial record or regulator notice.",
+      "kind": "other"
     }
   ]
 }
