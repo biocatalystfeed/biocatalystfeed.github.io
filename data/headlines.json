@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-07T02:23:21.496Z",
+  "generated_at": "2026-12-07T04:23:50.990Z",
   "event_date": "2026-12-07",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
+      "status": "error",
       "fetched": 0,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "note": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
     },
     {
       "id": "europepmc",
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 4,
+      "fetched": 6,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -581,15 +581,15 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "europepmc:MED:43141258",
-      "headline": "Association of treatment-induced changes in NT-proBNP with clinical outcomes",
-      "blurb": "Treatment-induced relative changes in NT-proBNP showed nominally significant associations with cardiovascular death. Published in International journal of cardiology. Heart & vasculature.",
-      "source_url": "https://doi.org/10.1016/j.ijcha.2026.102048",
+      "id": "europepmc:MED:43085467",
+      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
+      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
+      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-11-26",
+      "published_at": "2026-11-25",
       "significance": 63,
-      "significance_rationale": "paper-phase3 60; 11d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
+      "significance_rationale": "paper-phase3 60; 12d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
       "tier": 3,
       "topic_tier": 2,
       "topic_weight": 1.35,
@@ -609,21 +609,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "europepmc:MED:43085467",
-      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
-      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
-      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-25",
-      "significance": 63,
-      "significance_rationale": "paper-phase3 60; 12d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
     },
     {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
@@ -972,6 +957,21 @@
       "scout_source": "fda-press"
     },
     {
+      "id": "europepmc:MED:43139874",
+      "headline": "A rare runaway pulsar hurtles away from home",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139874).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03915-1",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
@@ -1108,10 +1108,10 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.06694v1",
-      "headline": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
-      "blurb": "Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.06694v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07744v1",
+      "headline": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+      "blurb": "Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.07744v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-04",
@@ -1138,10 +1138,10 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.06780v1",
-      "headline": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
-      "blurb": "Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by sparse evolutionary signals within large multiple sequence alignments. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.06780v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07752v1",
+      "headline": "EasyNanoDuo: gradient consensus for dual-objective protein design",
+      "blurb": "Multi-objective optimization is central to protein design. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.07752v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-04",
@@ -1183,15 +1183,15 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "bcf-papers:MED:43057534",
-      "headline": "Demoralization syndrome in hemodialysis patients: Development and validation",
-      "blurb": "Published 2026-11-19 in J Affect Disord (MED 43057534).",
-      "source_url": "https://doi.org/10.1016/j.jad.2026.122759",
+      "id": "bcf-papers:MED:43085266",
+      "headline": "Machine learning-based detection of trace-level radioactive materials in soil using unmanned vehicles",
+      "blurb": "Published 2026-11-20 in Appl Radiat Isot (MED 43085266).",
+      "source_url": "https://doi.org/10.1016/j.apradiso.2026.113135",
       "source_type": "paper",
       "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-19",
+      "published_at": "2026-11-20",
       "significance": 59,
-      "significance_rationale": "paper-ai 56; 18d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
