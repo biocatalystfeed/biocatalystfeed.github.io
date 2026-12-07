@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-07T18:25:46.130Z",
+  "generated_at": "2026-12-07T20:23:16.019Z",
   "event_date": "2026-12-07",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 36,
+      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
       "id": "clinicaltrials-calendar",
@@ -86,9 +86,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 9,
+      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
     },
     {
       "id": "bcf-ai-discovery",
@@ -482,6 +482,68 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "x:https://x.com/BioPharmaDive/status/2129990856279052370",
+      "headline": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment. https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "source_url": "https://x.com/BioPharmaDive/status/2129990856279052370",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT06806137:2026-12-14",
+      "headline": "Phase 3 Second study in chickenpox reaches primary completion Dec 14",
+      "blurb": "GlaxoSmithKline is testing second in chickenpox.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06806137",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-14",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "x:https://x.com/EricTopol/status/2129963266864795808",
+      "headline": "Rare variant analyses identify coronary artery disease susceptibility genes",
+      "blurb": "A genetic study of about 1.8 million people tied rare gene variants to coronary artery disease risk and pointed to HEATR5A and IFIH1 as possible therapeutic targets. https://www.nature.com/articles/s41588-026-02840-3",
+      "source_url": "https://x.com/EricTopol/status/2129963266864795808",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s41588-026-02840-3"
+    },
+    {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 13d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2129796283510432098",
       "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
       "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it. https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
@@ -498,19 +560,19 @@
       "linked_url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06806137:2026-12-14",
-      "headline": "Phase 3 Second study in chickenpox reaches primary completion Dec 14",
-      "blurb": "GlaxoSmithKline is testing second in chickenpox.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06806137",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-14",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 13d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/statnews/status/2129873627843584373",
@@ -529,19 +591,19 @@
       "linked_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/"
     },
     {
-      "id": "orange-book:022020:2026-12-07",
-      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
-      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
+      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
+      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
+      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
+      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
       "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-07",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
+      "source_name": "UK MHRA",
+      "published_at": "2026-11-09",
+      "significance": 74,
+      "significance_rationale": "mhra-news 74; 28d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/statnews/status/2129901763968823741",
@@ -558,36 +620,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/"
-    },
-    {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 13d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
-      "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
-      "source_url": "https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-11-09",
-      "significance": 74,
-      "significance_rationale": "mhra-news 74; 28d old 0 = 74. UK MHRA news item from the GOV.UK atom feed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "mhra"
     },
     {
       "id": "nih-reporter:11464932",
@@ -634,6 +666,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
+    },
+    {
+      "id": "europepmc:MED:43085467",
+      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
+      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
+      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-11-25",
+      "significance": 63,
+      "significance_rationale": "paper-phase3 60; 12d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -922,6 +969,36 @@
       "scout_source": "nvidia-blog"
     },
     {
+      "id": "purple-book:761274:interchangeable:2026-10-22",
+      "headline": "Purple Book: Yesafili is interchangeable with Eylea",
+      "blurb": "The Purple Book lists Yesafili as interchangeable with Eylea. BLA 761274, date Oct 22, Biocon Biologics Inc.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761274",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-10-22",
+      "significance": 74,
+      "significance_rationale": "purple-interchangeable 80; 46d old -6 = 74. Purple Book lists an interchangeability date in the report month. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
+    },
+    {
+      "id": "europepmc:MED:43144788",
+      "headline": "Patients' experiences of hypereosinophilic syndrome: in-trial interviews from the NATRON Phase 3 clinical trial",
+      "blurb": "Hypereosinophilic syndrome (HES) encompasses a group of rare disorders characterized by persistent hypereosinophilia resulting in organ dysfunction. Published in Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology.",
+      "source_url": "https://doi.org/10.1016/j.anai.2026.11.030",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-06",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
       "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
       "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
@@ -937,19 +1014,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "source_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-11-24",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 13d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "id": "europepmc:MED:43139873",
+      "headline": "The suns of Jupiter",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139873).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03526-w",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "deepmind"
+      "scout_source": "europepmc"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
@@ -965,6 +1042,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "europepmc:MED:43139874",
+      "headline": "A rare runaway pulsar hurtles away from home",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139874).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03915-1",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+      "blurb": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+      "source_url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-11-24",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 13d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "deepmind"
     },
     {
       "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
@@ -1087,19 +1194,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "sec-edgar:0001171843-26-007708",
-      "headline": "XBiotech Inc. files an 8-K",
-      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001171843-26-007708.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1626878/000117184326007708/0001171843-26-007708-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-25",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 12d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "id": "bcf-papers:MED:43103247",
+      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
+      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
+      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-24",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 13d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
       "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07752v1",
@@ -1117,19 +1224,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "sec-edgar:0001140361-26-045892",
-      "headline": "Viatris Inc reports a director or officer change",
-      "blurb": "Viatris Inc disclosed a director or officer change. Accession 0001140361-26-045892.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-27",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
+      "id": "bcf-papers:MED:43062005",
+      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
+      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
+      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-20",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 2,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "sec-edgar-8k"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
     }
   ]
 }
