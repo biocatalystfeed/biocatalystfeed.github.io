@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-07T20:23:16.019Z",
+  "generated_at": "2026-12-07T22:23:51.084Z",
   "event_date": "2026-12-07",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -984,21 +984,6 @@
       "scout_source": "purple-book"
     },
     {
-      "id": "europepmc:MED:43144788",
-      "headline": "Patients' experiences of hypereosinophilic syndrome: in-trial interviews from the NATRON Phase 3 clinical trial",
-      "blurb": "Hypereosinophilic syndrome (HES) encompasses a group of rare disorders characterized by persistent hypereosinophilia resulting in organ dysfunction. Published in Annals of allergy, asthma & immunology : official publication of the American College of Allergy, Asthma, & Immunology.",
-      "source_url": "https://doi.org/10.1016/j.anai.2026.11.030",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-06",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
       "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
       "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
@@ -1072,6 +1057,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
+    },
+    {
+      "id": "europepmc:MED:43139875",
+      "headline": "What the world's biggest AI research conference reveals about the future of the field",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139875).",
+      "source_url": "https://doi.org/10.1038/d41586-026-02726-8",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-04",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
