@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-07T14:24:15.738Z",
+  "generated_at": "2026-12-07T16:25:21.759Z",
   "event_date": "2026-12-07",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -467,6 +467,21 @@
       "label": "BioCat explainer"
     },
     {
+      "id": "clinicaltrials-calendar:NCT06430866:2026-12-14",
+      "headline": "Phase 3 ABP study reaches primary completion Dec 14",
+      "blurb": "Amgen is testing ABP in a common form of lung cancer.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06430866",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-14",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1 (lung cancer).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2129796283510432098",
       "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
       "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it. https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
@@ -483,15 +498,15 @@
       "linked_url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06430866:2026-12-14",
-      "headline": "Phase 3 ABP study reaches primary completion Dec 14",
-      "blurb": "Amgen is testing ABP in a common form of lung cancer.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06430866",
+      "id": "clinicaltrials-calendar:NCT06806137:2026-12-14",
+      "headline": "Phase 3 Second study in chickenpox reaches primary completion Dec 14",
+      "blurb": "GlaxoSmithKline is testing second in chickenpox.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06806137",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
       "published_at": "2026-12-14",
       "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1 (lung cancer).",
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -514,19 +529,19 @@
       "linked_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06806137:2026-12-14",
-      "headline": "Phase 3 Second study in chickenpox reaches primary completion Dec 14",
-      "blurb": "GlaxoSmithKline is testing second in chickenpox.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06806137",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-14",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "orange-book:022020:2026-12-07",
+      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
+      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-07",
+      "significance": 58,
+      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/statnews/status/2129901763968823741",
@@ -543,21 +558,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/"
-    },
-    {
-      "id": "orange-book:022020:2026-12-07",
-      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
-      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-07",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
     },
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
