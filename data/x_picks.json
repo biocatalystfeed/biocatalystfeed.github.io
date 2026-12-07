@@ -3,33 +3,14 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2128954006106231048",
-      "linkedUrl": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
-      "postedAt": "2026-12-04",
-      "headline": "FDA plans to revisit oversight and standards for mRNA vaccines",
-      "blurb": "Endpoints reports the agency intends to tighten quality standards for mRNA vaccines as Merck and Moderna prepare to submit their cancer vaccine for approval.",
-      "kind": "other",
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2129018779799568885",
+      "linkedUrl": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
+      "postedAt": "2026-12-05",
+      "headline": "Border-associated macrophages clear 11 times more amyloid-β than microglia during rest",
+      "blurb": "A mouse study in Immunity found the clock gene Bmal1 and the CD206 receptor drive this uptake, and deleting Bmal1 in these cells worsened amyloid buildup along brain vessels.",
+      "kind": "paper",
       "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2128982647804473376",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8525004",
-      "postedAt": "2026-12-04",
-      "headline": "Google upgrades MedGemma to work with hospital records and clinical tools",
-      "blurb": "FirstWord reports a new release of Google's open medical AI model that could underpin agents drawing on a patient's history to carry out clinical tasks.",
-      "kind": "model",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2128946731383759292",
-      "linkedUrl": "",
-      "postedAt": "2026-12-04",
-      "headline": "Neuralink shares a participant's account of regaining a sense of normalcy",
-      "blurb": "The post quotes a participant describing how the implant affected daily life. It did not link a paper, trial record or regulator notice.",
-      "kind": "other"
     }
   ]
 }
