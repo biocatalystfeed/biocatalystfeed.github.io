@@ -11,6 +11,26 @@
       "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2129901763968823741",
+      "linkedUrl": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
+      "postedAt": "2026-12-07",
+      "headline": "How much will AI change medical school?",
+      "blurb": "A former Harvard Medical School dean writes about the challenges and opportunities that artificial intelligence brings to medical education.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2129873627843584373",
+      "linkedUrl": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
+      "postedAt": "2026-12-07",
+      "headline": "Inside Ro and Weight Watchers: GLP-1 profits vs. patient care, clinicians say",
+      "blurb": "Current and former clinicians at two prominent GLP-1 telehealth companies say cost cutting and looser clinical standards have accompanied the push for profit.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
