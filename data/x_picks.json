@@ -3,13 +3,13 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2129018779799568885",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
-      "postedAt": "2026-12-05",
-      "headline": "Border-associated macrophages clear 11 times more amyloid-β than microglia during rest",
-      "blurb": "A mouse study in Immunity found the clock gene Bmal1 and the CD206 receptor drive this uptake, and deleting Bmal1 in these cells worsened amyloid buildup along brain vessels.",
-      "kind": "paper",
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2129796283510432098",
+      "linkedUrl": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+      "postedAt": "2026-12-07",
+      "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
+      "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it.",
+      "kind": "other",
       "blurbSource": "page-description"
     }
   ]
