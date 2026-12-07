@@ -1026,6 +1026,11 @@ export const SOURCES = [
     reason: "Disabled. evolutionaryscale.ai/blog/rss.xml returned 404. No official RSS confirmed. Not scraped.",
   },
   {
+    id: "retro-bio",
+    enabled: false,
+    reason: "Disabled. www.retro.bio/robots.txt allows / and disallows only PHP-like paths. No RSS or Atom feed was found: the blog page has no alternate feed link, and /feed, /rss.xml, /atom.xml, /blog/feed, and /blog/rss.xml returned 404. The sitemap is not a feed. The site is not scraped. retro.bio stays a linked host for X picks.",
+  },
+  {
     id: "nature-news",
     enabled: false,
     reason: "Disabled. Nature publishes an RSS file and robots.txt allows /nature.rss, but Springer Nature terms do not clearly allow a third party to aggregate headlines into another product.",

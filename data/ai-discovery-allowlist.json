@@ -183,6 +183,11 @@
         "handle": "InsilicoMed",
         "use_instead": "InSilicoMeds",
         "reason": "Dormant lookalike. Do not allowlist."
+      },
+      {
+        "handle": "RetroBio",
+        "use_instead": "RetroBio_",
+        "reason": "Unrelated account, a French blog. Not Retro Biosciences. Do not allowlist."
       }
     ],
     "handles_not_found": [
@@ -558,6 +563,14 @@
         "verified_on": "2026-11-29",
         "profile_url": "https://x.com/joinHandshakeAI",
         "notes": "Synced from the headlines X picks allowlist. X user id 2094688425412898816."
+      },
+      {
+        "handle": "RetroBio_",
+        "display_name": "Retro Biosciences",
+        "affiliation": "Retro Biosciences",
+        "verified_on": "2026-12-07",
+        "profile_url": "https://x.com/RetroBio_",
+        "notes": "Synced from the headlines X picks allowlist. X user id 1331291326998953984. Verified account. Bio links https://retro.bio."
       }
     ],
     "researcher_handles": [

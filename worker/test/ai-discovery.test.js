@@ -171,14 +171,19 @@ test("Gavin's allowlist encodes arXiv, labs, Hugging Face, and the verified X ha
   assert.match(added._katetolo.notes, /965992202605355009/);
   assert.match(added._katetolo.notes, /Works with Bryan Johnson on Immortals/);
   const handles = new Set(configRows.map((row) => row.handle));
-  for (const rejected of ["MetaAI", "InsilicoMed"]) assert.equal(handles.has(rejected), false);
-  assert.deepEqual(allowlist.x.rejected_lookalikes.map((row) => row.handle), ["MetaAI", "InsilicoMed"]);
+  for (const rejected of ["MetaAI", "InsilicoMed", "RetroBio"]) assert.equal(handles.has(rejected), false);
+  assert.deepEqual(allowlist.x.rejected_lookalikes.map((row) => row.handle), ["MetaAI", "InsilicoMed", "RetroBio"]);
   assert.deepEqual(allowlist.x.handles_not_found.map((row) => row.person), ["David Baker", "John Jumper", "Regina Barzilay"]);
   assert.equal(allowlist.labs.every((lab) => handles.has(lab.x_handle)), true);
   assert.equal(allowlist.x.org_accounts.every((account) => account.profile_url === `https://x.com/${account.handle}`), true);
   const picks = JSON.parse(readFileSync(new URL("scripts/headlines/x-allowlist.json", root), "utf8"));
   assert.deepEqual([...picks.handles].sort(), configRows.map((row) => row.handle).sort());
   assert.ok(configRows.some((row) => row.handle === "endpts" && /3460109487/.test(row.notes)));
+  const retro = added.RetroBio_;
+  assert.equal(retro.display_name, "Retro Biosciences");
+  assert.equal(retro.type, "org");
+  assert.equal(retro.profile_url, "https://x.com/RetroBio_");
+  assert.match(retro.notes, /1331291326998953984/);
   for (const host of ["endpoints.news", "endpts.com", "biospace.com", "statnews.com", "fiercebiotech.com", "biopharmadive.com", "spectrum.ieee.org", "alzforum.org", "brightfocus.org", "firstwordhealthtech.com"]) {
     assert.equal(picks.linkedHosts.includes(host), true, host);
   }

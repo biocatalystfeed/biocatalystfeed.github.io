@@ -14,7 +14,7 @@ import { nasaImage } from "../image-sources/nasa.mjs";
 import { openverseImage } from "../image-sources/openverse.mjs";
 import { IMAGE_SOURCES } from "../image-sources/terms.mjs";
 import { LOOKUP_ORDER, factsFromLabel, lookupIndication, summarizeClass, summarizeIndication } from "../indication.mjs";
-import { BIO_TOPIC } from "../lab-feeds.mjs";
+import { BIO_TOPIC, LAB_FEEDS } from "../lab-feeds.mjs";
 import { canonUrl, dedupeByCanonUrl, hostAllowed, xAccountHandle, xPickItems } from "../x-picks.mjs";
 import { ARTICLE_LABEL, ARTICLE_MAX_AGE_DAYS, articleCandidates, readFeed, withoutArticleDuplicates } from "../bcf-articles.mjs";
 import { loadApproved } from "../../articles/build.mjs";
@@ -1148,7 +1148,11 @@ test("tracked X account search matches names and handles", () => {
   assert.match(html, /id="tracked-accounts"/);
   assert.match(pageJs, /renderTrackedAccounts/);
   const live = accountsFromAllowlist(JSON.parse(fs.readFileSync(path.join(root, "data", "ai-discovery-allowlist.json"), "utf8")));
-  assert.equal(live.length, 63);
+  assert.equal(live.length, 64);
+  const retroAccount = live.find((row) => row.handle === "RetroBio_");
+  assert.equal(retroAccount.display_name, "Retro Biosciences");
+  assert.equal(retroAccount.href, "https://x.com/RetroBio_");
+  assert.equal(live.some((row) => row.handle === "RetroBio"), false);
   for (const handle of ["bryan_johnson", "_katetolo", "demishassabis"]) {
     const account = live.find((row) => row.handle === handle);
     assert.ok(account, handle);
@@ -1736,7 +1740,7 @@ test("Huberman Lab and Peter Diamandis accounts are allowed", () => {
 
 test("Latent Space is passive and Handshake AI accounts are allowed", () => {
   const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
-  assert.equal(allow.handles.length, 63);
+  assert.equal(allow.handles.length, 64);
   for (const handle of ["latentspacepod", "joinHandshakeAI", "GarrettLord"]) assert.ok(allow.handles.includes(handle), handle);
   for (const host of ["latent.space", "joinhandshake.com"]) assert.ok(allow.linkedHosts.includes(host), host);
   assert.equal(allow.linkedHosts.includes("handshake.ai"), false);
@@ -1827,6 +1831,48 @@ test("Latent Space is passive and Handshake AI accounts are allowed", () => {
   const placed = assignLead(page, {}, now);
   assert.equal(placed.items.slice(0, 4).some((item) => item.x_handle === "latentspacepod"), false);
   assert.notEqual(placed.items[0]?.x_handle, "latentspacepod");
+});
+
+test("Retro Biosciences is an ordinary linked host and the blog is not crawled", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  assert.ok(allow.handles.includes("RetroBio_"));
+  assert.equal(allow.handles.includes("RetroBio"), false);
+  assert.ok(allow.linkedHosts.includes("retro.bio"));
+  assert.equal(allow.passiveHandles.includes("RetroBio_"), false);
+  assert.equal(allow.firstPartyHandles.includes("RetroBio_"), false);
+  assert.equal(hostAllowed("https://retro.bio/"), true);
+  assert.equal(hostAllowed("https://www.retro.bio/blog"), true);
+  assert.equal(hostAllowed("https://www.retro.bio/blog/fundraise-2026"), true);
+  assert.equal(hostAllowed("https://notretro.bio/"), false);
+  const picked = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "RetroBio_",
+      postUrl: "https://x.com/RetroBio_/status/2129000000000000001",
+      linkedUrl: "https://www.retro.bio/blog/fundraise-2026",
+      postedAt: "2026-12-07",
+      headline: "Retro Biosciences posts a company update",
+      blurb: "The linked page is a post on the company site.",
+      kind: "other",
+      blurbSource: "page-description",
+    }],
+  });
+  assert.equal(picked.length, 1);
+  assert.equal(picked[0].x_handle, "retrobio_");
+  assert.equal(picked[0].rule, "x-pick");
+  assert.deepEqual(picked[0].adjustments, []);
+  assert.equal(picked[0].passive, undefined);
+  assert.equal(picked[0].deferTop, undefined);
+  assert.match(picked[0].linked_url, /^https:\/\/www\.retro\.bio\/blog\/fundraise-2026$/);
+  const now = new Date("2026-12-07T12:00:00.000Z");
+  const same = { significance: 58, published_at: picked[0].published_at, scout_source: "x", headline: picked[0].headline, blurb: picked[0].blurb, x_handle: "statnews" };
+  assert.equal(rankScore({ ...picked[0], significance: 58 }, now), rankScore(same, now));
+  const source = SOURCES.find((row) => row.id === "retro-bio");
+  assert.equal(source.enabled, false);
+  assert.match(source.reason, /not scraped/);
+  assert.match(source.reason, /robots\.txt allows/);
+  assert.equal(LAB_FEEDS.some((feed) => /retro\.bio/.test(feed.url)), false);
+  assert.equal(RULES.caps["retro-bio"], undefined);
 });
 
 test("approved BioCat explainers mix into headlines with a ranking boost", () => {
