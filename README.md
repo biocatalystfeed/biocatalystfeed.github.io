@@ -49,6 +49,7 @@ Disabled, with no fetch:
 - **ClinicalTrials.gov `/api/`.** robots.txt disallows it.
 - **arXiv RSS on export.arxiv.org.** `robots.txt` is `Disallow: /`. arXiv items still come through the Worker `/ai-discovery` endpoint.
 - **Anthropic, Meta AI, Arc Institute, Isomorphic Labs, EvolutionaryScale.** No official public RSS was confirmed (the usual feed URLs returned 404). Those sites are not scraped.
+- **Retro Biosciences blog.** `https://www.retro.bio/robots.txt` allows `/` and disallows only PHP-like paths. No official RSS or Atom feed was found (the usual feed URLs returned 404, and the blog page has no feed link). The site is not scraped. `retro.bio` is a linked host for X picks.
 - **Nature News, Science news, MIT Technology Review, New Scientist.** RSS files exist, but their copyright terms do not clearly allow headline aggregation.
 - **BBC health and science RSS.** The feeds exist and `robots.txt` allows the paths, but BBC limits RSS use to personal, non-commercial use.
 - **Reuters.** The outbound news RSS URL returned 404. No official public RSS was confirmed. Third-party Reuters feeds are not used.
