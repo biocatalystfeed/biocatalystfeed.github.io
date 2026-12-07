@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-07T00:24:07.515Z",
+  "generated_at": "2026-12-07T02:23:21.496Z",
   "event_date": "2026-12-07",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -384,21 +384,6 @@
       }
     },
     {
-      "id": "orange-book:022020:2026-12-07",
-      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
-      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-07",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
       "id": "clinicaltrials-calendar:NCT05757869:2026-12-08",
       "headline": "Phase 3 Milvexian study in atrial fibrillation reaches its primary completion Dec 8",
       "blurb": "Janssen Research is testing milvexian in atrial fibrillation.",
@@ -427,6 +412,21 @@
         "reason": "drug \"Milvexian\"",
         "provider": "commons"
       }
+    },
+    {
+      "id": "orange-book:022020:2026-12-07",
+      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
+      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-07",
+      "significance": 58,
+      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "bcf-articles:sinclair-er-100",
@@ -460,6 +460,21 @@
       }
     },
     {
+      "id": "clinicaltrials-calendar:NCT06430866:2026-12-14",
+      "headline": "Phase 3 ABP study reaches primary completion Dec 14",
+      "blurb": "Amgen is testing ABP in a common form of lung cancer.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06430866",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-14",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1 (lung cancer).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
+    },
+    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -475,15 +490,15 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06430866:2026-12-14",
-      "headline": "Phase 3 ABP study reaches primary completion Dec 14",
-      "blurb": "Amgen is testing ABP in a common form of lung cancer.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06430866",
+      "id": "clinicaltrials-calendar:NCT06806137:2026-12-14",
+      "headline": "Phase 3 Second study in chickenpox reaches primary completion Dec 14",
+      "blurb": "GlaxoSmithKline is testing second in chickenpox.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06806137",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
       "published_at": "2026-12-14",
       "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1 (lung cancer).",
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -503,21 +518,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT06806137:2026-12-14",
-      "headline": "Phase 3 Second study in chickenpox reaches primary completion Dec 14",
-      "blurb": "GlaxoSmithKline is testing second in chickenpox.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06806137",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-14",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "europepmc:MED:43132066",
@@ -550,20 +550,20 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "x:https://x.com/neuralink/status/2128946731383759292",
-      "headline": "Neuralink shares a participant's account of regaining a sense of normalcy",
-      "blurb": "The post quotes a participant describing how the implant affected daily life. It did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2128946731383759292",
-      "source_url": "https://x.com/neuralink/status/2128946731383759292",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
+      "published_at": "2026-12-01",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "significance_rationale": "bcf-explainer 58; 6d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://x.com/neuralink/status/2128946731383759292"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "nih-reporter:11663639",
@@ -579,22 +579,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
-    },
-    {
-      "id": "bcf-articles:viren-jain-brain-not-ram",
-      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
-      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
-      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 6d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
     },
     {
       "id": "europepmc:MED:43141258",
@@ -1048,6 +1032,22 @@
       "scout_source": "openai-news"
     },
     {
+      "id": "x:https://x.com/alzforum/status/2129018779799568885",
+      "headline": "Border-associated macrophages clear 11 times more amyloid-β than microglia during rest",
+      "blurb": "A mouse study in Immunity found the clock gene Bmal1 and the CD206 receptor drive this uptake, and deleting Bmal1 in these cells worsened amyloid buildup along brain vessels. https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
+      "source_url": "https://x.com/alzforum/status/2129018779799568885",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-05",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest"
+    },
+    {
       "id": "sec-edgar:0001213900-26-126942",
       "headline": "60 Degrees Pharmaceuticals, Inc. discloses bylaw or charter amendments in an 8-K",
       "blurb": "60 Degrees Pharmaceuticals, Inc. disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001213900-26-126942.",
@@ -1063,57 +1063,10 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "x:https://x.com/endpts/status/2128954006106231048",
-      "headline": "FDA plans to revisit oversight and standards for mRNA vaccines",
-      "blurb": "Endpoints reports the agency intends to tighten quality standards for mRNA vaccines as Merck and Moderna prepare to submit their cancer vaccine for approval. https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/",
-      "source_url": "https://x.com/endpts/status/2128954006106231048",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://endpoints.news/fda-plans-to-revisit-oversight-standards-for-mrna-vaccines/"
-    },
-    {
       "id": "biorxiv:10.64898/2026.11.28.769894",
       "headline": "Genomic hallucinations are largely absent in frontier large language models",
       "blurb": "Claude Opus 5.5 reached the highest score of all models (49%, compared with 23% for GPT-3.5 Turbo), converted 98% of Ensembl IDs to gene symbols. Posted on bioRxiv. Preprint, not peer-reviewed.",
       "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.28.769894",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-01",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
-      "id": "x:https://x.com/fwhealthtech/status/2128982647804473376",
-      "headline": "Google upgrades MedGemma to work with hospital records and clinical tools",
-      "blurb": "FirstWord reports a new release of Google's open medical AI model that could underpin agents drawing on a patient's history to carry out clinical tasks. https://firstwordhealthtech.com/story/8525004",
-      "source_url": "https://x.com/fwhealthtech/status/2128982647804473376",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-04",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://firstwordhealthtech.com/story/8525004"
-    },
-    {
-      "id": "biorxiv:10.64898/2026.11.29.769981",
-      "headline": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
-      "blurb": "Many phage design questions start from a genome of interest and one protein to change. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769981",
       "source_type": "paper",
       "source_name": "bioRxiv",
       "published_at": "2026-12-01",
@@ -1140,6 +1093,36 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
+      "id": "biorxiv:10.64898/2026.11.29.769981",
+      "headline": "CreatiPhage-Prot: Towards modular phage genome design with a fill-in-the-middle protein language model",
+      "blurb": "Many phage design questions start from a genome of interest and one protein to change. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.11.29.769981",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-01",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.06694v1",
+      "headline": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
+      "blurb": "Generative protein language models such as DPLM can exhibit degenerate collapse during generation, producing full sequences of repeats. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.06694v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-04",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "bcf-papers:MED:43103247",
       "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
       "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
@@ -1155,15 +1138,15 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05134v1",
-      "headline": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
-      "blurb": "Function-conditioned protein design maps a functional specification to a protein sequence. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.05134v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.06780v1",
+      "headline": "Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",
+      "blurb": "Accurately identifying alternative protein conformations remains a fundamental challenge, particularly when functionally relevant states are encoded by sparse evolutionary signals within large multiple sequence alignments. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.06780v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-03",
+      "published_at": "2026-12-04",
       "significance": 60,
-      "significance_rationale": "ai-preprint 54; 4d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -1185,19 +1168,19 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.05361v1",
-      "headline": "GPCRproc: Predicting ligand-dependent activation transition-state structures of G-Protein-Coupled-Receptors",
-      "blurb": "Biomolecular function depends on how rapidly they interconvert among the stable states during their interactions with other molecules, whose underlying mechanism is encoded in transition-state. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.05361v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-03",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 4d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "sec-edgar:0001171843-26-007708",
+      "headline": "XBiotech Inc. files an 8-K",
+      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001171843-26-007708.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1626878/000117184326007708/0001171843-26-007708-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-25",
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 12d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "bcf-papers:MED:43057534",
@@ -1213,21 +1196,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-papers"
-    },
-    {
-      "id": "sec-edgar:0001171843-26-007708",
-      "headline": "XBiotech Inc. files an 8-K",
-      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001171843-26-007708.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1626878/000117184326007708/0001171843-26-007708-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-25",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 12d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
     }
   ]
 }
