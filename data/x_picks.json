@@ -31,6 +31,27 @@
       "blurb": "Current and former clinicians at two prominent GLP-1 telehealth companies say cost cutting and looser clinical standards have accompanied the push for profit.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2129963266864795808",
+      "linkedUrl": "https://www.nature.com/articles/s41588-026-02840-3",
+      "postedAt": "2026-12-07",
+      "headline": "Rare variant analyses identify coronary artery disease susceptibility genes",
+      "blurb": "A genetic study of about 1.8 million people tied rare gene variants to coronary artery disease risk and pointed to HEATR5A and IFIH1 as possible therapeutic targets.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41588-026-02840-3"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2129990856279052370",
+      "linkedUrl": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "postedAt": "2026-12-07",
+      "headline": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
