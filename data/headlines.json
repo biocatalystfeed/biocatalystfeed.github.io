@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-07T06:23:51.855Z",
+  "generated_at": "2026-12-07T08:24:32.823Z",
   "event_date": "2026-12-07",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -94,7 +94,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 1,
+      "fetched": 6,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -414,19 +414,35 @@
       }
     },
     {
-      "id": "orange-book:022020:2026-12-07",
-      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
-      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
+      "id": "x:https://x.com/statnews/status/2129796283510432098",
+      "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
+      "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it. https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+      "source_url": "https://x.com/statnews/status/2129796283510432098",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-07",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/RhabdoUrine.JPG/960px-RhabdoUrine.JPG",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:RhabdoUrine.JPG",
+        "credit": "James Heilman, MD",
+        "licence": "CC BY-SA 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "alt": "A urine sample from a person with rhabdomyolysis",
+        "width": 960,
+        "height": 978,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Rhabdomyolysis\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "bcf-articles:sinclair-er-100",
@@ -442,22 +458,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
-      "label": "BioCat explainer",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Here_by_Norie_Sato_01%2C_Oct_16.jpg/960px-Here_by_Norie_Sato_01%2C_Oct_16.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Here_by_Norie_Sato_01%2C_Oct_16.jpg",
-        "credit": "An Errant Knight",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Part of Here by Norie Sato at the Gallivan Plaza station in Salt Lake City, Utah, October 2016",
-        "width": 960,
-        "height": 720,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "org \"Here\"",
-        "provider": "commons"
-      }
+      "label": "BioCat explainer"
+    },
+    {
+      "id": "orange-book:022020:2026-12-07",
+      "headline": "Protonix (NDA 022020): Orange Book last listed protection Dec 7",
+      "blurb": "Applicant listed as Wyeth Pharmaceuticals Llc. Last unexpired listing is patent 7544370*PED.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022020",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-07",
+      "significance": 58,
+      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "clinicaltrials-calendar:NCT06430866:2026-12-14",
@@ -957,22 +973,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "x:https://x.com/alzforum/status/2129018779799568885",
-      "headline": "Border-associated macrophages clear 11 times more amyloid-β than microglia during rest",
-      "blurb": "A mouse study in Immunity found the clock gene Bmal1 and the CD206 receptor drive this uptake, and deleting Bmal1 in these cells worsened amyloid buildup along brain vessels. https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest",
-      "source_url": "https://x.com/alzforum/status/2129018779799568885",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-05",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.alzforum.org/news/research-news/bams-clock-sweep-av-during-rest"
-    },
-    {
       "id": "sec-edgar:0001213900-26-126942",
       "headline": "60 Degrees Pharmaceuticals, Inc. discloses bylaw or charter amendments in an 8-K",
       "blurb": "60 Degrees Pharmaceuticals, Inc. disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001213900-26-126942.",
@@ -1033,6 +1033,21 @@
       "scout_source": "biorxiv"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07744v1",
+      "headline": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
+      "blurb": "Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.07744v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-04",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "bcf-papers:MED:43106868",
       "headline": "Paraptosis-related gene UQCRC1 downregulation in clear cell renal cell carcinoma: an integrated machine learning",
       "blurb": "Published 2026-11-27 in Cytotechnology (MED 43106868).",
@@ -1042,6 +1057,36 @@
       "published_at": "2026-11-27",
       "significance": 59,
       "significance_rationale": "paper-ai 56; 10d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07752v1",
+      "headline": "EasyNanoDuo: gradient consensus for dual-objective protein design",
+      "blurb": "Multi-objective optimization is central to protein design. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.07752v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-04",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "bcf-papers:MED:43103247",
+      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
+      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
+      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-24",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 13d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
       "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -1063,15 +1108,15 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "bcf-papers:MED:43103247",
-      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
-      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
-      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "id": "bcf-papers:MED:43062005",
+      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
+      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
+      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
       "source_type": "paper",
       "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-24",
+      "published_at": "2026-11-20",
       "significance": 59,
-      "significance_rationale": "paper-ai 56; 13d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
+      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -1091,21 +1136,6 @@
       "topic_tier": 4,
       "topic_weight": 0.7,
       "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "bcf-papers:MED:43062005",
-      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
-      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
-      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-20",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     }
   ]
 }
