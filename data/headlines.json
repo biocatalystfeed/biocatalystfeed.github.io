@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-08T12:23:16.817Z",
+  "generated_at": "2026-12-08T14:24:56.221Z",
   "event_date": "2026-12-08",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -406,6 +406,21 @@
       }
     },
     {
+      "id": "mhra:https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+      "headline": "New MHRA guideline on use of real world data external control arms in clinical",
+      "blurb": "MHRA has published a new guideline on the use of real world data to form.",
+      "source_url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-08",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
+    },
+    {
       "id": "medrxiv:10.64898/2026.12.02.26369278",
       "headline": "A Multimodal MRI Foundation Model Unifies Lifespan Brain Charts and Maps Clinical Deviations",
       "blurb": "Four of ten multimodal cohorts showed significant diffusion-derived deviation despite nonsignificant global volume deviation; combined structural-diffusion indices were significant in all ten. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -419,21 +434,6 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
-      "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
-      "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03817502",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-15",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "bcf-articles:sinclair-er-100",
@@ -450,6 +450,21 @@
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
+      "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
+      "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03817502",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-15",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "orange-book:209569:2026-12-20",
@@ -590,37 +605,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43146790",
-      "headline": "Setting new standards in consolidation therapy for Primary CNS Lymphoma",
-      "blurb": "Published 2026-12-07 in Neuro-oncology (MED 43146790).",
-      "source_url": "https://doi.org/10.1093/neuonc/noag301",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-07",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/BioPharmaDive/status/2129990856279052370",
-      "headline": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment. https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "source_url": "https://x.com/BioPharmaDive/status/2129990856279052370",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
-    },
-    {
       "id": "nih-reporter:11464932",
       "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
       "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
@@ -636,20 +620,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2129963266864795808",
-      "headline": "Rare variant analyses identify coronary artery disease susceptibility genes",
-      "blurb": "A genetic study of about 1.8 million people tied rare gene variants to coronary artery disease risk and pointed to HEATR5A and IFIH1 as possible therapeutic targets. https://www.nature.com/articles/s41588-026-02840-3",
-      "source_url": "https://x.com/EricTopol/status/2129963266864795808",
-      "source_type": "news",
-      "source_name": "X",
+      "id": "europepmc:MED:43146790",
+      "headline": "Setting new standards in consolidation therapy for Primary CNS Lymphoma",
+      "blurb": "Published 2026-12-07 in Neuro-oncology (MED 43146790).",
+      "source_url": "https://doi.org/10.1093/neuonc/noag301",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s41588-026-02840-3"
+      "scout_source": "europepmc"
     },
     {
       "id": "nih-reporter:11663639",
@@ -665,22 +648,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
-    },
-    {
-      "id": "x:https://x.com/NVIDIAHealth/status/2130067374363849006",
-      "headline": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
-      "blurb": "tmol is a GPU-native PyTorch library for the Rosetta force field, built for fast differentiable scoring and used as a reward in generative protein design. https://arxiv.org/abs/2611.21857",
-      "source_url": "https://x.com/NVIDIAHealth/status/2130067374363849006",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://arxiv.org/abs/2611.21857"
     },
     {
       "id": "bcf-articles:viren-jain-brain-not-ram",
@@ -699,22 +666,6 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "x:https://x.com/UWproteindesign/status/2130081657168519392",
-      "headline": "Researchers leverage AI protein design to create novel RNA structures",
-      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally. https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
-      "source_url": "https://x.com/UWproteindesign/status/2130081657168519392",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
-    },
-    {
       "id": "europepmc:MED:43085467",
       "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
       "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
@@ -728,22 +679,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/biospace/status/2130006928751210538",
-      "headline": "Denali details plans to file for Sanfilippo approval in 2027 after positive pivotal readout",
-      "blurb": "Denali’s enzyme replacement therapy reduced a key central nervous system biomarker in a pivotal Phase 1/2 trial and may compete with an approved Sanfilippo treatment. https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout",
-      "source_url": "https://x.com/biospace/status/2130006928751210538",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -761,6 +696,22 @@
       "scout_source": "openfda-crl"
     },
     {
+      "id": "x:https://x.com/BioPharmaDive/status/2129990856279052370",
+      "headline": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
+      "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment. https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+      "source_url": "https://x.com/BioPharmaDive/status/2129990856279052370",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
+    },
+    {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
       "headline": "Europe recommends AstraZeneca's Baxfendy for high blood pressure in adults",
       "blurb": "The European record covers treatment of hypertension in adults. Applicant AstraZeneca AB, product number EMEA/H/C/006597.",
@@ -776,19 +727,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10718v1",
-      "headline": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
-      "blurb": "Protein language models sit at one of two extremes in how they handle sequence context. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.10718v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/EricTopol/status/2129963266864795808",
+      "headline": "Rare variant analyses identify coronary artery disease susceptibility genes",
+      "blurb": "A genetic study of about 1.8 million people tied rare gene variants to coronary artery disease risk and pointed to HEATR5A and IFIH1 as possible therapeutic targets. https://www.nature.com/articles/s41588-026-02840-3",
+      "source_url": "https://x.com/EricTopol/status/2129963266864795808",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-07",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s41588-026-02840-3"
     },
     {
       "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
@@ -806,19 +758,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10870v1",
-      "headline": "BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design",
-      "blurb": "De novo drug design is a burgeoning frontier in AI for Science, where candidate molecules are typically optimized via computational predictions of protein--ligand binding affinities. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.10870v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/NVIDIAHealth/status/2130067374363849006",
+      "headline": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
+      "blurb": "tmol is a GPU-native PyTorch library for the Rosetta force field, built for fast differentiable scoring and used as a reward in generative protein design. https://arxiv.org/abs/2611.21857",
+      "source_url": "https://x.com/NVIDIAHealth/status/2130067374363849006",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-07",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://arxiv.org/abs/2611.21857"
     },
     {
       "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
@@ -836,19 +789,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.11198v1",
-      "headline": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
-      "blurb": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.11198v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/UWproteindesign/status/2130081657168519392",
+      "headline": "Researchers leverage AI protein design to create novel RNA structures",
+      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally. https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "source_url": "https://x.com/UWproteindesign/status/2130081657168519392",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-07",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
     },
     {
       "id": "bcf-articles:handshake-ai-wet-lab-data",
@@ -865,6 +819,22 @@
       "topic_weight": 1,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
+    },
+    {
+      "id": "x:https://x.com/_BrightFocus/status/2129998885539971127",
+      "headline": "Helping retinal cells “take out the garbage” could preserve vision in glaucoma",
+      "blurb": "A BrightFocus-supported study found that high eye pressure disrupts a cellular cleanup system in the retina, which can lead to damage in glaucoma. https://www.brightfocus.org/news/helping-retinal-cells-take-out-the-garbage-could-preserve-vision-in-glaucoma/",
+      "source_url": "https://x.com/_BrightFocus/status/2129998885539971127",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.brightfocus.org/news/helping-retinal-cells-take-out-the-garbage-could-preserve-vision-in-glaucoma/"
     },
     {
       "id": "openfda-crl:CRL_BLA761524_20261113.pdf",
@@ -927,19 +897,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
-      "headline": "MHRA investigation helps bring former councillor to justice over fraudulent Covid-19 testing lab",
-      "blurb": "Former councillor Faisal Shoukat has been sentenced to three years and 10 months in prison following a complex investigation uncovering serious failings at a Covid-19.",
-      "source_url": "https://www.gov.uk/government/news/mhra-investigation-helps-bring-former-councillor-to-justice-over-fraudulent-covid-19-testing-lab",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-04",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 4d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10718v1",
+      "headline": "HyProt: A Long-Context Hybrid Attention-SSM Protein Language Model and a Matched Comparison with Transformers",
+      "blurb": "Protein language models sit at one of two extremes in how they handle sequence context. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.10718v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-07",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "mhra"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "adcom:2026-18920:meeting",
@@ -957,6 +927,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10870v1",
+      "headline": "BDRL: Budget-Aware Dual-Fidelity Reinforcement Learning for De Novo Drug Design",
+      "blurb": "De novo drug design is a burgeoning frontier in AI for Science, where candidate molecules are typically optimized via computational predictions of protein--ligand binding affinities. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.10870v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-07",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
       "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
       "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
@@ -970,6 +955,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.11198v1",
+      "headline": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+      "blurb": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.11198v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-07",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "biorxiv:10.64898/2026.12.01.770668",
