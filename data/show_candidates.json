@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T02:29:53.055Z",
+  "generated_at": "2026-12-08T18:58:22.609Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -440,6 +440,272 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2593 - Dave Stewart",
+      "url": "https://www.youtube.com/watch?v=bS7CtHGEGjc",
+      "published": "2026-12-08T18:00:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tina Fey and Rachel Dratch Talk NBC 100, Friendship, More",
+      "url": "https://www.youtube.com/watch?v=mPZcURpJv1A",
+      "published": "2026-12-08T17:05:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Artemis III is Assembled",
+      "url": "https://www.youtube.com/shorts/dchR5SVxtBw",
+      "published": "2026-12-08T16:30:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Smucker’s Celebrates 100 Years of NBC",
+      "url": "https://www.youtube.com/watch?v=2MGkyRTN2Xg",
+      "published": "2026-12-08T16:23:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Get a Look at GE Vernova’s Innovators Play Land",
+      "url": "https://www.youtube.com/watch?v=2FZT5fBPxRc",
+      "published": "2026-12-08T16:00:25.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Bradley Whitford, Tom Blyth on ‘A Few Good Men’ Broadway Show",
+      "url": "https://www.youtube.com/watch?v=My2xApVecvI",
+      "published": "2026-12-08T15:03:40.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
+      "url": "https://www.youtube.com/watch?v=inrCS33XjFA",
+      "published": "2026-12-08T15:00:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘The White Lotus’ Season 4 to Return With Fan-Favorite Cast",
+      "url": "https://www.youtube.com/watch?v=myAWizeb_4I",
+      "published": "2026-12-08T15:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
+      "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling",
+      "published": "2026-12-08T14:50:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ruby Franke’s Children Urge Parole Board to Deny Release",
+      "url": "https://www.youtube.com/watch?v=GUm0DD26F_8",
+      "published": "2026-12-08T14:30:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Cincinnati Zoo Welcomes Baby Giraffe Named for a Music Star",
+      "url": "https://www.youtube.com/watch?v=gJD-R8OmJ-U",
+      "published": "2026-12-08T14:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘The Odyssey,’ Taylor Swift, ‘Beef,’ Score Golden Globe Nods",
+      "url": "https://www.youtube.com/watch?v=d0KV8K2dg10",
+      "published": "2026-12-08T13:48:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Cindy Crawford Opens Up About Loss of Son: ‘I’m Not Okay’",
+      "url": "https://www.youtube.com/watch?v=uGxFAbErjQg",
+      "published": "2026-12-08T13:30:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kennedy Center Honors Hosted at Different Venue For First Time",
+      "url": "https://www.youtube.com/watch?v=DtFvXMNc734",
+      "published": "2026-12-08T13:30:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See the Stunning First Images From NASA’s New Telescope",
+      "url": "https://www.youtube.com/watch?v=1tUcGbISQ7E",
+      "published": "2026-12-08T13:01:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Deep-Sea Vessel to Search for Malaysia Airlines Flight MH370",
+      "url": "https://www.youtube.com/watch?v=YloNsT_tVVo",
+      "published": "2026-12-08T12:47:42.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Microsoft Calls for Laws on ‘Most Dangerous’ AI Capabilities",
+      "url": "https://www.youtube.com/watch?v=EgpqVmScgYg",
+      "published": "2026-12-08T12:43:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T18:58:22.609Z"
     },
     {
       "show": "Today",
