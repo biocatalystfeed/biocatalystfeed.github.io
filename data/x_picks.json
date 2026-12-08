@@ -121,6 +121,36 @@
       "blurb": "A BrightFocus-supported study found that high eye pressure disrupts a cellular cleanup system in the retina, which can lead to damage in glaucoma.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "RLCscienceboss",
+      "postUrl": "https://x.com/RLCscienceboss/status/2129923416002293873",
+      "linkedUrl": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
+      "postedAt": "2026-12-07",
+      "headline": "Details about gene therapy death raise questions about brain-targeting approach",
+      "blurb": "Endpoints reported that a Capsida Biotherapeutics gene therapy became stuck in cells lining brain blood vessels, causing fatal swelling in a child, and that the company halted its brain therapies.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "joinHandshakeAI",
+      "postUrl": "https://x.com/joinHandshakeAI/status/2130089764808536086",
+      "linkedUrl": "https://joinhandshake.com/research/benchmarks/vials/",
+      "postedAt": "2026-12-07",
+      "headline": "ATLAS: Visual Life Sciences (VIALS) benchmark",
+      "blurb": "The benchmark tests how well AI models interpret the visual material that life-science professionals use in biopharma and drug-discovery workflows.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2130317587070517341",
+      "linkedUrl": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
+      "postedAt": "2026-12-08",
+      "headline": "Cogent’s mast cell drug bezuclastinib will need REMS, shares sink",
+      "blurb": "The FDA is requiring a risk evaluation and mitigation strategy for bezuclastinib in non-advanced systemic mastocytosis, likely delaying the Dec. 30 decision date.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
