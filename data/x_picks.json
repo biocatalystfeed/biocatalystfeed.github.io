@@ -81,6 +81,36 @@
       "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "NVIDIAHealth",
+      "postUrl": "https://x.com/NVIDIAHealth/status/2130067374363849006",
+      "linkedUrl": "https://arxiv.org/abs/2611.21857",
+      "postedAt": "2026-12-07",
+      "headline": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
+      "blurb": "tmol is a GPU-native PyTorch library for the Rosetta force field, built for fast differentiable scoring and used as a reward in generative protein design.",
+      "kind": "paper",
+      "blurbSource": "abstract"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2129961628275798100",
+      "linkedUrl": "https://www.biospace.com/drug-development/from-disease-silos-to-the-ckm-continuum-a-new-playbook-for-drug-development",
+      "postedAt": "2026-12-07",
+      "headline": "From disease silos to the CKM continuum: a new playbook for drug development",
+      "blurb": "Drug developers are adopting integrated strategies for overlapping cardiovascular, kidney and metabolic conditions, spanning biomarkers, endpoints and trials.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2130006928751210538",
+      "linkedUrl": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout",
+      "postedAt": "2026-12-07",
+      "headline": "Denali details plans to file for Sanfilippo approval in 2027 after positive pivotal readout",
+      "blurb": "Denali’s enzyme replacement therapy reduced a key central nervous system biomarker in a pivotal Phase 1/2 trial and may compete with an approved Sanfilippo treatment.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
