@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:50:31.119Z",
+  "generated_at": "2026-12-08T02:29:53.055Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -273,6 +273,24 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
+      "published": "2026-12-07T09:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.741,
+      "matched": [
+        "brain",
+        "cognition",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
       "show": "Modern Wisdom",
       "tier": "B",
       "title": "Red Rising: An Excessive Deep Dive With The Author - Pierce Brown - #1186",
@@ -309,7 +327,7 @@
     {
       "show": "Diary of a CEO",
       "tier": "A",
-      "title": "Neuroscientist Who Studies Luck: Unlucky People Walk Right Past Free Money! | Dr Tina Seelig",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
       "url": "https://www.youtube.com/watch?v=9UfsMYCzwuQ",
       "published": "2026-12-07T08:00:26.000Z",
       "score": 0.591,
@@ -375,6 +393,22 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Gayle King and family mourn loss of her son-in-law, Virgil A. Miller",
+      "url": "https://www.cbsnews.com/news/gayle-king-son-in-law-virgil-a-miller-obituary",
+      "published": "2026-12-07T17:29:00.000Z",
+      "score": 0.221,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.221,
+      "matched": [
+        "cancer"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
       "show": "Moonshots with Peter Diamandis",
       "tier": "B",
       "title": "Can AI Hack Everything? Inside Cybersecurity’s COVID Moment | EP #318",
@@ -406,6 +440,302 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Dylan Dreyer's Kids Not on Screens",
+      "url": "https://www.youtube.com/shorts/7reqWFQHld4",
+      "published": "2026-12-07T23:01:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Mindy Kaling Opens Up About Use of GLP-1, Health Journey",
+      "url": "https://www.youtube.com/watch?v=ex7gijWqxEI",
+      "published": "2026-12-07T22:00:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "glp-1",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kate Flannery Talks Memoir, Upcoming ‘The Office’ Reunion, More",
+      "url": "https://www.youtube.com/watch?v=XO-MUpjf86A",
+      "published": "2026-12-07T21:00:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Sylvester Stallone Chats With ‘I Play Rocky’ Star Anthony Ippolito",
+      "url": "https://www.youtube.com/watch?v=NApjNWUD7Zk",
+      "published": "2026-12-07T20:30:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Cameron Diaz Has Not Seen ‘The Holiday’ in 20 Years",
+      "url": "https://www.youtube.com/shorts/yLo5v6WsyXk",
+      "published": "2026-12-07T20:00:55.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jennifer Hudson Gets Pope Leo to Show a Little ‘R-E-S-P-E-C-T’",
+      "url": "https://www.youtube.com/watch?v=Gl-_fVblsIw",
+      "published": "2026-12-07T19:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kate Flannery Met Her Boyfriend During 'The Office': 'We Are The Real Life Jim And Pam'",
+      "url": "https://www.youtube.com/shorts/mFJHxF8x5KA",
+      "published": "2026-12-07T19:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "HOW TO MAKE YOUR OWN LUCK",
+      "url": "https://www.youtube.com/shorts/gLRs4ZThmnA",
+      "published": "2026-12-07T18:45:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Home Organization Tips to Stay Neat During the Holidays",
+      "url": "https://www.youtube.com/watch?v=HIyrABRFwzk",
+      "published": "2026-12-07T18:34:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Lily Collins to Play Audrey Hepburn in ‘Breakfast at Tiffany’s’ Movie",
+      "url": "https://www.youtube.com/watch?v=zYlYjNyeCFs",
+      "published": "2026-12-07T18:00:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Mindy Kaling Says Her GLP-1 Use is 'Actually About Health'",
+      "url": "https://www.youtube.com/shorts/Q8lD3pDv2zg",
+      "published": "2026-12-07T18:00:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "glp-1",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Celebrate TODAY’s 75th Anniversary With Special Coffee Sleeves",
+      "url": "https://www.youtube.com/watch?v=omnq0Kaagmc",
+      "published": "2026-12-07T18:00:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Cameron Diaz on ‘Bad Day,’ ‘Shrek 5’ and Skipping ‘The Holiday’",
+      "url": "https://www.youtube.com/watch?v=6LwthEijyQU",
+      "published": "2026-12-07T17:30:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Last-Minute Holiday Destinations: San Diego, Asheville, More",
+      "url": "https://www.youtube.com/watch?v=9ojKcMeKFYI",
+      "published": "2026-12-07T17:21:57.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Wall Street Begins 23-Hour Trading Day for Nasdaq, NYSE",
+      "url": "https://www.youtube.com/watch?v=FSteWkghxvE",
+      "published": "2026-12-07T17:15:04.000Z",
+      "score": 0,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "stock",
+        "wall street"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Shipping Deadlines, Prices and Tips You Need to Know",
+      "url": "https://www.youtube.com/watch?v=s8e2KLvBv8U",
+      "published": "2026-12-07T17:09:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "2027 Golden Globe nominees revealed. See the list.",
+      "url": "https://www.cbsnews.com/news/2027-golden-globe-nominees-revealed-see-the-list",
+      "published": "2026-12-07T16:04:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Tourist recalls Mexico crocodile attack: \"His eyeball was a foot from mine\"",
+      "url": "https://www.cbsnews.com/news/crocodile-attack-survivor-mexico-interview",
+      "published": "2026-12-07T15:58:56.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "What to know about the 2027 Golden Globes host, nominees, more",
+      "url": "https://www.cbsnews.com/news/2027-golden-globes-what-to-know",
+      "published": "2026-12-07T14:18:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-08T02:29:53.055Z"
     },
     {
       "show": "60 Minutes",
