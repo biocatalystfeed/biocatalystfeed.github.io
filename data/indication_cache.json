@@ -804,6 +804,31 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "ANDA219549": {
+      "indication": "clinically important hypotension resulting primarily from vasodilation in the setting of anesthesia",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
+    },
+    "ANDA216337": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
     }
   }
 }

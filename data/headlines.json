@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-08T06:24:20.619Z",
+  "generated_at": "2026-12-08T08:23:45.282Z",
   "event_date": "2026-12-08",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 253,
-      "note": "openFDA drugsfda applications with an approval dated 20260830 to 20261208, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (12 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 256,
+      "note": "openFDA drugsfda applications with an approval dated 20260830 to 20261208, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -86,15 +86,15 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 9,
+      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
     },
     {
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 4,
+      "fetched": 6,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -483,20 +483,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "x:https://x.com/neuralink/status/2130056273714696468",
-      "headline": "Neuralink shared what “telepathic” robot arm control feels like",
-      "blurb": "The X post did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2130056273714696468",
-      "source_url": "https://x.com/neuralink/status/2130056273714696468",
+      "id": "x:https://x.com/biospace/status/2129961628275798100",
+      "headline": "From disease silos to the CKM continuum: a new playbook for drug development",
+      "blurb": "Drug developers are adopting integrated strategies for overlapping cardiovascular, kidney and metabolic conditions, spanning biomarkers, endpoints and trials. https://www.biospace.com/drug-development/from-disease-silos-to-the-ckm-continuum-a-new-playbook-for-drug-development",
+      "source_url": "https://x.com/biospace/status/2129961628275798100",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-07",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
       "tier": 3,
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://x.com/neuralink/status/2130056273714696468"
+      "linked_url": "https://www.biospace.com/drug-development/from-disease-silos-to-the-ckm-continuum-a-new-playbook-for-drug-development"
     },
     {
       "id": "clinicaltrials-calendar:NCT06607627:2026-12-15",
@@ -512,6 +512,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "x:https://x.com/neuralink/status/2130056273714696468",
+      "headline": "Neuralink shared what “telepathic” robot arm control feels like",
+      "blurb": "The X post did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2130056273714696468",
+      "source_url": "https://x.com/neuralink/status/2130056273714696468",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://x.com/neuralink/status/2130056273714696468"
     },
     {
       "id": "orange-book:209569:2026-12-20",
@@ -621,10 +637,10 @@
       "scout_source": "mhra"
     },
     {
-      "id": "x:https://x.com/UWproteindesign/status/2130081657168519392",
-      "headline": "Researchers leverage AI protein design to create novel RNA structures",
-      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally. https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
-      "source_url": "https://x.com/UWproteindesign/status/2130081657168519392",
+      "id": "x:https://x.com/NVIDIAHealth/status/2130067374363849006",
+      "headline": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
+      "blurb": "tmol is a GPU-native PyTorch library for the Rosetta force field, built for fast differentiable scoring and used as a reward in generative protein design. https://arxiv.org/abs/2611.21857",
+      "source_url": "https://x.com/NVIDIAHealth/status/2130067374363849006",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-07",
@@ -634,38 +650,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10350v1",
-      "headline": "Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images",
-      "blurb": "Subcellular localization is fundamental to understanding protein function and identifying drug targets. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.10350v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-07",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2129796283510432098",
-      "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
-      "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it. https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
-      "source_url": "https://x.com/statnews/status/2129796283510432098",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/"
+      "linked_url": "https://arxiv.org/abs/2611.21857"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10718v1",
@@ -683,10 +668,10 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/statnews/status/2129873627843584373",
-      "headline": "Inside Ro and Weight Watchers: GLP-1 profits vs. patient care, clinicians say",
-      "blurb": "Current and former clinicians at two prominent GLP-1 telehealth companies say cost cutting and looser clinical standards have accompanied the push for profit. https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
-      "source_url": "https://x.com/statnews/status/2129873627843584373",
+      "id": "x:https://x.com/UWproteindesign/status/2130081657168519392",
+      "headline": "Researchers leverage AI protein design to create novel RNA structures",
+      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally. https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "source_url": "https://x.com/UWproteindesign/status/2130081657168519392",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-07",
@@ -696,7 +681,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/"
+      "linked_url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.10870v1",
@@ -714,10 +699,10 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "x:https://x.com/statnews/status/2129901763968823741",
-      "headline": "How much will AI change medical school?",
-      "blurb": "A former Harvard Medical School dean writes about the challenges and opportunities that artificial intelligence brings to medical education. https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
-      "source_url": "https://x.com/statnews/status/2129901763968823741",
+      "id": "x:https://x.com/biospace/status/2130006928751210538",
+      "headline": "Denali details plans to file for Sanfilippo approval in 2027 after positive pivotal readout",
+      "blurb": "Denali’s enzyme replacement therapy reduced a key central nervous system biomarker in a pivotal Phase 1/2 trial and may compete with an approved Sanfilippo treatment. https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout",
+      "source_url": "https://x.com/biospace/status/2130006928751210538",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-07",
@@ -727,7 +712,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/"
+      "linked_url": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.11198v1",
+      "headline": "Sheaf-Based Geometric Transport for Structure-Based Drug Design",
+      "blurb": "Structure-based drug design (SBDD) requires generative models that produce chemically plausible molecules while capturing the geometric constraints imposed by a target protein pocket. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.11198v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-07",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11464932",
@@ -1197,19 +1197,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "biorxiv:10.64898/2026.12.01.770242",
-      "headline": "Prediction of residue-level protein hydrogen exchange using a physics-informed graph neural network and characterization",
-      "blurb": "Indicate that intact-protein mHDX-MS provides faithful distribution-level energetic constraints but is inherently limited for residue-level supervision on its own because it does not resolve residue. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770242",
+      "id": "bcf-papers:MED:43103247",
+      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
+      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
+      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
       "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-02",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-24",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 14d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "biorxiv"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "medrxiv:10.64898/2026.11.18.26368388",
