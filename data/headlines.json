@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-08T00:22:56.870Z",
+  "generated_at": "2026-12-08T02:25:18.801Z",
   "event_date": "2026-12-08",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -59,7 +59,7 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 36,
+      "fetched": 35,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
@@ -86,9 +86,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "ok",
-      "fetched": 9,
-      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "bcf-ai-discovery",
@@ -452,19 +452,20 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
-      "headline": "Statement on Drug Safety Update for progestogen containing medicines",
-      "blurb": "The MHRA has issued a statement following updated safety advice for progestogen-containing medicines.",
-      "source_url": "https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
+      "id": "x:https://x.com/biospace/status/2129946527682465909",
+      "headline": "In vivo gene editing nears first FDA decision",
+      "blurb": "Intellia is awaiting an FDA decision on its in vivo CRISPR therapy for hereditary angioedema, and Beam and Scribe see in-body editing as a way to reach more patients. https://www.biospace.com/drug-development/in-vivo-gene-editing-nears-first-fda-decision-with-experts-touting-transformative-potential",
+      "source_url": "https://x.com/biospace/status/2129946527682465909",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-07",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (gene editing).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.biospace.com/drug-development/in-vivo-gene-editing-nears-first-fda-decision-with-experts-touting-transformative-potential"
     },
     {
       "id": "clinicaltrials-calendar:NCT05678673:2026-12-15",
@@ -482,19 +483,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 12d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "id": "x:https://x.com/neuralink/status/2130056273714696468",
+      "headline": "Neuralink shared what “telepathic” robot arm control feels like",
+      "blurb": "The X post did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2130056273714696468",
+      "source_url": "https://x.com/neuralink/status/2130056273714696468",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://x.com/neuralink/status/2130056273714696468"
     },
     {
       "id": "clinicaltrials-calendar:NCT06607627:2026-12-15",
@@ -510,6 +512,51 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+      "headline": "Statement on Drug Safety Update for progestogen containing medicines",
+      "blurb": "The MHRA has issued a statement following updated safety advice for progestogen-containing medicines.",
+      "source_url": "https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-07",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
+    },
+    {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 12d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
+      "id": "europepmc:MED:43146790",
+      "headline": "Setting new standards in consolidation therapy for Primary CNS Lymphoma",
+      "blurb": "Published 2026-12-07 in Neuro-oncology (MED 43146790).",
+      "source_url": "https://doi.org/10.1093/neuonc/noag301",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-07",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/BioPharmaDive/status/2129990856279052370",
@@ -574,6 +621,37 @@
       "scout_source": "mhra"
     },
     {
+      "id": "x:https://x.com/UWproteindesign/status/2130081657168519392",
+      "headline": "Researchers leverage AI protein design to create novel RNA structures",
+      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally. https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "source_url": "https://x.com/UWproteindesign/status/2130081657168519392",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/"
+    },
+    {
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 66,
+      "significance_rationale": "nih-grant 60; 7d old +6 = 66. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2129796283510432098",
       "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
       "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it. https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
@@ -590,10 +668,10 @@
       "linked_url": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/"
     },
     {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -621,19 +699,20 @@
       "linked_url": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
+      "id": "bcf-articles:viren-jain-brain-not-ram",
+      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
+      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
+      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
+      "source_type": "explainer",
+      "source_name": "BioCat",
       "published_at": "2026-12-01",
-      "significance": 66,
-      "significance_rationale": "nih-grant 60; 7d old +6 = 66. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "significance": 64,
+      "significance_rationale": "bcf-explainer 58; 7d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-articles",
+      "label": "BioCat explainer"
     },
     {
       "id": "x:https://x.com/statnews/status/2129901763968823741",
@@ -650,22 +729,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/"
-    },
-    {
-      "id": "bcf-articles:viren-jain-brain-not-ram",
-      "headline": "Google's Viren Jain says the brain is not RAM: what it knows lives in its wiring",
-      "blurb": "On Latent Space, the head of Google Research's connectomics team said the viral fruit fly brain map is not a brain upload, and argued that the next brain maps could point to drugs that work like GLP-1s. Here is what he said and what the public record shows.",
-      "source_url": "https://biocat.ai/articles/2026/viren-jain-brain-not-ram/",
-      "source_type": "explainer",
-      "source_name": "BioCat",
-      "published_at": "2026-12-01",
-      "significance": 64,
-      "significance_rationale": "bcf-explainer 58; 7d old +6 = 64. Published BioCat explainer. The headline is the article title and the blurb is its dek. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
     },
     {
       "id": "europepmc:MED:43085467",
@@ -954,10 +1017,10 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43139873",
-      "headline": "The suns of Jupiter",
-      "blurb": "Published 2026-12-04 in Nature (MED 43139873).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03526-w",
+      "id": "europepmc:MED:43139874",
+      "headline": "A rare runaway pulsar hurtles away from home",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139874).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03915-1",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-04",
@@ -984,10 +1047,10 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43139874",
-      "headline": "A rare runaway pulsar hurtles away from home",
-      "blurb": "Published 2026-12-04 in Nature (MED 43139874).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03915-1",
+      "id": "europepmc:MED:43139875",
+      "headline": "What the world's biggest AI research conference reveals about the future of the field",
+      "blurb": "Published 2026-12-04 in Nature (MED 43139875).",
+      "source_url": "https://doi.org/10.1038/d41586-026-02726-8",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-04",
@@ -1012,21 +1075,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "europepmc:MED:43139875",
-      "headline": "What the world's biggest AI research conference reveals about the future of the field",
-      "blurb": "Published 2026-12-04 in Nature (MED 43139875).",
-      "source_url": "https://doi.org/10.1038/d41586-026-02726-8",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-04",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 4d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
     },
     {
       "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
@@ -1149,25 +1197,25 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "bcf-papers:MED:43103247",
-      "headline": "Development of a machine learning model for prognosis of second primary lung cancer",
-      "blurb": "Published 2026-11-24 in Int J Med Inform (MED 43103247).",
-      "source_url": "https://doi.org/10.1016/j.ijmedinf.2026.106828",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.08478v1",
+      "headline": "SimpleFold2: Efficient Biomolecular Co-folding with Transformers",
+      "blurb": "Biomolecular co-folding models jointly predict the 3D atomic structure of systems where a protein interacts with other proteins, ligands, and nucleic acids. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.08478v1",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-24",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 14d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (lung cancer).",
-      "tier": 2,
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-05",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-papers"
+      "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07744v1",
-      "headline": "Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows",
-      "blurb": "Flexible-size generative models for structure-based molecular design allow size to adapt to the target objective, opening opportunities to out-of-distribution scientific discovery. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.07744v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.08281v1",
+      "headline": "GuideDock: Geometry-Guided Diffusion for Rigid Protein-Protein Docking",
+      "blurb": "As a result, they must jointly learn which binder-receptor regions are compatible and which rigid transformations realize that compatibility, often leading to unreliable sampling. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.08281v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-04",
@@ -1177,51 +1225,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-papers:MED:43062005",
-      "headline": "One-carbon metabolism-derived prognostic signature orchestrates reactive oxygen species redox homeostasis",
-      "blurb": "Published 2026-11-20 in Med Gas Res (MED 43062005).",
-      "source_url": "https://doi.org/10.4103/mgr.medgasres-d-26-00136",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-20",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 18d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.07752v1",
-      "headline": "EasyNanoDuo: gradient consensus for dual-objective protein design",
-      "blurb": "Multi-objective optimization is central to protein design. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.07752v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-04",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 4d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-papers:MED:43085266",
-      "headline": "Machine learning-based detection of trace-level radioactive materials in soil using unmanned vehicles",
-      "blurb": "Published 2026-11-20 in Appl Radiat Isot (MED 43085266).",
-      "source_url": "https://doi.org/10.1016/j.apradiso.2026.113135",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-20",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 18d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     }
   ]
 }
