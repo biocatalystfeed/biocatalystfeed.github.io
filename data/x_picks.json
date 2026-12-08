@@ -52,6 +52,35 @@
       "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2129946527682465909",
+      "linkedUrl": "https://www.biospace.com/drug-development/in-vivo-gene-editing-nears-first-fda-decision-with-experts-touting-transformative-potential",
+      "postedAt": "2026-12-07",
+      "headline": "In vivo gene editing nears first FDA decision",
+      "blurb": "Intellia is awaiting an FDA decision on its in vivo CRISPR therapy for hereditary angioedema, and Beam and Scribe see in-body editing as a way to reach more patients.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2130056273714696468",
+      "linkedUrl": "",
+      "postedAt": "2026-12-07",
+      "headline": "Neuralink shared what “telepathic” robot arm control feels like",
+      "blurb": "The X post did not link a paper, trial record or regulator notice.",
+      "kind": "other"
+    },
+    {
+      "handle": "UWproteindesign",
+      "postUrl": "https://x.com/UWproteindesign/status/2130081657168519392",
+      "linkedUrl": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
+      "postedAt": "2026-12-07",
+      "headline": "Researchers leverage AI protein design to create novel RNA structures",
+      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
