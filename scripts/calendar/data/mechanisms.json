@@ -1,0 +1,90 @@
+{
+  "note": "Curated drug-name lists for mechanism pages. A page is published only when at least 3 drug pages match. Matching is the name or INN only; trial titles are not used. KRAS, PROTAC, and CD19/BCMA CAR-T are omitted because this dataset has fewer than 3 named drugs in those classes. Teduglutide is GLP-2 and is not on the GLP-1 list. Deucravacitinib and zasocitinib are TYK2 inhibitors and are not on the JAK list. Abiraterone is not an androgen-receptor inhibitor and is not on that list.",
+  "classes": [
+    {
+      "slug": "glp-1-receptor-agonist",
+      "label": "GLP-1 receptor agonist",
+      "names": ["ecnoglutide", "orforglipron", "ozempic", "rybelsus", "semaglutide", "wegovy"]
+    },
+    {
+      "slug": "incretin-multi-agonist",
+      "label": "Incretin multi-agonist",
+      "names": ["mounjaro", "retatrutide", "tirzepatide", "zepbound"]
+    },
+    {
+      "slug": "btk-inhibitor",
+      "label": "BTK inhibitor",
+      "names": ["acalabrutinib", "ibrutinib", "remibrutinib", "rilzabrutinib", "zanubrutinib"]
+    },
+    {
+      "slug": "her2-targeted",
+      "label": "HER2-targeted",
+      "names": ["disitamab vedotin", "enhertu", "pertuzumab", "pyrotinib", "trastuzumab", "trastuzumab deruxtecan", "tucatinib", "tukysa", "zanidatamab", "zenocutuzumab", "zongertinib"]
+    },
+    {
+      "slug": "pd-1-pd-l1",
+      "label": "PD-1 and PD-L1",
+      "names": ["adebrelimab", "atezolizumab", "avelumab", "budigalimab", "cadonilimab", "camrelizumab", "cemiplimab", "cetrelimab", "dostarlimab", "durvalumab", "envafolimab", "ivonescimab", "nivolumab", "pembrolizumab", "penpulimab", "rilvegostomig", "serplulimab", "sintilimab", "tislelizumab", "toripalimab", "volrustomig", "zimberelimab"]
+    },
+    {
+      "slug": "egfr-targeted",
+      "label": "EGFR-targeted",
+      "names": ["amivantamab", "cetuximab", "furmonertinib", "osimertinib"]
+    },
+    {
+      "slug": "jak-inhibitor",
+      "label": "JAK inhibitor",
+      "names": ["jakafi", "momelotinib", "povorcitinib", "ritlecitinib", "ruxolitinib", "upadacitinib"]
+    },
+    {
+      "slug": "sglt2-inhibitor",
+      "label": "SGLT2 inhibitor",
+      "names": ["dapagliflozin", "empagliflozin", "sotagliflozin"]
+    },
+    {
+      "slug": "parp-inhibitor",
+      "label": "PARP inhibitor",
+      "names": ["fluzoparib", "fuzuloparib", "niraparib", "olaparib", "talazoparib"]
+    },
+    {
+      "slug": "cdk4-6-inhibitor",
+      "label": "CDK4/6 inhibitor",
+      "names": ["abemaciclib", "dalpiciclib", "palbociclib", "ribociclib"]
+    },
+    {
+      "slug": "vegfr-inhibitor",
+      "label": "VEGFR inhibitor",
+      "names": ["anlotinib", "axitinib", "cabozantinib", "fruquintinib", "lenvatinib", "pazopanib", "regorafenib", "rivoceranib", "sorafenib", "sunitinib"]
+    },
+    {
+      "slug": "alk-inhibitor",
+      "label": "ALK inhibitor",
+      "names": ["alectinib", "crizotinib", "lorlatanib", "lorlatinib"]
+    },
+    {
+      "slug": "mek-inhibitor",
+      "label": "MEK inhibitor",
+      "names": ["binimetinib", "trametinib", "tunlametinib"]
+    },
+    {
+      "slug": "met-inhibitor",
+      "label": "MET inhibitor",
+      "names": ["glumetinib", "savolitinib", "vebreltinib"]
+    },
+    {
+      "slug": "pi3k-inhibitor",
+      "label": "PI3K inhibitor",
+      "names": ["alpelisib", "leniolisib", "roginolisib", "tenalisib"]
+    },
+    {
+      "slug": "trop2-targeted",
+      "label": "TROP2-targeted",
+      "names": ["dato-dxd", "datopotamab deruxtecan", "sacituzumab govitecan", "sacituzumab tirumotecan"]
+    },
+    {
+      "slug": "androgen-receptor-inhibitor",
+      "label": "Androgen receptor inhibitor",
+      "names": ["apalutamide", "enzalutamide"]
+    }
+  ]
+}

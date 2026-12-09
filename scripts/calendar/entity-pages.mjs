@@ -1,4 +1,4 @@
-// Sponsor, modality, and "alternatives to" pages for the calendar entity pipeline.
+// Sponsor, modality, mechanism, and "alternatives to" pages for the calendar entity pipeline.
 //
 // Inputs are records already published on /calendar/ (trial rows, drug pages, company
 // pages, disease-area matchers). Nothing is fetched. Modality is read from the drug
@@ -18,9 +18,13 @@
 //   lung cancer (all), vaccines, bacterial infections, pain, rare metabolic,
 //   anxiety and PTSD) because they are not one indication. No page when modality
 //   is unclassified.
+// - Mechanism: at least 3 drug pages whose names match a curated list
+//   (scripts/calendar/data/mechanisms.json). Matching is the drug name or INN
+//   only. A class with fewer matches is omitted. Trial titles are not used.
 
 import { areasForText, compileAreas } from "./areas.mjs";
 import { cleanDrugNames, drugSlug, isPlaceholderDrug } from "./drug-names.mjs";
+import { loadMechanismCatalog, planMechanisms } from "./mechanisms.mjs";
 
 export const SITE = "https://biocat.ai";
 
@@ -28,7 +32,10 @@ export const THRESHOLDS = {
   minSponsorTrials: 2,
   minSponsorContext: 1,
   minModalityDrugs: 4,
+  minMechanismDrugs: 3,
   minAlternativeOthers: 2,
+  maxMechanismCompanies: 8,
+  maxMechanismReadouts: 6,
   maxTableRows: 80,
   maxDrugsOnPage: 40,
   maxAreasOnPage: 12,
@@ -454,6 +461,24 @@ export function planEntities(input) {
   }
   alternatives.sort((a, b) => a.name.localeCompare(b.name));
 
+  const catalog = input.mechanisms === undefined ? loadMechanismCatalog() : input.mechanisms;
+  const mechanismPlan = planMechanisms({
+    drugs: [...drugsBySlug.values()],
+    trials,
+    fda: input.regulatory || fda,
+    today: input.today || "",
+    months: input.months,
+    companies,
+    catalog,
+    minDrugs: THRESHOLDS.minMechanismDrugs,
+  });
+  for (const modality of modalities) {
+    modality.mechanisms = mechanismPlan.pages.flatMap((page) => {
+      const count = page.drugs.filter((drug) => drug.modality === modality.id).length;
+      return count ? [{ slug: page.slug, label: page.label, count }] : [];
+    }).sort((a, b) => a.label.localeCompare(b.label));
+  }
+
   const companyLinks = new Map();
   for (const company of companies) {
     const rows = trials.filter((trial) => trial.ticker === company.ticker);
@@ -473,7 +498,8 @@ export function planEntities(input) {
     if (drug.junk) continue;
     const modality = drug.modalityPage ? modalityById.get(drug.modality) : null;
     const alternative = altSections.has(drug.slug);
-    if (modality || alternative) drugLinks.set(drug.slug, { name: drug.name, modality, alternative });
+    const mechanisms = mechanismPlan.bySlug.get(drug.slug) || [];
+    if (modality || alternative || mechanisms.length) drugLinks.set(drug.slug, { name: drug.name, modality, alternative, mechanisms });
   }
 
   const conditionLinks = new Map();
@@ -488,7 +514,7 @@ export function planEntities(input) {
     if (sponsors.length || mods.length) conditionLinks.set(slug, { name, sponsors, modalities: mods.slice(0, THRESHOLDS.maxLinkMods) });
   }
 
-  return { sponsors: sponsorPages, modalities, alternatives, companyLinks, drugLinks, conditionLinks };
+  return { sponsors: sponsorPages, modalities, mechanisms: mechanismPlan.pages, alternatives, companyLinks, drugLinks, conditionLinks };
 }
 
 function topNames(names, limit) {
@@ -589,6 +615,15 @@ export function extractSections(html) {
   return { trials, fda };
 }
 
+export function extractFdaEvents(html) {
+  const events = [];
+  for (const row of String(html).match(/<tr[\s\S]*?<\/tr>/gi) || []) {
+    const event = parseFdaRow(row);
+    if (event) events.push(event);
+  }
+  return events;
+}
+
 function nav(depth) {
   const up = "../".repeat(depth);
   const items = [
@@ -600,6 +635,7 @@ function nav(depth) {
     [`${up}month/`, "Months"],
     [`${up}sponsor/`, "Sponsors"],
     [`${up}modality/`, "Modalities"],
+    [`${up}mechanism/`, "Mechanisms"],
     [`${up}alternative/`, "Alternatives"],
   ];
   return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join(" / ");
@@ -730,7 +766,9 @@ export function renderSponsor(page, generatedAt, today) {
 export function renderModality(page, generatedAt) {
   const path = `/calendar/modality/${page.slug}/`;
   const rows = page.drugs.map((drug) => `<tr><td><a href="../../drug/${esc(drug.slug)}/">${esc(drug.name)}</a></td><td>${drug.count}</td><td>${esc(drug.sponsors.join(", "))}</td><td>${drug.areas.map((area) => `<a href="../../condition/${esc(area.slug)}/">${esc(area.name)}</a>`).join(", ")}</td></tr>`);
-  const body = `<h1>${esc(page.label)}</h1><p>${page.drugs.length} drugs with a drug page whose names match this modality. ${esc(page.rule)} Trial titles are not used. Drugs that do not match stay unclassified and are left off this page. One product can appear under more than one name.</p>${disclaimer()}<table><thead><tr><th>Drug</th><th>Trials in dataset</th><th>Sponsors without a ticker</th><th>Disease areas</th></tr></thead><tbody>${rows.join("")}</tbody></table>`;
+  const related = (page.mechanisms || []).map((item) => `<a href="../../mechanism/${esc(item.slug)}/">${esc(item.label)}</a> (${item.count})`).join(", ");
+  const relatedHtml = related ? `<p>Mechanism pages that list a drug from this modality: ${related}.</p>` : "";
+  const body = `<h1>${esc(page.label)}</h1><p>${page.drugs.length} drugs with a drug page whose names match this modality. ${esc(page.rule)} Trial titles are not used. Drugs that do not match stay unclassified and are left off this page. One product can appear under more than one name.</p>${relatedHtml}${disclaimer()}<table><thead><tr><th>Drug</th><th>Trials in dataset</th><th>Sponsors without a ticker</th><th>Disease areas</th></tr></thead><tbody>${rows.join("")}</tbody></table>`;
   return shell({
     title: `${page.label} drugs and trials`,
     description: `${page.label}: ${page.drugs.length} drugs in this dataset classified from the drug name, with trial and disease-area links. Not medical advice.`,
@@ -761,6 +799,53 @@ export function renderAlternative(page, generatedAt) {
         .map((item) => ({ name: item.name, url: `${SITE}/calendar/drug/${item.slug}/` })),
       SITE + path,
     ),
+  });
+}
+
+function companyCell(companies) {
+  const shown = companies.slice(0, THRESHOLDS.maxMechanismCompanies);
+  if (!shown.length) return "none";
+  const more = companies.length > shown.length ? ` <small>+${companies.length - shown.length}</small>` : "";
+  return shown.map((company) => `<a href="../../company/${esc(company.ticker)}/">${esc(company.ticker)}</a>`).join(", ") + more;
+}
+
+function readoutCell(months) {
+  const shown = months.slice(0, THRESHOLDS.maxMechanismReadouts);
+  if (!shown.length) return "none";
+  const more = months.length > shown.length ? ` <small>+${months.length - shown.length}</small>` : "";
+  return shown.map((month) => `<a href="../../month/${esc(month)}/">${esc(month)}</a>`).join(", ") + more;
+}
+
+export function renderMechanism(page, generatedAt, today) {
+  const path = `/calendar/mechanism/${page.slug}/`;
+  const rows = page.drugs.map((drug) => `<tr><td><a href="../../drug/${esc(drug.slug)}/">${esc(drug.name)}</a></td><td>${companyCell(drug.companies)}</td><td>${readoutCell(drug.readouts)}</td></tr>`);
+  const events = page.fda.length
+    ? fdaTable(page.fda)
+    : "<p>No upcoming FDA decision events in this dataset for these drugs.</p>";
+  const body = `<h1>${esc(page.label)}</h1><p>${page.drugs.length} drugs with a drug page whose name matches a curated list for this class. Matching uses the drug name or INN only. Trial titles are not used. A name that is not on the list is left off. One product can appear under more than one name (code, generic, brand). Company links are ticker pages already in this calendar. Readout links are month pages for an upcoming primary completion date.</p>${disclaimer()}<table><thead><tr><th>Drug</th><th>Company page</th><th>Upcoming readout</th></tr></thead><tbody>${rows.join("")}</tbody></table><h2>Upcoming FDA decision events</h2><p>FDA decision records in this dataset dated on or after ${esc(today)}, for the drugs listed above. The same records are on <a href="../../fda/">FDA decisions</a>.</p>${events}`;
+  return shell({
+    title: `${page.label} drugs`,
+    description: `${page.label}: ${page.drugs.length} drugs in this dataset from a curated name list, with links to drug, company and calendar pages. Not medical advice.`,
+    path,
+    body,
+    generatedAt,
+    depth: 2,
+    jsonld: thingJsonLd(page.drugs.map((drug) => ({ name: drug.name, url: `${SITE}/calendar/drug/${drug.slug}/` })), SITE + path),
+  });
+}
+
+export function renderMechanismIndex(pages, generatedAt) {
+  const path = "/calendar/mechanism/";
+  const items = pages.map((page) => `<li><a href="${esc(page.slug)}/">${esc(page.label)}</a> - ${page.drugs.length} drug(s)</li>`);
+  const body = `<h1>Mechanisms</h1><p>${pages.length} mechanism pages. A drug is listed only when its name is on a curated list for that class. Classes with fewer than ${THRESHOLDS.minMechanismDrugs} matching drug pages are omitted. Each page is a registry list of names.</p>${disclaimer()}<ul>${items.join("")}</ul>`;
+  return shell({
+    title: "Drugs by mechanism",
+    description: `Mechanism pages for drugs in this dataset, from curated name lists. Classes with fewer than ${THRESHOLDS.minMechanismDrugs} drugs are omitted.`,
+    path,
+    body,
+    generatedAt,
+    depth: 1,
+    jsonld: "",
   });
 }
 
@@ -815,21 +900,24 @@ export function renderEntityPages(plan, generatedAt, today) {
   for (const page of plan.sponsors) files.set(`sponsor/${page.slug}/index.html`, renderSponsor(page, generatedAt, today));
   files.set("modality/index.html", renderModalityIndex(plan.modalities, generatedAt));
   for (const page of plan.modalities) files.set(`modality/${page.slug}/index.html`, renderModality(page, generatedAt));
+  files.set("mechanism/index.html", renderMechanismIndex(plan.mechanisms || [], generatedAt));
+  for (const page of plan.mechanisms || []) files.set(`mechanism/${page.slug}/index.html`, renderMechanism(page, generatedAt, today));
   files.set("alternative/index.html", renderAlternativeIndex(plan.alternatives, generatedAt));
   for (const page of plan.alternatives) files.set(`alternative/${page.slug}/index.html`, renderAlternative(page, generatedAt));
   return files;
 }
 
 export function sitemapLocs(plan) {
-  const urls = ["/calendar/sponsor/", "/calendar/modality/", "/calendar/alternative/"];
+  const urls = ["/calendar/sponsor/", "/calendar/modality/", "/calendar/mechanism/", "/calendar/alternative/"];
   for (const page of plan.sponsors) urls.push(`/calendar/sponsor/${page.slug}/`);
   for (const page of plan.modalities) urls.push(`/calendar/modality/${page.slug}/`);
+  for (const page of plan.mechanisms || []) urls.push(`/calendar/mechanism/${page.slug}/`);
   for (const page of plan.alternatives) urls.push(`/calendar/alternative/${page.slug}/`);
   return urls;
 }
 
 export function addSitemapUrls(xml, urls, lastmod) {
-  const prefixes = ["/calendar/sponsor/", "/calendar/modality/", "/calendar/alternative/"];
+  const prefixes = ["/calendar/sponsor/", "/calendar/modality/", "/calendar/mechanism/", "/calendar/alternative/"];
   const kept = [...String(xml).matchAll(/<url>[\s\S]*?<\/url>/g)]
     .map((match) => match[0])
     .filter((block) => {
@@ -874,6 +962,11 @@ export function drugLinkParagraph(info) {
   if (!info) return "";
   const bits = [];
   if (info.modality) bits.push(`Modality, from the drug name only: <a href="../../modality/${esc(info.modality.slug)}/">${esc(info.modality.label)}</a>.`);
+  if (info.mechanisms?.length) {
+    const links = info.mechanisms.map((item) => `<a href="../../mechanism/${esc(item.slug)}/">${esc(item.label)}</a>`).join(", ");
+    const noun = info.mechanisms.length > 1 ? "Mechanisms" : "Mechanism";
+    bits.push(`${noun}, from a curated name list: ${links}.`);
+  }
   if (info.alternative) bits.push(`<a href="../../alternative/${esc(info.slug)}/">Alternatives to ${esc(info.name)}</a> lists other drugs in this dataset in the same disease area and modality.`);
   return bits.length ? `<p class="entity-links">${bits.join(" ")}</p>` : "";
 }
@@ -891,18 +984,23 @@ export function conditionLinkParagraph(info) {
 }
 
 export function indexNav(html) {
-  const next = ' / <a href="../sponsor/">Sponsors</a> / <a href="../modality/">Modalities</a> / <a href="../alternative/">Alternatives</a>';
-  if (html.includes('href="../sponsor/"')) return html;
+  if (html.includes('href="../mechanism/"')) return html;
+  const alt = '<a href="../alternative/">Alternatives</a>';
+  if (html.includes(alt)) return html.replace(alt, `${alt} / <a href="../mechanism/">Mechanisms</a>`);
+  const next = ' / <a href="../sponsor/">Sponsors</a> / <a href="../modality/">Modalities</a> / <a href="../alternative/">Alternatives</a> / <a href="../mechanism/">Mechanisms</a>';
   const needle = '<a href="../month/">Months</a>';
   if (!html.includes(needle)) return html;
   return html.replace(needle, needle + next);
 }
 
 export function calendarHubLinks(html) {
+  if (html.includes('href="mechanism/"')) return html;
+  const alt = '<a href="alternative/">alternatives</a>';
+  if (html.includes(alt)) return html.replace(alt, `${alt} - <a href="mechanism/">by mechanism</a>`);
   const needle = '<a href="condition/">by disease area</a>';
-  if (!html.includes(needle) || html.includes('href="sponsor/"')) return html;
+  if (!html.includes(needle)) return html;
   return html.replace(
     needle,
-    `${needle} - <a href="sponsor/">by sponsor</a> - <a href="modality/">by modality</a> - <a href="alternative/">alternatives</a>`,
+    `${needle} - <a href="sponsor/">by sponsor</a> - <a href="modality/">by modality</a> - <a href="alternative/">alternatives</a> - <a href="mechanism/">by mechanism</a>`,
   );
 }
