@@ -4,16 +4,6 @@
   "picks": [
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2129796283510432098",
-      "linkedUrl": "https://www.statnews.com/2026/12/04/rhabdomyolysis-marathon-runner-health-risks/",
-      "postedAt": "2026-12-07",
-      "headline": "Rhabdomyolysis: What’s behind two recent marathoner deaths?",
-      "blurb": "Experts say two marathon deaths highlight a rare post-exertion muscle condition and call for further research into who is at risk and what may trigger it.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2129901763968823741",
       "linkedUrl": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
       "postedAt": "2026-12-07",
@@ -179,6 +169,16 @@
       "postedAt": "2026-12-07",
       "headline": "National Institute on Aging strategic directions for research 2026-2030",
       "blurb": "NIA’s five-year plan centers on understanding the aging process, helping adults keep their health and independence as they grow older, and strengthening the research enterprise.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2130506269937270798",
+      "linkedUrl": "https://neuralink.com/updates/robotic-arm-embodiment/",
+      "postedAt": "2026-12-09",
+      "headline": "Robotic arm embodiment to restore physical autonomy",
+      "blurb": "Neuralink outlines engineering changes aimed at steadier, more independent robotic-arm control by clinical-trial participants.",
       "kind": "other",
       "blurbSource": "page-description"
     }
