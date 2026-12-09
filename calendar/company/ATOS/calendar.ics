@@ -8,4 +8,21 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:4aea79816e749b851645@biocat.ai
+DTSTAMP:20261209T175909Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:ATOS P2 readout (est.): EVANGELINE
+DESCRIPTION:(Z)-Endoxifen for the Treatment of Premenopausal Women With ER+
+ /HER2- Breast Cancer\nNCT05607004 | PHASE2 | ACTIVE_NOT_RECRUITING | spons
+ or: Atossa Therapeutics\, Inc.\nPrimary completion date (ESTIMATED)\; top-
+ line results usually follow later.\nDate precision: month (shown on the fi
+ rst day)\nTicker ATOS (confidence 0.9)\nSource: https://clinicaltrials.gov
+ /study/NCT05607004\nScheduling/reference data from public records\; dates 
+ can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05607004
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
 END:VCALENDAR

@@ -10,17 +10,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:7c3037057057073553a4@biocat.ai
-DTSTAMP:20261202T180105Z
+DTSTAMP:20261209T175910Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:ARDX P3 readout (est.): A 26-Wk Study to Assess Safety & Efficacy o
  f Tenapanor for T/t of Chronic Idiopathic Constipation in Adults
 DESCRIPTION:A 26-Wk Study to Assess Safety & Efficacy of Tenapanor for T/t 
- of Chronic Idiopathic Constipation in Adults\nNCT07382167 | PHASE3 | RECRU
- ITING | sponsor: Ardelyx\nPrimary completion date (ESTIMATED)\; top-line r
- esults usually follow later.\nTicker ARDX (confidence 0.9)\nSource: https:
- //clinicaltrials.gov/study/NCT07382167\nScheduling/reference data from pub
- lic records\; dates can move. Not investment\, legal or medical advice.
+ of Chronic Idiopathic Constipation in Adults\nNCT07382167 | PHASE3 | ACTIV
+ E_NOT_RECRUITING | sponsor: Ardelyx\nPrimary completion date (ESTIMATED)\;
+  top-line results usually follow later.\nTicker ARDX (confidence 0.9)\nSou
+ rce: https://clinicaltrials.gov/study/NCT07382167\nScheduling/reference da
+ ta from public records\; dates can move. Not investment\, legal or medical
+  advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT07382167
 CATEGORIES:readout,ESTIMATED

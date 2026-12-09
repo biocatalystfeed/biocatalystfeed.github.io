@@ -57,7 +57,17 @@ test("modality comes from the drug name only", () => {
   assert.equal(classifyModality("AAV9-hSyn1-miGRIK2"), "gene");
   assert.equal(classifyModality("Afimkibart"), "mab");
   assert.equal(classifyModality("Volrustomig"), "bispecific");
-  assert.equal(classifyModality("Osimertinib"), null);
+  assert.equal(classifyModality("Osimertinib"), "small");
+  assert.equal(classifyModality("Olaparib"), "small");
+  assert.equal(classifyModality("Baxdrostat-dapagliflozin"), "small");
+  assert.equal(classifyModality("Deramiocel"), "cell");
+  assert.equal(classifyModality("Aglatimagene besadenovec"), "gene");
+  assert.equal(classifyModality("Ixo-vec"), "gene");
+  assert.equal(classifyModality("Gleevec"), null);
+  assert.equal(classifyModality("Metformin"), null);
+  assert.equal(classifyModality("Surgicel Original"), null);
+  assert.equal(classifyModality("Noxafil"), null);
+  assert.equal(classifyModality("Aflibercept"), null);
   assert.equal(classifyModality("small molecule XYZ"), "small");
   assert.equal(classifyModality("Comparator"), null);
   assert.equal(classifyModality("Background chemotherapy"), null);
