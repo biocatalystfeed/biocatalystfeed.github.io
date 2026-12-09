@@ -3,37 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2129963266864795808",
-      "linkedUrl": "https://www.nature.com/articles/s41588-026-02840-3",
-      "postedAt": "2026-12-07",
-      "headline": "Rare variant analyses identify coronary artery disease susceptibility genes",
-      "blurb": "A genetic study of about 1.8 million people tied rare gene variants to coronary artery disease risk and pointed to HEATR5A and IFIH1 as possible therapeutic targets.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41588-026-02840-3"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2129990856279052370",
-      "linkedUrl": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "postedAt": "2026-12-07",
-      "headline": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2129946527682465909",
-      "linkedUrl": "https://www.biospace.com/drug-development/in-vivo-gene-editing-nears-first-fda-decision-with-experts-touting-transformative-potential",
-      "postedAt": "2026-12-07",
-      "headline": "In vivo gene editing nears first FDA decision",
-      "blurb": "Intellia is awaiting an FDA decision on its in vivo CRISPR therapy for hereditary angioedema, and Beam and Scribe see in-body editing as a way to reach more patients.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2130056273714696468",
       "linkedUrl": "",
@@ -61,36 +30,6 @@
       "blurb": "tmol is a GPU-native PyTorch library for the Rosetta force field, built for fast differentiable scoring and used as a reward in generative protein design.",
       "kind": "paper",
       "blurbSource": "abstract"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2129961628275798100",
-      "linkedUrl": "https://www.biospace.com/drug-development/from-disease-silos-to-the-ckm-continuum-a-new-playbook-for-drug-development",
-      "postedAt": "2026-12-07",
-      "headline": "From disease silos to the CKM continuum: a new playbook for drug development",
-      "blurb": "Drug developers are adopting integrated strategies for overlapping cardiovascular, kidney and metabolic conditions, spanning biomarkers, endpoints and trials.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2130006928751210538",
-      "linkedUrl": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout",
-      "postedAt": "2026-12-07",
-      "headline": "Denali details plans to file for Sanfilippo approval in 2027 after positive pivotal readout",
-      "blurb": "Denali’s enzyme replacement therapy reduced a key central nervous system biomarker in a pivotal Phase 1/2 trial and may compete with an approved Sanfilippo treatment.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "_BrightFocus",
-      "postUrl": "https://x.com/_BrightFocus/status/2129998885539971127",
-      "linkedUrl": "https://www.brightfocus.org/news/helping-retinal-cells-take-out-the-garbage-could-preserve-vision-in-glaucoma/",
-      "postedAt": "2026-12-07",
-      "headline": "Helping retinal cells “take out the garbage” could preserve vision in glaucoma",
-      "blurb": "A BrightFocus-supported study found that high eye pressure disrupts a cellular cleanup system in the retina, which can lead to damage in glaucoma.",
-      "kind": "other",
-      "blurbSource": "page-description"
     },
     {
       "handle": "joinHandshakeAI",
@@ -200,6 +139,38 @@
       "postedAt": "2026-12-09",
       "headline": "Smart ring maker Oura joins ARPA-H AI project on heart failure",
       "blurb": "Oura received $2 million from ARPA-H to help develop smart-ring AI tools that can detect worsening heart failure symptoms and track fluid buildup.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2130696887170654494",
+      "linkedUrl": "https://www.nature.com/articles/s41586-026-11362-1",
+      "postedAt": "2026-12-09",
+      "headline": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
+      "blurb": "In aged mice, blocking STING improved spatial memory and reduced amyloid plaque burden, pointing to an aging-related immune pathway that hampers microglia in Alzheimer’s disease.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41586-026-11362-1"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2130674475926446499",
+      "linkedUrl": "https://www.nature.com/articles/s41591-026-04765-0",
+      "postedAt": "2026-12-09",
+      "headline": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
+      "blurb": "The open-source RaDaR model raised physicians’ diagnostic accuracy for rare diseases by 21.4 percentage points compared with internet search alone in a randomized trial.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41591-026-04765-0"
+    },
+    {
+      "handle": "broadinstitute",
+      "postUrl": "https://x.com/broadinstitute/status/2130710052604711223",
+      "linkedUrl": "https://www.broadinstitute.org/news/blocking-gene-pair-may-boost-cancer-immunotherapy-responses",
+      "postedAt": "2026-12-09",
+      "headline": "Blocking a gene pair may boost cancer immunotherapy responses",
+      "blurb": "A CRISPR screen that switched off two genes at a time identified RNF19A and RNF19B, whose joint inhibition activated immune cells and made tumor cells more vulnerable.",
       "kind": "other",
       "blurbSource": "page-description"
     }
