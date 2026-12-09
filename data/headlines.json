@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-09T20:24:58.969Z",
+  "generated_at": "2026-12-09T22:19:13.485Z",
   "event_date": "2026-12-09",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 37,
+      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
       "id": "clinicaltrials-calendar",
@@ -86,9 +86,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 8,
+      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
     },
     {
       "id": "bcf-ai-discovery",
@@ -423,19 +423,19 @@
       }
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
-      "headline": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
-      "blurb": "It covers belts and wraps on babies following reports of serious burns tissue injury or hypothermia.",
-      "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-09",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "id": "clinicaltrials-calendar:NCT05503264:2026-12-16",
+      "headline": "Phase 3 NMDAR study reaches its primary completion Dec 16",
+      "blurb": "Hoffmann-La Roche is testing NMDAR in anti-N-methyl-D-aspartic acid receptor (N.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05503264",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-16",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "mhra"
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
@@ -501,10 +501,10 @@
       "linked_url": "https://neuralink.com/updates/robotic-arm-embodiment/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT05503264:2026-12-16",
-      "headline": "Phase 3 NMDAR study reaches its primary completion Dec 16",
-      "blurb": "Hoffmann-La Roche is testing NMDAR in anti-N-methyl-D-aspartic acid receptor (N.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05503264",
+      "id": "clinicaltrials-calendar:NCT06747338:2026-12-16",
+      "headline": "Phase 3 KN026 study reaches primary completion Dec 16",
+      "blurb": "Shanghai JMT-Bio is testing KN026 in HB1801 ± carboplatin as neoadjuvant treat.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06747338",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
       "published_at": "2026-12-16",
@@ -532,15 +532,45 @@
       "linked_url": "https://www.nia.nih.gov/research/blog/2026/12/national-institute-aging-strategic-directions-research-2026-2030"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06747338:2026-12-16",
-      "headline": "Phase 3 KN026 study reaches primary completion Dec 16",
-      "blurb": "Shanghai JMT-Bio is testing KN026 in HB1801 ± carboplatin as neoadjuvant treat.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06747338",
+      "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
+      "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
+      "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03817502",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-16",
+      "published_at": "2026-12-15",
       "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 6d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+      "headline": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
+      "blurb": "It covers belts and wraps on babies following reports of serious burns tissue injury or hypothermia.",
+      "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-09",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT05678673:2026-12-15",
+      "headline": "Phase 3 XL092 study reaches primary completion Dec 15",
+      "blurb": "Exelixis is testing XL092 in non-clear cell renal cell carcinoma.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05678673",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-15",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 6d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -563,19 +593,19 @@
       "linked_url": "https://www.nature.com/articles/s41591-026-04765-0"
     },
     {
-      "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
-      "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
-      "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03817502",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-15",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 6d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 11d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/statnews/status/2130612281977274566",
@@ -594,34 +624,19 @@
       "linked_url": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT05678673:2026-12-15",
-      "headline": "Phase 3 XL092 study reaches primary completion Dec 15",
-      "blurb": "Exelixis is testing XL092 in non-clear cell renal cell carcinoma.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05678673",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-15",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 6d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 11d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "id": "europepmc:MED:43156136",
+      "headline": "TargetTrace: An Interpretable Deep Learning Framework for Residue-Level Drug-Target Interaction and Potency Profiling",
+      "blurb": "A residue-level attention-versus-binding-pocket analysis against real PDBbind crystal structures further showed that the model's attention weights are significantly enriched toward true binding-site residues. Published in Journal of chemical information and modeling.",
+      "source_url": "https://doi.org/10.1021/acs.jcim.6c03271",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-09",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; in 0d +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "europepmc"
     },
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
@@ -637,6 +652,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "europepmc:MED:43155168",
+      "headline": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+      "blurb": "Precise correction of pathogenic point mutations by DNA base editors is often limited by bystander editing. Published in Nature biotechnology.",
+      "source_url": "https://doi.org/10.1038/s41587-026-03367-y",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-08",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 2 ×1.35 (base editing).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
@@ -670,25 +700,40 @@
       "linked_url": "https://www.brightfocus.org/news/ctad2026/"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-      "headline": "New MHRA guideline on use of real world data external control arms in clinical",
-      "blurb": "MHRA has published a new guideline on the use of real world data to form.",
-      "source_url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-08",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "nih-reporter:11464932",
       "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
       "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
       "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 8d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
+      "id": "europepmc:MED:43085467",
+      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
+      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
+      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-11-25",
+      "significance": 63,
+      "significance_rationale": "paper-phase3 60; 14d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -715,21 +760,6 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 8d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
-    },
-    {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
       "headline": "Europe recommends AstraZeneca's Baxfendy for high blood pressure in adults",
       "blurb": "The European record covers treatment of hypertension in adults. Applicant AstraZeneca AB, product number EMEA/H/C/006597.",
@@ -739,6 +769,36 @@
       "published_at": "2026-11-12",
       "significance": 84,
       "significance_rationale": "ema-opinion 84; 27d old 0 = 84. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+      "headline": "New MHRA guideline on use of real world data external control arms in clinical",
+      "blurb": "MHRA has published a new guideline on the use of real world data to form.",
+      "source_url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-08",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
+    },
+    {
+      "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
+      "headline": "Europe backs Fortvita Biologics' Zybrivo for a common form of lung cancer in adults",
+      "blurb": "The European record covers treatment of non-squamous non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant Fortvita Biologics (Ireland) Limited, product number EMEA/H/C/006743.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zybrivo",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-11-12",
+      "significance": 84,
+      "significance_rationale": "ema-opinion 84; 27d old 0 = 84. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (lung cancer).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -761,10 +821,10 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "ema:EMEA/H/C/006743:ema-opinion:2026-11-12",
-      "headline": "Europe backs Fortvita Biologics' Zybrivo for a common form of lung cancer in adults",
-      "blurb": "The European record covers treatment of non-squamous non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant Fortvita Biologics (Ireland) Limited, product number EMEA/H/C/006743.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zybrivo",
+      "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
+      "headline": "Europe recommends SFL Deutschland's Aumseqa for a common form of lung cancer in adults",
+      "blurb": "The European record covers treatment of non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant SFL Pharmaceuticals Deutschland GmbH, product number EMEA/H/C/007167.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aumseqa",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-11-12",
@@ -790,21 +850,6 @@
       "topic_weight": 1,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
-    },
-    {
-      "id": "ema:EMEA/H/C/007167:ema-opinion:2026-11-12",
-      "headline": "Europe recommends SFL Deutschland's Aumseqa for a common form of lung cancer in adults",
-      "blurb": "The European record covers treatment of non-small cell lung cancer in adults. NSCLC means non-small cell lung cancer. Applicant SFL Pharmaceuticals Deutschland GmbH, product number EMEA/H/C/007167.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aumseqa",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-11-12",
-      "significance": 84,
-      "significance_rationale": "ema-opinion 84; 27d old 0 = 84. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (lung cancer).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "openfda-crl:CRL_BLA761524_20261113.pdf",
@@ -865,6 +910,36 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
+    },
+    {
+      "id": "bcf-papers:MED:43116150",
+      "headline": "Explainable machine learning analyses uncover nonlinear associations between 24-hour movement behavior composition and cardiometabolic",
+      "blurb": "Published 2026-11-19 in J Exerc Sci Fit (MED 43116150).",
+      "source_url": "https://doi.org/10.1016/j.jesf.2026.200550",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-19",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 20d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (cardiometabolic).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "europepmc:MED:43155156",
+      "headline": "Clinical guidelines should flag pivotal trials",
+      "blurb": "Published 2026-12-01 in Nature (MED 43155156).",
+      "source_url": "https://doi.org/10.1038/d41586-026-04007-w",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-01",
+      "significance": 77,
+      "significance_rationale": "paper-journal 66; pivotal-readout +8; 8d old +3 = 77. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "adcom:2026-18920:meeting",
@@ -1062,21 +1137,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12434v1",
-      "headline": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-      "blurb": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12434v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-08",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "sec-edgar:0001213900-26-126942",
       "headline": "60 Degrees Pharmaceuticals, Inc. discloses bylaw or charter amendments in an 8-K",
       "blurb": "60 Degrees Pharmaceuticals, Inc. disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001213900-26-126942.",
@@ -1092,10 +1152,10 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12705v1",
-      "headline": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
-      "blurb": "Identifying protein functions is essential for discovering new drug targets, understanding disease mechanisms, and explaining the biogeochemical roles of organisms in their environments. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12705v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12434v1",
+      "headline": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "blurb": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.12434v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-08",
@@ -1122,10 +1182,10 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12916v1",
-      "headline": "A versatile peroxiredoxin backbone for protein scaffolding",
-      "blurb": "Protein engineering has emerged as a pivotal tool in biotechnology, enabling the design of tailored processes exploiting enhanced protein functions, stability, and efficiency across diverse. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12916v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12705v1",
+      "headline": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
+      "blurb": "Identifying protein functions is essential for discovering new drug targets, understanding disease mechanisms, and explaining the biogeochemical roles of organisms in their environments. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.12705v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-08",
@@ -1152,19 +1212,19 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "medrxiv:10.64898/2026.10.08.26364702",
-      "headline": "A Standardized-Patient Method for Pre-clinical Evaluation of a Patient-Facing Generative AI Chatbot",
-      "blurb": "Readiness for clinical use also requires systematic safety-guardrail testing and predefined pass criteria for the whole evaluation. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.10.08.26364702",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12916v1",
+      "headline": "A versatile peroxiredoxin backbone for protein scaffolding",
+      "blurb": "Protein engineering has emerged as a pivotal tool in biotechnology, enabling the design of tailored processes exploiting enhanced protein functions, stability, and efficiency across diverse. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.12916v1",
       "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-08",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "medrxiv"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "biorxiv:10.64898/2026.11.25.769253",
@@ -1180,36 +1240,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.18.26368388",
-      "headline": "Fine-tuned encoders, generative large language models and typed decisions for classifying findings",
-      "blurb": "In chest CT reports, and to identify when typed decisions help. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368388",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "sec-edgar:0001213900-26-124908",
-      "headline": "Turn Therapeutics Inc. files an 8-K",
-      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001213900-26-124908.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/2023016/000121390026124908/0001213900-26-124908-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-11-30",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 9d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
     }
   ]
 }
