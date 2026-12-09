@@ -1,4 +1,4 @@
-// Build sponsor, modality, and alternative pages from the calendar HTML already in this repo.
+// Build sponsor, modality, mechanism, and alternative pages from the calendar HTML already in this repo.
 // Re-run after a calendar data refresh. The private full-site renderer rewrites company, drug,
 // and disease-area HTML and the calendar sitemap; run this script after that render so the new
 // pages, in-body links, and sitemap entries come back. It does not fetch anything and does not
@@ -15,6 +15,7 @@ import {
   companyLinkParagraph,
   conditionLinkParagraph,
   drugLinkParagraph,
+  extractFdaEvents,
   extractSections,
   indexNav,
   insertEntityLinks,
@@ -175,7 +176,7 @@ function patchIndexes() {
   }
   const sentences = {
     company: 'Sponsors that do not already have these trials on a company page: <a href="../sponsor/">sponsor pages</a>.',
-    drug: '<a href="../modality/">Modality pages</a> and <a href="../alternative/">alternatives to a drug</a> are built from these drug names and disease areas.',
+    drug: '<a href="../modality/">Modality pages</a>, <a href="../mechanism/">mechanism pages</a> and <a href="../alternative/">alternatives to a drug</a> are built from these drug names and disease areas.',
     condition: '<a href="../sponsor/">Sponsor pages</a> and <a href="../modality/">modality pages</a> link to a disease area when the dataset has matching trials.',
   };
   for (const [name, sentence] of Object.entries(sentences)) {
@@ -187,7 +188,7 @@ function patchIndexes() {
 }
 
 function resetOutput() {
-  for (const name of ["sponsor", "modality", "alternative"]) {
+  for (const name of ["sponsor", "modality", "mechanism", "alternative"]) {
     fs.rmSync(path.join(calendar, name), { recursive: true, force: true });
   }
 }
@@ -201,7 +202,11 @@ export function buildEntitySite() {
   const drugNcts = new Map(drugs.map((drug) => [drug.slug, drug.ncts]));
   const { trials, fda } = loadTrials(drugNcts);
   const areaNames = new Map(compileAreas().map((area) => [area.slug, area.name]));
-  const plan = planEntities({ today, generatedAt, companies, drugs, trials, fda, areaNames });
+  const monthDir = path.join(calendar, "month");
+  const months = fs.existsSync(monthDir) ? fs.readdirSync(monthDir).filter((name) => /^\d{4}-\d{2}$/.test(name)) : [];
+  const fdaIndex = path.join(calendar, "fda", "index.html");
+  const regulatory = fdaIndex && fs.existsSync(fdaIndex) ? [...fda, ...extractFdaEvents(read(fdaIndex))] : fda;
+  const plan = planEntities({ today, generatedAt, companies, drugs, trials, fda, regulatory, months, areaNames });
   resetOutput();
   for (const [rel, html] of renderEntityPages(plan, generatedAt, today)) {
     write(path.join(calendar, rel), html);
@@ -218,6 +223,7 @@ export function buildEntitySite() {
     today,
     sponsors: plan.sponsors.length,
     modalities: plan.modalities.map((item) => ({ slug: item.slug, drugs: item.drugs.length })),
+    mechanisms: plan.mechanisms.map((item) => ({ slug: item.slug, label: item.label, drugs: item.drugs.length })),
     alternatives: plan.alternatives.length,
     patched,
     urls: urls.length,
