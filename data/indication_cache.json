@@ -916,6 +916,20 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "ANDA220995": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
     }
   }
 }

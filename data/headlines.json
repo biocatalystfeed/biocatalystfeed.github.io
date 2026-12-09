@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-09T06:23:49.044Z",
+  "generated_at": "2026-12-09T08:24:56.903Z",
   "event_date": "2026-12-09",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 254,
-      "note": "openFDA drugsfda applications with an approval dated 20260831 to 20261209, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (14 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 260,
+      "note": "openFDA drugsfda applications with an approval dated 20260831 to 20261209, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (15 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -86,9 +86,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "bcf-ai-discovery",
@@ -361,6 +361,53 @@
       "linked_url": "https://lifespan.com/blogs/magazine/why-longevity-drugs-could-be-our-greatest-bargain"
     },
     {
+      "id": "x:https://x.com/neuralink/status/2130506269937270798",
+      "headline": "Robotic arm embodiment to restore physical autonomy",
+      "blurb": "Neuralink outlines engineering changes aimed at steadier, more independent robotic-arm control by clinical-trial participants. https://neuralink.com/updates/robotic-arm-embodiment/",
+      "source_url": "https://x.com/neuralink/status/2130506269937270798",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-09",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://neuralink.com/updates/robotic-arm-embodiment/",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/School_students_check_their_self-made_robotic_cat.jpg/960px-School_students_check_their_self-made_robotic_cat.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:School_students_check_their_self-made_robotic_cat.jpg",
+        "credit": "Maksim Popov",
+        "licence": "CC BY 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
+        "alt": "School students check their self-made robotic cat",
+        "width": 960,
+        "height": 720,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Robotic\"",
+        "provider": "commons"
+      }
+    },
+    {
+      "id": "x:https://x.com/NIH/status/2130047706173243695",
+      "headline": "National Institute on Aging strategic directions for research 2026-2030",
+      "blurb": "NIA’s five-year plan centers on understanding the aging process, helping adults keep their health and independence as they grow older, and strengthening the research enterprise. https://www.nia.nih.gov/research/blog/2026/12/national-institute-aging-strategic-directions-research-2026-2030",
+      "source_url": "https://x.com/NIH/status/2130047706173243695",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-07",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "x",
+      "linked_url": "https://www.nia.nih.gov/research/blog/2026/12/national-institute-aging-strategic-directions-research-2026-2030"
+    },
+    {
       "id": "clinicaltrials-calendar:NCT05757869:2026-12-08",
       "headline": "Phase 3 Milvexian study in atrial fibrillation reaches its primary completion Dec 8",
       "blurb": "Janssen Research is testing milvexian in atrial fibrillation.",
@@ -391,52 +438,6 @@
       }
     },
     {
-      "id": "x:https://x.com/NIH/status/2130047706173243695",
-      "headline": "National Institute on Aging strategic directions for research 2026-2030",
-      "blurb": "NIA’s five-year plan centers on understanding the aging process, helping adults keep their health and independence as they grow older, and strengthening the research enterprise. https://www.nia.nih.gov/research/blog/2026/12/national-institute-aging-strategic-directions-research-2026-2030",
-      "source_url": "https://x.com/NIH/status/2130047706173243695",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://www.nia.nih.gov/research/blog/2026/12/national-institute-aging-strategic-directions-research-2026-2030",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Hoodoos_in_the_Bryce_Canyon_National_Park.jpg/960px-Hoodoos_in_the_Bryce_Canyon_National_Park.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hoodoos_in_the_Bryce_Canyon_National_Park.jpg",
-        "credit": "Michael Gäbler",
-        "licence": "CC BY 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
-        "alt": "The hoodoos in the Bryce Canyon National Park . I took this image without flash or other additional artificial lightning. This is a contre-jour shot . The hoodoos are illuminated b",
-        "width": 960,
-        "height": 630,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"National\"",
-        "provider": "commons"
-      }
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT05503264:2026-12-16",
-      "headline": "Phase 3 NMDAR study reaches its primary completion Dec 16",
-      "blurb": "Hoffmann-La Roche is testing NMDAR in anti-N-methyl-D-aspartic acid receptor (N.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05503264",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-16",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
       "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
       "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
       "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
@@ -450,7 +451,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
-      "label": "BioCat explainer"
+      "label": "BioCat explainer",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+        "credit": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
+        "width": 960,
+        "height": 705,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Sinclair\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "bcf-articles:sinclair-er-100",
@@ -485,10 +501,10 @@
       "linked_url": "https://www.brightfocus.org/news/ctad2026/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06747338:2026-12-16",
-      "headline": "Phase 3 KN026 study reaches primary completion Dec 16",
-      "blurb": "Shanghai JMT-Bio is testing KN026 in HB1801 ± carboplatin as neoadjuvant treat.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06747338",
+      "id": "clinicaltrials-calendar:NCT05503264:2026-12-16",
+      "headline": "Phase 3 NMDAR study reaches its primary completion Dec 16",
+      "blurb": "Hoffmann-La Roche is testing NMDAR in anti-N-methyl-D-aspartic acid receptor (N.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05503264",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
       "published_at": "2026-12-16",
@@ -515,15 +531,15 @@
       "scout_source": "orange-book"
     },
     {
-      "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
-      "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
-      "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03817502",
+      "id": "clinicaltrials-calendar:NCT06747338:2026-12-16",
+      "headline": "Phase 3 KN026 study reaches primary completion Dec 16",
+      "blurb": "Shanghai JMT-Bio is testing KN026 in HB1801 ± carboplatin as neoadjuvant treat.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06747338",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-15",
+      "published_at": "2026-12-16",
       "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 6d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -543,6 +559,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
+      "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
+      "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03817502",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-15",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 6d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "europepmc:MED:43150808",
@@ -911,21 +942,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43116150",
-      "headline": "Explainable machine learning analyses uncover nonlinear associations between 24-hour movement behavior composition and cardiometabolic",
-      "blurb": "Published 2026-11-19 in J Exerc Sci Fit (MED 43116150).",
-      "source_url": "https://doi.org/10.1016/j.jesf.2026.200550",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-19",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 20d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (cardiometabolic).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
-    },
-    {
       "id": "adcom:2026-18920:meeting",
       "headline": "FDA advisory meeting Nov 19: Microbiology Devices Panel",
       "blurb": "Microbiology Devices Panel of the Medical Devices Advisory Committee. Federal Register publication date 2026-09-16.",
@@ -1151,22 +1167,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "x:https://x.com/BioPharmaDive/status/2129990856279052370",
-      "headline": "Lilly’s ‘triple-G’ obesity drug beats Zepbound in head-to-head trial",
-      "blurb": "Study participants on retatrutide lost more than a quarter of their body weight, though the drug caused more side effects than the comparison treatment. https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
-      "source_url": "https://x.com/BioPharmaDive/status/2129990856279052370",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-07",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/"
-    },
-    {
       "id": "sec-edgar:0001213900-26-126942",
       "headline": "60 Degrees Pharmaceuticals, Inc. discloses bylaw or charter amendments in an 8-K",
       "blurb": "60 Degrees Pharmaceuticals, Inc. disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001213900-26-126942.",
@@ -1210,6 +1210,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.10.08.26364702",
+      "headline": "A Standardized-Patient Method for Pre-clinical Evaluation of a Patient-Facing Generative AI Chatbot",
+      "blurb": "Readiness for clinical use also requires systematic safety-guardrail testing and predefined pass criteria for the whole evaluation. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.10.08.26364702",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-03",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "medrxiv"
     },
     {
       "id": "biorxiv:10.64898/2026.11.25.769253",
