@@ -66,14 +66,14 @@ const MODALITY_BY_ID = new Map(MODALITIES.map((m) => [m.id, m]));
 const RULE_TEXT = {
   adc: "The name contains an antibody-drug conjugate word or an INN payload stem such as vedotin, deruxtecan, govitecan, mafodotin, soravtansine, emtansine, ozogamicin, or tesirine.",
   bispecific: "The drug name contains the word bispecific, or ends in the INN stem -mig (multi-immunoglobulin). Other antibody names stay with monoclonal antibodies or stay unclassified.",
-  cell: "The drug name contains CAR-T, CAR-NK, cell therapy, tumor-infiltrating, or an INN -leucel stem.",
+  cell: "The drug name contains CAR-T, CAR-NK, cell therapy, chimeric antigen receptor, tumor-infiltrating, or an INN cell-therapy stem (-leucel, -cel).",
   vaccine: "The drug name contains the word vaccine. An mRNA vaccine stays in this group.",
-  gene: "The drug name contains gene therapy, gene editing, CRISPR, AAV, lentiviral, or adeno-associated.",
+  gene: "The drug name contains gene therapy, gene editing, CRISPR, AAV, lentiviral, or adeno-associated, or an INN gene-therapy stem (-gene, -repvec, -parvovec, -adenovec).",
   rna: "The drug name contains siRNA, mRNA, RNAi, antisense, oligonucleotide, or an INN stem -siran, -rsen, or -meran.",
   radio: "The drug name contains radiopharmaceutical, radioligand, lutetium, actinium, or an isotope token such as 177Lu, 68Ga, or 225Ac.",
   mab: "The drug name ends in the INN stem -mab, or a longer antibody stem (-tug, -bart, -ment), and was not already classified as an antibody-drug conjugate or a bispecific.",
   peptide: "The drug name contains the word peptide, or ends in the INN stem -tide (not nucleotide).",
-  small: "The drug name contains the words small molecule. Other unclassified names are not placed here.",
+  small: "The drug name contains the words small molecule, or an INN small-molecule stem such as -tinib / -nib (kinase inhibitors), -ciclib, -lisib, -parib, -rasib, -degib, -zomib, -sertib, -gliflozin, -gliptin, -sartan, -prazole, -previr, -buvir, -tegravir, -gepant, -lukast, -dustat, -drostat, -xaban, or -nafil / -lafil (PDE5). Other unclassified names are not placed here.",
 };
 
 // Same junk-drug pattern the page pipeline applies before a drug can be an entity.
@@ -96,6 +96,11 @@ const MATCH_STOP = new Set([
   "new", "care", "services", "system", "systems", "solutions", "holdings", "holding",
   "oncology", "medicine", "medicines", "biologics", "diagnostics", "vaccine", "vaccines",
 ]);
+
+// INN stems that mark a small-molecule drug (WHO INN stem book). Matched at the end of a word of 7+ letters.
+const SMALL_STEMS = ["nib", "ciclib", "lisib", "parib", "rasib", "degib", "zomib", "sertib", "gliflozin", "gliptin", "sartan", "prazole", "previr", "buvir", "tegravir", "gepant", "lukast", "dustat", "drostat", "xaban", "nafil", "lafil"];
+// Words ending in -cel that are not cell therapies (device brand names).
+const CEL_NOT_CELL = new Set(["surgicel"]);
 
 const ADC_STEMS = ["vedotin", "deruxtecan", "govitecan", "mafodotin", "soravtansine", "emtansine", "ozogamicin", "tesirine", "ixodotin"];
 
@@ -178,15 +183,15 @@ export function classifyModality(name) {
   const stem = (list) => tokens.some((token) => list.some((item) => token === item || token.startsWith(item)));
   if (has(/\bantibody[- ]drug conjugate\b|\badc\b/i) || stem(ADC_STEMS)) return "adc";
   if (has(/\bbispecific\b/i) || tokens.some((token) => token.length >= 10 && token.endsWith("mig"))) return "bispecific";
-  if (has(/\bcar[- ]?t\b|\bcar[- ]?nk\b|cell therapy|tumor-infiltrating|\bleucel\b/i) || tokens.some((token) => token.endsWith("leucel"))) return "cell";
+  if (has(/\bcar[- ]?t\b|\bcar[- ]?nk\b|cell therapy|chimeric antigen receptor|tumor-infiltrating|\bleucel\b/i) || tokens.some((token) => token.endsWith("leucel") || (token.length >= 7 && token.endsWith("cel") && !CEL_NOT_CELL.has(token)))) return "cell";
   if (has(/\bvaccines?\b/i)) return "vaccine";
-  if (has(/gene therapy|gene editing|\bcrispr\b|\baav\d*\b|lentiviral|adeno-associated/i)) return "gene";
+  if (has(/gene therapy|gene editing|\bcrispr\b|\baav\d*\b|lentiviral|adeno-associated|-vec\b/i) || tokens.some((token) => (token.length >= 10 && token.endsWith("gene")) || /(?:repvec|parvovec|adenovec)$/.test(token))) return "gene";
   if (has(/\b(siRNA|mRNA|RNAi|ASO|antisense|oligonucleotide)\b/i) || tokens.some((token) => token.length >= 8 && /(?:siran|rsen|meran)$/.test(token))) return "rna";
   if (has(/radiopharmaceutical|radioligand|radioimmunoconjugate|lutetium|actinium|\b(68ga|177lu|225ac|212pb|131i|90y)\b|dotatate/i)) return "radio";
   if (tokens.some((token) => token.length >= 6 && token.endsWith("mab"))) return "mab";
   if (tokens.some((token) => token.length >= 10 && /(?:tug|bart|ment)$/.test(token))) return "mab";
   if (has(/\bpeptides?\b/i) || tokens.some((token) => token.length >= 8 && token.endsWith("tide") && !token.includes("nucleotide"))) return "peptide";
-  if (has(/small molecule/i)) return "small";
+  if (has(/small molecule/i) || tokens.some((token) => token.length >= 7 && SMALL_STEMS.some((item) => token.endsWith(item)))) return "small";
   return null;
 }
 

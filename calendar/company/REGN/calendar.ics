@@ -9,27 +9,26 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:57a7d42226e19971843b@biocat.ai
-DTSTAMP:20261202T180104Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:REGN P2 readout (est.): FERVENT-1
-DESCRIPTION:A Study to Test the Safety\, Tolerability\, and Efficacy of an 
- Antibody\, REGN7999\, Injected Under the Skin for the Treatment of Iron Ov
- erload in Adult Participants With Non-Transfusion Dependent β-thalassemia
- \, Using MRI Scans to Measure Iron Levels in the Body\nNCT06421636 | PHASE
- 2 | ACTIVE_NOT_RECRUITING | sponsor: Regeneron Pharmaceuticals\nPrimary co
- mpletion date (ESTIMATED)\; top-line results usually follow later.\nTicker
-  REGN (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT064216
- 36\nScheduling/reference data from public records\; dates can move. Not in
- vestment\, legal or medical advice.
+UID:ff5118c6be39d969fadb@biocat.ai
+DTSTAMP:20261209T175909Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:REGN P2 readout (est.): Study of Olatorepatide in Adult Participant
+ s Living With Overweight or Obesity in the US
+DESCRIPTION:Study of Olatorepatide in Adult Participants Living With Overwe
+ ight or Obesity in the US\nNCT07431086 | PHASE2 | ACTIVE_NOT_RECRUITING | 
+ sponsor: Regeneron Pharmaceuticals\nPrimary completion date (ESTIMATED)\; 
+ top-line results usually follow later.\nTicker REGN (confidence 0.9)\nSour
+ ce: https://clinicaltrials.gov/study/NCT07431086\nScheduling/reference dat
+ a from public records\; dates can move. Not investment\, legal or medical 
+ advice.
 TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT06421636
+URL:https://clinicaltrials.gov/study/NCT07431086
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:a552f9d2e10ea592f95d@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:REGN P2 readout (est.): ASCEND-QW
@@ -46,7 +45,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:57c5db36b700a8808351@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:REGN P3 readout (est.): A Trial to See if the Combination of Fianli
@@ -66,7 +65,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:f14de2a0e968ff92e7bd@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:REGN P2 readout (est.): ROXI-ATLAS
@@ -82,7 +81,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:e516fcac5452987414fa@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:REGN P3 readout (est.): ROXI-APEX
@@ -98,8 +97,25 @@ URL:https://clinicaltrials.gov/study/NCT07015905
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:d9d2f99b7ae534958e21@biocat.ai
+DTSTAMP:20261209T175909Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:REGN P1/P2 readout (est.): COMBINE-EGFR-1
+DESCRIPTION:A Trial to Find Out How Safe REGN7075 is and How Well it Works 
+ in Combination With Cemiplimab for Adult Participants With Advanced Cancer
+ s\nNCT04626635 | PHASE1/PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Regenero
+ n Pharmaceuticals\nPrimary completion date (ESTIMATED)\; top-line results 
+ usually follow later.\nTicker REGN (confidence 0.9)\nSource: https://clini
+ caltrials.gov/study/NCT04626635\nScheduling/reference data from public rec
+ ords\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT04626635
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:c7395ce1a511cd47181b@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:REGN APPROVAL: LIVSAYIS
@@ -115,7 +131,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:9fce70662728520f072c@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:REGN APPROVAL: PASATRU
@@ -131,7 +147,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:a6ed595d6cf202261326@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20260422
 DTEND;VALUE=DATE:20260423
 SUMMARY:REGN APPROVAL: DUPIXENT
@@ -147,7 +163,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:da5430eb41534fc7a015@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20260402
 DTEND;VALUE=DATE:20260403
 SUMMARY:REGN APPROVAL: EYLEA HD
@@ -163,7 +179,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:94e56036d89fd5af43aa@biocat.ai
-DTSTAMP:20261202T180104Z
+DTSTAMP:20261209T175909Z
 DTSTART;VALUE=DATE:20260223
 DTEND;VALUE=DATE:20260224
 SUMMARY:REGN APPROVAL: DUPIXENT
