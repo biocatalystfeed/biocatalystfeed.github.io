@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:58:22.609Z",
+  "generated_at": "2026-12-09T11:54:21.531Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -393,6 +393,23 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!",
+      "url": "https://www.youtube.com/watch?v=GfzOnhAAk48",
+      "published": "2026-12-09T08:00:39.000Z",
+      "score": 0.221,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.221,
+      "matched": [
+        "medicine",
+        "depression"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-09T11:54:21.531Z"
+    },
+    {
       "show": "CBS Mornings",
       "tier": "A",
       "title": "Gayle King and family mourn loss of her son-in-law, Virgil A. Miller",
@@ -442,6 +459,78 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Today",
+      "tier": "A",
+      "title": "1980: TODAY Reports on Death of John Lennon",
+      "url": "https://www.youtube.com/watch?v=krqD1B8EPAs",
+      "published": "2026-12-09T10:00:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-09T11:54:21.531Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Her Mom Died 5 Weeks Ago, But She Left Behind an Advent Calendar Full of Memories",
+      "url": "https://www.youtube.com/shorts/k8W11o7tWlQ",
+      "published": "2026-12-09T00:00:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-09T11:54:21.531Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tom Blyth and Bradley Whitford Meet-Cute",
+      "url": "https://www.youtube.com/shorts/ApvuG7VuSY0",
+      "published": "2026-12-08T22:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-09T11:54:21.531Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kate Flannery Shares The Toughest Stunt She Did On 'The Office'",
+      "url": "https://www.youtube.com/shorts/k1O3QsfLRt0",
+      "published": "2026-12-08T20:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-09T11:54:21.531Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "COULD $5 CHANGE YOUR LIFE?",
+      "url": "https://www.youtube.com/shorts/NBbZhhkQXrs",
+      "published": "2026-12-08T19:45:03.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-09T11:54:21.531Z"
+    },
+    {
       "show": "Joe Rogan Experience",
       "tier": "A",
       "title": "Joe Rogan Experience #2593 - Dave Stewart",
@@ -481,7 +570,9 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "weighted_score": 0,
-      "matched": [],
+      "matched": [
+        "business"
+      ],
       "verdict": "skip",
       "first_seen": "2026-12-08T18:58:22.609Z"
     },
@@ -570,7 +661,7 @@
       "tier": "A",
       "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
       "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling",
-      "published": "2026-12-08T14:50:38.000Z",
+      "published": "2026-12-08T14:50:00.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
