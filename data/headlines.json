@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-09T14:24:29.697Z",
+  "generated_at": "2026-12-09T16:24:24.636Z",
   "event_date": "2026-12-09",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "503 from https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2026-11-18+TO+2026-12-09%5D+AND+%28TITLE%3A%22machine+learning%22+OR+TITLE%3A%22deep+learning%22+OR+TITLE%3A%22protein+language%22+OR+TITLE%3A%22artificial+intelligence%22%29+AND+%28TITLE%3Aprotein+OR+TITLE%3Agenom+OR+TITLE%3Amolecul+OR+TITLE%3Adrug+OR+TITLE%3Acell+OR+TITLE%3Abiolog%29&format=json&resultType=co"
+      "status": "ok",
+      "fetched": 39,
+      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
       "id": "clinicaltrials-calendar",
@@ -547,21 +547,6 @@
       "linked_url": "https://www.brightfocus.org/news/ctad2026/"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-      "headline": "New MHRA guideline on use of real world data external control arms in clinical",
-      "blurb": "MHRA has published a new guideline on the use of real world data to form.",
-      "source_url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-08",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -608,19 +593,19 @@
       "linked_url": "https://www.biospace.com/drug-development/in-vivo-gene-editing-nears-first-fda-decision-with-experts-touting-transformative-potential"
     },
     {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 8d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
+      "id": "mhra:https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+      "headline": "New MHRA guideline on use of real world data external control arms in clinical",
+      "blurb": "MHRA has published a new guideline on the use of real world data to form.",
+      "source_url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-08",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/biospace/status/2129961628275798100",
@@ -639,10 +624,10 @@
       "linked_url": "https://www.biospace.com/drug-development/from-disease-silos-to-the-ckm-continuum-a-new-playbook-for-drug-development"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -668,6 +653,36 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://x.com/neuralink/status/2130056273714696468"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 8d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
+      "id": "europepmc:MED:43085467",
+      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
+      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
+      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-11-25",
+      "significance": 63,
+      "significance_rationale": "paper-phase3 60; 14d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -762,6 +777,21 @@
       "scout_source": "ema"
     },
     {
+      "id": "europepmc:MED:43150808",
+      "headline": "OnabotulinumtoxinA for Forehead Lines in Chinese Participants: Phase 3 Study Demonstrating Durable, Natural-Looking Results",
+      "blurb": "The modified intent-to-treat population included 140 participants (104 in onabotulinumtoxinA group and 36 in placebo group). Published in Aesthetic surgery journal.",
+      "source_url": "https://doi.org/10.1093/asj/sjag233",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-08",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "openfda-crl:CRL_BLA761524_20261113.pdf",
       "headline": "FDA sends Summit Therapeutics Inc. a complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application BLA 761524, letter date Nov 13.",
@@ -852,21 +882,6 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12434v1",
-      "headline": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-      "blurb": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12434v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-08",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "adcom:2026-18920:meeting",
       "headline": "FDA advisory meeting Nov 19: Microbiology Devices Panel",
       "blurb": "Microbiology Devices Panel of the Medical Devices Advisory Committee. Federal Register publication date 2026-09-16.",
@@ -880,21 +895,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "federal-register-adcom"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12705v1",
-      "headline": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
-      "blurb": "Identifying protein functions is essential for discovering new drug targets, understanding disease mechanisms, and explaining the biogeochemical roles of organisms in their environments. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12705v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-08",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
@@ -912,21 +912,6 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12916v1",
-      "headline": "A versatile peroxiredoxin backbone for protein scaffolding",
-      "blurb": "Protein engineering has emerged as a pivotal tool in biotechnology, enabling the design of tailored processes exploiting enhanced protein functions, stability, and efficiency across diverse. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12916v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-08",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "biorxiv:10.64898/2026.12.01.770424",
       "headline": "Time-resolved Luminal Cross-Sectional Area Waveform Reconstruction in Arteries and Veins using Physics-Informed Neural Networks",
       "blurb": "Patient-specific cardiovascular models require parameters that are difficult to measure, such as the lumen geometry and the wall stiffness. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -940,6 +925,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12434v1",
+      "headline": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+      "blurb": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.12434v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-08",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -957,6 +957,21 @@
       "scout_source": "nvidia-blog"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12705v1",
+      "headline": "Combining Sequence Alignments and Protein Embeddings Before Clustering: a Species-Aware Graph Reweighting",
+      "blurb": "Identifying protein functions is essential for discovering new drug targets, understanding disease mechanisms, and explaining the biogeochemical roles of organisms in their environments. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.12705v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-08",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "purple-book:761274:interchangeable:2026-10-22",
       "headline": "Purple Book: Yesafili is interchangeable with Eylea",
       "blurb": "The Purple Book lists Yesafili as interchangeable with Eylea. BLA 761274, date Oct 22, Biocon Biologics Inc.",
@@ -970,6 +985,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12916v1",
+      "headline": "A versatile peroxiredoxin backbone for protein scaffolding",
+      "blurb": "Protein engineering has emerged as a pivotal tool in biotechnology, enabling the design of tailored processes exploiting enhanced protein functions, stability, and efficiency across diverse. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.12916v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-08",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
@@ -987,19 +1017,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-12-01",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 8d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "id": "europepmc:MED:43149658",
+      "headline": "This physicist found incredibly rare 'glueball' particles after a two-decade hunt",
+      "blurb": "Published 2026-12-07 in Nature (MED 43149658).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03732-6",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-07",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "deepmind"
+      "scout_source": "europepmc"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
@@ -1015,6 +1045,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "europepmc:MED:43149659",
+      "headline": "The rock-star NASA geologist who sparked 'Moon joy' during the historic Artemis II mission",
+      "blurb": "Published 2026-12-07 in Nature (MED 43149659).",
+      "source_url": "https://doi.org/10.1038/d41586-026-03733-5",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-07",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-01",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 8d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "deepmind"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
@@ -1137,21 +1197,6 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "medrxiv:10.64898/2026.10.08.26364702",
-      "headline": "A Standardized-Patient Method for Pre-clinical Evaluation of a Patient-Facing Generative AI Chatbot",
-      "blurb": "Readiness for clinical use also requires systematic safety-guardrail testing and predefined pass criteria for the whole evaluation. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.10.08.26364702",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
       "id": "biorxiv:10.64898/2026.11.25.769253",
       "headline": "Targeting ITGB1 Luminal A breast cancer: Deep learning-guided Design of Biomimetic Polypeptides",
       "blurb": ": DGE analysis revealed significant downregulation of ITGB1 (log2FC = -0.84) in Luminal A primary tumor as compared to normal breast tissue. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1165,51 +1210,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.18.26368388",
-      "headline": "Fine-tuned encoders, generative large language models and typed decisions for classifying findings",
-      "blurb": "In chest CT reports, and to identify when typed decisions help. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368388",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-03",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "bcf-papers:MED:43123170",
-      "headline": "Retraction: Single-cell imaging of T cell immunotherapy responses in vivo",
-      "blurb": "Published 2026-12-02 in J Exp Med (MED 43123170).",
-      "source_url": "https://doi.org/10.1084/jem.2021031411192026r",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-02",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 7d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "bcf-papers:MED:43106868",
-      "headline": "Paraptosis-related gene UQCRC1 downregulation in clear cell renal cell carcinoma: an integrated machine learning",
-      "blurb": "Published 2026-11-27 in Cytotechnology (MED 43106868).",
-      "source_url": "https://doi.org/10.1007/s10616-026-01131-3",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-27",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     }
   ]
 }
