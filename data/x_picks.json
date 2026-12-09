@@ -3,26 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2129901763968823741",
-      "linkedUrl": "https://www.statnews.com/2026/12/07/medical-school-ai-future-doctors-training/",
-      "postedAt": "2026-12-07",
-      "headline": "How much will AI change medical school?",
-      "blurb": "A former Harvard Medical School dean writes about the challenges and opportunities that artificial intelligence brings to medical education.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2129873627843584373",
-      "linkedUrl": "https://www.statnews.com/2026/12/07/inside-ro-weight-watchers-glp1-profits-vs-patient-care/",
-      "postedAt": "2026-12-07",
-      "headline": "Inside Ro and Weight Watchers: GLP-1 profits vs. patient care, clinicians say",
-      "blurb": "Current and former clinicians at two prominent GLP-1 telehealth companies say cost cutting and looser clinical standards have accompanied the push for profit.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2129963266864795808",
       "linkedUrl": "https://www.nature.com/articles/s41588-026-02840-3",
@@ -113,16 +93,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "RLCscienceboss",
-      "postUrl": "https://x.com/RLCscienceboss/status/2129923416002293873",
-      "linkedUrl": "https://endpoints.news/details-about-gene-therapy-death-raise-questions-about-brain-targeting-approach/",
-      "postedAt": "2026-12-07",
-      "headline": "Details about gene therapy death raise questions about brain-targeting approach",
-      "blurb": "Endpoints reported that a Capsida Biotherapeutics gene therapy became stuck in cells lining brain blood vessels, causing fatal swelling in a child, and that the company halted its brain therapies.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "joinHandshakeAI",
       "postUrl": "https://x.com/joinHandshakeAI/status/2130089764808536086",
       "linkedUrl": "https://joinhandshake.com/research/benchmarks/vials/",
@@ -179,6 +149,57 @@
       "postedAt": "2026-12-09",
       "headline": "Robotic arm embodiment to restore physical autonomy",
       "blurb": "Neuralink outlines engineering changes aimed at steadier, more independent robotic-arm control by clinical-trial participants.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2130330873593803000",
+      "linkedUrl": "https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(26)00435-2",
+      "postedAt": "2026-12-08",
+      "headline": "DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells",
+      "blurb": "A Cell Stem Cell study found that a common DNMT3A mutation shifts blood stem cell output toward more mature neutrophils with inflammatory features, linking clonal hematopoiesis to immune dysregulation.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1016/j.stem.2026.11.009"
+    },
+    {
+      "handle": "FDA",
+      "postUrl": "https://x.com/FDA/status/2130299734992585020",
+      "linkedUrl": "https://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
+      "postedAt": "2026-12-08",
+      "headline": "Why the time is now for FDA’s new rare disease framework",
+      "blurb": "The agency describes a Rare Disease Framework Initiative intended to update how it reviews rare-disease therapies and support access to more treatments.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2130408102566539513",
+      "linkedUrl": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
+      "postedAt": "2026-12-08",
+      "headline": "Lilly’s psychedelic cheek film clears Phase 2 with bigger study set for 2027",
+      "blurb": "Endpoints reports that an experimental psychedelic from AtaiBeckley, which Eli Lilly acquired earlier this year, succeeded in a Phase 2 study, with a larger trial planned.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2130434675558551779",
+      "linkedUrl": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/",
+      "postedAt": "2026-12-08",
+      "headline": "Inventiva, in setback, says data on MASH drug ‘cannot be reliably interpreted’",
+      "blurb": "The French biotech’s disclosure unsettles plans for a liver-disease drug that had been seen as a potential rival to treatments from Novo and Madrigal.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2130612281977274566",
+      "linkedUrl": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/",
+      "postedAt": "2026-12-09",
+      "headline": "Smart ring maker Oura joins ARPA-H AI project on heart failure",
+      "blurb": "Oura received $2 million from ARPA-H to help develop smart-ring AI tools that can detect worsening heart failure symptoms and track fluid buildup.",
       "kind": "other",
       "blurbSource": "page-description"
     }
