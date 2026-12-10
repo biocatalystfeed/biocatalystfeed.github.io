@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:31:54.648Z",
+  "generated_at": "2026-12-10T23:25:25.268Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -126,7 +126,7 @@
     {
       "show": "Modern Wisdom",
       "tier": "B",
-      "title": "Mould Poisoning: The Hidden Killer Destroying Your Health - Ariana Thacker - #1185",
+      "title": "1:41:23 The Deadly Crisis Affecting 75% Of Homes - Ariana Thacker - #1185",
       "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB9812538765.mp3",
       "published": "2026-12-05T06:00:00.000Z",
       "score": 1,
@@ -275,6 +275,24 @@
     {
       "show": "Huberman Lab",
       "tier": "A",
+      "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+      "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
+      "published": "2026-12-10T09:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.741,
+      "matched": [
+        "neuroscience",
+        "brain",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
       "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
       "url": "https://www.hubermanlab.com/episode/master-focus-learning-and-creativity-vinod-menon",
       "published": "2026-12-07T09:00:00.000Z",
@@ -343,6 +361,22 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-07T08:50:31.119Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "Why Your 20s Should Suck (if you do them right) - Dr Meg Jay - #1187",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB9687521596.mp3",
+      "published": "2026-12-10T06:00:00.000Z",
+      "score": 0.52,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.52,
+      "matched": [
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-10T23:25:25.268Z"
     },
     {
       "show": "Modern Wisdom",
@@ -457,6 +491,288 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "NBC 100: Meet Our Singing Pages",
+      "url": "https://www.youtube.com/shorts/BF6j8Ab2J9s",
+      "published": "2026-12-10T22:02:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "what’s worth it and what’s not",
+      "url": "https://www.youtube.com/shorts/soPqRZp6-qc",
+      "published": "2026-12-10T21:39:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nick Cannon Shares the Jingle That Helps Him Remember All His 12 Kids’ Names",
+      "url": "https://www.youtube.com/shorts/IYZURIeIWAM",
+      "published": "2026-12-10T21:01:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Teddy Swims Performs ‘Perfect Man’ Live on TODAY",
+      "url": "https://www.youtube.com/shorts/MD7KEAwPvhs",
+      "published": "2026-12-10T19:01:46.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nick Cannon on Facing 'Broken Home' Criticism",
+      "url": "https://www.youtube.com/shorts/yqWHUxKsSUc",
+      "published": "2026-12-10T18:01:46.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Bring Holiday Cheer Home With These Matching Pajama Sets",
+      "url": "https://www.youtube.com/watch?v=4Ds4P6LDBjw",
+      "published": "2026-12-10T18:00:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
+      "url": "https://www.youtube.com/watch?v=3SgEFvDzIxs",
+      "published": "2026-12-10T18:00:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "AJ AND FURY FOUGHT FOR A ROLEX?!",
+      "url": "https://www.youtube.com/shorts/oGv_Taypfro",
+      "published": "2026-12-10T17:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Are ‘Food Comas’ a Real Response to Eating an Indulgent Meal?",
+      "url": "https://www.youtube.com/watch?v=Uc4xXsaL5Pw",
+      "published": "2026-12-10T17:00:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nick Cannon Opens Up About Co-Parenting His 12 Children",
+      "url": "https://www.youtube.com/watch?v=hngcfY0ohAA",
+      "published": "2026-12-10T16:30:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See Which TODAY Staff Made Variety’s List of the Top NBC Stars",
+      "url": "https://www.youtube.com/watch?v=C4nKDXdSWrQ",
+      "published": "2026-12-10T16:00:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Breast Cancer Studies Offer Ways to Avoid Harsh Treatments",
+      "url": "https://www.youtube.com/watch?v=kpY0DGnMd78",
+      "published": "2026-12-10T16:00:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "cancer",
+        "drug",
+        "medical",
+        "patient",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nick Cannon on Co-Parenting With 6 Women: ‘I Champion Them’",
+      "url": "https://www.youtube.com/watch?v=5vZ5fsBIsAc",
+      "published": "2026-12-10T15:45:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tostito’s to Give Away Super Bowl Tickets for Life to 1 Lucky Fan",
+      "url": "https://www.youtube.com/watch?v=iQfOXwqSTS8",
+      "published": "2026-12-10T15:30:36.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jamie Foxx Builds Olympic Boxing Team in ’Fight for ‘84’ Trailer",
+      "url": "https://www.youtube.com/watch?v=_4IrZKDGA94",
+      "published": "2026-12-10T14:30:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Fake Vintage Jewelry Sales on the Rise, NBC Investigation Finds",
+      "url": "https://www.youtube.com/watch?v=IwWqaHXnpUE",
+      "published": "2026-12-10T14:17:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nick Cannon on his Relationship With his 12 Kids: ‘They’re the Parents’",
+      "url": "https://www.youtube.com/shorts/JMonEKFKeMs",
+      "published": "2026-12-10T14:15:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Princess Diana’s ‘Revenge Dress’ Sells for Record $7.2 Million",
+      "url": "https://www.youtube.com/watch?v=WymJShtQ2w4",
+      "published": "2026-12-10T14:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T23:25:25.268Z"
     },
     {
       "show": "Today",
