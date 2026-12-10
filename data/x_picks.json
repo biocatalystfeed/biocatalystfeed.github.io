@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2130317587070517341",
-      "linkedUrl": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
-      "postedAt": "2026-12-08",
-      "headline": "Cogent’s mast cell drug bezuclastinib will need REMS, shares sink",
-      "blurb": "The FDA is requiring a risk evaluation and mitigation strategy for bezuclastinib in non-advanced systemic mastocytosis, likely delaying the Dec. 30 decision date.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2130450351065354319",
       "linkedUrl": "https://lifespan.com/blogs/magazine/why-longevity-drugs-could-be-our-greatest-bargain",
@@ -43,43 +33,12 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2130330873593803000",
-      "linkedUrl": "https://www.cell.com/cell-stem-cell/fulltext/S1934-5909(26)00435-2",
-      "postedAt": "2026-12-08",
-      "headline": "DNMT3A-R882 clonal hematopoiesis alters neutrophil production and function from human hematopoietic stem cells",
-      "blurb": "A Cell Stem Cell study found that a common DNMT3A mutation shifts blood stem cell output toward more mature neutrophils with inflammatory features, linking clonal hematopoiesis to immune dysregulation.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1016/j.stem.2026.11.009"
-    },
-    {
-      "handle": "FDA",
-      "postUrl": "https://x.com/FDA/status/2130299734992585020",
-      "linkedUrl": "https://www.fda.gov/news-events/fda-voices/rare-convergence-why-time-now-fdas-new-rare-disease-framework",
-      "postedAt": "2026-12-08",
-      "headline": "Why the time is now for FDA’s new rare disease framework",
-      "blurb": "The agency describes a Rare Disease Framework Initiative intended to update how it reviews rare-disease therapies and support access to more treatments.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "endpts",
       "postUrl": "https://x.com/endpts/status/2130408102566539513",
       "linkedUrl": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
       "postedAt": "2026-12-08",
       "headline": "Lilly’s psychedelic cheek film clears Phase 2 with bigger study set for 2027",
       "blurb": "Endpoints reports that an experimental psychedelic from AtaiBeckley, which Eli Lilly acquired earlier this year, succeeded in a Phase 2 study, with a larger trial planned.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2130434675558551779",
-      "linkedUrl": "https://www.statnews.com/2026/12/08/inventiva-mash-lanifibranor-clinical-trial-failure/",
-      "postedAt": "2026-12-08",
-      "headline": "Inventiva, in setback, says data on MASH drug ‘cannot be reliably interpreted’",
-      "blurb": "The French biotech’s disclosure unsettles plans for a liver-disease drug that had been seen as a potential rival to treatments from Novo and Madrigal.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -182,6 +141,36 @@
       "postedAt": "2026-12-10",
       "headline": "Mouse embryos grown in lab until organs begin to form",
       "blurb": "Two research teams grew mouse embryos outside the uterus through early organ development, which could open new possibilities for future human studies.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2131077248124109303",
+      "linkedUrl": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "postedAt": "2026-12-10",
+      "headline": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+      "blurb": "Its tau-directed antibody VY7523 did not slow growth of brain lesions, so the company is halting development and focusing on a gene therapy that has just entered human testing.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2131031926249046364",
+      "linkedUrl": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/",
+      "postedAt": "2026-12-10",
+      "headline": "Alzheimer’s research success brings ‘hope’ to Down syndrome community",
+      "blurb": "Advocates for people with Down syndrome say recent progress in Alzheimer’s drug research gives them hope for future therapies aimed at their community.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2131065969111908818",
+      "linkedUrl": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
+      "postedAt": "2026-12-10",
+      "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
+      "blurb": "Bristol Myers’ first acquisition since late last year adds a candidate that complements its existing franchise of myelodysplastic syndrome medicines, according to the report.",
       "kind": "other",
       "blurbSource": "page-description"
     }
