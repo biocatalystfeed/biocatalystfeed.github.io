@@ -20,6 +20,7 @@ import {
   trialCopy,
 } from "./copy.mjs";
 import { applicationKey, loadIndicationCache, lookupIndication, saveIndicationCache } from "./indication.mjs";
+import { fetchCalendarMechanism } from "./calendar-events.mjs";
 import { MORE_SOURCES } from "./more-sources.mjs";
 import { addDays, isoFromDmy, isoFromMdy, isoFromUs, isoFromYmd, parseCsv, titleCaseCaps } from "./text.mjs";
 
@@ -964,6 +965,14 @@ export const SOURCES = [
     id: "clinicaltrials-calendar",
     enabled: true,
     fetch: fetchCalendar,
+  },
+  {
+    // On. This pull request is the gate: the headlines job on main does not
+    // run the new source until the founder merges it. Flip enabled to false
+    // to keep the code without adding rows.
+    id: "calendar-mechanism",
+    enabled: true,
+    fetch: fetchCalendarMechanism,
   },
   ...MORE_SOURCES,
   {
