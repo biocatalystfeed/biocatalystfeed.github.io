@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-10T02:24:49.663Z",
+  "generated_at": "2026-12-10T04:24:16.465Z",
   "event_date": "2026-12-10",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -538,19 +538,19 @@
       "linked_url": "https://firstwordhealthtech.com/story/8545366"
     },
     {
-      "id": "europepmc:MED:43158682",
-      "headline": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants",
-      "blurb": "Among 100 522 neonates born during the study period, 3496 (3.4%) were nonvigorous at birth, and 3448. Published in JAMA.",
-      "source_url": "https://doi.org/10.1001/jama.2026.24529",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-09",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 10d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/neuralink/status/2130506269937270798",
@@ -569,10 +569,10 @@
       "linked_url": "https://neuralink.com/updates/robotic-arm-embodiment/"
     },
     {
-      "id": "europepmc:MED:43158683",
-      "headline": "Rethinking Cord Management for Nonvigorous Newborn Infants",
-      "blurb": "Published 2026-12-09 in JAMA (MED 43158683).",
-      "source_url": "https://doi.org/10.1001/jama.2026.24804",
+      "id": "europepmc:MED:43158682",
+      "headline": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants",
+      "blurb": "Among 100 522 neonates born during the study period, 3496 (3.4%) were nonvigorous at birth, and 3448. Published in JAMA.",
+      "source_url": "https://doi.org/10.1001/jama.2026.24529",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-09",
@@ -600,45 +600,15 @@
       "linked_url": "https://x.com/neuralink/status/2130711590504681814"
     },
     {
-      "id": "europepmc:MED:43158684",
-      "headline": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants",
-      "blurb": "Published 2026-12-09 in JAMA (MED 43158684).",
-      "source_url": "https://doi.org/10.1001/jama.2026.24943",
+      "id": "europepmc:MED:43158683",
+      "headline": "Rethinking Cord Management for Nonvigorous Newborn Infants",
+      "blurb": "Published 2026-12-09 in JAMA (MED 43158683).",
+      "source_url": "https://doi.org/10.1001/jama.2026.24804",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-09",
       "significance": 72,
       "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 10d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
-      "id": "europepmc:MED:43158688",
-      "headline": "Long COVID symptoms at 24 weeks in the randomized, double-blind",
-      "blurb": "This analysis of the global phase 3 SCORPIO-HR/ACTIV-2d (ACTG A5407) trial assessed the effect of ensitrelvir on Long COVID symptoms over 24 weeks. Published in Antimicrobial agents and chemotherapy.",
-      "source_url": "https://doi.org/10.1128/aac.00036-26",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-09",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -661,19 +631,19 @@
       "linked_url": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.14272v1",
-      "headline": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
-      "blurb": "Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.14272v1",
+      "id": "europepmc:MED:43158684",
+      "headline": "Umbilical Cord Milking vs Early Cord Clamping in Nonvigorous Late Preterm and Term Infants",
+      "blurb": "Published 2026-12-09 in JAMA (MED 43158684).",
+      "source_url": "https://doi.org/10.1001/jama.2026.24943",
       "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-09",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2130674475926446499",
@@ -692,6 +662,36 @@
       "linked_url": "https://www.nature.com/articles/s41591-026-04765-0"
     },
     {
+      "id": "europepmc:MED:43158688",
+      "headline": "Long COVID symptoms at 24 weeks in the randomized, double-blind",
+      "blurb": "This analysis of the global phase 3 SCORPIO-HR/ACTIV-2d (ACTG A5407) trial assessed the effect of ensitrelvir on Long COVID symptoms over 24 weeks. Published in Antimicrobial agents and chemotherapy.",
+      "source_url": "https://doi.org/10.1128/aac.00036-26",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-09",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.14272v1",
+      "headline": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
+      "blurb": "Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.14272v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-09",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -707,6 +707,21 @@
       "scout_source": "openfda-drugsfda"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.14467v1",
+      "headline": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
+      "blurb": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.14467v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-09",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
       "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
       "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
@@ -720,6 +735,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.15283v1",
+      "headline": "AI agents write the fastest GPU molecular dynamics engine",
+      "blurb": "AI coding agents can write a molecular dynamics (MD) engine that is faster than the fastest GPU code that we know of when their only. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.15283v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-09",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -1159,19 +1189,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "bcf-ai:hydrogen-1.0",
-      "headline": "Hydrogen-1.0 model release from Deep Principle",
-      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
-      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
-      "source_type": "model",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-06",
-      "significance": 62,
-      "significance_rationale": "ai-model 62; 34d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "bcf-papers:MED:43103322",
+      "headline": "A magnetic core-shell heterojunction-based electrode-immobilization-free strategy for ratiometric PEC-EC dual-mode assay",
+      "blurb": "Published 2026-11-26 in Biosens Bioelectron (MED 43103322).",
+      "source_url": "https://doi.org/10.1016/j.bios.2026.119460",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-26",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 14d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "medrxiv:10.64898/2026.12.03.26369592",
@@ -1187,36 +1217,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.12434v1",
-      "headline": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
-      "blurb": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.12434v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-08",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-papers:MED:43103322",
-      "headline": "A magnetic core-shell heterojunction-based electrode-immobilization-free strategy for ratiometric PEC-EC dual-mode assay",
-      "blurb": "Published 2026-11-26 in Biosens Bioelectron (MED 43103322).",
-      "source_url": "https://doi.org/10.1016/j.bios.2026.119460",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-26",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 14d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     }
   ]
 }
