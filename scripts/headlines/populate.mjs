@@ -5,6 +5,7 @@ import { loadFeedback } from "./feedback.mjs";
 import { Polite, USER_AGENT } from "./http.mjs";
 import { attachImages } from "./images.mjs";
 import { articleCandidates, readFeed, withoutArticleDuplicates } from "./bcf-articles.mjs";
+import { dropCoveredCalendarItems } from "./calendar-events.mjs";
 import { assignLead, scoreItem, selectHeadlines } from "./ranking.mjs";
 import { SOURCES } from "./sources.mjs";
 import { formatLocalDay, formatUpdatedTime } from "../../headlines/render.js";
@@ -71,6 +72,9 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
       ...(candidate.linked_url ? { linked_url: candidate.linked_url } : {}),
       ...(candidate.x_handle ? { x_handle: candidate.x_handle } : {}),
       ...(candidate.doi ? { doi: candidate.doi } : {}),
+      ...(candidate.application_id ? { application_id: candidate.application_id } : {}),
+      ...(candidate.nct_id ? { nct_id: candidate.nct_id } : {}),
+      ...(Array.isArray(candidate.drug_keys) && candidate.drug_keys.length ? { drug_keys: candidate.drug_keys } : {}),
       ...(candidate.passive ? { passive: true, deferTop: true } : {}),
       ...(candidate.label ? { label: candidate.label } : {}),
     };
@@ -79,7 +83,7 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
     if (!prev || item.significance > prev.significance) deduped.set(key, item);
   }
   const clock = now || new Date();
-  const selected = selectHeadlines(dedupeByCanonUrl([...deduped.values()]), clock);
+  const selected = selectHeadlines(dedupeByCanonUrl(dropCoveredCalendarItems([...deduped.values()])), clock);
   const placed = assignLead(selected, leadState, clock);
   return {
     schema: "biocat-headlines/1",
@@ -89,7 +93,7 @@ export function buildHeadlines({ candidates, today, feedback, sources, now, lead
     user_agent: USER_AGENT,
     ranking: "scripts/headlines/ranking.mjs",
     sources,
-    items: placed.items.map(({ drop, dedupe_key, x_handle, doi, deferTop, passive, ...item }) => item),
+    items: placed.items.map(({ drop, dedupe_key, x_handle, doi, deferTop, passive, application_id, nct_id, drug_keys, ...item }) => item),
     leadState: placed.state,
   };
 }
