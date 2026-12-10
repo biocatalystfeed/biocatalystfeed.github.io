@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:54:21.531Z",
+  "generated_at": "2026-12-10T03:31:54.648Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -457,6 +457,298 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Micah Parsons Crashes New Orleans Wedding Second Line",
+      "url": "https://www.youtube.com/shorts/eWhmkyH5-5E",
+      "published": "2026-12-09T22:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Colin Farrell Talks Inspiring New Doc",
+      "url": "https://www.youtube.com/shorts/lcW8_4Bm2wc",
+      "published": "2026-12-09T21:01:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Frank Miller, Creator of ‘Batman: The Dark Knight Returns,’ Dies",
+      "url": "https://www.youtube.com/watch?v=3TiwEbFgJxY",
+      "published": "2026-12-09T20:56:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "WHY DID FURY RETURN TO BOXING?",
+      "url": "https://www.youtube.com/shorts/lSlMXQ8LeVE",
+      "published": "2026-12-09T20:00:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Oobah Butler on Becoming a Cambodian Royal for New Docu-Comedy Series",
+      "url": "https://www.youtube.com/shorts/w9nFHkwJhnI",
+      "published": "2026-12-09T20:00:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Revisit Chicago Baker’s Adoption Story That Inspired Taraji P. Henson’s New Movie",
+      "url": "https://www.youtube.com/shorts/PEQNYP8JhWE",
+      "published": "2026-12-09T19:00:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "title": "Why Elon Musk's Tesla–SpaceX Merger Collapsed (and When It Comes Back) | EP#320",
+      "url": "https://traffic.megaphone.fm/DVVTS6631718729.mp3",
+      "published": "2026-12-09T19:00:00.000Z",
+      "score": 0,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0,
+      "matched": [
+        "disease",
+        "medical",
+        "revenue"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2594 - Luke Reagan",
+      "url": "https://www.youtube.com/watch?v=l_bK8d5cq-Y",
+      "published": "2026-12-09T18:00:28.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tina Fey and Rachel Dratch Talk NBC 100, Friendship, More",
+      "url": "https://www.youtube.com/watch?v=i47i98nJDmk",
+      "published": "2026-12-09T16:37:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "EXCLUSIVE: Jalen Brunson Named Time's 2026 Athlete Of The Year",
+      "url": "https://www.youtube.com/shorts/0YvblgSvsOo",
+      "published": "2026-12-09T16:00:34.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "\"I'M GOING TO KNOCK YOU OUT\"",
+      "url": "https://www.youtube.com/shorts/_0wUOn2Vhuw",
+      "published": "2026-12-09T16:00:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Chinese CEO Charged in Nvidia Chip Smuggling Scheme",
+      "url": "https://www.youtube.com/watch?v=f75SVOBFRFE",
+      "published": "2026-12-09T15:46:41.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Hosting Hacks: Party Favors, Group Chat Scrapbook, More",
+      "url": "https://www.youtube.com/watch?v=FP38AuVjBtQ",
+      "published": "2026-12-09T15:22:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Oobah Butler Talks New Series ‘Scams For a Better Tomorrow’",
+      "url": "https://www.youtube.com/watch?v=AyMWX_Ljo6A",
+      "published": "2026-12-09T15:22:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Shining a Light on Two Dazzling Displays Spreading Holiday Cheer",
+      "url": "https://www.youtube.com/watch?v=12g8mK_LoAU",
+      "published": "2026-12-09T14:50:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Doctor Shares How to Avoid Common Holiday Health Hazards",
+      "url": "https://www.youtube.com/watch?v=F1e82S1gBns",
+      "published": "2026-12-09T14:50:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Time Reveals Jalen Brunson as Athlete of the Year on TODAY",
+      "url": "https://www.youtube.com/watch?v=gHVmkL0nCVA",
+      "published": "2026-12-09T14:33:47.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Colin Farrell Talks Powerful New Doc ‘The Slightest Touch’",
+      "url": "https://www.youtube.com/watch?v=jnCoWhPeaps",
+      "published": "2026-12-09T14:33:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Taraji P. Henson Shares What Drew Her to ‘Give Me Some Sugah’",
+      "url": "https://www.youtube.com/watch?v=rWktDkn1fbU",
+      "published": "2026-12-09T14:29:59.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-10T03:31:54.648Z"
     },
     {
       "show": "Today",
