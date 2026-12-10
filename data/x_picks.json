@@ -3,45 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2130056273714696468",
-      "linkedUrl": "",
-      "postedAt": "2026-12-07",
-      "headline": "Neuralink shared what “telepathic” robot arm control feels like",
-      "blurb": "The X post did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
-      "handle": "UWproteindesign",
-      "postUrl": "https://x.com/UWproteindesign/status/2130081657168519392",
-      "linkedUrl": "https://www.ipd.uw.edu/2026/12/researchers-leverage-ai-protein-design-to-create-novel-rna-structures/",
-      "postedAt": "2026-12-07",
-      "headline": "Researchers leverage AI protein design to create novel RNA structures",
-      "blurb": "The Institute for Protein Design introduced RFDpoly and NA-MPNN, which design RNA structures and protein–nucleic acid complexes that were then checked experimentally.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "NVIDIAHealth",
-      "postUrl": "https://x.com/NVIDIAHealth/status/2130067374363849006",
-      "linkedUrl": "https://arxiv.org/abs/2611.21857",
-      "postedAt": "2026-12-07",
-      "headline": "tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning",
-      "blurb": "tmol is a GPU-native PyTorch library for the Rosetta force field, built for fast differentiable scoring and used as a reward in generative protein design.",
-      "kind": "paper",
-      "blurbSource": "abstract"
-    },
-    {
-      "handle": "joinHandshakeAI",
-      "postUrl": "https://x.com/joinHandshakeAI/status/2130089764808536086",
-      "linkedUrl": "https://joinhandshake.com/research/benchmarks/vials/",
-      "postedAt": "2026-12-07",
-      "headline": "ATLAS: Visual Life Sciences (VIALS) benchmark",
-      "blurb": "The benchmark tests how well AI models interpret the visual material that life-science professionals use in biopharma and drug-discovery workflows.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "endpts",
       "postUrl": "https://x.com/endpts/status/2130317587070517341",
       "linkedUrl": "https://endpoints.news/cogents-mast-cell-drug-bezuclastinib-will-need-rems-shares-sink/",
@@ -68,16 +29,6 @@
       "postedAt": "2026-12-08",
       "headline": "New treatment approaches targeting early Alzheimer’s disease",
       "blurb": "BrightFocus recaps CTAD 2026 findings, including longer-term results for a tau-targeting drug, mixed data on a daily pill and evidence linking a shingles vaccine to lower dementia risk.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "NIH",
-      "postUrl": "https://x.com/NIH/status/2130047706173243695",
-      "linkedUrl": "https://www.nia.nih.gov/research/blog/2026/12/national-institute-aging-strategic-directions-research-2026-2030",
-      "postedAt": "2026-12-07",
-      "headline": "National Institute on Aging strategic directions for research 2026-2030",
-      "blurb": "NIA’s five-year plan centers on understanding the aging process, helping adults keep their health and independence as they grow older, and strengthening the research enterprise.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -173,6 +124,45 @@
       "blurb": "A CRISPR screen that switched off two genes at a time identified RNF19A and RNF19B, whose joint inhibition activated immune cells and made tumor cells more vulnerable.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "fwhealthtech",
+      "postUrl": "https://x.com/fwhealthtech/status/2130788680285515938",
+      "linkedUrl": "https://firstwordhealthtech.com/story/8545366",
+      "postedAt": "2026-12-09",
+      "headline": "Kaon debuts with $265M to build next-gen brain-computer interfaces",
+      "blurb": "The startup emerged from stealth to build AI models of brain activity and neural interfaces for restoring lost function; it was co-founded by UCSF neurosurgeon Eddie Chang.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2130733406241632588",
+      "linkedUrl": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
+      "postedAt": "2026-12-09",
+      "headline": "Otsuka, Ionis detail Phase 3 success in genetic form of ALS",
+      "blurb": "Endpoints reports that in patients with a FUS-gene form of ALS, ulefnersen was linked to a 72% lower risk of four progression markers over 72 weeks versus placebo.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2130739519918071980",
+      "linkedUrl": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
+      "postedAt": "2026-12-09",
+      "headline": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
+      "blurb": "The startup applies AI to identify precisely targeted immune-disease treatments, aiming for curative potential instead of lifelong therapy.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2130711590504681814",
+      "linkedUrl": "",
+      "postedAt": "2026-12-09",
+      "headline": "Neuralink shared a documentary about its first decade",
+      "blurb": "The X post pointed to a film made with Core Memory and LIFE, and did not link a paper, trial record or regulator notice.",
+      "kind": "other"
     }
   ]
 }
