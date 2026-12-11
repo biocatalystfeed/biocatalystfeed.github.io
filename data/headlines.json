@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-11T04:23:43.742Z",
+  "generated_at": "2026-12-11T06:22:57.650Z",
   "event_date": "2026-12-11",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -570,21 +570,6 @@
       "linked_url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-      "headline": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
-      "blurb": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body.",
-      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-10",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (lung cancer).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "orange-book:209569:2026-12-20",
       "headline": "Tissueblue: Orange Book protection date Dec 20",
       "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
@@ -598,6 +583,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "orange-book"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "headline": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+      "blurb": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body.",
+      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-10",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (lung cancer).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -646,19 +646,19 @@
       "linked_url": "https://www.nature.com/articles/s41591-026-04753-4"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.15932v1",
-      "headline": "TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials",
-      "blurb": "Machine-learned interatomic potentials can approach the accuracy of density functional theory at length and time scales beyond standard methods. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.15932v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-10",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 17d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/statnews/status/2130976169604305024",
@@ -677,51 +677,6 @@
       "linked_url": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16089v1",
-      "headline": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
-      "blurb": "This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.16089v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-10",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 17d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16789v1",
-      "headline": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
-      "blurb": "Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.16789v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-10",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "mhra:https://www.gov.uk/government/news/investigational-treatments-for-lung-cancer-huntingtons-disease-and-alzheimers-gain-innovation-passports-through-the-innovative-licensing-and-access-pa",
       "headline": "Investigational treatments for lung cancer, Huntington’s disease and Alzheimer's gain Innovation Passports",
       "blurb": "It covers three innovative medicines with the potential to meet unmet needs.",
@@ -735,6 +690,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "mhra"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16089v1",
+      "headline": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "blurb": "This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16089v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11464932",
@@ -752,19 +722,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
-      "headline": "FDA sends Capricor, Inc. a complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical. Application BL 125842, letter date Nov 20.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
-      "source_type": "regulator",
-      "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-11-20",
-      "significance": 85,
-      "significance_rationale": "fda-crl 82; 21d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16789v1",
+      "headline": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+      "blurb": "Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16789v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-crl"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11663639",
@@ -780,6 +750,36 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.17340v1",
+      "headline": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "blurb": "All ground-state properties of a molecular system are encoded in its electron density. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.17340v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
+      "headline": "FDA sends Capricor, Inc. a complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical. Application BL 125842, letter date Nov 20.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_BLA125842_20261120.pdf",
+      "source_type": "regulator",
+      "source_name": "FDA complete response letters (openFDA)",
+      "published_at": "2026-11-20",
+      "significance": 85,
+      "significance_rationale": "fda-crl 82; 21d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-crl"
     },
     {
       "id": "ema:EMEA/H/C/006597:ema-opinion:2026-11-12",
