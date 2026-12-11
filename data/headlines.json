@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-11T14:23:54.962Z",
+  "generated_at": "2026-12-11T16:23:38.611Z",
   "event_date": "2026-12-11",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -615,21 +615,6 @@
       "linked_url": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-      "headline": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
-      "blurb": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body.",
-      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-10",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (lung cancer).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -643,6 +628,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "headline": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+      "blurb": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body.",
+      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-10",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (lung cancer).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -979,21 +979,6 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16089v1",
-      "headline": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
-      "blurb": "This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.16089v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-10",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.03.26369625",
       "headline": "Shifting the focus of cardiovascular genetic counseling to where it matters most: Results",
       "blurb": "Are often critical to patient management, however access to cardiovascular genetic counseling (CVGC) is a rate-limiting step to guideline recommended care. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1007,21 +992,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16789v1",
-      "headline": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
-      "blurb": "Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.16789v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-10",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "biorxiv:10.64898/2026.12.03.770868",
@@ -1039,10 +1009,10 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.17340v1",
-      "headline": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-      "blurb": "All ground-state properties of a molecular system are encoded in its electron density. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.17340v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16089v1",
+      "headline": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "blurb": "This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16089v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-10",
@@ -1069,6 +1039,21 @@
       "scout_source": "purple-book"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16789v1",
+      "headline": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+      "blurb": "Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16789v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
       "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
       "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
@@ -1078,6 +1063,36 @@
       "published_at": "2026-12-03",
       "significance": 73,
       "significance_rationale": "fda-press 70; 8d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.17340v1",
+      "headline": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+      "blurb": "All ground-state properties of a molecular system are encoded in its electron density. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.17340v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
+      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-11-23",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 18d old +3 = 73. FDA press release. Topic tier 3 ×1 (breast cancer).",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -1099,15 +1114,15 @@
       "scout_source": "nvidia-blog"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
-      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
       "source_type": "news",
       "source_name": "FDA press releases",
       "published_at": "2026-11-23",
       "significance": 73,
-      "significance_rationale": "fda-press 70; 18d old +3 = 73. FDA press release. Topic tier 3 ×1 (breast cancer).",
+      "significance_rationale": "fda-press 70; 18d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -1127,21 +1142,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 18d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
