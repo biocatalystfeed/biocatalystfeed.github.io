@@ -166,6 +166,16 @@
       "kind": "paper",
       "blurbSource": "page-description",
       "doi": "10.1038/s41591-026-04753-4"
+    },
+    {
+      "handle": "FDA",
+      "postUrl": "https://x.com/FDA/status/2131113175177449817",
+      "linkedUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-progesterone-vaginal-gel",
+      "postedAt": "2026-12-10",
+      "headline": "FDA approves first generic progesterone vaginal gel",
+      "blurb": "The agency cleared a generic version of Crinone 8% for use in assisted reproductive technology treatment of women with infertility linked to progesterone deficiency.",
+      "kind": "approval",
+      "blurbSource": "page-description"
     }
   ]
 }
