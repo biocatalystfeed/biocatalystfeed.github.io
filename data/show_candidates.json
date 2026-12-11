@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:25:25.268Z",
+  "generated_at": "2026-12-11T15:40:31.094Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "error",
-      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -251,6 +251,35 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply",
+      "published": "2026-12-07T22:44:03.000Z",
+      "score": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 1,
+      "matched": [
+        "cell therapy",
+        "gene therapy",
+        "car-t",
+        "car t",
+        "clinical trial",
+        "clinical trials",
+        "fda",
+        "vaccine",
+        "antibody",
+        "patient",
+        "drug",
+        "medicine",
+        "cancer",
+        "immune"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
       "show": "Huberman Lab",
       "tier": "A",
       "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
@@ -395,6 +424,24 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "published": "2026-12-06T05:37:01.000Z",
+      "score": 0.456,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.456,
+      "matched": [
+        "neuron",
+        "cognition",
+        "memory"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
       "show": "Bryan Johnson",
       "tier": "B",
       "title": "final food 4 hours before sleep",
@@ -425,6 +472,22 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
+      "published": "2026-12-04T18:24:42.000Z",
+      "score": 0.32,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.32,
+      "matched": [
+        "cognition"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
     },
     {
       "show": "Diary of a CEO",
@@ -491,6 +554,275 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable",
+      "published": "2026-12-10T21:51:50.000Z",
+      "score": 0.136,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.136,
+      "matched": [
+        "mental health"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
+      "published": "2026-12-04T19:38:29.000Z",
+      "score": 0.056,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.056,
+      "matched": [
+        "brain",
+        "medical",
+        "patient",
+        "business",
+        "investor"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See all the Highlights From NBC’s 100th Anniversary Special",
+      "url": "https://www.youtube.com/watch?v=bTP-itlJ5S4",
+      "published": "2026-12-11T15:30:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "memory",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Gymnast Suni Lee Talks Vaulting Herself to LA28 and New Project",
+      "url": "https://www.youtube.com/watch?v=sPx2DfJPBxE",
+      "published": "2026-12-11T15:01:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Don McLean, ‘American Pie’ Songwriter, Dies at 81",
+      "url": "https://www.youtube.com/watch?v=Jjto3s8fp2E",
+      "published": "2026-12-11T15:00:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Michael Phelps and Simone Biles at NBC100",
+      "url": "https://www.youtube.com/shorts/kqqGooo8Yqo",
+      "published": "2026-12-11T15:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Data Breach Involves Sensitive Information of Celebs, Royals",
+      "url": "https://www.youtube.com/watch?v=trcT8EY0UZc",
+      "published": "2026-12-11T14:59:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "\"The Good Place,\" \"Cheers\" and \"Frasier\" Reunion",
+      "url": "https://www.youtube.com/shorts/NoQUQTjdu18",
+      "published": "2026-12-11T14:30:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What Are the Political Stakes in the Nvidia Scandal?",
+      "url": "https://www.youtube.com/watch?v=CYzshFpiO28",
+      "published": "2026-12-11T14:15:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kate Hudson and Goldie Hawn",
+      "url": "https://www.youtube.com/shorts/kWUofczvxoc",
+      "published": "2026-12-11T14:00:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kate Middleton Shares Holiday Message About ‘Showing Up’",
+      "url": "https://www.youtube.com/watch?v=w_2TYh2U6YM",
+      "published": "2026-12-11T13:45:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Early Risers Get to See Rockefeller Center Tree Lighting Every Day",
+      "url": "https://www.youtube.com/watch?v=_xhjkbmwpV8",
+      "published": "2026-12-11T13:45:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Data Breach Involves Sensitive Information of Celebs, Royals",
+      "url": "https://www.youtube.com/watch?v=z-yDi9qJobE",
+      "published": "2026-12-11T13:35:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Gadi Eisenkot Becomes Israel’s Prime Minister, Ousting Netanyahu",
+      "url": "https://www.youtube.com/watch?v=VHEH_bw1XEQ",
+      "published": "2026-12-11T13:35:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Scrutiny Into Embattled Nvidia CEO Jensen Huang Intensifies",
+      "url": "https://www.youtube.com/watch?v=HcA6XCZmeI8",
+      "published": "2026-12-11T13:35:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Luigi Mangione Moved After Allegedly Trying to Smuggle USB Drive",
+      "url": "https://www.youtube.com/watch?v=H0I2qgY3L64",
+      "published": "2026-12-11T13:35:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The Party Planning Committee Back Together For NBC100",
+      "url": "https://www.youtube.com/shorts/ctKwgDreGBA",
+      "published": "2026-12-11T13:30:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
     },
     {
       "show": "Today",
@@ -1215,6 +1547,20 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-08T18:58:22.609Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify",
+      "published": "2026-12-08T16:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-11T15:40:31.094Z"
     },
     {
       "show": "Today",
