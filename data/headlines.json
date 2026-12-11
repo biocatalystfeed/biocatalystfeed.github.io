@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-11T00:23:52.025Z",
+  "generated_at": "2026-12-11T02:24:06.580Z",
   "event_date": "2026-12-11",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -86,9 +86,9 @@
     {
       "id": "medrxiv",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "fetch failed"
+      "status": "ok",
+      "fetched": 12,
+      "note": "medrxiv details API, 2026-12-05 to 2026-12-11, 120 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles."
     },
     {
       "id": "bcf-papers",
@@ -352,6 +352,38 @@
   ],
   "items": [
     {
+      "id": "x:https://x.com/davidasinclair/status/2131178803334365188",
+      "headline": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
+      "blurb": "A Cell study of how an organism returns to an earlier life stage, with the post pointing to epigenome mechanisms behind regeneration and aging. https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3",
+      "source_url": "https://x.com/davidasinclair/status/2131178803334365188",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-11",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (rejuvenation).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3"
+    },
+    {
+      "id": "x:https://x.com/davidasinclair/status/2131183460618236221",
+      "headline": "Direct cell-to-cell transmission of retrotransposons",
+      "blurb": "A Cell paper on jumping genetic elements that move straight from one cell into another, which the post connects to inflammation and aging. https://www.cell.com/cell/fulltext/S0092-8674(26)01020-2",
+      "source_url": "https://x.com/davidasinclair/status/2131183460618236221",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-11",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01020-2"
+    },
+    {
       "id": "x:https://x.com/EricTopol/status/2130696887170654494",
       "headline": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
       "blurb": "In aged mice, blocking STING improved spatial memory and reduced amyloid plaque burden, pointing to an aging-related immune pathway that hampers microglia in Alzheimer’s disease. https://www.nature.com/articles/s41586-026-11362-1",
@@ -378,25 +410,9 @@
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Alzheimer\"",
+        "reason": "exact condition \"alzheimer\" shown as a photo",
         "provider": "commons"
       }
-    },
-    {
-      "id": "x:https://x.com/davidasinclair/status/2130450351065354319",
-      "headline": "Why longevity drugs could be our greatest bargain",
-      "blurb": "David Sinclair takes up whether future longevity medicines will be reserved for the rich, drawing a parallel with the costly early days of transatlantic air travel. https://lifespan.com/blogs/magazine/why-longevity-drugs-could-be-our-greatest-bargain",
-      "source_url": "https://x.com/davidasinclair/status/2130450351065354319",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-08",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (longevity).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/why-longevity-drugs-could-be-our-greatest-bargain"
     },
     {
       "id": "clinicaltrials-calendar:NCT07246889:2026-12-18",
@@ -414,37 +430,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "x:https://x.com/BioPharmaDive/status/2131077248124109303",
-      "headline": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
-      "blurb": "Its tau-directed antibody VY7523 did not slow growth of brain lesions, so the company is halting development and focusing on a gene therapy that has just entered human testing. https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-      "source_url": "https://x.com/BioPharmaDive/status/2131077248124109303",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-10",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg/960px-The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg",
-        "credit": "NASA/JPL",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Voyager Golden Record This gold aluminium cover was designed to protect the Voyager 1 and 2 \"Sounds of Earth\" gold-plated records from micrometeorite bombardment, but also serves a",
-        "width": 960,
-        "height": 960,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Voyager\"",
-        "provider": "commons"
-      }
-    },
-    {
       "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
       "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
       "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
@@ -458,22 +443,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
-      "label": "BioCat explainer",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
-        "credit": "Bill Bertram",
-        "licence": "CC BY-SA 2.5",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
-        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
-        "width": 960,
-        "height": 705,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Sinclair\"",
-        "provider": "commons"
-      }
+      "label": "BioCat explainer"
     },
     {
       "id": "bcf-articles:sinclair-er-100",
@@ -490,6 +460,22 @@
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
+    },
+    {
+      "id": "x:https://x.com/BioPharmaDive/status/2131077248124109303",
+      "headline": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
+      "blurb": "Its tau-directed antibody VY7523 did not slow growth of brain lesions, so the company is halting development and focusing on a gene therapy that has just entered human testing. https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
+      "source_url": "https://x.com/BioPharmaDive/status/2131077248124109303",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-10",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/"
     },
     {
       "id": "clinicaltrials-calendar:NCT06730061:2026-12-17",
@@ -569,21 +555,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-      "headline": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
-      "blurb": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body.",
-      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-10",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (lung cancer).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "biorxiv:10.64898/2026.12.03.771124",
       "headline": "Hazard ratios can be gamed to inflate aging clock performance",
       "blurb": "Two hacks that artificially inflate the statistic, prompting a change in how the second phase of the Biomarkers of Aging Challenge was scored. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -597,6 +568,36 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-papers:MED:43164769",
+      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
+      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
+      "source_url": "https://doi.org/10.70962/jhi.20260128",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-10",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "headline": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
+      "blurb": "Taletrectinib is used when the cancer is advanced, including when it has spread to other parts of the body.",
+      "source_url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-10",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (lung cancer).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -644,6 +645,37 @@
       "scout_source": "orange-book"
     },
     {
+      "id": "x:https://x.com/EricTopol/status/2131043580831797592",
+      "headline": "Targeting inflammation to intercept lung precancers",
+      "blurb": "Nature Medicine paper pairing tissue profiling that implicates inflammatory signaling in early lung carcinogenesis with a phase 2 trial of IL-1β blockade in high-risk lung nodules. https://www.nature.com/articles/s41591-026-04753-4",
+      "source_url": "https://x.com/EricTopol/status/2131043580831797592",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-10",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s41591-026-04753-4"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.15932v1",
+      "headline": "TurboMACE: Fast and Memory-Efficient Inference for MACE Interatomic Potentials",
+      "blurb": "Machine-learned interatomic potentials can approach the accuracy of density functional theory at length and time scales beyond standard methods. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.15932v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2130976169604305024",
       "headline": "Mouse embryos grown in lab until organs begin to form",
       "blurb": "Two research teams grew mouse embryos outside the uterus through early organ development, which could open new possibilities for future human studies. https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/",
@@ -658,6 +690,21 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16089v1",
+      "headline": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
+      "blurb": "This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16089v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
@@ -705,57 +752,10 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/BioPharmaDive/status/2131065969111908818",
-      "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-      "blurb": "Bristol Myers’ first acquisition since late last year adds a candidate that complements its existing franchise of myelodysplastic syndrome medicines, according to the report. https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-      "source_url": "https://x.com/BioPharmaDive/status/2131065969111908818",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-10",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 4 ×0.7 (acquisition).",
-      "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "x",
-      "linked_url": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/"
-    },
-    {
       "id": "nih-reporter:11464932",
       "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
       "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
       "source_url": "https://reporter.nih.gov/project-details/11464932",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 10d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
-    },
-    {
-      "id": "x:https://x.com/broadinstitute/status/2130710052604711223",
-      "headline": "Blocking a gene pair may boost cancer immunotherapy responses",
-      "blurb": "A CRISPR screen that switched off two genes at a time identified RNF19A and RNF19B, whose joint inhibition activated immune cells and made tumor cells more vulnerable. https://www.broadinstitute.org/news/blocking-gene-pair-may-boost-cancer-immunotherapy-responses",
-      "source_url": "https://x.com/broadinstitute/status/2130710052604711223",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-09",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.broadinstitute.org/news/blocking-gene-pair-may-boost-cancer-immunotherapy-responses"
-    },
-    {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -780,6 +780,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 10d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "openfda-crl:CRL_BLA125842_20261120.pdf",
@@ -962,6 +977,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "bcf-papers"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.12.03.26369625",
+      "headline": "Shifting the focus of cardiovascular genetic counseling to where it matters most: Results",
+      "blurb": "Are often critical to patient management, however access to cardiovascular genetic counseling (CVGC) is a rate-limiting step to guideline recommended care. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.03.26369625",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-05",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "medrxiv"
     },
     {
       "id": "biorxiv:10.64898/2026.12.03.770868",
@@ -1159,6 +1189,21 @@
       "scout_source": "sec-edgar-8k"
     },
     {
+      "id": "medrxiv:10.64898/2026.12.04.26369078",
+      "headline": "From NMR Metabolic Profiles to Non-Invasive Screening: A Machine Learning Approach",
+      "blurb": "Demonstrate that machine learning can uncover disease-associated information within complex NMR profiles and support the further development of fecal and urinary-NMR-based approaches for non-invasive IBD. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.04.26369078",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-06",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "medrxiv"
+    },
+    {
       "id": "biorxiv:10.64898/2026.03.23.713050",
       "headline": "Integrating supervised and unsupervised machine learning",
       "blurb": "Demonstrate that supervised and unsupervised machine vision provide complementary information, establishing a highly sensitive, scalable, and non-invasive framework for. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1172,81 +1217,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "bcf-ai:hydrogen-1.0",
-      "headline": "Hydrogen-1.0 model release from Deep Principle",
-      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
-      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
-      "source_type": "model",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-06",
-      "significance": 62,
-      "significance_rationale": "ai-model 62; 35d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-papers:MED:43118798",
-      "headline": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia",
-      "blurb": "Published 2026-11-28 in Spectrochim Acta A Mol Biomol Spectrosc (MED 43118798).",
-      "source_url": "https://doi.org/10.1016/j.saa.2026.129235",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-28",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 13d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.14272v1",
-      "headline": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
-      "blurb": "Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.14272v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-09",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-papers:MED:43103322",
-      "headline": "A magnetic core-shell heterojunction-based electrode-immobilization-free strategy for ratiometric PEC-EC dual-mode assay",
-      "blurb": "Published 2026-11-26 in Biosens Bioelectron (MED 43103322).",
-      "source_url": "https://doi.org/10.1016/j.bios.2026.119460",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-26",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 15d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.14467v1",
-      "headline": "Training on sampled conformations brings learned Poisson-Boltzmann solvation to molecular dynamics",
-      "blurb": "Solving the Poisson-Boltzmann (PB) equation at every step of molecular dynamics is too costly, so implicit-solvent simulations typically use generalized Born (GB) approximations. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.14467v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-09",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     }
   ]
 }
