@@ -3,42 +3,12 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2130450351065354319",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/why-longevity-drugs-could-be-our-greatest-bargain",
-      "postedAt": "2026-12-08",
-      "headline": "Why longevity drugs could be our greatest bargain",
-      "blurb": "David Sinclair takes up whether future longevity medicines will be reserved for the rich, drawing a parallel with the costly early days of transatlantic air travel.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "_BrightFocus",
-      "postUrl": "https://x.com/_BrightFocus/status/2130449857118683434",
-      "linkedUrl": "https://www.brightfocus.org/news/ctad2026/",
-      "postedAt": "2026-12-08",
-      "headline": "New treatment approaches targeting early Alzheimer’s disease",
-      "blurb": "BrightFocus recaps CTAD 2026 findings, including longer-term results for a tau-targeting drug, mixed data on a daily pill and evidence linking a shingles vaccine to lower dementia risk.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2130506269937270798",
       "linkedUrl": "https://neuralink.com/updates/robotic-arm-embodiment/",
       "postedAt": "2026-12-09",
       "headline": "Robotic arm embodiment to restore physical autonomy",
       "blurb": "Neuralink outlines engineering changes aimed at steadier, more independent robotic-arm control by clinical-trial participants.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2130408102566539513",
-      "linkedUrl": "https://endpoints.news/lillys-psychedelic-cheek-film-clears-phase-2-with-bigger-study-set-for-2027/",
-      "postedAt": "2026-12-08",
-      "headline": "Lilly’s psychedelic cheek film clears Phase 2 with bigger study set for 2027",
-      "blurb": "Endpoints reports that an experimental psychedelic from AtaiBeckley, which Eli Lilly acquired earlier this year, succeeded in a Phase 2 study, with a larger trial planned.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -173,6 +143,39 @@
       "blurb": "Bristol Myers’ first acquisition since late last year adds a candidate that complements its existing franchise of myelodysplastic syndrome medicines, according to the report.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2131183460618236221",
+      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01020-2",
+      "postedAt": "2026-12-11",
+      "headline": "Direct cell-to-cell transmission of retrotransposons",
+      "blurb": "A Cell paper on jumping genetic elements that move straight from one cell into another, which the post connects to inflammation and aging.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1016/j.cell.2026.08.047"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2131178803334365188",
+      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3",
+      "postedAt": "2026-12-11",
+      "headline": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
+      "blurb": "A Cell study of how an organism returns to an earlier life stage, with the post pointing to epigenome mechanisms behind regeneration and aging.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1016/j.cell.2026.10.048"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2131043580831797592",
+      "linkedUrl": "https://www.nature.com/articles/s41591-026-04753-4",
+      "postedAt": "2026-12-10",
+      "headline": "Targeting inflammation to intercept lung precancers",
+      "blurb": "Nature Medicine paper pairing tissue profiling that implicates inflammatory signaling in early lung carcinogenesis with a phase 2 trial of IL-1β blockade in high-risk lung nodules.",
+      "kind": "paper",
+      "blurbSource": "page-description",
+      "doi": "10.1038/s41591-026-04753-4"
     }
   ]
 }
