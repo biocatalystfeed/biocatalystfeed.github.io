@@ -3,48 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2130612281977274566",
-      "linkedUrl": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/",
-      "postedAt": "2026-12-09",
-      "headline": "Smart ring maker Oura joins ARPA-H AI project on heart failure",
-      "blurb": "Oura received $2 million from ARPA-H to help develop smart-ring AI tools that can detect worsening heart failure symptoms and track fluid buildup.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2130696887170654494",
-      "linkedUrl": "https://www.nature.com/articles/s41586-026-11362-1",
-      "postedAt": "2026-12-09",
-      "headline": "Age-dependent cGAS–STING activation impairs microglial amyloid clearance",
-      "blurb": "In aged mice, blocking STING improved spatial memory and reduced amyloid plaque burden, pointing to an aging-related immune pathway that hampers microglia in Alzheimer’s disease.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41586-026-11362-1"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2130674475926446499",
-      "linkedUrl": "https://www.nature.com/articles/s41591-026-04765-0",
-      "postedAt": "2026-12-09",
-      "headline": "A reasoning large language model for rare-disease diagnosis: a randomized AI physician-assistance trial",
-      "blurb": "The open-source RaDaR model raised physicians’ diagnostic accuracy for rare diseases by 21.4 percentage points compared with internet search alone in a randomized trial.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41591-026-04765-0"
-    },
-    {
-      "handle": "broadinstitute",
-      "postUrl": "https://x.com/broadinstitute/status/2130710052604711223",
-      "linkedUrl": "https://www.broadinstitute.org/news/blocking-gene-pair-may-boost-cancer-immunotherapy-responses",
-      "postedAt": "2026-12-09",
-      "headline": "Blocking a gene pair may boost cancer immunotherapy responses",
-      "blurb": "A CRISPR screen that switched off two genes at a time identified RNF19A and RNF19B, whose joint inhibition activated immune cells and made tumor cells more vulnerable.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "fwhealthtech",
       "postUrl": "https://x.com/fwhealthtech/status/2130788680285515938",
       "linkedUrl": "https://firstwordhealthtech.com/story/8545366",
@@ -53,35 +11,6 @@
       "blurb": "The startup emerged from stealth to build AI models of brain activity and neural interfaces for restoring lost function; it was co-founded by UCSF neurosurgeon Eddie Chang.",
       "kind": "other",
       "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2130733406241632588",
-      "linkedUrl": "https://endpoints.news/otsuka-ionis-detail-impressive-phase-3-success-in-genetic-form-of-als/",
-      "postedAt": "2026-12-09",
-      "headline": "Otsuka, Ionis detail Phase 3 success in genetic form of ALS",
-      "blurb": "Endpoints reports that in patients with a FUS-gene form of ALS, ulefnersen was linked to a 72% lower risk of four progression markers over 72 weeks versus placebo.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2130739519918071980",
-      "linkedUrl": "https://www.biopharmadive.com/news/epana-immune-disease-precision-medicine-launch/876584/",
-      "postedAt": "2026-12-09",
-      "headline": "An immune drugmaker starts up to take an ‘ambitious moonshot’",
-      "blurb": "The startup applies AI to identify precisely targeted immune-disease treatments, aiming for curative potential instead of lifelong therapy.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2130711590504681814",
-      "linkedUrl": "",
-      "postedAt": "2026-12-09",
-      "headline": "Neuralink shared a documentary about its first decade",
-      "blurb": "The X post pointed to a film made with Core Memory and LIFE, and did not link a paper, trial record or regulator notice.",
-      "kind": "other"
     },
     {
       "handle": "davidasinclair",
@@ -175,6 +104,47 @@
       "headline": "FDA approves first generic progesterone vaginal gel",
       "blurb": "The agency cleared a generic version of Crinone 8% for use in assisted reproductive technology treatment of women with infertility linked to progesterone deficiency.",
       "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2131396480133169368",
+      "linkedUrl": "https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism",
+      "postedAt": "2026-12-11",
+      "headline": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
+      "blurb": "Science reports that mitochondrial transplants are drawing investment and human trials, while some researchers warn that the claims for them outpace the evidence.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2131108299475206518",
+      "linkedUrl": "https://www.science.org/doi/10.1126/science.aen3852",
+      "postedAt": "2026-12-10",
+      "headline": "How cancer recruits the brain",
+      "blurb": "A Science perspective describes how a tumor mutation can set up a loop of communication between brain, body and cancer that sustains malignancy.",
+      "kind": "other",
+      "blurbSource": "page-description",
+      "doi": "10.1126/science.aen3852"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2131109491517067741",
+      "linkedUrl": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
+      "postedAt": "2026-12-10",
+      "headline": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
+      "blurb": "Medical societies overhauled their cardiovascular guidelines, saying prevention can begin before birth and should continue into old age.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "fwhealthtech",
+      "postUrl": "https://x.com/fwhealthtech/status/2131443075662631382",
+      "linkedUrl": "https://firstwordhealthtech.com/story/8550778",
+      "postedAt": "2026-12-11",
+      "headline": "Latent Labs to tailor AI drug design models for AbbVie",
+      "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design.",
+      "kind": "other",
       "blurbSource": "page-description"
     }
   ]
