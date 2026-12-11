@@ -930,6 +930,41 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "ANDA218299": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA219830": {
+      "indication": "adults with: Moderately to severely active rheumatoid arthritis (RA) , who have had an inadequate response or",
+      "classPhrase": "a 1 indications and usage tofacitinib extended-release tablets are janus kinase (jak) inhibitor. tofacitinib extended-release tablets are indicated for the treatment of adult patients with: moderately to severely active rheumatoid arthritis (ra) , who have had an inadequate response or intolerance to one or more tnf blockers. active psoriatic arthritis (psa), who have had an inadequate response or intolerance to one or more tnf blockers. active ankylosing spondylitis (as), who have had an inadequate response or intolerance to one or more tnf blockers. moderate to severely active ulcerative colitis (uc), who have had an inadequate response or intolerance to one or more tnf blockers. limitations of use: use of tofacitinib extended-release tablets for ra, as, or psa in combination with biologic dmards or potent immunosuppressants such as azathioprine and cyclosporine is not recommended. ( 1.1 , 1.2 , 1.3 ) use of tofacitinib extended-release tablets for uc in combination with biological therapies for uc or with potent immunosuppressants such as azathioprine and cyclosporine is not recommended. ( 1.5 ) 1.1 rheumatoid arthritis tofacitinib extended-release tablets are indicated for the treatment of adult patients with moderately to severely active rheumatoid arthritis (ra), who have had an inadequate response or intolerance to one or more tnf blockers. l i mi t ation s o f use use of tofacitinib extended-release tablets in combination with biologic disease-modifying antirheumatic drugs (dmards) or with potent immunosuppressants such as azathioprine and cyclosporine is not recommended. 1.2 psoriatic arthritis tofacitinib extended-release tablets are indicated for the treatment of adults with active psa who have had an inadequate response or intolerance to one or more tnf blockers. l i mi t ations of use use of tofacitinib extended-release tablets in combination with biologic dmards or with potent immunosuppressants such as azathioprine and cyclosporine is not recommended. 1.3 ankylosing spondylitis tofacitinib extended-release tablets are indicated for the treatment of adult patients with active ankylosing spondylitis (as), who have had an inadequate response or intolerance to one or more tnf blockers. limitations of use use of tofacitinib extended-release tablets in combination with biologic dmards or potent immunosuppressants such as azathioprine and cyclosporine is not recommended. 1.5 ulcerative colitis tofacitinib extended-release tablets are indicated for the treatment of adult patients with moderately to severely active ulcerative colitis (uc), who have an inadequate response or intolerance to one or more tnf blockers. limitations of use use of tofacitinib extended-release tablets in combination with biological therapies for uc or with potent immunosuppressants such as azathioprine and cyclosporine is not recommended.",
+      "combo": "biologic",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA218432": {
+      "indication": "hypertension, to lower blood pressure",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
     }
   }
 }
