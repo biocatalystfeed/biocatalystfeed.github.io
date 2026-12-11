@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2130506269937270798",
-      "linkedUrl": "https://neuralink.com/updates/robotic-arm-embodiment/",
-      "postedAt": "2026-12-09",
-      "headline": "Robotic arm embodiment to restore physical autonomy",
-      "blurb": "Neuralink outlines engineering changes aimed at steadier, more independent robotic-arm control by clinical-trial participants.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2130612281977274566",
       "linkedUrl": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/",
