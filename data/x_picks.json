@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2130788680285515938",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8545366",
-      "postedAt": "2026-12-09",
-      "headline": "Kaon debuts with $265M to build next-gen brain-computer interfaces",
-      "blurb": "The startup emerged from stealth to build AI models of brain activity and neural interfaces for restoring lost function; it was co-founded by UCSF neurosurgeon Eddie Chang.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2131009176297967889",
       "linkedUrl": "https://www.nature.com/articles/s41514-026-00585-1",
