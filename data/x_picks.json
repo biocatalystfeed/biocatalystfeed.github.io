@@ -3,27 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2131009176297967889",
-      "linkedUrl": "https://www.nature.com/articles/s41514-026-00585-1",
-      "postedAt": "2026-12-10",
-      "headline": "Oyster peptide targets Keap1 to alleviate sarcopenia through Nrf2 activation",
-      "blurb": "In aged mice, a shellfish-derived peptide preserved muscle and exercise performance and lowered senescence markers, by disrupting the Keap1–Nrf2 interaction and supporting mitochondrial function.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41514-026-00585-1"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2130976169604305024",
-      "linkedUrl": "https://www.statnews.com/2026/12/10/lab-grown-mouse-embryos-organ-development-scientific-first/",
-      "postedAt": "2026-12-10",
-      "headline": "Mouse embryos grown in lab until organs begin to form",
-      "blurb": "Two research teams grew mouse embryos outside the uterus through early organ development, which could open new possibilities for future human studies.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "BioPharmaDive",
       "postUrl": "https://x.com/BioPharmaDive/status/2131077248124109303",
       "linkedUrl": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
@@ -134,6 +113,56 @@
       "postedAt": "2026-12-11",
       "headline": "Latent Labs to tailor AI drug design models for AbbVie",
       "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2131686840583250275",
+      "linkedUrl": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+      "postedAt": "2026-12-12",
+      "headline": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "blurb": "Specialists describe a new working definition of cure in multiple myeloma, a goal many in the field had long hoped to see.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2131538778665693550",
+      "linkedUrl": "https://www.alzforum.org/news/conference-coverage/plasma-p-tau217-plus-finessing-prediction-dementia",
+      "postedAt": "2026-12-11",
+      "headline": "Plasma p-tau217 plus? Finessing the prediction of dementia",
+      "blurb": "New CTAD data suggest the blood marker can flag cognitively healthy people likely to develop dementia within 10 to 15 years, depending on age and marker level.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2131477034542981471",
+      "linkedUrl": "https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination",
+      "postedAt": "2026-12-11",
+      "headline": "Disease-associated oligodendrocytes: The DAO of demyelination?",
+      "blurb": "A Nature study found astrocyte FGF signaling drives oligodendrocytes into a myelin-shedding state; blocking it reversed the state and slowed disease in an MS mouse model.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2131531415862849893",
+      "linkedUrl": "https://www.alzforum.org/news/conference-coverage/head-head-tauklarify-flags-tau-first",
+      "postedAt": "2026-12-11",
+      "headline": "Head-to-head, Tauklarify flags tau first",
+      "blurb": "At CTAD, a comparison of four tau PET tracers in 132 people found MK-6240 detected tau signal at the lowest amyloid levels.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2131437119235056099",
+      "linkedUrl": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
+      "postedAt": "2026-12-11",
+      "headline": "Epicrispr, an epigenetics company, to go public via SPAC deal",
+      "blurb": "The transaction would provide $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy.",
       "kind": "other",
       "blurbSource": "page-description"
     }
