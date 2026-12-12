@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-12T08:22:58.077Z",
+  "generated_at": "2026-12-12T10:23:03.613Z",
   "event_date": "2026-12-12",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/media/76860/download"
     },
     {
       "id": "purple-book",
@@ -121,9 +121,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "ok",
-      "fetched": 10,
-      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
       "id": "nih-news",
@@ -462,21 +462,6 @@
       "label": "BioCat explainer"
     },
     {
-      "id": "orange-book:209964:2026-12-12",
-      "headline": "Orange Book last listed protection for Corlanor is Dec 12",
-      "blurb": "Last unexpired listing is patent 7867996. Listed patents are not verified by FDA.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209964",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-12",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
       "id": "clinicaltrials-calendar:NCT07246889:2026-12-18",
       "headline": "Phase 3 AHB-137 study in chronic hepatitis B reaches primary completion Dec 18",
       "blurb": "Ausper Biopharma is testing AHB-137 in chronic hepatitis B.",
@@ -567,20 +552,19 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/fwhealthtech/status/2131443075662631382",
-      "headline": "Latent Labs to tailor AI drug design models for AbbVie",
-      "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design. https://firstwordhealthtech.com/story/8550778",
-      "source_url": "https://x.com/fwhealthtech/status/2131443075662631382",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-11",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 18d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://firstwordhealthtech.com/story/8550778"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "europepmc:MED:43170718",
@@ -598,19 +582,20 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 18d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
+      "id": "x:https://x.com/fwhealthtech/status/2131443075662631382",
+      "headline": "Latent Labs to tailor AI drug design models for AbbVie",
+      "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design. https://firstwordhealthtech.com/story/8550778",
+      "source_url": "https://x.com/fwhealthtech/status/2131443075662631382",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-11",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "x",
+      "linked_url": "https://firstwordhealthtech.com/story/8550778"
     },
     {
       "id": "europepmc:MED:43170719",
@@ -1024,21 +1009,6 @@
       "scout_source": "purple-book"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-03",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 9d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
@@ -1054,21 +1024,6 @@
       "scout_source": "nvidia-blog"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
-      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 19d old +3 = 73. FDA press release. Topic tier 3 ×1 (breast cancer).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
       "blurb": "Details are in the linked post.",
@@ -1082,21 +1037,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 19d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
@@ -1217,6 +1157,66 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "biorxiv:10.1101/2025.04.04.647214",
+      "headline": "Menger_Curvature : a MDAKit implementation to decipher the dynamics, curvatures and flexibilities",
+      "blurb": "Due to their high conformational variability, characterizing the dynamics of flexible polymers such as IDRs and IDPs from molecular dynamics (MD) simulations is a significant. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.04.647214",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-07",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 5d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16789v1",
+      "headline": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+      "blurb": "Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16789v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.06.12.731969",
+      "headline": "Nanomechanics of Mandible Wear in Insects",
+      "blurb": "Many animals rely on specialised mouthparts to process food. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.12.731969",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-07",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 5d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "sec-edgar:0001213900-26-124908",
+      "headline": "Turn Therapeutics Inc. files an 8-K",
+      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001213900-26-124908.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/2023016/000121390026124908/0001213900-26-124908-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-11-30",
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 12d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     }
   ]
 }
