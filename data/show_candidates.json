@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:40:31.094Z",
+  "generated_at": "2026-12-12T09:53:18.811Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -233,6 +233,24 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "title": "The Year of Dario Amodei: TIME's Person of the Year and the Race to Superintelligence | EP#321",
+      "url": "https://traffic.megaphone.fm/DVVTS1191433813.mp3",
+      "published": "2026-12-11T21:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.075,
+      "matched": [
+        "longevity",
+        "disease",
+        "medical"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
       "show": "Huberman Lab",
       "tier": "A",
       "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
@@ -390,6 +408,22 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-07T08:50:31.119Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "Why Ambitious Men Struggle To Find Love - Riley Green (live performance) - #1188",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB8592994395.mp3",
+      "published": "2026-12-12T06:00:00.000Z",
+      "score": 0.52,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.52,
+      "matched": [
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-12T09:53:18.811Z"
     },
     {
       "show": "Modern Wisdom",
@@ -590,6 +624,277 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ariana Grande and Al Roker Singing 'Bang Bang' on TODAY",
+      "url": "https://www.youtube.com/shorts/-rm2YdhwHBc",
+      "published": "2026-12-11T23:00:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Steve Kornacki Previews Green Bay Packers-Buffalo Bills Game",
+      "url": "https://www.youtube.com/watch?v=xVhvSrDJCJM",
+      "published": "2026-12-11T20:30:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Lamorne Morris Says Jake Johnson is the Reason There is Not a ‘New Girl’ Reboot",
+      "url": "https://www.youtube.com/shorts/9nJuSSgZoxk",
+      "published": "2026-12-11T20:00:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Marcia Gay Harden Talks New Political Thriller, ‘Trinity’",
+      "url": "https://www.youtube.com/watch?v=QUY1nu2szts",
+      "published": "2026-12-11T19:00:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Al Roker Does An Impression of Jerry Seinfeld",
+      "url": "https://www.youtube.com/shorts/ZNrno_RaRRk",
+      "published": "2026-12-11T19:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nutribullet Recalls 31.5M Blenders After Reports of Cuts and Burns",
+      "url": "https://www.youtube.com/watch?v=kQ2zzxtxRyM",
+      "published": "2026-12-11T18:07:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Scott Hamilton and His Teenage Son Share Figure Skating Passion",
+      "url": "https://www.youtube.com/shorts/NYb7EAK2N5k",
+      "published": "2026-12-11T18:00:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Exclusive: Get a Look at Netflix’s ‘Narnia: The Magician’s Nephew’",
+      "url": "https://www.youtube.com/watch?v=onMdijga0OE",
+      "published": "2026-12-11T18:00:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "url": "https://www.youtube.com/watch?v=zBhEoGRhM0s",
+      "published": "2026-12-11T18:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What Would Craig Melvin Be Doin if He Wasn't a TODAY Show Anchor?",
+      "url": "https://www.youtube.com/shorts/PoeQMri3iAY",
+      "published": "2026-12-11T17:15:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘La Bamba’-Singing Subway Dad Opens Up About Cancer Battle",
+      "url": "https://www.youtube.com/watch?v=WrigUVm6O_o",
+      "published": "2026-12-11T17:00:25.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "cancer",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Scott Hamilton Breaks Down Figure Skating’s Grand Prix Finals",
+      "url": "https://www.youtube.com/watch?v=ag8njz5k_5Q",
+      "published": "2026-12-11T16:54:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See the Trailer for ‘How to Train Your Dragon 2’",
+      "url": "https://www.youtube.com/watch?v=wLQsOmkjaZY",
+      "published": "2026-12-11T16:53:55.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Lamorne Morris Talks Voicing ‘Garfield,’ Return to ‘Jumanji,’ More",
+      "url": "https://www.youtube.com/watch?v=Sc1E9vps4Fw",
+      "published": "2026-12-11T16:49:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "red carpet"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Lamorne Morris gives Craig Melvin Advice After Being Named One of People's Sexiest Men",
+      "url": "https://www.youtube.com/shorts/FvR1sKbJ6G0",
+      "published": "2026-12-11T16:30:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Shines Light on Merriest Main Street in Belleville, IL",
+      "url": "https://www.youtube.com/watch?v=mH628CtbjOg",
+      "published": "2026-12-11T16:04:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "market"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Josh Allen says he has \"vivid dreams\" of a Bills championship",
+      "url": "https://www.cbsnews.com/news/josh-allen-ending-buffalo-bills-super-bowl-drought",
+      "published": "2026-12-11T15:40:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-12T09:53:18.811Z"
     },
     {
       "show": "Today",
@@ -2981,162 +3286,6 @@
       "title": "HOW CAN PARENTS PROTECT THEIR CHILDREN?",
       "url": "https://www.youtube.com/shorts/cRLxIzT19Y8",
       "published": "2026-12-02T21:45:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2590 - Helen Andrews",
-      "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
-      "published": "2026-12-02T18:00:37.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "What to know about e-bike and e-scooter accidents as ER visits soar",
-      "url": "https://www.cbsnews.com/news/er-visits-ebike-escooter-accidents-soaring-what-to-know",
-      "published": "2026-12-02T15:30:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "NEVER JOIN FREE WIFI!",
-      "url": "https://www.youtube.com/shorts/4FmqOi3VPwc",
-      "published": "2026-12-02T15:15:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "YOUR CAMERAS ARE WATCHING YOU",
-      "url": "https://www.youtube.com/shorts/2Be4F8AqnFU",
-      "published": "2026-12-01T20:45:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2589 - Bobby Lee",
-      "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
-      "published": "2026-12-01T18:00:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "WE HAVE 18 MONTHS LEFT...",
-      "url": "https://www.youtube.com/shorts/4CbQQ6dXxrA",
-      "published": "2026-12-01T15:00:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "Travel Tuesday offers vacation deals ahead of the holidays",
-      "url": "https://www.cbsnews.com/news/travel-tuesday-vacation-discounts",
-      "published": "2026-12-01T14:05:40.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "60 Minutes",
-      "tier": "A",
-      "title": "Extended Interview: The Inspiring Story of a Quadriplegic Who Defied the Odds",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9111685/9111685_2026-11-30-185425.192.mp3?rssID=5945",
-      "published": "2026-11-30T18:49:53.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
-      "url": "https://www.youtube.com/watch?v=RYn8d5hmKgw",
-      "published": "2026-11-30T08:00:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "marketing"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "YOUR CHARGER IS SPYING ON YOU",
-      "url": "https://www.youtube.com/shorts/BN_Jcb_zF8w",
-      "published": "2026-11-27T19:45:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad",
-      "url": "https://www.youtube.com/watch?v=cf1n4m2TajQ",
-      "published": "2026-11-27T18:00:08.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
