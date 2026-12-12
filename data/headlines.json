@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-12T00:23:12.723Z",
+  "generated_at": "2026-12-12T02:22:58.211Z",
   "event_date": "2026-12-12",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -59,7 +59,7 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 39,
+      "fetched": 40,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
@@ -522,20 +522,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "x:https://x.com/fwhealthtech/status/2131443075662631382",
-      "headline": "Latent Labs to tailor AI drug design models for AbbVie",
-      "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design. https://firstwordhealthtech.com/story/8550778",
-      "source_url": "https://x.com/fwhealthtech/status/2131443075662631382",
-      "source_type": "news",
-      "source_name": "X",
+      "id": "europepmc:MED:43170714",
+      "headline": "Error in Table 5",
+      "blurb": "Published 2026-12-11 in JAMA (MED 43170714).",
+      "source_url": "https://doi.org/10.1001/jama.2026.28066",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
       "published_at": "2026-12-11",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://firstwordhealthtech.com/story/8550778"
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT07363720:2026-12-17",
@@ -553,6 +552,52 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "europepmc:MED:43170716",
+      "headline": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke: Research Summary",
+      "blurb": "Published 2026-12-11 in JAMA (MED 43170716).",
+      "source_url": "https://doi.org/10.1001/jama.2026.24093",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-11",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "x:https://x.com/fwhealthtech/status/2131443075662631382",
+      "headline": "Latent Labs to tailor AI drug design models for AbbVie",
+      "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design. https://firstwordhealthtech.com/story/8550778",
+      "source_url": "https://x.com/fwhealthtech/status/2131443075662631382",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-11",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://firstwordhealthtech.com/story/8550778"
+    },
+    {
+      "id": "europepmc:MED:43170718",
+      "headline": "Beyond Reperfusion-The Next Frontiers in Targeted Hypothermia After Thrombectomy",
+      "blurb": "Published 2026-12-11 in JAMA (MED 43170718).",
+      "source_url": "https://doi.org/10.1001/jama.2026.24585",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-11",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
       "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
       "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
@@ -566,6 +611,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "europepmc:MED:43170719",
+      "headline": "Selective Intra-Arterial Cooling With Endovascular Thrombectomy for Acute Ischemic Stroke",
+      "blurb": "All 258 patients (median age, 65 years [IQR, 58-72]; 34.1% female) completed the trial. Published in JAMA.",
+      "source_url": "https://doi.org/10.1001/jama.2026.23967",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-11",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
@@ -705,21 +765,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
-    },
-    {
-      "id": "europepmc:MED:43085467",
-      "headline": "Cardiovascular outcomes of anti-type 2 biologic therapies in eosinophilic chronic obstructive pulmonary disease",
-      "blurb": "Seven trials met the eligibility criteria. Published in International journal of cardiology.",
-      "source_url": "https://doi.org/10.1016/j.ijcard.2026.135098",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-11-25",
-      "significance": 63,
-      "significance_rationale": "paper-phase3 60; 17d old +3 = 63. Europe PMC record whose title names a phase 3 trial or study. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "europepmc"
     },
     {
       "id": "bcf-papers:MED:43164769",
@@ -994,19 +1039,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43167341",
-      "headline": "Know your Santa Claws from your ski jumps? Take Nature's festive science quiz",
-      "blurb": "Published 2026-12-10 in Nature (MED 43167341).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03855-w",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-10",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source_type": "news",
+      "source_name": "NVIDIA Blog",
+      "published_at": "2026-12-03",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 9d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "nvidia-blog"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
@@ -1024,19 +1069,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43167342",
-      "headline": "How to spot a sham scientific society - and protect your reputation",
-      "blurb": "Published 2026-12-10 in Nature (MED 43167342).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03758-w",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-10",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-01",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "deepmind"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
@@ -1052,51 +1097,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
-    },
-    {
-      "id": "europepmc:MED:43167343",
-      "headline": "The maggot makes the Malbec",
-      "blurb": "Published 2026-12-10 in Nature (MED 43167343).",
-      "source_url": "https://doi.org/10.1038/d41586-026-03991-3",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-10",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
-      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source_type": "news",
-      "source_name": "NVIDIA Blog",
-      "published_at": "2026-12-03",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 9d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "nvidia-blog"
-    },
-    {
-      "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-12-01",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "deepmind"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
