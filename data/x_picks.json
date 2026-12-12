@@ -3,32 +3,12 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2131077248124109303",
-      "linkedUrl": "https://www.biopharmadive.com/news/voyager-discontinue-alzheimers-tau-antibody-gene-therapy/876965/",
-      "postedAt": "2026-12-10",
-      "headline": "Voyager shelves tau-targeting Alzheimer’s drug following disappointing results",
-      "blurb": "Its tau-directed antibody VY7523 did not slow growth of brain lesions, so the company is halting development and focusing on a gene therapy that has just entered human testing.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2131031926249046364",
-      "linkedUrl": "https://www.statnews.com/2026/12/10/alzheimers-research-success-brings-hope-down-syndrome-community/",
-      "postedAt": "2026-12-10",
-      "headline": "Alzheimer’s research success brings ‘hope’ to Down syndrome community",
-      "blurb": "Advocates for people with Down syndrome say recent progress in Alzheimer’s drug research gives them hope for future therapies aimed at their community.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2131065969111908818",
-      "linkedUrl": "https://www.biopharmadive.com/news/bristol-myers-halia-deal-acquire-myelodysplastic-syndromes-drug/876934/",
-      "postedAt": "2026-12-10",
-      "headline": "Bristol to buy Halia for $1.8B in bid for a better blood disease drug",
-      "blurb": "Bristol Myers’ first acquisition since late last year adds a candidate that complements its existing franchise of myelodysplastic syndrome medicines, according to the report.",
+      "postUrl": "https://x.com/statnews/status/2131767398474596667",
+      "linkedUrl": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+      "postedAt": "2026-12-12",
+      "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
+      "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -53,17 +33,6 @@
       "kind": "paper",
       "blurbSource": "crossref",
       "doi": "10.1016/j.cell.2026.10.048"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2131043580831797592",
-      "linkedUrl": "https://www.nature.com/articles/s41591-026-04753-4",
-      "postedAt": "2026-12-10",
-      "headline": "Targeting inflammation to intercept lung precancers",
-      "blurb": "Nature Medicine paper pairing tissue profiling that implicates inflammatory signaling in early lung carcinogenesis with a phase 2 trial of IL-1β blockade in high-risk lung nodules.",
-      "kind": "paper",
-      "blurbSource": "page-description",
-      "doi": "10.1038/s41591-026-04753-4"
     },
     {
       "handle": "FDA",
