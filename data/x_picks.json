@@ -101,6 +101,17 @@
       "blurb": "The transaction would provide $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2131784011991376379",
+      "linkedUrl": "https://www.nature.com/articles/s41591-026-04827-3",
+      "postedAt": "2026-12-12",
+      "headline": "Delivering on the promise of cancer vaccines",
+      "blurb": "A Nature Medicine commentary on a personalized neoantigen mRNA vaccine trial says wider use will need more data and clear communication with patients.",
+      "kind": "paper",
+      "blurbSource": "page-description",
+      "doi": "10.1038/s41591-026-04827-3"
     }
   ]
 }
