@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:50:56.735Z",
+  "generated_at": "2026-12-13T22:08:38.387Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -624,6 +624,218 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Andy Richter Shares Behind the Scenes Look at ‘Elf’ in New Book",
+      "url": "https://www.youtube.com/watch?v=pfLWHTSUm5E",
+      "published": "2026-12-13T16:19:01.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Viewer Celebrates 50th Birthday in Sunday Mug Shot",
+      "url": "https://www.youtube.com/watch?v=nUFJpyUkXTw",
+      "published": "2026-12-13T15:33:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Usher Records Daughter’s Atlanta Falcons Cheer Routine",
+      "url": "https://www.youtube.com/watch?v=-8Tb5e6ssZY",
+      "published": "2026-12-13T15:30:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Arnold Schwarzenegger on Bodybuilding, Political Career, More",
+      "url": "https://www.youtube.com/watch?v=Z0cWg2Qhahk",
+      "published": "2026-12-13T15:28:49.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Cpl. Thomas H. Begay, Navajo Code Talkers Member, Dies at 101",
+      "url": "https://www.youtube.com/watch?v=SJ_C0aafJCs",
+      "published": "2026-12-13T15:26:49.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Arnold Schwarzenegger on How Political Unity Can Be Restored",
+      "url": "https://www.youtube.com/watch?v=ITIJvjurGQc",
+      "published": "2026-12-13T15:23:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Rise in Online Sports Betting Faces Many Fans With a Crisis",
+      "url": "https://www.youtube.com/watch?v=9VLi-DiUMxY",
+      "published": "2026-12-13T15:15:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "sports betting"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ohio State’s Jeremiah Smith Wins 2026 Heisman Trophy",
+      "url": "https://www.youtube.com/watch?v=JsRLc0NfA7o",
+      "published": "2026-12-13T15:07:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pope Leo XIV Announces First New Cardinals of Papacy",
+      "url": "https://www.youtube.com/watch?v=5z1X_9Q2Hkk",
+      "published": "2026-12-13T15:02:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Republicans Win Two House Run-Offs in Louisiana",
+      "url": "https://www.youtube.com/watch?v=awsU9f7NDCk",
+      "published": "2026-12-13T14:58:48.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What to Expect When the New House Majority Takes Effect in 2027",
+      "url": "https://www.youtube.com/watch?v=ep4Bbbhvf98",
+      "published": "2026-12-13T14:56:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Criticized for Hosting G20 Summit at Florida Property",
+      "url": "https://www.youtube.com/watch?v=huih8WoIqXI",
+      "published": "2026-12-13T14:51:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Volunteer Security Guard Hailed as Hero After Fatal Mosque Attack",
+      "url": "https://www.youtube.com/watch?v=M-HEfnXttv8",
+      "published": "2026-12-13T14:50:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Vigils Nationwide Honor Killed Immigrant Chef Jacky Liang",
+      "url": "https://www.youtube.com/watch?v=UaWRgZRiPc8",
+      "published": "2026-12-13T14:48:41.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Broadcasts Historic First Overseas Show From Paris in 1959",
+      "url": "https://www.youtube.com/watch?v=lpbjBbgt-aI",
+      "published": "2026-12-13T12:00:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T22:08:38.387Z"
     },
     {
       "show": "Today",
@@ -3057,237 +3269,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "The TODAY Show Anchors Learn About The Internet",
-      "url": "https://www.youtube.com/shorts/9By-ed57_aw",
-      "published": "2026-12-04T01:01:53.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Benito Skinner on Season Two of ‘Overcompensating’",
-      "url": "https://www.youtube.com/shorts/pl7ctdse_SY",
-      "published": "2026-12-04T00:01:56.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ben Marshall is back on TODAY with a new look! 🕶️",
-      "url": "https://www.youtube.com/shorts/5S7qu9xDhLc",
-      "published": "2026-12-03T23:30:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Holiday Design Trends: Heritage, Mixing Old and New, More",
-      "url": "https://www.youtube.com/watch?v=0uk-e6i2kIc",
-      "published": "2026-12-03T22:00:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jack Lowden, Emma Corrin Talk New Spin on ‘Pride and Prejudice’",
-      "url": "https://www.youtube.com/watch?v=8L_eqBfs8Vg",
-      "published": "2026-12-03T22:00:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "AI Val Kilmer Battles in New Trailer for ‘As Deep as the Grave’",
-      "url": "https://www.youtube.com/watch?v=tosyJ-HC4dI",
-      "published": "2026-12-03T22:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Taylor Swift Talks Future of Touring After ‘Eras’ Concert Success",
-      "url": "https://www.youtube.com/watch?v=juD4L8duxNo",
-      "published": "2026-12-03T21:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘Emily in Paris’ Heads to Greece in Season 6 Trailer",
-      "url": "https://www.youtube.com/watch?v=Twz3jcZ55EQ",
-      "published": "2026-12-03T20:00:03.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "hustle culture is a lie",
-      "url": "https://www.youtube.com/shorts/xfUWHfopKsA",
-      "published": "2026-12-03T19:21:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jack Lowden Received an Email From Past Mr. Darcys",
-      "url": "https://www.youtube.com/shorts/gQTasaMQkZw",
-      "published": "2026-12-03T19:01:52.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ben Marshall Reveals Basketball Ambitions Before Landing ‘SNL’",
-      "url": "https://www.youtube.com/watch?v=HLtxb826NjA",
-      "published": "2026-12-03T19:00:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Stars of ‘Pride and Prejudice’ Series on the Story’s Lasting Legacy",
-      "url": "https://www.youtube.com/watch?v=GfAtOEjzl-o",
-      "published": "2026-12-03T19:00:07.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Star-Studded NBC100 Special is Just 1 Week Away!",
-      "url": "https://www.youtube.com/watch?v=fiJWjNnJirM",
-      "published": "2026-12-03T18:30:31.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Olivia Munn, Sen. Mark Kelly Talk Bill for Breast Cancer Detection",
-      "url": "https://www.youtube.com/watch?v=nAIiTSoNij4",
-      "published": "2026-12-03T18:30:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "cancer",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "John Legend and Adrienne Warren On New Musical 'Imitation Of Life'",
-      "url": "https://www.youtube.com/shorts/99ZoyxCFbrI",
-      "published": "2026-12-03T18:02:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
     }
   ]
 }
