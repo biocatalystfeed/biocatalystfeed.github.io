@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-13T10:24:45.097Z",
+  "generated_at": "2026-12-13T12:24:36.692Z",
   "event_date": "2026-12-13",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -93,9 +93,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "ok",
-      "fetched": 9,
-      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "bcf-ai-discovery",
@@ -552,6 +552,21 @@
       "scout_source": "openfda-drugsfda"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "The European record covers treatment of primary sclerosing cholangitis (PSC) in adults. Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "x:https://x.com/EricTopol/status/2131784011991376379",
       "headline": "Delivering on the promise of cancer vaccines",
       "blurb": "A Nature Medicine commentary on a personalized neoantigen mRNA vaccine trial says wider use will need more data and clear communication with patients. https://www.nature.com/articles/s41591-026-04827-3",
@@ -568,15 +583,15 @@
       "linked_url": "https://www.nature.com/articles/s41591-026-04827-3"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "The European record covers treatment of primary sclerosing cholangitis (PSC) in adults. Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "The European record covers treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL). Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -599,15 +614,15 @@
       "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "The European record covers treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL). Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "significance": 90,
+      "significance_rationale": "ema-opinion 84; 3d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -643,21 +658,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "europepmc"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 90,
-      "significance_rationale": "ema-opinion 84; 3d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/alzforum/status/2131538778665693550",
@@ -719,21 +719,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
-    },
-    {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-10",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 3d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
     },
     {
       "id": "bcf-articles:viren-jain-brain-not-ram",
@@ -858,19 +843,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43118797",
-      "headline": "DNA Nanotweezer-mediated CRISPR/Cas12a activation for ultrasensitive SERS detection of miRNA based on CsPbBr₃@OPA@AuNPs nanocomposites",
-      "blurb": "Published 2026-11-26 in Spectrochim Acta A Mol Biomol Spectrosc (MED 43118797).",
-      "source_url": "https://doi.org/10.1016/j.saa.2026.129222",
+      "id": "medrxiv:10.64898/2026.12.05.26369604",
+      "headline": "Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis",
+      "blurb": "And RelevanceIn 2 randomized trials, an AI-ECG SHD score was associated with cardiovascular risk, responded to intensive SBP control, and longitudinal changes were associated. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369604",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-26",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-08",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (cardiovascular).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
@@ -888,19 +873,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43085115",
-      "headline": "Lead-screw-driven nucleic acid extraction enables a low-instrumentation Dual-CRISPR sensor for point-of-care subtyping",
-      "blurb": "Published 2026-11-23 in Biosens Bioelectron (MED 43085115).",
-      "source_url": "https://doi.org/10.1016/j.bios.2026.119456",
+      "id": "medrxiv:10.64898/2026.12.05.26369730",
+      "headline": "Standardized Imaging-guided Contact Selection for Deep Brain Stimulation in Parkinson Disease",
+      "blurb": "And RelevanceIn this randomized crossover trial, 14 of 18 patients (78%) preferred contact selection based on a standardized imaging-guided protocol over conventional programming, meeting. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369730",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-23",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 20d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-08",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (parkinson).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
@@ -918,15 +903,15 @@
       "scout_source": "mhra"
     },
     {
-      "id": "medrxiv:10.64898/2026.12.05.26369604",
-      "headline": "Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis",
-      "blurb": "And RelevanceIn 2 randomized trials, an AI-ECG SHD score was associated with cardiovascular risk, responded to intensive SBP control, and longitudinal changes were associated. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369604",
+      "id": "medrxiv:10.64898/2026.05.03.26352317",
+      "headline": "Calibrated Alzheimer's disease progression simulations to predict phase III power from amyloid clearance dynamics",
+      "blurb": "Show that SimulAD provides a cross-drug framework for phase II-to-III sample-size planning from clearance kinetics without requiring patient-level pharmacokinetic data. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.05.03.26352317",
       "source_type": "paper",
       "source_name": "medRxiv",
-      "published_at": "2026-12-08",
+      "published_at": "2026-12-07",
       "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (cardiovascular).",
+      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
@@ -948,21 +933,6 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "medrxiv:10.64898/2026.12.05.26369730",
-      "headline": "Standardized Imaging-guided Contact Selection for Deep Brain Stimulation in Parkinson Disease",
-      "blurb": "And RelevanceIn this randomized crossover trial, 14 of 18 patients (78%) preferred contact selection based on a standardized imaging-guided protocol over conventional programming, meeting. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.05.26369730",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-08",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (parkinson).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
-    },
-    {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "headline": "Reconstructing molecular structures with AI",
       "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
@@ -976,21 +946,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.05.03.26352317",
-      "headline": "Calibrated Alzheimer's disease progression simulations to predict phase III power from amyloid clearance dynamics",
-      "blurb": "Show that SimulAD provides a cross-drug framework for phase II-to-III sample-size planning from clearance kinetics without requiring patient-level pharmacokinetic data. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.05.03.26352317",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-07",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
     },
     {
       "id": "purple-book:761274:interchangeable:2026-10-22",
@@ -1217,6 +1172,51 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "biorxiv:10.1101/2025.04.04.647214",
+      "headline": "Menger_Curvature : a MDAKit implementation to decipher the dynamics, curvatures and flexibilities",
+      "blurb": "Due to their high conformational variability, characterizing the dynamics of flexible polymers such as IDRs and IDPs from molecular dynamics (MD) simulations is a significant. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.04.647214",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-07",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16789v1",
+      "headline": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+      "blurb": "Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.16789v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-10",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.06.12.731969",
+      "headline": "Nanomechanics of Mandible Wear in Insects",
+      "blurb": "Many animals rely on specialised mouthparts to process food. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.06.12.731969",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-07",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
     }
   ]
 }
