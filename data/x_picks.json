@@ -4,6 +4,26 @@
   "picks": [
     {
       "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2131886091460321644",
+      "linkedUrl": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+      "postedAt": "2026-12-12",
+      "headline": "ASH meeting: advances in sickle cell, lymphoma and myeloma",
+      "blurb": "STAT's roundup of the meeting's first day covers promising Beam sickle cell data, a BeOne lymphoma result, a Gilead myeloma CAR-T update and a debate over calling myeloma curable.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2131868746746913013",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
+      "postedAt": "2026-12-12",
+      "headline": "Cancer blood screening tests: too good to be true?",
+      "blurb": "A Lifespan Magazine explainer on blood tests that screen for several cancers at once, noting they are not yet ready to replace standard screening.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2131767398474596667",
       "linkedUrl": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
       "postedAt": "2026-12-12",
@@ -13,65 +33,12 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2131183460618236221",
-      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01020-2",
-      "postedAt": "2026-12-11",
-      "headline": "Direct cell-to-cell transmission of retrotransposons",
-      "blurb": "A Cell paper on jumping genetic elements that move straight from one cell into another, which the post connects to inflammation and aging.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.cell.2026.08.047"
-    },
-    {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2131178803334365188",
-      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01341-3",
-      "postedAt": "2026-12-11",
-      "headline": "Genome reprogramming drives life cycle reversal and organismal rejuvenation",
-      "blurb": "A Cell study of how an organism returns to an earlier life stage, with the post pointing to epigenome mechanisms behind regeneration and aging.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.cell.2026.10.048"
-    },
-    {
-      "handle": "FDA",
-      "postUrl": "https://x.com/FDA/status/2131113175177449817",
-      "linkedUrl": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-first-generic-progesterone-vaginal-gel",
-      "postedAt": "2026-12-10",
-      "headline": "FDA approves first generic progesterone vaginal gel",
-      "blurb": "The agency cleared a generic version of Crinone 8% for use in assisted reproductive technology treatment of women with infertility linked to progesterone deficiency.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2131396480133169368",
       "linkedUrl": "https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism",
       "postedAt": "2026-12-11",
       "headline": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
       "blurb": "Science reports that mitochondrial transplants are drawing investment and human trials, while some researchers warn that the claims for them outpace the evidence.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2131108299475206518",
-      "linkedUrl": "https://www.science.org/doi/10.1126/science.aen3852",
-      "postedAt": "2026-12-10",
-      "headline": "How cancer recruits the brain",
-      "blurb": "A Science perspective describes how a tumor mutation can set up a loop of communication between brain, body and cancer that sustains malignancy.",
-      "kind": "other",
-      "blurbSource": "page-description",
-      "doi": "10.1126/science.aen3852"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2131109491517067741",
-      "linkedUrl": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
-      "postedAt": "2026-12-10",
-      "headline": "Preventing heart disease means acting across a lifetime, guidelines say in a major shift",
-      "blurb": "Medical societies overhauled their cardiovascular guidelines, saying prevention can begin before birth and should continue into old age.",
       "kind": "other",
       "blurbSource": "page-description"
     },
