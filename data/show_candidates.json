@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:53:18.811Z",
+  "generated_at": "2026-12-13T04:50:56.735Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -624,6 +624,50 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Actors Share What They Love About Working With the Hallmark Channel",
+      "url": "https://www.youtube.com/shorts/-lmigZwRVMY",
+      "published": "2026-12-12T21:00:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T04:50:56.735Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nick Cannon on the Success of ‘Wild N’ Out’",
+      "url": "https://www.youtube.com/shorts/oX461lyQvqI",
+      "published": "2026-12-12T18:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T04:50:56.735Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY 1996: Madonna on Whether She’ll Ever Be Judged Fairly",
+      "url": "https://www.youtube.com/watch?v=qW-sUt0sC8c",
+      "published": "2026-12-12T10:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-13T04:50:56.735Z"
     },
     {
       "show": "Today",
@@ -3242,55 +3286,6 @@
       "matched": [
         "business"
       ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2591 - Derek, More Plates More Dates",
-      "url": "https://www.youtube.com/watch?v=ffeQ-82vDyk",
-      "published": "2026-12-03T18:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
-      "url": "https://www.youtube.com/watch?v=H09zz0PMOIQ",
-      "published": "2026-12-03T08:00:11.000Z",
-      "score": 0,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "weighted_score": 0,
-      "matched": [
-        "market",
-        "investor",
-        "stock",
-        "revenue",
-        "wall street",
-        "sports betting"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T01:24:43.720Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "HOW CAN PARENTS PROTECT THEIR CHILDREN?",
-      "url": "https://www.youtube.com/shorts/cRLxIzT19Y8",
-      "published": "2026-12-02T21:45:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-04T01:24:43.720Z"
     }
