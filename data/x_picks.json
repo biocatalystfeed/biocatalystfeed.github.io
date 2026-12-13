@@ -33,26 +33,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2131396480133169368",
-      "linkedUrl": "https://www.science.org/content/article/can-injections-mitochondria-combat-aging-and-disease-bold-idea-faces-skepticism",
-      "postedAt": "2026-12-11",
-      "headline": "Can injections of mitochondria combat aging and disease? Bold idea faces skepticism",
-      "blurb": "Science reports that mitochondrial transplants are drawing investment and human trials, while some researchers warn that the claims for them outpace the evidence.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2131443075662631382",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8550778",
-      "postedAt": "2026-12-11",
-      "headline": "Latent Labs to tailor AI drug design models for AbbVie",
-      "blurb": "AbbVie enlisted the company to build AI models for its exclusive use in biologics discovery, with scientists from both firms working together on design.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2131686840583250275",
       "linkedUrl": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
@@ -89,16 +69,6 @@
       "postedAt": "2026-12-11",
       "headline": "Head-to-head, Tauklarify flags tau first",
       "blurb": "At CTAD, a comparison of four tau PET tracers in 132 people found MK-6240 detected tau signal at the lowest amyloid levels.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2131437119235056099",
-      "linkedUrl": "https://www.biopharmadive.com/news/epicrispr-spac-deal-rainier-epigenetic-muscular-dystrophy/877067/",
-      "postedAt": "2026-12-11",
-      "headline": "Epicrispr, an epigenetics company, to go public via SPAC deal",
-      "blurb": "The transaction would provide $202 million to advance a one-time genetic medicine for a common form of muscular dystrophy.",
       "kind": "other",
       "blurbSource": "page-description"
     },
