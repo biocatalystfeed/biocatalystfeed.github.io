@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-13T20:23:55.917Z",
+  "generated_at": "2026-12-13T22:22:53.945Z",
   "event_date": "2026-12-13",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -505,6 +505,21 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "The European record covers treatment of primary sclerosing cholangitis (PSC) in adults. Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2131767398474596667",
       "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
       "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix. https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
@@ -521,15 +536,15 @@
       "linked_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "The European record covers treatment of primary sclerosing cholangitis (PSC) in adults. Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "The European record covers treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL). Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -552,36 +567,6 @@
       "linked_url": "https://www.alzforum.org/news/conference-coverage/plasma-p-tau217-plus-finessing-prediction-dementia"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "The European record covers treatment of adult patients with relapsed or refractory mantle cell lymphoma (MCL). Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 3d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 12d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
-    },
-    {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
       "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
       "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
@@ -597,10 +582,10 @@
       "scout_source": "ema"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -625,6 +610,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 12d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "bcf-papers:MED:43164769",
@@ -764,19 +764,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43173233",
-      "headline": "US lawmakers block controversial White House science overhaul",
-      "blurb": "Published 2026-12-12 in Nature (MED 43173233).",
-      "source_url": "https://doi.org/10.1038/d41586-026-04068-x",
+      "id": "bcf-papers:MED:43118797",
+      "headline": "DNA Nanotweezer-mediated CRISPR/Cas12a activation for ultrasensitive SERS detection of miRNA based on CsPbBr₃@OPA@AuNPs nanocomposites",
+      "blurb": "Published 2026-11-26 in Spectrochim Acta A Mol Biomol Spectrosc (MED 43118797).",
+      "source_url": "https://doi.org/10.1016/j.saa.2026.129222",
       "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-12",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-26",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
@@ -794,19 +794,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "europepmc:MED:43180403",
-      "headline": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks",
-      "blurb": "Published 2026-12-12 in Nature medicine (MED 43180403).",
-      "source_url": "https://doi.org/10.1038/s41591-026-04848-y",
+      "id": "bcf-papers:MED:43085115",
+      "headline": "Lead-screw-driven nucleic acid extraction enables a low-instrumentation Dual-CRISPR sensor for point-of-care subtyping",
+      "blurb": "Published 2026-11-23 in Biosens Bioelectron (MED 43085115).",
+      "source_url": "https://doi.org/10.1016/j.bios.2026.119456",
       "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-12",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-11-23",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 20d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
@@ -824,21 +824,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43118797",
-      "headline": "DNA Nanotweezer-mediated CRISPR/Cas12a activation for ultrasensitive SERS detection of miRNA based on CsPbBr₃@OPA@AuNPs nanocomposites",
-      "blurb": "Published 2026-11-26 in Spectrochim Acta A Mol Biomol Spectrosc (MED 43118797).",
-      "source_url": "https://doi.org/10.1016/j.saa.2026.129222",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-26",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 17d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.05.26369604",
       "headline": "Longitudinal AI-ECG for Monitoring Response to Intensive Blood Pressure Control: a Secondary Analysis",
       "blurb": "And RelevanceIn 2 randomized trials, an AI-ECG SHD score was associated with cardiovascular risk, responded to intensive SBP control, and longitudinal changes were associated. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -854,19 +839,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "bcf-papers:MED:43085115",
-      "headline": "Lead-screw-driven nucleic acid extraction enables a low-instrumentation Dual-CRISPR sensor for point-of-care subtyping",
-      "blurb": "Published 2026-11-23 in Biosens Bioelectron (MED 43085115).",
-      "source_url": "https://doi.org/10.1016/j.bios.2026.119456",
+      "id": "europepmc:MED:43173233",
+      "headline": "US lawmakers block controversial White House science overhaul",
+      "blurb": "Published 2026-12-12 in Nature (MED 43173233).",
+      "source_url": "https://doi.org/10.1038/d41586-026-04068-x",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-23",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 20d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-12",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "medrxiv:10.64898/2026.12.05.26369730",
@@ -878,6 +863,36 @@
       "published_at": "2026-12-08",
       "significance": 58,
       "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (parkinson).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "medrxiv"
+    },
+    {
+      "id": "europepmc:MED:43180403",
+      "headline": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks",
+      "blurb": "Published 2026-12-12 in Nature medicine (MED 43180403).",
+      "source_url": "https://doi.org/10.1038/s41591-026-04848-y",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-12",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 1d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.05.03.26352317",
+      "headline": "Calibrated Alzheimer's disease progression simulations to predict phase III power from amyloid clearance dynamics",
+      "blurb": "Show that SimulAD provides a cross-drug framework for phase II-to-III sample-size planning from clearance kinetics without requiring patient-level pharmacokinetic data. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.05.03.26352317",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-07",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
@@ -897,21 +912,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.05.03.26352317",
-      "headline": "Calibrated Alzheimer's disease progression simulations to predict phase III power from amyloid clearance dynamics",
-      "blurb": "Show that SimulAD provides a cross-drug framework for phase II-to-III sample-size planning from clearance kinetics without requiring patient-level pharmacokinetic data. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.05.03.26352317",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-07",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
     },
     {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -944,21 +944,6 @@
       "scout_source": "purple-book"
     },
     {
-      "id": "europepmc:MED:43179399",
-      "headline": "RESPECT-ETB: Rationale and Design of a Multicenter, Randomized Phase III Trial of Sovateltide",
-      "blurb": "The primary objective is to determine whether sovateltide, administered as three intravenous bolus doses (0.3 μg/kg per dose) over 1-2 min at 3 ± 1-h. Published in Clinical drug investigation.",
-      "source_url": "https://doi.org/10.1007/s40261-026-01612-5",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-12",
-      "significance": 66,
-      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
       "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
       "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
@@ -974,20 +959,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2131784011991376379",
-      "headline": "Delivering on the promise of cancer vaccines",
-      "blurb": "A Nature Medicine commentary on a personalized neoantigen mRNA vaccine trial says wider use will need more data and clear communication with patients. https://www.nature.com/articles/s41591-026-04827-3",
-      "source_url": "https://x.com/EricTopol/status/2131784011991376379",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "id": "europepmc:MED:43173230",
+      "headline": "Briefing Chat: Live from the world's biggest AI conference",
+      "blurb": "Published 2026-12-11 in Nature (MED 43173230).",
+      "source_url": "https://doi.org/10.1038/d41586-026-04071-2",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-11",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s41591-026-04827-3"
+      "scout_source": "europepmc"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
@@ -1005,53 +989,6 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2131792322350506242",
-      "headline": "Accelerating early-phase clinical trials: lessons from Australia for U.S. regulatory reform",
-      "blurb": "A NEJM Perspective from Australian and Boston authors looks at how Australia's regulatory approach speeds first-stage human studies and what U.S. reform could borrow from it. https://www.nejm.org/doi/full/10.1056/NEJMp2608888",
-      "source_url": "https://x.com/EricTopol/status/2131792322350506242",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
-      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 20d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2131686840583250275",
-      "headline": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
-      "blurb": "Specialists describe a new working definition of cure in multiple myeloma, a goal many in the field had long hoped to see. https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
-      "source_url": "https://x.com/statnews/status/2131686840583250275",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1 (multiple myeloma).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
-    },
-    {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
@@ -1067,20 +1004,19 @@
       "scout_source": "nvidia-blog"
     },
     {
-      "id": "x:https://x.com/statnews/status/2131886091460321644",
-      "headline": "ASH meeting: advances in sickle cell, lymphoma and myeloma",
-      "blurb": "STAT's roundup of the meeting's first day covers promising Beam sickle cell data, a BeOne lymphoma result, a Gilead myeloma CAR-T update and a debate over calling myeloma curable. https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
-      "source_url": "https://x.com/statnews/status/2131886091460321644",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
+      "headline": "FDA Approves First Treatment for Limb-Girdle Muscular Dystrophy Type 2I/R9",
+      "blurb": "It covers food and Drug Administration today approved the first medicine for treating.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
       "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "source_name": "FDA press releases",
+      "published_at": "2026-11-23",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 20d old +3 = 73. FDA press release. Topic tier 3 ×1 (muscular dystrophy).",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/"
+      "scout_source": "fda-press"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -1143,20 +1079,20 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "x:https://x.com/alzforum/status/2131477034542981471",
-      "headline": "Disease-associated oligodendrocytes: The DAO of demyelination?",
-      "blurb": "A Nature study found astrocyte FGF signaling drives oligodendrocytes into a myelin-shedding state; blocking it reversed the state and slowed disease in an MS mouse model. https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination",
-      "source_url": "https://x.com/alzforum/status/2131477034542981471",
+      "id": "x:https://x.com/EricTopol/status/2131784011991376379",
+      "headline": "Delivering on the promise of cancer vaccines",
+      "blurb": "A Nature Medicine commentary on a personalized neoantigen mRNA vaccine trial says wider use will need more data and clear communication with patients. https://www.nature.com/articles/s41591-026-04827-3",
+      "source_url": "https://x.com/EricTopol/status/2131784011991376379",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-12-11",
+      "published_at": "2026-12-12",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination"
+      "linked_url": "https://www.nature.com/articles/s41591-026-04827-3"
     },
     {
       "id": "biorxiv:10.1101/2025.08.13.670109",
@@ -1174,6 +1110,22 @@
       "scout_source": "biorxiv"
     },
     {
+      "id": "x:https://x.com/EricTopol/status/2131792322350506242",
+      "headline": "Accelerating early-phase clinical trials: lessons from Australia for U.S. regulatory reform",
+      "blurb": "A NEJM Perspective from Australian and Boston authors looks at how Australia's regulatory approach speeds first-stage human studies and what U.S. reform could borrow from it. https://www.nejm.org/doi/full/10.1056/NEJMp2608888",
+      "source_url": "https://x.com/EricTopol/status/2131792322350506242",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888"
+    },
+    {
       "id": "bcf-ai:hydrogen-1.0",
       "headline": "Hydrogen-1.0 model release from Deep Principle",
       "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
@@ -1187,6 +1139,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2131686840583250275",
+      "headline": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
+      "blurb": "Specialists describe a new working definition of cure in multiple myeloma, a goal many in the field had long hoped to see. https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+      "source_url": "https://x.com/statnews/status/2131686840583250275",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1 (multiple myeloma).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
     },
     {
       "id": "sec-edgar:0001213900-26-126942",
@@ -1204,6 +1172,22 @@
       "scout_source": "sec-edgar-8k"
     },
     {
+      "id": "x:https://x.com/statnews/status/2131886091460321644",
+      "headline": "ASH meeting: advances in sickle cell, lymphoma and myeloma",
+      "blurb": "STAT's roundup of the meeting's first day covers promising Beam sickle cell data, a BeOne lymphoma result, a Gilead myeloma CAR-T update and a debate over calling myeloma curable. https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+      "source_url": "https://x.com/statnews/status/2131886091460321644",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/"
+    },
+    {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.16089v1",
       "headline": "Diagnosing and Correcting Structural Deficiencies in Protein Language Model-Based Mutation Stability Predictions",
       "blurb": "This assumption is tested by diagnosing and correcting when and why ESM-2's stability predictions fail and what they do not account for. Posted on arXiv. Preprint, not peer-reviewed.",
@@ -1217,6 +1201,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "x:https://x.com/alzforum/status/2131477034542981471",
+      "headline": "Disease-associated oligodendrocytes: The DAO of demyelination?",
+      "blurb": "A Nature study found astrocyte FGF signaling drives oligodendrocytes into a myelin-shedding state; blocking it reversed the state and slowed disease in an MS mouse model. https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination",
+      "source_url": "https://x.com/alzforum/status/2131477034542981471",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-11",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination"
     }
   ]
 }
