@@ -112,6 +112,17 @@
       "kind": "paper",
       "blurbSource": "page-description",
       "doi": "10.1038/s41591-026-04827-3"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2131792322350506242",
+      "linkedUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888",
+      "postedAt": "2026-12-12",
+      "headline": "Accelerating early-phase clinical trials: lessons from Australia for U.S. regulatory reform",
+      "blurb": "A NEJM Perspective from Australian and Boston authors looks at how Australia's regulatory approach speeds first-stage human studies and what U.S. reform could borrow from it.",
+      "kind": "other",
+      "blurbSource": "crossref",
+      "doi": "10.1056/NEJMP2608888"
     }
   ]
 }
