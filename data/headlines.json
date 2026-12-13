@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-13T06:22:58.539Z",
+  "generated_at": "2026-12-13T08:23:16.769Z",
   "event_date": "2026-12-13",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -476,20 +476,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "x:https://x.com/statnews/status/2131767398474596667",
-      "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
-      "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix. https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
-      "source_url": "https://x.com/statnews/status/2131767398474596667",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (crispr).",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 7d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "clinicaltrials-calendar:NCT07246889:2026-12-18",
@@ -507,19 +506,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 7d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "id": "x:https://x.com/statnews/status/2131767398474596667",
+      "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
+      "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix. https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+      "source_url": "https://x.com/statnews/status/2131767398474596667",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (crispr).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/"
     },
     {
       "id": "europepmc:MED:43173233",
@@ -535,6 +535,37 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "x:https://x.com/EricTopol/status/2131784011991376379",
+      "headline": "Delivering on the promise of cancer vaccines",
+      "blurb": "A Nature Medicine commentary on a personalized neoantigen mRNA vaccine trial says wider use will need more data and clear communication with patients. https://www.nature.com/articles/s41591-026-04827-3",
+      "source_url": "https://x.com/EricTopol/status/2131784011991376379",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s41591-026-04827-3"
+    },
+    {
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 19d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/statnews/status/2131686840583250275",
@@ -553,19 +584,19 @@
       "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 19d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
+      "id": "europepmc:MED:43177802",
+      "headline": "Artificial Intelligence and Machine Learning in Drug Discovery and Development",
+      "blurb": "When integrated with biological insight, multidisciplinary collaboration, and robust regulatory frameworks, AI has the potential to improve safety prediction, reduce reliance on animal testing. Published in International journal of toxicology.",
+      "source_url": "https://doi.org/10.1177/10915818261494578",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-12",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/statnews/status/2131886091460321644",
@@ -1022,19 +1053,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43173228",
-      "headline": "'Almost all important scientific discoveries will involve AI': Anthropic co-founder on what's coming",
-      "blurb": "Published 2026-12-11 in Nature (MED 43173228).",
-      "source_url": "https://doi.org/10.1038/d41586-026-04061-4",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-11",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source_type": "news",
+      "source_name": "NVIDIA Blog",
+      "published_at": "2026-12-03",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 10d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "nvidia-blog"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
@@ -1050,21 +1081,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
-    },
-    {
-      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
-      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source_type": "news",
-      "source_name": "NVIDIA Blog",
-      "published_at": "2026-12-03",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 10d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "nvidia-blog"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -1156,22 +1172,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "x:https://x.com/alzforum/status/2131477034542981471",
-      "headline": "Disease-associated oligodendrocytes: The DAO of demyelination?",
-      "blurb": "A Nature study found astrocyte FGF signaling drives oligodendrocytes into a myelin-shedding state; blocking it reversed the state and slowed disease in an MS mouse model. https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination",
-      "source_url": "https://x.com/alzforum/status/2131477034542981471",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-11",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination"
     },
     {
       "id": "bcf-ai:hydrogen-1.0",
