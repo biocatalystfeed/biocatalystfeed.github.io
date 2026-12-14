@@ -7,7 +7,7 @@ import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
 import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
-import { echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
@@ -22,7 +22,7 @@ import { xStatusUrl, tweetAuthor, tweetFallbackText, TWEET_RENDER_MS, formatDay,
 import { SEARCH_ROUTES, searchStatusNote, searchUrls } from "../../../headlines/search.js";
 import { accountsFromAllowlist, applyTrackedAccountFilter, bindTrackedDisclosure, markTrackedOpen, matchTrackedAccounts, rememberTrackedToggle, setTrackedSummary, trackedSearchRows, trackedSummaryText } from "../../../headlines/tracked-accounts.js";
 import { REGULATOR_SOURCES } from "../ranking.mjs";
-import { JOURNAL_MAX_PAGES, JOURNAL_PAGE_SIZE, SOURCES, adcomItems, crlItems, drugsfdaItems, emaItems, europePmcItems, orangeBookLoe, purpleBookItems } from "../sources.mjs";
+import { AGING_PAGE_SIZE, JOURNAL_MAX_PAGES, JOURNAL_PAGE_SIZE, SOURCES, adcomItems, crlItems, drugsfdaItems, emaItems, europePmcItems, orangeBookLoe, purpleBookItems } from "../sources.mjs";
 import { assertFactual, factualViolation } from "../text.mjs";
 
 const root = path.resolve(import.meta.dirname, "../../..");
@@ -260,6 +260,37 @@ test("ema items use authorisation and opinion dates, not variation decisions", (
   });
   assert.equal(echoesHeadline(longIndication.headline, longIndication.blurb), false, longIndication.blurb);
   assert.match(longIndication.blurb, /EMEA\/H\/C\/006515/);
+});
+
+test("aging-immunity titles stay specific and become paper records", () => {
+  assert.ok(AGING_PAGE_SIZE >= 15 && AGING_PAGE_SIZE <= 40);
+  assert.equal(agingImmunityTitle("Young donor extracellular vesicles enhance mRNA vaccination in aged mice."), true);
+  assert.equal(agingImmunityTitle("Granzyme profiles predict pathological immune aging."), true);
+  assert.equal(agingImmunityTitle("Eosinophils in the age of aging: from homeostasis to immunosenescence."), true);
+  assert.equal(agingImmunityTitle("Commentary: thymic involution after restraint stress."), true);
+  assert.equal(agingImmunityTitle("Influenza vaccination among children aged 12 months"), false);
+  assert.equal(agingImmunityTitle("A machine learning model of protein structure"), false);
+  const items = paperRecords([{
+    id: "43161479",
+    source: "MED",
+    doi: "10.1038/s41586-026-11131-0",
+    title: "Young donor extracellular vesicles enhance mRNA vaccination in aged mice.",
+    journalTitle: "Nature",
+    firstPublicationDate: "2026-12-09",
+  }, {
+    id: "child",
+    source: "MED",
+    doi: "10.1000/child",
+    title: "Influenza vaccination among children aged 12 months",
+    journalTitle: "Vaccine",
+    firstPublicationDate: "2026-12-09",
+  }], { mode: "aging", from: "2026-11-23", today: "2026-12-14", rule: "paper-aging" });
+  assert.equal(items.length, 1);
+  assert.equal(items[0].rule, "paper-aging");
+  assert.equal(items[0].source_url, "https://doi.org/10.1038/s41586-026-11131-0");
+  const scored = scoreItem(items[0], "2026-12-14", new Map());
+  assert.equal(scored.significance, 70);
+  assert.equal(scored.topic_tier, 1);
 });
 
 test("paper titles that assert efficacy are skipped", () => {

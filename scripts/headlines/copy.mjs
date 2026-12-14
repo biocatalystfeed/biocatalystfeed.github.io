@@ -2,6 +2,17 @@ import { combinationPartner, summarizeClass, summarizeIndication } from "./indic
 import { assertFactual, clip, factualViolation, httpUrl } from "./text.mjs";
 
 export const OUTCOME_CLAIM = /\b(effective|efficacy|superior|improved|benefit|success|safe and well)\b/i;
+
+// Title gate for the aging-immunity Europe PMC query. "Children aged N months" is not immune aging.
+export function agingImmunityTitle(value) {
+  const title = String(value || "");
+  if (/\bimmunosenescen|\binflammaging\b|\bimmune aging\b|\bimmune ageing\b|\bimmune senescence\b|\bthym(?:us|ic) involution\b/i.test(title)) return true;
+  const child = /\b(?:children|child|pediatric|paediatric|infant|infants|newborn)\b/i.test(title);
+  if (/\baged\b/i.test(title) && /\b(?:mice|mouse|murine)\b/i.test(title) && /\b(?:vaccine|vaccination|immune|dendritic)\b/i.test(title)) return true;
+  if (!child && /\baged\b/i.test(title) && /\b(?:vaccine|vaccination|dendritic)\b/i.test(title)) return true;
+  if (/\bolder adults?\b/i.test(title) && /\b(?:vaccine|vaccination)\b/i.test(title)) return true;
+  return false;
+}
 export const NATURE_NEWS_DOI = /^10\.1038\/d41586-/i;
 export const NATURE_NEWS_TOPIC = /\b(?:trials?|phases?|fda|pivotal|readouts?|approvals?)\b/i;
 // Title-leading corrections and errata. "Correction of a mutation" stays, because that is a research title.
@@ -1121,6 +1132,7 @@ export function paperRecords(results, options = {}) {
     const journal = String(record.journalTitle || record.journalInfo?.journal?.title || "").replace(/\s+/g, " ").trim();
     if (mode === "journal" && !journalAllowed(journal)) continue;
     if (mode === "ai" && !/\b(machine learning|deep learning|artificial intelligence|protein language|foundation model|neural network|CRISPR|single-cell|genomic)\b/i.test(title)) continue;
+    if (mode === "aging" && !agingImmunityTitle(title)) continue;
     const published = String(record.firstPublicationDate || "").slice(0, 10);
     if (options.from && (!published || published < options.from || (options.today && published > options.today))) continue;
     const doi = doiEarly;
