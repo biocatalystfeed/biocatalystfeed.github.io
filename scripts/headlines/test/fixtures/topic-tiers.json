@@ -26,6 +26,10 @@
     { "text": "Summit shares rebound with frontline lung cancer data", "tier": 4, "matched": true },
     { "text": "First Neuralink Blindsight implant coming soon", "tier": 2, "matched": true },
     { "text": "A cortical visual prosthesis study reports vision restoration in a small cohort", "tier": 2, "matched": true },
-    { "text": "A new BCI trial records speech from a neural implant", "tier": 2, "matched": true }
+    { "text": "A new BCI trial records speech from a neural implant", "tier": 2, "matched": true },
+    { "text": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice", "tier": 1, "matched": true },
+    { "text": "Eosinophils move from homeostasis to immunosenescence", "tier": 1, "matched": true },
+    { "text": "Thymic involution limits new T cells after puberty", "tier": 1, "matched": true },
+    { "text": "Influenza vaccination among children aged 12 months", "tier": 3, "matched": false }
   ]
 }
