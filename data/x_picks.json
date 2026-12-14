@@ -55,17 +55,6 @@
     },
     {
       "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2131792322350506242",
-      "linkedUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888",
-      "postedAt": "2026-12-12",
-      "headline": "Accelerating early-phase clinical trials: lessons from Australia for U.S. regulatory reform",
-      "blurb": "A NEJM Perspective from Australian and Boston authors looks at how Australia's regulatory approach speeds first-stage human studies and what U.S. reform could borrow from it.",
-      "kind": "other",
-      "blurbSource": "crossref",
-      "doi": "10.1056/NEJMP2608888"
-    },
-    {
-      "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2131781939556479075",
       "linkedUrl": "https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(26)00379-0/fulltext",
       "postedAt": "2026-12-12",
@@ -74,6 +63,37 @@
       "kind": "paper",
       "blurbSource": "crossref",
       "doi": "10.1016/j.lanepe.2026.101967"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2132503831145742726",
+      "linkedUrl": "https://www.nature.com/articles/s41564-026-02532-y",
+      "postedAt": "2026-12-14",
+      "headline": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in mouse brain",
+      "blurb": "A Nature Microbiology study mined human cohort data for metabolites that change with age, then tested four in mice, finding effects on brain gene regulation tied to ageing.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41564-026-02532-y"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2132536134961926170",
+      "linkedUrl": "https://www.biospace.com/fda/fda-approves-saols-kindosys-as-first-ever-treatment-for-ultrarare-mitochondrial-disease",
+      "postedAt": "2026-12-14",
+      "headline": "FDA approves Saol's Kindosys as first treatment for ultrarare mitochondrial disease",
+      "blurb": "BioSpace reports the sodium dichloroacetate approval came over a year after the agency's earlier rebuff and five months after meetings that outlined a path forward.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2132478478553374983",
+      "linkedUrl": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests",
+      "postedAt": "2026-12-14",
+      "headline": "Ainnocence reports 21.2% of designs out-bind reference antibody in 3,248 wet-lab tests",
+      "blurb": "The company says 43 of 45 measured campaigns produced a lead that beat the reference, and it is publishing the criterion and denominator behind each figure.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
