@@ -43,36 +43,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2131538778665693550",
-      "linkedUrl": "https://www.alzforum.org/news/conference-coverage/plasma-p-tau217-plus-finessing-prediction-dementia",
-      "postedAt": "2026-12-11",
-      "headline": "Plasma p-tau217 plus? Finessing the prediction of dementia",
-      "blurb": "New CTAD data suggest the blood marker can flag cognitively healthy people likely to develop dementia within 10 to 15 years, depending on age and marker level.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2131477034542981471",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/disease-associated-oligodendrocytes-dao-demyelination",
-      "postedAt": "2026-12-11",
-      "headline": "Disease-associated oligodendrocytes: The DAO of demyelination?",
-      "blurb": "A Nature study found astrocyte FGF signaling drives oligodendrocytes into a myelin-shedding state; blocking it reversed the state and slowed disease in an MS mouse model.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2131531415862849893",
-      "linkedUrl": "https://www.alzforum.org/news/conference-coverage/head-head-tauklarify-flags-tau-first",
-      "postedAt": "2026-12-11",
-      "headline": "Head-to-head, Tauklarify flags tau first",
-      "blurb": "At CTAD, a comparison of four tau PET tracers in 132 people found MK-6240 detected tau signal at the lowest amyloid levels.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2131784011991376379",
       "linkedUrl": "https://www.nature.com/articles/s41591-026-04827-3",
