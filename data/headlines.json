@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-14T02:24:17.122Z",
+  "generated_at": "2026-12-14T04:24:07.600Z",
   "event_date": "2026-12-14",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 1,
+      "fetched": 5,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -686,6 +686,21 @@
       "scout_source": "openai-news"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.18360v1",
+      "headline": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
+      "blurb": "Amyloid (A$β$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.18360v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-11",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "nih-reporter:11388995",
       "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
       "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
@@ -1155,6 +1170,21 @@
       "scout_source": "sec-edgar-8k"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.18048v1",
+      "headline": "Benchmarking Agentic Protein Design across Model Development and Candidate Screening",
+      "blurb": "Building a specialized protein design model and deciding which candidates to test are distinct capabilities. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.18048v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-11",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "biorxiv:10.64898/2026.11.02.763749",
       "headline": "Resolving how genetic perturbations act through gene regulatory paths",
       "blurb": "Perturb-seq measures transcriptional responses to thousands of perturbations, but each gene's response mixes the contributions of many regulatory paths, so how a perturbation acts cannot. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1179,36 +1209,6 @@
       "published_at": "2026-12-08",
       "significance": 36,
       "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "sec-edgar:0000310158-26-000257",
-      "headline": "Merck & Co., Inc. discloses a director or officer change in an 8-K",
-      "blurb": "Merck & Co., Inc. disclosed a director or officer change. Accession 0000310158-26-000257.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-04",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
-      "tier": 2,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA218299:2026-12-07:ORIG:1",
-      "headline": "FDA lists an approval for Selenium Sulfide",
-      "blurb": "Indication not yet published. Rising, application ANDA 218299, approved 2026-12-07.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218299",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-07",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 7d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
       "tier": 1,
       "topic_tier": 3,
       "topic_weight": 1,
