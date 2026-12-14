@@ -13,6 +13,7 @@ import {
   healthCanadaCopy,
   orangeCopy,
   metaDescription,
+  isJournalNoise,
   natureNewsTrial,
   paperRecords,
   purpleCopy,
@@ -37,6 +38,13 @@ const HC_BASE = "https://health-products.canada.ca/api/notice-of-compliance/";
 const HC_PAGE = "https://health-products.canada.ca/noc-ac/nocInfo?lang=eng&no=";
 const FR_API = "https://www.federalregister.gov/api/v1/documents.json";
 const EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest/search";
+// Europe PMC allows up to 1000 rows per page. The 21-day high-impact journal
+// window is about 1,000 MEDLINE rows. Page size 15 left a Dec 2026 Nature
+// research article near position 166, behind author corrections and d41586 news.
+export const JOURNAL_PAGE_SIZE = 1000;
+export const JOURNAL_MAX_PAGES = 2;
+const JOURNAL_LIST = `JOURNAL:"N Engl J Med" OR JOURNAL:"Lancet" OR JOURNAL:"JAMA" OR JOURNAL:"Nature Medicine" OR JOURNAL:"Nature Biotechnology" OR JOURNAL:"Nature" OR JOURNAL:"Science" OR JOURNAL:"Cell" OR JOURNAL:"BMJ"`;
+const JOURNAL_NOISE_QUERY = `NOT (PUB_TYPE:"published erratum" OR PUB_TYPE:erratum OR PUB_TYPE:correction OR TITLE:"Author Correction" OR TITLE:"Publisher Correction" OR TITLE:"Department of Error" OR TITLE:Erratum OR DOI:10.1038/d41586*)`;
 
 const CONSENT_DATE = "2026-11-17";
 
@@ -863,15 +871,35 @@ async function fetchHealthCanada(ctx) {
   };
 }
 
-async function europeQuery(polite, query, pageSize) {
-  const url = new URL(EPMC);
-  url.searchParams.set("query", query);
-  url.searchParams.set("format", "json");
-  url.searchParams.set("resultType", "core");
-  url.searchParams.set("pageSize", String(pageSize));
-  url.searchParams.set("sort", "P_PDATE_D desc");
-  const payload = await polite.getJson(url.href);
-  return payload?.resultList?.result || [];
+async function europeQuery(polite, query, pageSize, pages = 1) {
+  const results = [];
+  const seen = new Set();
+  let cursor = "*";
+  const limit = Math.max(1, pages);
+  for (let page = 0; page < limit; page++) {
+    const url = new URL(EPMC);
+    url.searchParams.set("query", query);
+    url.searchParams.set("format", "json");
+    url.searchParams.set("resultType", "core");
+    url.searchParams.set("pageSize", String(pageSize));
+    url.searchParams.set("sort", "P_PDATE_D desc");
+    // cursorMark is only needed when another page may follow. Phase 3 and AI
+    // queries stay a single request. Polite waits out the ebi.ac.uk crawl-delay
+    // before each request, including a second journal page.
+    if (limit > 1) url.searchParams.set("cursorMark", cursor);
+    const payload = await polite.getJson(url.href);
+    const batch = payload?.resultList?.result || [];
+    for (const record of batch) {
+      const key = `${record.source || ""}:${record.id || ""}:${String(record.doi || "").toLowerCase()}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      results.push(record);
+    }
+    const next = payload?.nextCursorMark;
+    if (!next || next === cursor || batch.length < pageSize) break;
+    cursor = next;
+  }
+  return results;
 }
 
 async function natureNewsDescriptions(polite, records) {
@@ -897,7 +925,9 @@ async function fetchEuropePmc(ctx) {
   const phaseFrom = addDays(ctx.today, -45);
   const recentFrom = addDays(ctx.today, -21);
   const phase = await europeQuery(ctx.polite, `FIRST_PDATE:[${phaseFrom} TO ${ctx.today}] AND (TITLE:"phase 3" OR TITLE:"phase III") AND (TITLE:trial OR TITLE:study OR TITLE:randomized OR TITLE:randomised)`, 15);
-  const journals = await europeQuery(ctx.polite, `FIRST_PDATE:[${recentFrom} TO ${ctx.today}] AND SRC:MED AND (JOURNAL:"N Engl J Med" OR JOURNAL:"Lancet" OR JOURNAL:"JAMA" OR JOURNAL:"Nature Medicine" OR JOURNAL:"Nature Biotechnology" OR JOURNAL:"Nature" OR JOURNAL:"Science" OR JOURNAL:"Cell" OR JOURNAL:"BMJ")`, 15);
+  const journalQuery = `FIRST_PDATE:[${recentFrom} TO ${ctx.today}] AND SRC:MED AND (${JOURNAL_LIST}) AND ${JOURNAL_NOISE_QUERY}`;
+  // Drop corrections, errata, and Nature news before any later per-source cap.
+  const journals = (await europeQuery(ctx.polite, journalQuery, JOURNAL_PAGE_SIZE, JOURNAL_MAX_PAGES)).filter((record) => !isJournalNoise(record));
   const ai = await europeQuery(ctx.polite, `FIRST_PDATE:[${recentFrom} TO ${ctx.today}] AND (TITLE:"machine learning" OR TITLE:"deep learning" OR TITLE:"protein language" OR TITLE:"artificial intelligence") AND (TITLE:protein OR TITLE:genom OR TITLE:molecul OR TITLE:drug OR TITLE:cell OR TITLE:biolog)`, 12);
   const pageDescriptions = await natureNewsDescriptions(ctx.polite, journals);
   const items = [
@@ -907,7 +937,7 @@ async function fetchEuropePmc(ctx) {
   ];
   return {
     items,
-    note: "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected.",
+    note: "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full, so a research article is not stuck behind the first 15 hits. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed before records are passed on, ahead of the per-source cap. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages.",
   };
 }
 

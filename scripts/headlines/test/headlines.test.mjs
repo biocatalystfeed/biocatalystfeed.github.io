@@ -7,7 +7,7 @@ import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
 import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
-import { echoesHeadline, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
@@ -22,7 +22,7 @@ import { xStatusUrl, tweetAuthor, tweetFallbackText, TWEET_RENDER_MS, formatDay,
 import { SEARCH_ROUTES, searchStatusNote, searchUrls } from "../../../headlines/search.js";
 import { accountsFromAllowlist, applyTrackedAccountFilter, bindTrackedDisclosure, markTrackedOpen, matchTrackedAccounts, rememberTrackedToggle, setTrackedSummary, trackedSearchRows, trackedSummaryText } from "../../../headlines/tracked-accounts.js";
 import { REGULATOR_SOURCES } from "../ranking.mjs";
-import { SOURCES, adcomItems, crlItems, drugsfdaItems, emaItems, europePmcItems, orangeBookLoe, purpleBookItems } from "../sources.mjs";
+import { JOURNAL_MAX_PAGES, JOURNAL_PAGE_SIZE, SOURCES, adcomItems, crlItems, drugsfdaItems, emaItems, europePmcItems, orangeBookLoe, purpleBookItems } from "../sources.mjs";
 import { assertFactual, factualViolation } from "../text.mjs";
 
 const root = path.resolve(import.meta.dirname, "../../..");
@@ -249,6 +249,17 @@ test("ema items use authorisation and opinion dates, not variation decisions", (
   assert.match(packed, /SFL Pharmaceuticals|tyrosine kinase|EMEA\/H\/C\/1/);
   assert.ok(items[0].blurb.length > 20);
   assert.equal(items[0].blurb.includes(items[0].headline), false);
+  const longIndication = emaCopy("ema:yorlivi", {
+    name: "Yorlivi",
+    inn: "norucholic acid",
+    event: "EMA opinion",
+    rule: "ema-opinion",
+    indication: "treatment of primary sclerosing cholangitis (PSC) in adults",
+    holder: "Dr. Falk Pharma GmbH",
+    productNumber: "EMEA/H/C/006515",
+  });
+  assert.equal(echoesHeadline(longIndication.headline, longIndication.blurb), false, longIndication.blurb);
+  assert.match(longIndication.blurb, /EMEA\/H\/C\/006515/);
 });
 
 test("paper titles that assert efficacy are skipped", () => {
@@ -480,6 +491,34 @@ test("blurbs state the point without repeating the headline", () => {
   assert.match(bare.blurb, /2026-11-09/);
   assert.match(bare.blurb, /Europe PMC|MED/);
   assert.doesNotMatch(bare.blurb, /^The paper reports/i);
+});
+
+test("journal noise is dropped before a short page would hide a later research article", () => {
+  assert.ok(JOURNAL_PAGE_SIZE >= 100);
+  assert.ok(JOURNAL_PAGE_SIZE * JOURNAL_MAX_PAGES >= 1000);
+  const noise = (i) => {
+    if (i % 3 === 0) return { doi: `10.1038/d41586-026-${i}`, title: "A Nature news item", pubType: "news" };
+    if (i % 3 === 1) return { doi: `10.1038/s41586-corr-${i}`, title: "Author Correction: Earlier title", pubType: "journal article" };
+    return { doi: `10.1016/s0140-6736-${i}`, title: "Department of Error.", pubType: "published erratum" };
+  };
+  const research = {
+    doi: "10.1038/s41586-026-11131-0",
+    title: "Young donor extracellular vesicles enhance mRNA vaccination in aged mice.",
+    pubType: "journal article",
+    journalTitle: "Nature",
+    source: "MED",
+    id: "43161479",
+    firstPublicationDate: "2026-12-09",
+  };
+  const raw = [...Array.from({ length: 165 }, (_, i) => noise(i)), research];
+  assert.equal(raw.slice(0, 15).some((row) => row.doi === research.doi), false);
+  const filtered = raw.filter((row) => !isJournalNoise(row));
+  assert.equal(filtered.some((row) => row.doi === research.doi), true);
+  assert.equal(filtered.every((row) => !isJournalNoise(row)), true);
+  assert.equal(isJournalNoise({ doi: "10.1038/s41586-1", title: "Correction of a CFTR mutation in airway cells", pubType: "journal article" }), false);
+  assert.equal(isJournalNoise({ doi: "10.1038/D41586-026-00001-0", title: "A research-looking headline", pubType: "" }), true);
+  const items = paperRecords(filtered, { mode: "journal", from: "2026-11-23", today: "2026-12-14", rule: "paper-journal" });
+  assert.equal(items.some((item) => item.source_url === `https://doi.org/${research.doi}`), true);
 });
 
 test("Nature news trial stories keep the pivotal-readout boost and the page description", () => {
