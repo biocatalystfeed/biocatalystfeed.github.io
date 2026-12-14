@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-14T10:24:00.464Z",
+  "generated_at": "2026-12-14T12:25:15.638Z",
   "event_date": "2026-12-14",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -59,7 +59,7 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 37,
+      "fetched": 36,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, and AI-in-biology titles. Titles that assert efficacy or effectiveness are skipped, except Nature news DOIs (10.1038/d41586-) whose titles name a trial, phase, FDA action, pivotal study, readout, or approval. Those items get the pivotal-readout adjustment, and their blurb is the page meta description when nature.com/robots.txt allows the article. A blurb otherwise uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected."
     },
     {
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 5,
+      "fetched": 1,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -398,20 +398,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "x:https://x.com/JoinLifespan/status/2131868746746913013",
-      "headline": "Cancer blood screening tests: too good to be true?",
-      "blurb": "A Lifespan Magazine explainer on blood tests that screen for several cancers at once, noting they are not yet ready to replace standard screening. https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
-      "source_url": "https://x.com/JoinLifespan/status/2131868746746913013",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (lifespan).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean"
+      "id": "mhra:https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+      "headline": "UK leads world towards personalised mRNA cancer therapies with new framework",
+      "blurb": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
+      "source_url": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-14",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
@@ -429,19 +428,19 @@
       "scout_source": "bcf-articles",
       "label": "BioCat explainer",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA17399/PIA17399~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA17399",
-        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Nothing Sleepy About These Hollows!",
-        "width": 640,
-        "height": 628,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+        "credit": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
+        "width": 960,
+        "height": 705,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Nothing\""
+        "reason": "drug \"Sinclair\"",
+        "provider": "commons"
       }
     },
     {
@@ -460,19 +459,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "orange-book:200677:2026-12-14",
-      "headline": "Orange Book last listed protection for Signifor is Dec 14",
-      "blurb": "Last unexpired listing is patent 7473761. Listed patents are not verified by FDA.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=200677",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-14",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
+      "id": "x:https://x.com/JoinLifespan/status/2131868746746913013",
+      "headline": "Cancer blood screening tests: too good to be true?",
+      "blurb": "A Lifespan Magazine explainer on blood tests that screen for several cancers at once, noting they are not yet ready to replace standard screening. https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
+      "source_url": "https://x.com/JoinLifespan/status/2131868746746913013",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (lifespan).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean"
     },
     {
       "id": "clinicaltrials-calendar:NCT06921850:2026-12-21",
@@ -488,6 +488,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "orange-book:200677:2026-12-14",
+      "headline": "Orange Book last listed protection for Signifor is Dec 14",
+      "blurb": "Last unexpired listing is patent 7473761. Listed patents are not verified by FDA.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=200677",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-14",
+      "significance": 58,
+      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
@@ -520,20 +535,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/statnews/status/2131767398474596667",
-      "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
-      "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix. https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
-      "source_url": "https://x.com/statnews/status/2131767398474596667",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (crispr).",
+      "id": "europepmc:MED:43181264",
+      "headline": "Weekly dihydroartemisinin-piperaquine versus sulphonamide-based drugs for malaria chemoprevention in children with sickle cell anaemia",
+      "blurb": "It covers support a review of malaria chemoprevention policy. Published in Lancet (London, England).",
+      "source_url": "https://doi.org/10.1016/s0140-6736(26)02410-4",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-13",
+      "significance": 66,
+      "significance_rationale": "paper-phase3 60; 1d old +6 = 66. Europe PMC record whose title names a phase 3 trial or study. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
@@ -551,19 +565,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 13d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "id": "europepmc:MED:43181015",
+      "headline": "Integrating FAERS data mining, machine learning, and network toxicology",
+      "blurb": "The model was then applied to FDA-approved small-molecule drugs from 2024 to 2025, highlighting ensartinib and sevabertinib as candidates with relatively high cholestatic potential. Published in Molecular diversity.",
+      "source_url": "https://doi.org/10.1007/s11030-026-11813-x",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-13",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 1d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1 (narrow approval).",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "europepmc"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -581,10 +595,26 @@
       "scout_source": "ema"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "id": "x:https://x.com/statnews/status/2131767398474596667",
+      "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
+      "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix. https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
+      "source_url": "https://x.com/statnews/status/2131767398474596667",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-12",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/"
+    },
+    {
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -609,6 +639,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "europepmc"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 13d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "bcf-papers:MED:43164769",
@@ -702,21 +747,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.18360v1",
-      "headline": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
-      "blurb": "Amyloid (A$β$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.18360v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-11",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "nih-reporter:11388995",
       "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
       "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
@@ -790,21 +820,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "bcf-papers"
-    },
-    {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
-      "headline": "MHRA Advice to parents: Do not use heated or frozen tummy belts on babies",
-      "blurb": "It covers belts and wraps on babies following reports of serious burns tissue injury or hypothermia.",
-      "source_url": "https://www.gov.uk/government/news/mhra-advice-to-parents-do-not-use-heated-or-frozen-tummy-belts-on-babies",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-09",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 5d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
     },
     {
       "id": "medrxiv:10.64898/2026.12.05.26369604",
@@ -942,19 +957,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "europepmc:MED:43180403",
-      "headline": "Author Correction: GPT-4 assistance for improvement of physician performance on patient care tasks",
-      "blurb": "Published 2026-12-12 in Nature medicine (MED 43180403).",
-      "source_url": "https://doi.org/10.1038/s41591-026-04848-y",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-12",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
+      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
+      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source_type": "news",
+      "source_name": "NVIDIA Blog",
+      "published_at": "2026-12-03",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "europepmc"
+      "scout_source": "nvidia-blog"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-limb-girdle-muscular-dystrophy-type-2ir9",
@@ -970,36 +985,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
-    },
-    {
-      "id": "europepmc:MED:43173230",
-      "headline": "Briefing Chat: Live from the world's biggest AI conference",
-      "blurb": "Published 2026-12-11 in Nature (MED 43173230).",
-      "source_url": "https://doi.org/10.1038/d41586-026-04071-2",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-11",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 3d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
-      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source_type": "news",
-      "source_name": "NVIDIA Blog",
-      "published_at": "2026-12-03",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "nvidia-blog"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
@@ -1170,21 +1155,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.18048v1",
-      "headline": "Benchmarking Agentic Protein Design across Model Development and Candidate Screening",
-      "blurb": "Building a specialized protein design model and deciding which candidates to test are distinct capabilities. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.18048v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-11",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "biorxiv:10.64898/2026.11.02.763749",
       "headline": "Resolving how genetic perturbations act through gene regulatory paths",
       "blurb": "Perturb-seq measures transcriptional responses to thousands of perturbations, but each gene's response mixes the contributions of many regulatory paths, so how a perturbation acts cannot. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1209,6 +1179,36 @@
       "published_at": "2026-12-08",
       "significance": 36,
       "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "sec-edgar:0000310158-26-000257",
+      "headline": "Merck & Co., Inc. discloses a director or officer change in an 8-K",
+      "blurb": "Merck & Co., Inc. disclosed a director or officer change. Accession 0000310158-26-000257.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-04",
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
+      "tier": 2,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA218299:2026-12-07:ORIG:1",
+      "headline": "FDA lists an approval for Selenium Sulfide",
+      "blurb": "Indication not yet published. Rising, application ANDA 218299, approved 2026-12-07.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218299",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-07",
+      "significance": 36,
+      "significance_rationale": "fda-anda 30; 7d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
       "tier": 1,
       "topic_tier": 3,
       "topic_weight": 1,
