@@ -7,7 +7,7 @@ import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
 import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
-import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { agingImmunityTitle, danglingEnd, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
@@ -522,6 +522,59 @@ test("blurbs state the point without repeating the headline", () => {
   assert.match(bare.blurb, /2026-11-09/);
   assert.match(bare.blurb, /Europe PMC|MED/);
   assert.doesNotMatch(bare.blurb, /^The paper reports/i);
+});
+
+test("abstract blurbs are whole sentences cut on a clause boundary", () => {
+  const findingOf = (blurb) => blurb.split(/\.\s+/)[0];
+  const vesicles = paperCopy("europepmc:MED:43161479", {
+    title: "Young donor extracellular vesicles enhance mRNA vaccination in aged mice.",
+    journal: "Nature",
+    date: "2026-12-09",
+    abstract: "YoungEV improved antigen presentation, co-stimulatory molecule expression, IL-12p70 production and migration, thereby promoting type 1-skewed adaptive immunity in aged mice. These findings identify age-associated DC dysfunction as a modifiable barrier to mRNA vaccination and provide a mechanistic proof of concept for temporally coordinated improvement of antigen-presenting cell function in aged hosts.",
+  });
+  assert.match(vesicles.blurb, /^These findings identify age-associated DC dysfunction as a modifiable barrier to mRNA vaccination\./);
+  assert.doesNotMatch(vesicles.blurb, /^Identify\b/);
+  assert.doesNotMatch(vesicles.blurb, /antigen-presenting cell\./);
+  assert.match(vesicles.blurb, /Published in Nature\./);
+  assert.ok(wordCount(findingOf(vesicles.blurb)) <= 25, vesicles.blurb);
+  assert.equal(danglingEnd(findingOf(vesicles.blurb)), false);
+
+  const food = paperCopy("europepmc:MED:food", {
+    title: "Fermented foods, gut microbiota and inflammaging",
+    journal: "Food & function",
+    date: "2026-12-10",
+    abstract: "Fermented foods have emerged as a promising dietary strategy to modulate the gut microbiota. Using this framework, we distinguish findings from ageing animal models, mixed-age adult populations and studies specifically involving older adults, examining reported microbiota, metabolite and immune outcomes for their potential relevance to inflammaging. Direct clinical evidence in older adults is insufficient to establish that fermented food consumption reduces inflammaging.",
+  });
+  assert.match(food.blurb, /^Direct clinical evidence in older adults is insufficient to establish that fermented food consumption reduces inflammaging\./);
+  assert.doesNotMatch(food.blurb, /^From\b/);
+  assert.doesNotMatch(food.blurb, /promising/);
+  assert.ok(wordCount(findingOf(food.blurb)) <= 25, food.blurb);
+
+  const hiv = paperCopy("europepmc:MED:hiv", {
+    title: "HIV persistence and antiretroviral therapy are associated with distinct immune aging trajectories",
+    journal: "PLoS biology",
+    date: "2026-12-08",
+    abstract: "Together, these findings reveal heterogeneous associations between individual antiretroviral exposures and immune aging and identify lamivudine as exhibiting a particularly coherent molecular signature opposite to premature aging.",
+  });
+  assert.match(hiv.blurb, /^Together, these findings reveal heterogeneous associations between individual antiretroviral exposures and immune aging\./);
+  assert.doesNotMatch(hiv.blurb, /^Reveal\b/);
+  assert.equal(danglingEnd(findingOf(hiv.blurb)), false);
+
+  const labeled = paperCopy("paper-labeled", {
+    title: "Antibody levels in aged and young mice",
+    journal: "Nature",
+    date: "2026-12-01",
+    abstract: "Background: Ageing changes the response. Methods: Mice were vaccinated on a set schedule. Results: Aged mice produced fewer antibodies than young mice in the assay. Conclusions: Antibody levels differed between the aged and young groups in the recorded assay.",
+  });
+  assert.match(labeled.blurb, /^Antibody levels differed between the aged and young groups in the recorded assay\./);
+  const hype = paperCopy("paper-hype", {
+    title: "A mouse vaccine study",
+    journal: "Science",
+    date: "2026-12-01",
+    abstract: "This cure is a promising breakthrough for every patient. Aged mice produced fewer antibodies than young mice in the recorded assay.",
+  });
+  assert.match(hype.blurb, /fewer antibodies than young mice/);
+  assert.doesNotMatch(hype.blurb, /promising|breakthrough|cure/i);
 });
 
 test("journal noise is dropped before a short page would hide a later research article", () => {
