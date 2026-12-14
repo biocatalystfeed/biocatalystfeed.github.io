@@ -63,6 +63,17 @@
       "kind": "other",
       "blurbSource": "crossref",
       "doi": "10.1056/NEJMP2608888"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2131781939556479075",
+      "linkedUrl": "https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(26)00379-0/fulltext",
+      "postedAt": "2026-12-12",
+      "headline": "Cardiovascular disease lifetime risk and life-years lost in Sweden",
+      "blurb": "A nationwide registry study in The Lancet Regional Health – Europe estimates how many people develop heart and vascular disease over a lifetime and how much life it costs.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1016/j.lanepe.2026.101967"
     }
   ]
 }
