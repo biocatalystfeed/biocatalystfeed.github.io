@@ -649,6 +649,32 @@ function fitLead(options) {
   return ready[0] || sentenceCase(options[options.length - 1] || "");
 }
 
+function dropParenthetical(line) {
+  return sentenceCase(String(line || "").replace(/\s*\([^)]*\)/g, " ").replace(/\s+/g, " ").trim());
+}
+
+function leadFits(line, blurb) {
+  return Boolean(line)
+    && wordCount(line) <= HEADLINE_WORD_MAX
+    && !danglingEnd(line)
+    && !/^[a-z]/.test(line)
+    && !echoesHeadline(line, blurb);
+}
+
+// fitLead only counts whitespace words, so a parenthetical proper name can stay
+// under 14 words and still repeat six tokens that the blurb already states.
+// Offer the same line with that clause removed before falling through.
+function fitPurpleLead(options, blurb) {
+  const originals = options.map((option) => sentenceCase(String(option || "").replace(/\s+/g, " ").trim())).filter(Boolean);
+  const candidates = [];
+  for (const line of originals) {
+    candidates.push(line);
+    const bare = dropParenthetical(line);
+    if (bare && bare.toLowerCase() !== line.toLowerCase()) candidates.push(bare);
+  }
+  return candidates.find((line) => leadFits(line, blurb)) || originals[originals.length - 1] || "";
+}
+
 function approvalClassPhrase(facts) {
   const given = String(facts.classPhrase || "").trim();
   if (given) return given;
@@ -761,21 +787,21 @@ export function purpleCopy(id, facts) {
   const templates = [];
   if (facts.event === "revoked") {
     const blurb = sentences(`The Purple Book lists ${who} licensure as ${facts.licensure}`, tail || license);
-    templates.push(() => ({ headline: fitLead([`FDA lists ${who} licensure as ${facts.licensure}`, `${who} licensure listed as ${facts.licensure}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${who}: Purple Book licensure is ${facts.licensure}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`Purple Book change for ${who}: ${facts.licensure}`]), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`FDA lists ${who} licensure as ${facts.licensure}`, `${who} licensure listed as ${facts.licensure}`], blurb), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`${who}: Purple Book licensure is ${facts.licensure}`], blurb), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`Purple Book change for ${who}: ${facts.licensure}`], blurb), blurb }));
   } else if (facts.event === "interchangeable") {
     const ref = facts.ref ? ` with ${facts.ref}` : "";
     const blurb = sentences(`The Purple Book lists ${who} as interchangeable${ref}`, tail || license);
-    templates.push(() => ({ headline: fitLead([`FDA lists ${who} as interchangeable${ref}`, facts.ref ? `${who} interchangeable with ${facts.ref}` : `${who} listed as interchangeable`]), blurb }));
-    templates.push(() => ({ headline: fitLead([facts.ref ? `${who} interchangeable with ${facts.ref} in the Purple Book` : `${who} listed as interchangeable in the Purple Book`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`Purple Book: ${who} is interchangeable${ref}`]), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`FDA lists ${who} as interchangeable${ref}`, facts.ref ? `${who} interchangeable with ${facts.ref}` : `${who} listed as interchangeable`], blurb), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([facts.ref ? `${who} interchangeable with ${facts.ref} in the Purple Book` : `${who} listed as interchangeable in the Purple Book`], blurb), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`Purple Book: ${who} is interchangeable${ref}`], blurb), blurb }));
   } else {
     const substance = facts.substance && facts.substance.toLowerCase() !== who.toLowerCase() ? ` (${facts.substance})` : "";
     const blurb = sentences(`The Purple Book records a new biologics license for ${who}${substance}`, tail || license);
-    templates.push(() => ({ headline: fitLead([`Purple Book lists a new license for ${who}`, `Purple Book adds ${who}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${who}${substance} gets a Purple Book license`, `Purple Book adds ${who}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`Purple Book adds ${who}${substance}`]), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`Purple Book lists a new license for ${who}`, `Purple Book adds ${who}`], blurb), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`${who}${substance} gets a Purple Book license`, `Purple Book adds ${who}`], blurb), blurb }));
+    templates.push(() => ({ headline: fitPurpleLead([`Purple Book adds ${who}${substance}`], blurb), blurb }));
   }
   return compose(id, templates);
 }
