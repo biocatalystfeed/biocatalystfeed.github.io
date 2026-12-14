@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:08:38.387Z",
+  "generated_at": "2026-12-14T14:49:09.374Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -233,6 +233,30 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+      "url": "https://www.hubermanlab.com/episode/maximize-whole-body-health-and-vigor-with-science-daniel-lieberman",
+      "published": "2026-12-14T09:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.075,
+      "matched": [
+        "lifespan",
+        "healthspan",
+        "longevity",
+        "aging",
+        "disease",
+        "cardiovascular",
+        "mental health",
+        "microbiome",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
       "show": "Moonshots with Peter Diamandis",
       "tier": "B",
       "title": "The Year of Dario Amodei: TIME's Person of the Year and the Race to Superintelligence | EP#321",
@@ -388,6 +412,42 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "“Most Incels Don’t Actually Hate Women.” - Andrew Thomas & George TinMen - #1189",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7932987447.mp3",
+      "published": "2026-12-14T06:00:00.000Z",
+      "score": 0.591,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.591,
+      "matched": [
+        "brain",
+        "sleep",
+        "market"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "12/13/2026: Dario Amodei, Cocaine Wars, The Louvre Lift",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/8685956/8685956_2026-09-24-162656.192.mp3?rssID=5945",
+      "published": "2026-12-14T02:00:00.000Z",
+      "score": 0.591,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.591,
+      "matched": [
+        "neuroscience",
+        "drug",
+        "business"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-14T14:49:09.374Z"
     },
     {
       "show": "Diary of a CEO",
@@ -624,6 +684,260 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How the Laundry Team Tackles the NFL’s Dirtiest Job",
+      "url": "https://www.youtube.com/watch?v=8dn4gOcQeZk",
+      "published": "2026-12-14T14:30:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Robert De Niro Hosts ‘Saturday Night Live’ With Surprise Guest",
+      "url": "https://www.youtube.com/watch?v=VGX8jI44sfU",
+      "published": "2026-12-14T14:30:36.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Royals Gather for Annual ‘Together at Christmas’ Carol Service",
+      "url": "https://www.youtube.com/watch?v=B2JBNJrtm5k",
+      "published": "2026-12-14T14:27:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Plaza Hotel Selects Winner of ‘Home Alone’ Look-Alike Contest",
+      "url": "https://www.youtube.com/watch?v=_pPRH6LQYic",
+      "published": "2026-12-14T14:22:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Rob and Michele Reiner's Son Speaks Out 1 Year After Their Deaths",
+      "url": "https://www.youtube.com/shorts/GaZOXIXxLrQ",
+      "published": "2026-12-14T14:00:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Iran Claims Attack on Kuwaiti Air Base Used by US Military",
+      "url": "https://www.youtube.com/watch?v=ro_Ud2A9ATs",
+      "published": "2026-12-14T13:51:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "George Clooney Meets Pope Leo XIV at the Vatican",
+      "url": "https://www.youtube.com/watch?v=CYAGnLU8h9o",
+      "published": "2026-12-14T13:50:51.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "99-Year-Old Veteran Earns College Degree: ‘It’s Never Too Late’",
+      "url": "https://www.youtube.com/watch?v=4B4m2k1Ax84",
+      "published": "2026-12-14T13:50:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Remembering ‘Six Million Dollar Man’ Star Lee Majors",
+      "url": "https://www.youtube.com/watch?v=9EtQb0oDKTU",
+      "published": "2026-12-14T13:50:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jake Reiner Opens Up About Bringing Purpose to His Grief",
+      "url": "https://www.youtube.com/watch?v=3P4VFy03BLg",
+      "published": "2026-12-14T13:34:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Details Emerge About Targeted Milwaukee Mosque Shooting",
+      "url": "https://www.youtube.com/watch?v=VgvHSg5bfmI",
+      "published": "2026-12-14T13:33:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "All 3 Teen Subway Attack Suspects Set to Appear in Court",
+      "url": "https://www.youtube.com/watch?v=IjH8L80DEz4",
+      "published": "2026-12-14T13:32:41.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
+      "url": "https://www.youtube.com/watch?v=WNm9JE-6Tb0",
+      "published": "2026-12-14T13:32:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Earthquake in Northwest China Leaves More Than 60 Dead",
+      "url": "https://www.youtube.com/watch?v=InzzO4rHDqQ",
+      "published": "2026-12-14T13:31:54.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Storm Moves East After Soaking South; Midwest Braces for Snow",
+      "url": "https://www.youtube.com/watch?v=lJG1olcPtu0",
+      "published": "2026-12-14T13:19:53.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+      "url": "https://www.youtube.com/watch?v=12IVOM1pccw",
+      "published": "2026-12-14T08:00:28.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "marketing"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-14T14:49:09.374Z"
     },
     {
       "show": "Today",
@@ -2968,307 +3282,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "What to Know About the Role Genetics Plays in Common Pains",
-      "url": "https://www.youtube.com/watch?v=kg5l9tMMT6Q",
-      "published": "2026-12-04T17:30:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Stephen Root Talks ‘It’s Florida, Man’ and Voicing Brian in ‘GTA 6’",
-      "url": "https://www.youtube.com/watch?v=CQiZU8WH9HA",
-      "published": "2026-12-04T17:00:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "drug",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
-      "url": "https://www.youtube.com/watch?v=oYdKzT2lc8Y",
-      "published": "2026-12-04T17:00:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "How to watch the 2027 Golden Globes nominations",
-      "url": "https://www.cbsnews.com/news/2027-golden-globes-nominations-what-to-know",
-      "published": "2026-12-04T17:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "Wife seeks details after husband went overboard on cruise",
-      "url": "https://www.cbsnews.com/news/leo-conlon-royal-caribbean-cruise-overboard",
-      "published": "2026-12-04T16:30:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ex-NASA Contractor Steals Wheel From Lunar Rover to Sell Online",
-      "url": "https://www.youtube.com/watch?v=hAsFelk5oH8",
-      "published": "2026-12-04T16:30:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See Michael Fassbender as Joe Kennedy, Sr. in New Netflix Drama",
-      "url": "https://www.youtube.com/watch?v=95IAz76tIZk",
-      "published": "2026-12-04T16:00:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Shines Light on Merriest Main Street in Kennebunkport",
-      "url": "https://www.youtube.com/watch?v=UGku935UeGQ",
-      "published": "2026-12-04T15:45:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Video Shows Crocodile Attack Tourist Near Beach Resort in Mexico",
-      "url": "https://www.youtube.com/watch?v=d9-Gx1nY2FU",
-      "published": "2026-12-04T15:30:28.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Exclusive: TODAY Unveils the Most-Liked TikToks of 2026",
-      "url": "https://www.youtube.com/watch?v=9uCtbaj-160",
-      "published": "2026-12-04T15:15:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Judge Pauses Washington State Ban on Transgender Sports",
-      "url": "https://www.youtube.com/watch?v=LHS5S5KYAZw",
-      "published": "2026-12-04T15:00:33.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "medical",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Some of the Holiday Season’s Hottest Gifts? Nostalgic Tech!",
-      "url": "https://www.youtube.com/watch?v=zswoIr459Pg",
-      "published": "2026-12-04T14:30:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Troy Aikman to Leave ESPN After 2026 NFL Season",
-      "url": "https://www.youtube.com/watch?v=ziUOzXEoxis",
-      "published": "2026-12-04T14:00:23.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "California Rocked By Second Earthquake in a Week",
-      "url": "https://www.youtube.com/watch?v=TAZY3dWp-cI",
-      "published": "2026-12-04T13:34:52.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Fort Hood Shooting Victims Set to Witness Nidal Hasan’s Execution",
-      "url": "https://www.youtube.com/watch?v=XSicOV-oe_I",
-      "published": "2026-12-04T13:34:47.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Bipartisan Lawmakers Grill Jensen Huang Over Chips and Affair",
-      "url": "https://www.youtube.com/watch?v=_cbkHhLxsm4",
-      "published": "2026-12-04T13:34:43.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Judge Extends Block on Trump’s Arch; Trump Announces Pardons",
-      "url": "https://www.youtube.com/watch?v=H7HbmF-mbGM",
-      "published": "2026-12-04T13:34:40.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "drug",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Headlines | December 4, 2026",
-      "url": "https://www.youtube.com/shorts/FIOAUpLbMag",
-      "published": "2026-12-04T12:25:28.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ricky Martin Performs for Historic TODAY Crowd in 1999",
-      "url": "https://www.youtube.com/watch?v=IvFQO3LGM-A",
-      "published": "2026-12-04T10:00:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-04T15:16:45.261Z"
     }
   ]
 }
