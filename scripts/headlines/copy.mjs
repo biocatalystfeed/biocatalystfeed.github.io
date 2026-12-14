@@ -4,9 +4,32 @@ import { assertFactual, clip, factualViolation, httpUrl } from "./text.mjs";
 export const OUTCOME_CLAIM = /\b(effective|efficacy|superior|improved|benefit|success|safe and well)\b/i;
 export const NATURE_NEWS_DOI = /^10\.1038\/d41586-/i;
 export const NATURE_NEWS_TOPIC = /\b(?:trials?|phases?|fda|pivotal|readouts?|approvals?)\b/i;
+// Title-leading corrections and errata. "Correction of a mutation" stays, because that is a research title.
+const CORRECTION_TITLE = /^\s*(?:author correction|publisher correction|department of error|erratum)\b|^\s*correction\s*:/i;
+const CORRECTION_TYPE = /\b(?:published erratum|erratum|correction)\b/i;
 
 export function natureNewsTrial(doi, title) {
   return NATURE_NEWS_DOI.test(String(doi || "")) && NATURE_NEWS_TOPIC.test(String(title || ""));
+}
+
+function publicationTypes(record) {
+  const values = [];
+  const push = (value) => {
+    if (typeof value === "string") values.push(value);
+    else if (Array.isArray(value)) value.forEach(push);
+  };
+  push(record?.pubType);
+  push(record?.pubTypeList?.pubType);
+  return values.join(" ");
+}
+
+// Nature news (10.1038/d41586-) and author corrections/errata are not research papers.
+// Europe PMC core results often omit pubType, so the title and DOI checks stand alone.
+export function isJournalNoise(record) {
+  if (NATURE_NEWS_DOI.test(String(record?.doi || ""))) return true;
+  const title = String(record?.title || "").replace(/<[^>]+>/g, " ");
+  if (CORRECTION_TITLE.test(title)) return true;
+  return CORRECTION_TYPE.test(publicationTypes(record));
 }
 
 function quotedAttr(tag, name) {
@@ -792,17 +815,27 @@ export function emaCopy(id, facts) {
     : `This is an EMA ${String(event || "update").toLowerCase()}`;
   const holder = facts.holder ? `Applicant ${unescapeBasic(facts.holder)}` : "";
   const tail = [holder, facts.productNumber ? `product number ${facts.productNumber}` : ""].filter(Boolean).join(", ");
-  const blurb = sentences(why, tail);
+  const blurbFor = (headline) => {
+    const full = sentences(why, tail);
+    if (!echoesHeadline(headline, full)) return full;
+    // A long indication already sits in the headline. Repeating six of those words fails the page check.
+    const spare = sentences(tail || `This is an EMA ${String(event || "update").toLowerCase()}`);
+    return echoesHeadline(headline, spare) ? sentences(`EMA record ${facts.productNumber || brand}`) : spare;
+  };
+  const line = (options) => () => {
+    const headline = fitLead(options);
+    return { headline, blurb: blurbFor(headline) };
+  };
   const templates = [];
   const positive = facts.rule === "ema-opinion" || facts.rule === "ema-authorisation";
   if (positive && focus) {
-    templates.push(() => ({ headline: fitLead([`Europe backs ${named} for ${focus}`, `EU recommends ${name} for ${focus}`, `Europe recommends ${brand} for ${focus}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`EU recommends ${name} for ${focus}`, `Europe backs ${brand} for ${focus}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`Europe recommends ${named} for ${focus}`, `Europe backs ${brand} for ${focus}`]), blurb }));
+    templates.push(line([`Europe backs ${named} for ${focus}`, `EU recommends ${name} for ${focus}`, `Europe recommends ${brand} for ${focus}`]));
+    templates.push(line([`EU recommends ${name} for ${focus}`, `Europe backs ${brand} for ${focus}`]));
+    templates.push(line([`Europe recommends ${named} for ${focus}`, `Europe backs ${brand} for ${focus}`]));
   } else {
-    templates.push(() => ({ headline: fitLead([`${event} for ${brand}`, `${brand}: ${event}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([`${brand}: ${event}`]), blurb }));
-    templates.push(() => ({ headline: fitLead([facts.rule === "ema-lapse" ? `EMA lists a status change for ${brand}` : `${event} for ${brand}`]), blurb }));
+    templates.push(line([`${event} for ${brand}`, `${brand}: ${event}`]));
+    templates.push(line([`${brand}: ${event}`]));
+    templates.push(line([facts.rule === "ema-lapse" ? `EMA lists a status change for ${brand}` : `${event} for ${brand}`]));
   }
   return compose(id, templates);
 }
