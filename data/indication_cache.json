@@ -1035,6 +1035,40 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "NDA208573": {
+      "indication": "adults with chronic lymphocytic leukemia (CLL) or small lymphocytic lymphoma (SLL)",
+      "classPhrase": "a bcl-2 inhibitor",
+      "combo": "azacitidine",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "BLA761291": {
+      "indication": "adults with relapsed or refractory multiple myeloma in combination with daratumumab and hyaluronidase-fihj in",
+      "classPhrase": "a 1 indications and usage tecvayli is indicated for the treatment of adult patients with relapsed or refractory multiple myeloma in combination with daratumumab and hyaluronidase-fihj in patients who have received at least one prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent. as monotherapy, in patients who have received at least four prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-cd38 monoclonal antibody. tecvayli is a bispecific b-cell maturation antigen (bcma)-directed cd3 t-cell engager indicated for the treatment of adult patients with relapsed or refractory multiple myeloma: in combination with daratumumab and hyaluronidase-fihj in patients who have received at least one prior line of therapy, including a proteasome inhibitor and an immunomodulatory agent ( 1 ). as monotherapy, in patients who have received at least four prior lines of therapy, including a proteasome inhibitor, an immunomodulatory agent and an anti-cd38 monoclonal antibody ( 1 ).",
+      "combo": "daratumumab",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA219155": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
     }
   }
 }
