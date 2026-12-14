@@ -185,37 +185,101 @@ function afterOverlap(headline, sentence) {
 }
 
 function preferredPassage(plain) {
-  const parts = plain.split(/\b(Importance|Objective|Background|Methods|Results|Conclusions|Findings|Interpretation)\b/i);
-  const wanted = new Set(["results", "conclusions", "findings", "interpretation"]);
-  for (let i = 1; i < parts.length; i += 2) {
-    if (wanted.has(String(parts[i] || "").toLowerCase()) && wordCount(parts[i + 1] || "") >= 6) return parts[i + 1].trim();
+  // A label is "Results:" or "Conclusions.", not the word inside "These findings identify".
+  const marks = [];
+  const label = /\b(Importance|Objective|Background|Methods|Results|Conclusions|Findings|Interpretation)\s*[:.]/gi;
+  for (const match of plain.matchAll(label)) {
+    marks.push({ name: match[1].toLowerCase(), start: match.index, end: match.index + match[0].length });
   }
-  return plain.replace(/^(?:Importance|Objective|Background|Methods|Results|Conclusions|Findings|Interpretation)\s+/i, "");
+  for (const name of ["conclusions", "findings", "interpretation", "results"]) {
+    const mark = marks.find((row) => row.name === name);
+    if (!mark) continue;
+    const next = marks.find((row) => row.start > mark.start);
+    const body = plain.slice(mark.end, next ? next.start : plain.length).trim();
+    if (wordCount(body) >= 6) return body;
+  }
+  return plain;
+}
+
+const CLAUSE_VERB = /\b(?:am|is|are|was|were|be|been|being|has|have|had|do|does|did|may|might|can|could|will|shall|should|must|[a-z]{3,}(?:ed|ing)|identify|identifies|show|shows|provide|provides|suggest|suggests|reveal|reveals|improve|improves|reduce|reduces|increase|increases|remain|remains|include|includes|require|requires|come|comes|differ|differs|produce|produces|report|reports|indicate|indicates|impair|impairs|establish|establishes|enhance|enhances|observe|observes|demonstrate|demonstrates|grant|grants|approve|approves)\b/i;
+const BARE_VERB = /^(?:identify|provide|show|demonstrate|report|find|found|suggest|indicate|reveal|describe|present|improve|enhance|reduce|increase|compare|compared|observe|observed|conclude|highlight|examine|distinguish|aim|aims|evaluate|test|testing|noting|noted)\b/i;
+
+function fragmentStart(text) {
+  if (BARE_VERB.test(text)) return true;
+  if (/^(?:from|by|through|via|using|based|including)\b/i.test(text) && !/\b(?:we|they|authors|results|findings|evidence|study|analysis|it|this|these)\b/i.test(text)) return true;
+  return false;
+}
+
+function acceptableClause(text, maxWords) {
+  const piece = String(text || "").replace(/[\s,:;]+$/g, "").replace(/^[\s,:;]+/g, "").trim();
+  const count = wordCount(piece);
+  if (count < 6 || count > maxWords) return "";
+  if (danglingEnd(piece) || fragmentStart(piece)) return "";
+  if ((piece.match(/\(/g) || []).length !== (piece.match(/\)/g) || []).length) return "";
+  if (!CLAUSE_VERB.test(piece)) return "";
+  return piece;
+}
+
+function fitBlurbClause(text, maxWords) {
+  const clean = String(text || "").replace(/[.!?]+$/g, "").replace(/\s+/g, " ").trim();
+  if (wordCount(clean) <= maxWords) {
+    const whole = acceptableClause(clean, maxWords);
+    if (whole) return { text: whole, whole: true };
+  }
+  const cuts = [];
+  const consider = (left, right, needsVerbOnRight) => {
+    const piece = acceptableClause(left, maxWords);
+    if (!piece) return;
+    if (needsVerbOnRight && !CLAUSE_VERB.test(right || "")) return;
+    cuts.push(piece);
+  };
+  for (const match of clean.matchAll(/\s*[;:](?:\s+|$)/g)) {
+    consider(clean.slice(0, match.index), clean.slice(match.index + match[0].length), false);
+  }
+  for (const match of clean.matchAll(/,\s+/g)) {
+    consider(clean.slice(0, match.index), clean.slice(match.index + match[0].length), false);
+  }
+  for (const match of clean.matchAll(/\s+\b(?:and|but|which|while|whereas|although|because)\b\s+/gi)) {
+    consider(clean.slice(0, match.index), clean.slice(match.index + match[0].length), true);
+  }
+  if (!cuts.length) return null;
+  cuts.sort((a, b) => wordCount(b) - wordCount(a));
+  return { text: cuts[0], whole: false };
+}
+
+function blurbScore(bit, index, whole) {
+  let score = whole ? 5 : 2;
+  if (/\b(?:these findings|in conclusion|we conclude|taken together)\b/i.test(bit)) score += 6;
+  else if (/\b(?:found|showed|observed|improved|demonstrated|revealed|insufficient|evidence)\b/i.test(bit)) score += 3;
+  return score + index * 0.05;
 }
 
 export function condenseFact(text, avoid, maxWords = 25) {
-  const plain = preferredPassage(decodeXml(String(text || "")).replace(/\s+/g, " ").trim());
+  const plain = preferredPassage(decodeXml(String(text || "")).replace(/\s+([,.;:])/g, "$1").replace(/\s+/g, " ").trim());
   if (!plain) return "";
   const bits = plain.split(/(?<=[.!?])\s+/).map((bit) => bit.trim()).filter((bit) => wordCount(bit) >= 6);
-  const ranked = bits
-    .map((bit, index) => ({ bit, index, score: (/\b(conclud|result|found|showed|approved|compared|aims|means|testing|tested)\b/i.test(bit) ? 2 : 0) - index * 0.01 }))
-    .sort((a, b) => b.score - a.score);
-  for (const { bit } of ranked) {
+  const ranked = [];
+  bits.forEach((bit, index) => {
     let sentence = bit.replace(STOCK_OPENER, "").replace(/^that\s+/i, "").replace(/\s+/g, " ").trim();
     if (avoid && echoesHeadline(avoid, sentence)) {
       const rest = afterOverlap(avoid, sentence);
       const clause = /\b(is|are|was|were|will|has|have|aims|supports|helps|includes|means)\b/i.test(rest);
       sentence = rest ? (clause ? rest : `It covers ${leadIn(rest)}`) : "";
     }
-    if (!sentence) continue;
-    sentence = clipWords(sentence, maxWords).replace(/[,:;]\s*$/g, "");
-    if ((sentence.match(/\(/g) || []).length > (sentence.match(/\)/g) || []).length) sentence = sentence.replace(/\s*\([^)]*$/g, "");
-    if (wordCount(sentence) < 6 || wordCount(sentence) > maxWords) continue;
+    if (!sentence || fragmentStart(sentence)) return;
+    const fit = fitBlurbClause(sentence, maxWords);
+    if (!fit || factualViolation(fit.text)) return;
+    ranked.push({ body: fit.text, score: blurbScore(bit, index, fit.whole) });
+  });
+  ranked.sort((a, b) => b.score - a.score || a.body.length - b.body.length);
+  for (const { body } of ranked) {
+    let sentence = body;
     if (!/[.!?]$/.test(sentence)) sentence += ".";
     sentence = `${sentence.charAt(0).toUpperCase()}${sentence.slice(1)}`;
-    if (ECHO_START.test(sentence)) continue;
+    if (ECHO_START.test(sentence) || fragmentStart(sentence)) continue;
     if (avoid && echoesHeadline(avoid, sentence)) continue;
     if (factualViolation(sentence)) continue;
+    if (wordCount(sentence) > maxWords) continue;
     return sentence;
   }
   return "";
