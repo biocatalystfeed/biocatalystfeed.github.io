@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-14T06:23:52.669Z",
+  "generated_at": "2026-12-14T08:24:14.386Z",
   "event_date": "2026-12-14",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -352,6 +352,37 @@
   ],
   "items": [
     {
+      "id": "x:https://x.com/statnews/status/2132316810678505872",
+      "headline": "New heart disease prevention guidance runs from infancy to old age",
+      "blurb": "Ten medical societies' updated guidelines call for preventing heart disease across the whole life course, starting before conception and childhood and continuing into old age. https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
+      "source_url": "https://x.com/statnews/status/2132316810678505872",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-14",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Prevalence_of_ischemic_heart_disease_worldwide_%28HY%29.jpg/960px-Prevalence_of_ischemic_heart_disease_worldwide_%28HY%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Prevalence_of_ischemic_heart_disease_worldwide_(HY).jpg",
+        "credit": "Աստղիկ Բադեյան",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Prevalence of ischemic heart disease worldwide",
+        "width": 960,
+        "height": 549,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "exact condition \"heart disease\" shown as a photo",
+        "provider": "commons"
+      }
+    },
+    {
       "id": "clinicaltrials-calendar:NCT06430866:2026-12-14",
       "headline": "Phase 3 ABP study reaches primary completion Dec 14",
       "blurb": "Amgen is testing ABP in a common form of lung cancer.",
@@ -397,36 +428,6 @@
       "scout_source": "orange-book"
     },
     {
-      "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
-      "headline": "Phase 3 Confirm study in Alzheimer's disease reaches primary completion Dec 31",
-      "blurb": "Eisai is testing confirm in alzheimer's disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03887455",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-31",
-      "significance": 81,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 17d +3 = 81. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 4,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "clinicaltrials-calendar",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
-      }
-    },
-    {
       "id": "bcf-articles:sinclair-sl-100-pill-moonshots",
       "headline": "Sinclair says his age-reset pill SL-100 could be tried in people as soon as next year. Nothing is published yet.",
       "blurb": "On the Moonshots podcast, David Sinclair described SL-100, a pill he says makes mice live 35% longer. No paper, preprint or trial record exists. Here is what he said, claim by claim, and which parts anyone outside his lab has checked.",
@@ -441,6 +442,21 @@
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
       "label": "BioCat explainer"
+    },
+    {
+      "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
+      "headline": "Phase 3 Confirm study in Alzheimer's disease reaches primary completion Dec 31",
+      "blurb": "Eisai is testing confirm in alzheimer's disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-31",
+      "significance": 81,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 17d +3 = 81. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 4,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2131868746746913013",
@@ -1108,20 +1124,20 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/statnews/status/2131686840583250275",
-      "headline": "Myeloma researchers are grappling with a word that once felt unreachable: cure",
-      "blurb": "Specialists describe a new working definition of cure in multiple myeloma, a goal many in the field had long hoped to see. https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
-      "source_url": "https://x.com/statnews/status/2131686840583250275",
+      "id": "x:https://x.com/statnews/status/2131886091460321644",
+      "headline": "ASH meeting: advances in sickle cell, lymphoma and myeloma",
+      "blurb": "STAT's roundup of the meeting's first day covers promising Beam sickle cell data, a BeOne lymphoma result, a Gilead myeloma CAR-T update and a debate over calling myeloma curable. https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
+      "source_url": "https://x.com/statnews/status/2131886091460321644",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-12",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1 (multiple myeloma).",
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
+      "linked_url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/"
     },
     {
       "id": "bcf-ai:hydrogen-1.0",
@@ -1137,22 +1153,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2131886091460321644",
-      "headline": "ASH meeting: advances in sickle cell, lymphoma and myeloma",
-      "blurb": "STAT's roundup of the meeting's first day covers promising Beam sickle cell data, a BeOne lymphoma result, a Gilead myeloma CAR-T update and a debate over calling myeloma curable. https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
-      "source_url": "https://x.com/statnews/status/2131886091460321644",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-12",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/"
     },
     {
       "id": "sec-edgar:0001213900-26-126942",
