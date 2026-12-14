@@ -1641,7 +1641,7 @@ test("a neuralink.com post from @neuralink passes the picks allowlist", () => {
 
 test("first-party Neuralink and keyword-limited Elon posts may use the X post as the source", () => {
   const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
-  assert.deepEqual(allow.firstPartyHandles, ["neuralink", "elonmusk"]);
+  assert.deepEqual(allow.firstPartyHandles, ["neuralink", "elonmusk", "bryan_johnson"]);
   assert.ok(allow.handleKeywords.elonmusk.includes("blindsight"));
   assert.equal(hostAllowed("https://x.com/elonmusk/status/2128377390011191429"), false);
 
@@ -1658,6 +1658,7 @@ test("first-party Neuralink and keyword-limited Elon posts may use the X post as
   });
   assert.equal(blindsight.length, 1);
   assert.equal(blindsight[0].x_handle, "elonmusk");
+  assert.equal(blindsight[0].headline, "First Neuralink Blindsight implant coming soon");
   assert.equal(blindsight[0].source_url, "https://x.com/elonmusk/status/2128377390011191429");
   assert.equal(blindsight[0].linked_url, "https://x.com/elonmusk/status/2128377390011191429");
 
@@ -1713,6 +1714,73 @@ test("first-party Neuralink and keyword-limited Elon posts may use the X post as
     }],
   });
   assert.equal(outsider.length, 0);
+});
+
+test("Bryan Johnson posts need a science word and are attributed when there is no paper link", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  assert.ok(allow.handles.includes("bryan_johnson"));
+  assert.ok(allow.firstPartyHandles.includes("bryan_johnson"));
+  for (const term of ["study", "paper", "trial", "Nature", "Cell", "Science", "aging", "ageing", "longevity", "lifespan", "immune", "vaccine", "NAD"]) {
+    assert.ok(allow.handleKeywords.bryan_johnson.includes(term), term);
+  }
+  const image = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "bryan_johnson",
+      postUrl: "https://x.com/bryan_johnson/status/2129000000000000001",
+      linkedUrl: "https://pbs.twimg.com/media/young-donor-vesicles.jpg",
+      postedAt: "2026-12-09",
+      headline: "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      blurb: "He points at a Nature paper on immune aging.",
+      kind: "other",
+    }],
+  });
+  assert.equal(image.length, 1);
+  assert.equal(image[0].headline, "Bryan Johnson says young donor extracellular vesicles enhance mRNA vaccination in aged mice");
+  assert.ok(wordCount(image[0].headline) <= HEADLINE_WORD_MAX, image[0].headline);
+  assert.equal(image[0].linked_url, "https://x.com/bryan_johnson/status/2129000000000000001");
+  assert.equal(image[0].source_url, image[0].linked_url);
+  const paper = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "bryan_johnson",
+      postUrl: "https://x.com/bryan_johnson/status/2129000000000000002",
+      linkedUrl: "https://doi.org/10.1038/s41586-026-11131-0",
+      postedAt: "2026-12-09",
+      headline: "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      blurb: "The Nature paper reports the mouse result.",
+      kind: "paper",
+      doi: "10.1038/s41586-026-11131-0",
+    }],
+  });
+  assert.equal(paper.length, 1);
+  assert.equal(paper[0].headline, "Young donor extracellular vesicles enhance mRNA vaccination in aged mice");
+  assert.equal(paper[0].linked_url, "https://doi.org/10.1038/s41586-026-11131-0");
+  const lifestyle = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "bryan_johnson",
+      postUrl: "https://x.com/bryan_johnson/status/2129000000000000003",
+      postedAt: "2026-12-09",
+      headline: "Blueprint olive oil is back in stock",
+      blurb: "A product note about the evening routine.",
+      kind: "other",
+    }],
+  });
+  assert.equal(lifestyle.length, 0);
+  const productSite = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "bryan_johnson",
+      postUrl: "https://x.com/bryan_johnson/status/2129000000000000004",
+      linkedUrl: "https://blueprint.bryanjohnson.com/products/olive-oil",
+      postedAt: "2026-12-09",
+      headline: "A longevity product drop",
+      blurb: "The page sells olive oil.",
+      kind: "other",
+    }],
+  });
+  assert.equal(productSite.length, 0);
 });
 
 test("approval labels condense to a patient group and a drug class", () => {

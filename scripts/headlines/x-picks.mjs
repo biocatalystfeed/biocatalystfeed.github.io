@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import allowlist from "./x-allowlist.json" with { type: "json" };
-import { echoesHeadline, wordCount } from "./copy.mjs";
+import { danglingEnd, echoesHeadline, HEADLINE_WORD_MAX, wordCount } from "./copy.mjs";
 import { BIO_TOPIC } from "./lab-feeds.mjs";
 
 const HANDLES = new Set(allowlist.handles.map((handle) => handle.toLowerCase()));
@@ -107,10 +107,48 @@ export function handleKeywordMatch(handle, text) {
   return terms.some((term) => keywordPresent(text, term));
 }
 
+const FIRST_PARTY_SAYS = {
+  bryan_johnson: "Bryan Johnson",
+};
+
+function mediaOnlyUrl(value) {
+  let url;
+  try {
+    url = new URL(String(value || ""));
+  } catch {
+    return false;
+  }
+  const host = url.hostname.replace(/^www\./i, "").toLowerCase();
+  if (host === "twimg.com" || host.endsWith(".twimg.com")) return true;
+  return /\.(?:png|jpe?g|gif|webp)$/i.test(url.pathname);
+}
+
 export function firstPartySourceAllowed(handle, linkedUrl) {
   if (!isFirstPartyHandle(handle)) return false;
   const linked = String(linkedUrl || "").trim();
-  return !linked || isXStatusUrl(linked);
+  // An image attached to the post is not a paper. Treat it as no primary link.
+  return !linked || isXStatusUrl(linked) || mediaOnlyUrl(linked);
+}
+
+export function firstPartyHeadline(handle, headline, allowlistedLink) {
+  const name = FIRST_PARTY_SAYS[String(handle || "").replace(/^@/, "").trim().toLowerCase()];
+  const cleaned = String(headline || "").replace(/\s+/g, " ").trim();
+  if (!name || allowlistedLink) return cleaned;
+  const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  let text = cleaned;
+  if (!new RegExp(`^${escaped} says\\b`, "i").test(text)) {
+    let rest = text;
+    if (/^[A-Z][a-z]/.test(rest)) rest = `${rest.charAt(0).toLowerCase()}${rest.slice(1)}`;
+    text = `${name} says ${rest}`.trim();
+  }
+  if (wordCount(text) <= HEADLINE_WORD_MAX && !danglingEnd(text)) return text;
+  const match = /^(.+?\bsays)\s+([\s\S]+)$/i.exec(text);
+  if (!match) return text;
+  const lead = match[1];
+  const budget = Math.max(1, HEADLINE_WORD_MAX - wordCount(lead));
+  const words = match[2].split(/\s+/).filter(Boolean).slice(0, budget);
+  while (words.length > 4 && danglingEnd(words.join(" "))) words.pop();
+  return `${lead} ${words.join(" ")}`;
 }
 
 export function passiveTopicMatch(headline, blurb) {
@@ -153,6 +191,7 @@ export function xPickItems(file, existingUrls = []) {
     if (pick.blurbSource != null && !BLURB_SOURCES.has(pick.blurbSource)) continue;
     if (pick.doi != null && !DOI.test(String(pick.doi))) continue;
     const resolvedLink = allowedLink ? linkedUrl : postUrl;
+    const headlineOut = firstPartyHeadline(handleKey, headline, allowedLink);
     const key = canonUrl(resolvedLink);
     const pair = `${handleKey}|${key}`;
     if (!key || blocked.has(key) || seenPair.has(pair)) continue;
@@ -160,7 +199,7 @@ export function xPickItems(file, existingUrls = []) {
     if (!blurb.includes(resolvedLink)) blurb = `${blurb} ${resolvedLink}`;
     out.push({
       id: `x:${postUrl}`,
-      headline,
+      headline: headlineOut,
       blurb,
       source_url: postUrl,
       source_type: "news",

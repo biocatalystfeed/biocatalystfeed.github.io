@@ -119,7 +119,8 @@
   ],
   "firstPartyHandles": [
     "neuralink",
-    "elonmusk"
+    "elonmusk",
+    "bryan_johnson"
   ],
   "handleKeywords": {
     "elonmusk": [
@@ -129,6 +130,23 @@
       "brain-computer interface",
       "BCI",
       "neural implant"
+    ],
+    "bryan_johnson": [
+      "study",
+      "paper",
+      "trial",
+      "Nature",
+      "Cell",
+      "Science",
+      "aging",
+      "ageing",
+      "longevity",
+      "lifespan",
+      "immune",
+      "vaccine",
+      "vaccines",
+      "vaccination",
+      "NAD"
     ]
   }
 }
