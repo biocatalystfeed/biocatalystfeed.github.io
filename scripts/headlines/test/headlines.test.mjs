@@ -7,7 +7,7 @@ import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
 import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
-import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, purpleCopy, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
@@ -233,6 +233,18 @@ test("purple book changes become one item per event", () => {
   const ahz = items.find((row) => row.rule === "purple-interchangeable");
   assert.match(ahz.source_url, /ApplNo=761378/);
   assert.match(ahz.headline, /Eylea/);
+  const voceryq = purpleCopy("purple-book:125825:new:2026-10-30", {
+    event: "new",
+    who: "voceryq",
+    substance: "doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd",
+    bla: "125825",
+    applicant: "Inovio Pharmaceuticals, Inc.",
+    published: "2026-10-30",
+  });
+  assert.equal(voceryq.headline, "Voceryq gets a Purple Book license");
+  assert.match(voceryq.blurb, /doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd/);
+  assert.equal(echoesHeadline(voceryq.headline, voceryq.blurb), false);
+  assert.ok(wordCount(voceryq.headline) <= HEADLINE_WORD_MAX);
 });
 
 test("ema items use authorisation and opinion dates, not variation decisions", () => {
