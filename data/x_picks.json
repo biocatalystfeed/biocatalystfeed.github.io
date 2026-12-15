@@ -4,26 +4,6 @@
   "picks": [
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2131886091460321644",
-      "linkedUrl": "https://www.statnews.com/2026/12/12/sickle-cell-beam-lymphoma-beone-myeloma-gilead-cure/",
-      "postedAt": "2026-12-12",
-      "headline": "ASH meeting: advances in sickle cell, lymphoma and myeloma",
-      "blurb": "STAT's roundup of the meeting's first day covers promising Beam sickle cell data, a BeOne lymphoma result, a Gilead myeloma CAR-T update and a debate over calling myeloma curable.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2131868746746913013",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
-      "postedAt": "2026-12-12",
-      "headline": "Cancer blood screening tests: too good to be true?",
-      "blurb": "A Lifespan Magazine explainer on blood tests that screen for several cancers at once, noting they are not yet ready to replace standard screening.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2132316810678505872",
       "linkedUrl": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
       "postedAt": "2026-12-14",
@@ -31,38 +11,6 @@
       "blurb": "Ten medical societies' updated guidelines call for preventing heart disease across the whole life course, starting before conception and childhood and continuing into old age.",
       "kind": "other",
       "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2131767398474596667",
-      "linkedUrl": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/",
-      "postedAt": "2026-12-12",
-      "headline": "Beam’s CRISPR base-editing therapy for sickle cell disease posts strong results",
-      "blurb": "A one-time base-editing treatment eliminated severe pain episodes in a key study, and may be easier for patients to receive than current options from Vertex and Genetix.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2131784011991376379",
-      "linkedUrl": "https://www.nature.com/articles/s41591-026-04827-3",
-      "postedAt": "2026-12-12",
-      "headline": "Delivering on the promise of cancer vaccines",
-      "blurb": "A Nature Medicine commentary on a personalized neoantigen mRNA vaccine trial says wider use will need more data and clear communication with patients.",
-      "kind": "paper",
-      "blurbSource": "page-description",
-      "doi": "10.1038/s41591-026-04827-3"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2131781939556479075",
-      "linkedUrl": "https://www.thelancet.com/journals/lanepe/article/PIIS2666-7762(26)00379-0/fulltext",
-      "postedAt": "2026-12-12",
-      "headline": "Cardiovascular disease lifetime risk and life-years lost in Sweden",
-      "blurb": "A nationwide registry study in The Lancet Regional Health – Europe estimates how many people develop heart and vascular disease over a lifetime and how much life it costs.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.lanepe.2026.101967"
     },
     {
       "handle": "EricTopol",
@@ -92,6 +40,46 @@
       "postedAt": "2026-12-14",
       "headline": "Ainnocence reports 21.2% of designs out-bind reference antibody in 3,248 wet-lab tests",
       "blurb": "The company says 43 of 45 measured campaigns produced a lead that beat the reference, and it is publishing the criterion and denominator behind each figure.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2132606722745209296",
+      "linkedUrl": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/",
+      "postedAt": "2026-12-14",
+      "headline": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
+      "blurb": "Experts warn that seasonal flu and H5N1 bird flu circulating at the same time in the region raises the chance of the two viruses exchanging genes.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2132559923305152622",
+      "linkedUrl": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+      "postedAt": "2026-12-14",
+      "headline": "Myeloma researchers grapple with a word that once felt unreachable: cure",
+      "blurb": "Specialists describe a new working definition of cure in multiple myeloma, which they say is something they had long hoped for.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2132520996200407354",
+      "linkedUrl": "https://www.biospace.com/drug-development/bms-milvexian-suffers-stunning-stroke-failure-clouding-growth-picture",
+      "postedAt": "2026-12-14",
+      "headline": "BMS' milvexian suffers 'stunning' stroke failure",
+      "blurb": "The Factor XIa inhibitor, partnered with J&J, missed in secondary stroke prevention, raising questions ahead of an atrial fibrillation readout.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2132588691864567923",
+      "linkedUrl": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "postedAt": "2026-12-14",
+      "headline": "Oruka hits 'home run' as psoriasis drug shows potential for once-yearly dosing",
+      "blurb": "New study results beat both analyst expectations and benchmarks tied to AbbVie's Skyrizi, according to Biopharma Dive's report on the data.",
       "kind": "other",
       "blurbSource": "page-description"
     }
