@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-15T04:25:14.026Z",
+  "generated_at": "2026-12-15T06:24:36.651Z",
   "event_date": "2026-12-15",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -364,22 +364,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Immunosenescence.jpg/960px-Immunosenescence.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Immunosenescence.jpg",
-        "credit": "Raquelbusto",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Immunosenescence is the gradual deterioration of the immune system due to the natural advance of age. There are several factors that contribute to this and, in the image, we can se",
-        "width": 960,
-        "height": 641,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Immunosenescence\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2132503831145742726",
@@ -458,18 +443,18 @@
       "scout_source": "bcf-articles",
       "label": "BioCat explainer",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Nothing%2C_Arizona.jpg/500px-Nothing%2C_Arizona.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Nothing%2C_Arizona.jpg",
-        "credit": "Aantich",
-        "licence": "CC BY-SA 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "alt": "Town of Nothing, Arizona in January 2011",
-        "width": 500,
-        "height": 373,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+        "credit": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
+        "width": 960,
+        "height": 705,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Nothing\"",
+        "reason": "drug \"Sinclair\"",
         "provider": "commons"
       }
     },
@@ -565,19 +550,19 @@
       "linked_url": "https://www.biospace.com/drug-development/bms-milvexian-suffers-stunning-stroke-failure-clouding-growth-picture"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
-      "headline": "New medical device regulations to strengthen patient safety laid before Parliament",
-      "blurb": "Patients will benefit from stronger safety requirements and better information about medical devices under new regulations laid before Parliament today (14 December).",
-      "source_url": "https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
       "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-14",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 5d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "mhra"
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/statnews/status/2132316810678505872",
@@ -596,10 +581,10 @@
       "linked_url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
-      "headline": "UK leads world towards personalised mRNA cancer therapies with new framework",
-      "blurb": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
-      "source_url": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+      "id": "mhra:https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+      "headline": "New medical device regulations to strengthen patient safety laid before Parliament",
+      "blurb": "Patients will benefit from stronger safety requirements and better information about medical devices under new regulations laid before Parliament today (14 December).",
+      "source_url": "https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
       "source_type": "regulator",
       "source_name": "UK MHRA",
       "published_at": "2026-12-14",
@@ -609,21 +594,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
-    },
-    {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 5d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/BioPharmaDive/status/2132588691864567923",
@@ -642,19 +612,19 @@
       "linked_url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "id": "mhra:https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
+      "headline": "UK leads world towards personalised mRNA cancer therapies with new framework",
+      "blurb": "New regulatory guidance for individualised mRNA cancer immunotherapies will help to get innovative treatments to patients more quickly.",
+      "source_url": "https://www.gov.uk/government/news/uk-leads-world-towards-personalised-mrna-cancer-therapies-with-new-framework",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 21d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
-      "tier": 5,
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-14",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/biospace/status/2132478478553374983",
@@ -673,19 +643,19 @@
       "linked_url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent Biosciences Inc, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 21d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/biospace/status/2132536134961926170",
@@ -704,19 +674,19 @@
       "linked_url": "https://www.biospace.com/fda/fda-approves-saols-kindosys-as-first-ever-treatment-for-ultrarare-mitochondrial-disease"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.21346v1",
+      "headline": "Benchmarking large language models for antibody binding prediction with BaGround",
+      "blurb": "Antibody discovery outpaces lab testing, making computational screening essential. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.21346v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-14",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/statnews/status/2132559923305152622",
@@ -735,19 +705,19 @@
       "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
     },
     {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 90,
-      "significance_rationale": "ema-opinion 84; 5d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.22072v1",
+      "headline": "Boltzmann Is All You Need",
+      "blurb": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.22072v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-14",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/statnews/status/2132606722745209296",
@@ -766,6 +736,21 @@
       "linked_url": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "nih-reporter:11464932",
       "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
       "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
@@ -781,19 +766,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
     },
     {
       "id": "nih-reporter:11663639",
@@ -809,6 +794,36 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
+    },
+    {
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 90,
+      "significance_rationale": "ema-opinion 84; 5d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "bcf-papers:MED:43164769",
+      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
+      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
+      "source_url": "https://doi.org/10.70962/jhi.20260128",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-10",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
     },
     {
       "id": "bcf-articles:viren-jain-brain-not-ram",
@@ -887,21 +902,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.18360v1",
-      "headline": "Linking Biological Spatial Progression to Time to Dementia in Alzheimer's Disease",
-      "blurb": "Amyloid (A$β$) and misfolded tau (Tau) proteins spread through the brain's anatomical connections and drive the atrophy and clinical decline of Alzheimer's disease. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.18360v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-11",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 4d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "nih-reporter:11388995",
       "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
       "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
@@ -947,21 +947,6 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "sec-edgar:0000879407-26-000086",
-      "headline": "Arrowhead Pharmaceuticals, Inc. discloses a material definitive agreement in an 8-K",
-      "blurb": "Arrowhead Pharmaceuticals, Inc. disclosed a material definitive agreement and a Regulation FD disclosure and financial statements and exhibits. Accession 0000879407-26-000086.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-14",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (material definitive agreement).",
-      "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.09.26370094",
       "headline": "The Rhythm Evaluation for AntiCoagulaTion with Continuous Monitoring of Atrial Fibrillation (REACT-AF) Trial",
       "blurb": "Atrial fibrillation (AF) is the most common sustained arrhythmia in adults and is a major cause of stroke. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -975,6 +960,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "medrxiv"
+    },
+    {
+      "id": "sec-edgar:0000879407-26-000086",
+      "headline": "Arrowhead Pharmaceuticals, Inc. discloses a material definitive agreement in an 8-K",
+      "blurb": "Arrowhead Pharmaceuticals, Inc. disclosed a material definitive agreement and a Regulation FD disclosure and financial statements and exhibits. Accession 0000879407-26-000086.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-14",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (material definitive agreement).",
+      "tier": 3,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -1200,21 +1200,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-papers"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.20561v1",
-      "headline": "Machine-learned electron density as a fast and accurate scattering model",
-      "blurb": "Several types of diffraction experiments depend on scattering from the electron density (X-ray diffraction) or from the electrostatic potential generated by it (electron diffraction). Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.20561v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-13",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "biorxiv:10.64898/2026.12.05.771564",
