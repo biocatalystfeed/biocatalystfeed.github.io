@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:49:09.374Z",
+  "generated_at": "2026-12-15T14:21:28.655Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -94,6 +94,24 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "is rapamycin an anti-aging drug?",
+      "url": "https://www.youtube.com/shorts/UI7Qlv-it98",
+      "published": "2026-12-14T22:52:56.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "rapamycin",
+        "aging",
+        "drug"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
     {
       "show": "The Drive",
       "tier": "A",
@@ -346,7 +364,7 @@
     {
       "show": "Huberman Lab",
       "tier": "A",
-      "title": "Essentials: How Meditation Works & Science-Based Effective Meditations",
+      "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
       "url": "https://www.hubermanlab.com/episode/essentials-the-science-of-meditation-and-effective-meditation-practices",
       "published": "2026-12-10T09:00:00.000Z",
       "score": 0.741,
@@ -416,7 +434,7 @@
     {
       "show": "Modern Wisdom",
       "tier": "B",
-      "title": "“Most Incels Don’t Actually Hate Women.” - Andrew Thomas & George TinMen - #1189",
+      "title": "Why Young Men Are Turning Against Society - Dr Andrew Thomas & George TinMen - #1189",
       "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7932987447.mp3",
       "published": "2026-12-14T06:00:00.000Z",
       "score": 0.591,
@@ -684,6 +702,271 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Warren Buffett’s Will Reveals Recipients of $160 Billion Fortune",
+      "url": "https://www.youtube.com/watch?v=WZG2yiZ8RQg",
+      "published": "2026-12-15T14:00:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "investor"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Video Shows Moments Leading up to Deadly Subway Attack",
+      "url": "https://www.youtube.com/watch?v=GzMPwp7O-lQ",
+      "published": "2026-12-15T13:45:36.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Two Planes Collide on JFK Tarmac, Minor Injuries Reported",
+      "url": "https://www.youtube.com/shorts/NYrNkDBriac",
+      "published": "2026-12-15T13:30:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Russia’s Putin Makes Speech Via Videoconference at G20",
+      "url": "https://www.youtube.com/watch?v=D3G3oplIoUo",
+      "published": "2026-12-15T13:30:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Storm Brings Heavy Rain, Snow to Midwest and East Coast",
+      "url": "https://www.youtube.com/watch?v=nCai8OYmXp8",
+      "published": "2026-12-15T13:15:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Two Planes Collide on JFK Tarmac, 3 Passengers Suffer Injuries",
+      "url": "https://www.youtube.com/watch?v=8hyH2Fsz0wY",
+      "published": "2026-12-15T13:06:45.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Headlines | December 15, 2026",
+      "url": "https://www.youtube.com/shorts/gnEK9VP_nWc",
+      "published": "2026-12-15T12:25:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Dolly Parton Makes Her Very First Appearance on TODAY in 1978",
+      "url": "https://www.youtube.com/watch?v=reCm2ikPwGg",
+      "published": "2026-12-15T10:00:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Answering Kids' Questions",
+      "url": "https://www.youtube.com/shorts/5I7fqFNaliI",
+      "published": "2026-12-14T22:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Long Island Family Turns Their Home Into a 'Christmas Vacation' Wonderland",
+      "url": "https://www.youtube.com/shorts/zb92LHBiTGk",
+      "published": "2026-12-14T21:30:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Amanda Seyfried Would Work Savannah Guthrie's Job",
+      "url": "https://www.youtube.com/shorts/eXQ5Ae_s9tk",
+      "published": "2026-12-14T21:00:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Ashlyn Harris Shares What Soccer Means to Her",
+      "url": "https://www.youtube.com/shorts/abMAAfNBa2A",
+      "published": "2026-12-14T20:00:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Amanda Seyfried Reacts to Her SNL Debut",
+      "url": "https://www.youtube.com/shorts/xv3u_ODENMA",
+      "published": "2026-12-14T19:00:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "CBS Mornings",
+      "tier": "A",
+      "title": "Entire police force resigns after bodycam shows woman's arrest",
+      "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning",
+      "published": "2026-12-14T18:56:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "December Watchlist: ‘The Debut,’ ‘Only Murders in London,’ More",
+      "url": "https://www.youtube.com/watch?v=V6vhjdEHZPM",
+      "published": "2026-12-14T18:00:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Draw Four! Uno Players Battle for $50,00 Grand Prize",
+      "url": "https://www.youtube.com/watch?v=Zb_Rp84YpAA",
+      "published": "2026-12-14T17:00:01.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "Extended Interview: Dario Amodei",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9202102/9202102_2026-12-14-165202.192.mp3?rssID=5945",
+      "published": "2026-12-14T17:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-15T14:21:28.655Z"
     },
     {
       "show": "Today",
@@ -3008,280 +3291,6 @@
       "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "AI Battle Between US and China at Center of Huang Scandal",
-      "url": "https://www.youtube.com/watch?v=OEgWSJroUdE",
-      "published": "2026-12-06T14:49:47.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Luigi Mangione Attorneys Make Case for Lighter Sentence",
-      "url": "https://www.youtube.com/watch?v=zJ1W8aSXYT4",
-      "published": "2026-12-06T14:41:28.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Republicans Distance From Trump in Fiery Huang Senate Hearing",
-      "url": "https://www.youtube.com/watch?v=rVZ1iRx7WL8",
-      "published": "2026-12-06T14:39:58.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Sen. Chuck Schumer Says He Won’t Run for 2028 Reelection",
-      "url": "https://www.youtube.com/watch?v=M4i6XtUqIXE",
-      "published": "2026-12-06T14:36:54.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Israel’s Eisenkot Races to Form Government as Deadline Looms",
-      "url": "https://www.youtube.com/watch?v=mXYbbd26rHg",
-      "published": "2026-12-06T14:34:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Fort Hood Mass Shooter Executed by U.S. Military Firing Squad",
-      "url": "https://www.youtube.com/watch?v=fe30vL-PxVA",
-      "published": "2026-12-06T14:28:55.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Family Members Honor Columbine Victims on TODAY in 1999",
-      "url": "https://www.youtube.com/watch?v=1sGxkwq7tOM",
-      "published": "2026-12-06T10:00:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T20:51:13.935Z"
-    },
-    {
-      "show": "Moonshots with Peter Diamandis",
-      "tier": "B",
-      "title": "AI vs. Encryption: Are We Entering the Post-Encryption Era? w/ Dave Friedberg | EP #319",
-      "url": "https://traffic.megaphone.fm/DVVTS1825260612.mp3",
-      "published": "2026-12-05T16:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "disease",
-        "medical",
-        "business",
-        "investor",
-        "bitcoin"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-06T00:29:09.529Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Kids and Screen Time",
-      "url": "https://www.youtube.com/shorts/y0FCEC4q6Jc",
-      "published": "2026-12-05T13:00:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T15:53:53.791Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Sheinelle Jones Becomes Janet Jackson Backup Dancer in 2023",
-      "url": "https://www.youtube.com/watch?v=plH5T7NW7bE",
-      "published": "2026-12-05T10:00:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T15:53:53.791Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Mark Rober Talks Finding the Balance Between Science and Fun",
-      "url": "https://www.youtube.com/watch?v=6_AU30nWYxU",
-      "published": "2026-12-04T21:45:25.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Mark Rober Puts Kids to the Test in New Netflix Competition Show",
-      "url": "https://www.youtube.com/watch?v=WD9Fm1o5Ir4",
-      "published": "2026-12-04T21:00:14.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "anything but that",
-      "url": "https://www.youtube.com/shorts/Wu_37nTmYlo",
-      "published": "2026-12-04T20:37:54.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Dad Bursts into Song on the Subway",
-      "url": "https://www.youtube.com/shorts/7nS1FFUg2Ko",
-      "published": "2026-12-04T20:00:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Stephen Root on Working on ‘GTA VI’",
-      "url": "https://www.youtube.com/shorts/yV2U7E7wSuE",
-      "published": "2026-12-04T19:01:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2592 - Taylor McMahon",
-      "url": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
-      "published": "2026-12-04T18:00:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Get Your Home in Shape for the Winter With These Steps",
-      "url": "https://www.youtube.com/watch?v=svGq5nA_WkU",
-      "published": "2026-12-04T17:30:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "SNL Star Ben Marshall Tried to Impress Jalen Brunson",
-      "url": "https://www.youtube.com/shorts/FUQ_mPqeO_k",
-      "published": "2026-12-04T17:30:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-05T01:17:11.192Z"
     }
   ]
 }
