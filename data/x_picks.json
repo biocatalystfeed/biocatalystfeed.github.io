@@ -4,6 +4,46 @@
   "picks": [
     {
       "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2132892148735332703",
+      "linkedUrl": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
+      "postedAt": "2026-12-15",
+      "headline": "FDA grants broad approval to Grail's cancer detection blood test",
+      "blurb": "STAT reports Galleri's clearance is the first for a diagnostic meant to screen for multiple types of cancer.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2132483242997526597",
+      "linkedUrl": "https://www.biospace.com/drug-development/beam-shares-updated-data-for-base-edited-sickle-cell-therapy-ahead-of-fda-filing",
+      "postedAt": "2026-12-14",
+      "headline": "Beam shares updated data for base-edited sickle cell therapy ahead of FDA filing",
+      "blurb": "Pivotal-trial safety and efficacy figures for risto-cel were presented as an FDA submission nears; the therapy could compete with Vertex's Casgevy.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2132863006623043829",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/how-a-117-year-old-bent-the-rules-of-aging",
+      "postedAt": "2026-12-15",
+      "headline": "How a 117-year-old bent the rules of aging",
+      "blurb": "This magazine piece profiles Maria Branyas Morera, who died in 2024 at 117, and what was found in her blood and saliva.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2132884364140728795",
+      "linkedUrl": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
+      "postedAt": "2026-12-15",
+      "headline": "Merck's next-gen immune drug 'underwhelms' in ulcerative colitis study",
+      "blurb": "Tulisokibart succeeded in Phase 3 testing, but analysts questioned its effect size and its ability to compete with other inflammatory bowel disease medicines.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2132316810678505872",
       "linkedUrl": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
       "postedAt": "2026-12-14",
@@ -34,32 +74,12 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2132478478553374983",
-      "linkedUrl": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests",
-      "postedAt": "2026-12-14",
-      "headline": "Ainnocence reports 21.2% of designs out-bind reference antibody in 3,248 wet-lab tests",
-      "blurb": "The company says 43 of 45 measured campaigns produced a lead that beat the reference, and it is publishing the criterion and denominator behind each figure.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2132606722745209296",
       "linkedUrl": "https://www.statnews.com/2026/12/14/flu-virus-reassortment-warning-bird-flu-seasonal-flu-human-transmission/",
       "postedAt": "2026-12-14",
       "headline": "Dual flu outbreaks in the Pacific Northwest raise risk of a worrisome gene swap",
       "blurb": "Experts warn that seasonal flu and H5N1 bird flu circulating at the same time in the region raises the chance of the two viruses exchanging genes.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2132559923305152622",
-      "linkedUrl": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
-      "postedAt": "2026-12-14",
-      "headline": "Myeloma researchers grapple with a word that once felt unreachable: cure",
-      "blurb": "Specialists describe a new working definition of cure in multiple myeloma, which they say is something they had long hoped for.",
       "kind": "other",
       "blurbSource": "page-description"
     },
