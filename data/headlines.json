@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-15T10:27:03.682Z",
+  "generated_at": "2026-12-15T12:24:55.778Z",
   "event_date": "2026-12-15",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,15 +51,15 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "fetched": 0,
-      "note": "fetch failed"
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 397,
+      "fetched": 409,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles, and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
     },
     {
@@ -79,9 +79,9 @@
     {
       "id": "biorxiv",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "fetch failed"
+      "status": "ok",
+      "fetched": 19,
+      "note": "biorxiv details API, 2026-12-09 to 2026-12-15, 90 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles."
     },
     {
       "id": "medrxiv",
@@ -364,22 +364,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Immunosenescence.jpg/960px-Immunosenescence.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Immunosenescence.jpg",
-        "credit": "Raquelbusto",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Immunosenescence is the gradual deterioration of the immune system due to the natural advance of age. There are several factors that contribute to this and, in the image, we can se",
-        "width": 960,
-        "height": 641,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Immunosenescence\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2132503831145742726",
@@ -398,6 +383,21 @@
       "linked_url": "https://www.nature.com/articles/s41564-026-02532-y"
     },
     {
+      "id": "europepmc:MED:43187779",
+      "headline": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results",
+      "blurb": "It covers of exa cel in patients with severe sickle cell disease SCD. Published in Nature medicine.",
+      "source_url": "https://doi.org/10.1038/s41591-026-04802-y",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-15",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; in 0d +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 2 ×1.35 (gene editing).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
+    },
+    {
       "id": "clinicaltrials-calendar:NCT03817502:2026-12-15",
       "headline": "Phase 3 Cariprazine study in schizophrenia reaches primary completion Dec 15",
       "blurb": "Gedeon Richter is testing cariprazine in schizophrenia.",
@@ -412,20 +412,35 @@
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Cariprazine_ball-and-stick_model.png/960px-Cariprazine_ball-and-stick_model.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cariprazine_ball-and-stick_model.png",
-        "credit": "Vaccinationist",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Ball-and-stick model of cariprazine (brand name Vraylar )—an atypical antipsychotic used in the treatment of schizophrenia and bipolar I disorder . Created using Accelrys DS Visual",
-        "width": 960,
-        "height": 410,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Cariprazine.png/500px-Cariprazine.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Cariprazine.png",
+        "credit": "Tpa2067",
+        "licence": "CC BY-SA 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "alt": "Structure of cariprazine",
+        "width": 500,
+        "height": 148,
         "hosting": "hotlink",
-        "type": "diagram",
+        "type": "photo",
         "relevance": 3,
         "reason": "drug \"Cariprazine\"",
         "provider": "commons"
       }
+    },
+    {
+      "id": "europepmc:MED:43187780",
+      "headline": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results",
+      "blurb": "It covers of exa cel in patients with transfusion dependent thalassemia TDT. Published in Nature medicine.",
+      "source_url": "https://doi.org/10.1038/s41591-026-04801-z",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-15",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; in 0d +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 2 ×1.35 (gene editing).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT05678673:2026-12-15",
@@ -456,37 +471,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "bcf-articles",
-      "label": "BioCat explainer",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA17399/PIA17399~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA17399",
-        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Nothing Sleepy About These Hollows!",
-        "width": 640,
-        "height": 628,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Nothing\""
-      }
-    },
-    {
-      "id": "europepmc:MED:43161474",
-      "headline": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance",
-      "blurb": "Identify a cGAS-STING-MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS-STING may restore protective microglial function. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11362-1",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-09",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 6d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "label": "BioCat explainer"
     },
     {
       "id": "clinicaltrials-calendar:NCT06607627:2026-12-15",
@@ -504,15 +489,15 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43161479",
-      "headline": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
-      "blurb": "Identify age-associated DC dysfunction as a modifiable barrier to mRNA vaccination and provide a mechanistic proof of concept for temporally coordinated improvement of antigen-presenting cell. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11131-0",
+      "id": "europepmc:MED:43161474",
+      "headline": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance",
+      "blurb": "Identify a cGAS-STING-MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS-STING may restore protective microglial function. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11362-1",
       "source_type": "paper",
       "source_name": "Europe PMC",
       "published_at": "2026-12-09",
       "significance": 72,
-      "significance_rationale": "paper-journal 66; 6d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (vaccination in aged).",
+      "significance_rationale": "paper-journal 66; 6d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
@@ -532,21 +517,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "europepmc:MED:43164093",
-      "headline": "Fermented foods, gut microbiota and inflammaging: a nutrient- and bioactive-based perspective on healthy ageing",
-      "blurb": "From ageing animal models, mixed-age adult populations and studies specifically involving older adults, examining reported microbiota, metabolite and immune outcomes for their potential relevance. Published in Food & function.",
-      "source_url": "https://doi.org/10.1039/d6fo04500f",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-10",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 5d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
     },
     {
       "id": "adcom:2026-25515:meeting",
@@ -656,6 +626,21 @@
       "scout_source": "openfda-drugsfda"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "x:https://x.com/BioPharmaDive/status/2132553351296651302",
       "headline": "Cabaletta halts testing of autoimmune cell therapy after patient death",
       "blurb": "Biopharma Dive calls it the latest major setback for a field where several programs have already been slowed by serious safety concerns. https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
@@ -672,15 +657,15 @@
       "linked_url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -703,15 +688,15 @@
       "linked_url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 5d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "significance": 90,
+      "significance_rationale": "ema-opinion 84; 5d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -734,19 +719,19 @@
       "linked_url": "https://www.biospace.com/drug-development/ainnocence-reports-21-2-of-designs-out-binding-the-reference-antibody-across-3-248-wet-lab-tests"
     },
     {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "id": "purple-book:761488:new:2026-11-13",
+      "headline": "Purple Book lists a new license for Klygefa",
+      "blurb": "The Purple Book records a new biologics license for Klygefa (gefurulimab-gaks). BLA 761488, date Nov 13, Alexion Pharmaceuticals, Inc.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 90,
-      "significance_rationale": "ema-opinion 84; 5d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-11-13",
+      "significance": 88,
+      "significance_rationale": "purple-351a 88; 32d old 0 = 88. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "purple-book"
     },
     {
       "id": "x:https://x.com/biospace/status/2132536134961926170",
@@ -765,19 +750,19 @@
       "linked_url": "https://www.biospace.com/fda/fda-approves-saols-kindosys-as-first-ever-treatment-for-ultrarare-mitochondrial-disease"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.21346v1",
-      "headline": "Benchmarking large language models for antibody binding prediction with BaGround",
-      "blurb": "Antibody discovery outpaces lab testing, making computational screening essential. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.21346v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-14",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 14d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "x:https://x.com/statnews/status/2132559923305152622",
@@ -796,40 +781,10 @@
       "linked_url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.22072v1",
-      "headline": "Boltzmann Is All You Need",
-      "blurb": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.22072v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-14",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "purple-book:761488:new:2026-11-13",
-      "headline": "Purple Book lists a new license for Klygefa",
-      "blurb": "The Purple Book records a new biologics license for Klygefa (gefurulimab-gaks). BLA 761488, date Nov 13, Alexion Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-11-13",
-      "significance": 88,
-      "significance_rationale": "purple-351a 88; 32d old 0 = 88. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "purple-book"
-    },
-    {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -839,6 +794,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.21346v1",
+      "headline": "Benchmarking large language models for antibody binding prediction with BaGround",
+      "blurb": "Antibody discovery outpaces lab testing, making computational screening essential. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.21346v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-14",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "bcf-papers:MED:43164769",
@@ -856,19 +826,19 @@
       "scout_source": "bcf-papers"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 14d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.22072v1",
+      "headline": "Boltzmann Is All You Need",
+      "blurb": "Boltzmann defined entropy as the logarithm of physical microstates (1877), Shannon derived the same form for message uncertainty (1948), and Jaynes proved that maximizing Shannon. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.22072v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-14",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "bcf-articles:viren-jain-brain-not-ram",
@@ -1142,18 +1112,18 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "sec-edgar:0000879407-26-000086",
-      "headline": "Arrowhead Pharmaceuticals, Inc. discloses a material definitive agreement in an 8-K",
-      "blurb": "Arrowhead Pharmaceuticals, Inc. disclosed a material definitive agreement and a Regulation FD disclosure and financial statements and exhibits. Accession 0000879407-26-000086.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.html",
+      "id": "sec-edgar:0000879407-26-000082",
+      "headline": "Arrowhead Pharmaceuticals, Inc. discloses other events in an 8-K",
+      "blurb": "Arrowhead Pharmaceuticals, Inc. disclosed other events and financial statements and exhibits. Accession 0000879407-26-000082.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000082/0000879407-26-000082-index.html",
       "source_type": "filing",
       "source_name": "SEC EDGAR",
-      "published_at": "2026-12-14",
+      "published_at": "2026-12-11",
       "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (material definitive agreement).",
+      "significance_rationale": "sec-8k 58; 4d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
     },
     {
@@ -1172,19 +1142,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "bcf-ai:hydrogen-1.0",
-      "headline": "Hydrogen-1.0 model release from Deep Principle",
-      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
-      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
-      "source_type": "model",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-11-06",
+      "id": "biorxiv:10.64898/2026.12.05.771571",
+      "headline": "Homology-aware benchmarking of protein language models",
+      "blurb": "We built a benchmark of 411 plant lectins and 611 non-lectin decoys, cluster-disjoint at 30% sequence identity and 80% bidirectional coverage, and compared eight PLMs. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.05.771571",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-09",
       "significance": 62,
-      "significance_rationale": "ai-model 62; 39d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "biorxiv"
     },
     {
       "id": "medrxiv:10.64898/2026.12.09.26370043",
@@ -1200,6 +1170,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "medrxiv"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.06.771805",
+      "headline": "Graph-Residual: Controlled Relational Adaptation of Protein Language Model Embeddings with Heterogeneous Biological Context",
+      "blurb": "Show how an embedding-level residual can match heterogeneous biological context to relational prediction tasks. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.06.771805",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-09",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:hydrogen-1.0",
+      "headline": "Hydrogen-1.0 model release from Deep Principle",
+      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
+      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
+      "source_type": "model",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-11-06",
+      "significance": 62,
+      "significance_rationale": "ai-model 62; 39d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "bcf-papers:MED:43179018",
