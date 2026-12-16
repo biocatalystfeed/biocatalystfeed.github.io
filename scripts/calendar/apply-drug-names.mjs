@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { cleanDrugNames, drugSlug, tidyDrugLists } from "./drug-names.mjs";
+import { drugSlug, resolvedNames, tidyDrugLists } from "./drug-names.mjs";
 
 const repo = path.resolve(import.meta.dirname, "../..");
 const drugRoot = path.join(repo, "calendar", "drug");
@@ -183,8 +183,10 @@ const renamed = [];
 const split = [];
 const merges = [];
 
+const existingSlugs = new Set(pages.keys());
+
 for (const page of pages.values()) {
-  const names = cleanDrugNames(page.title);
+  const names = resolvedNames(page.title, existingSlugs);
   if (!names.length) {
     removed.push({ slug: page.slug, title: page.title });
     redirect.set(page.slug, "");

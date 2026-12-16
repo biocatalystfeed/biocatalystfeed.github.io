@@ -13,6 +13,16 @@ const DROP = new Set([
   "comparator",
   "control",
   "vehicle",
+  // Arm, support, and OTC labels that are not pipeline drugs.
+  "delayed treatment",
+  "cytokine support",
+  "mucinex 12hr cold & fever multi-symptom",
+]);
+
+// A mangled trial-arm label maps to a canonical name only when that page already exists.
+const ALIAS = new Map([
+  ["cagrisema cagrilintide b", "CagriSema"],
+  ["cagrisema (cagrilintide b", "CagriSema"],
 ]);
 
 const STOP = new Set([
@@ -118,16 +128,32 @@ function splitPacked(value) {
   return parts.map((part) => spaces(part.replace(/^[,]+|[,]+$/g, ""))).filter(Boolean);
 }
 
+function applyAlias(name) {
+  const key = spaces(decode(name)).toLowerCase();
+  return ALIAS.get(key) || name;
+}
+
 function oneName(value) {
   let name = stripAffixes(decode(value));
   name = stripUnbalanced(name);
   name = stripAffixes(name);
+  name = applyAlias(name);
   name = name.replace(/^.*\bchemotherapy:\s*/i, (prefix) => (/chemotherapy:\s*/i.test(prefix) ? "" : prefix));
   name = name.replace(/([^\s([{])\(/g, "$1 (");
   name = name.replace(/\(\s+/g, "(");
   name = name.replace(/\s+\)/g, ")");
   name = spaces(name);
   return isPlaceholderDrug(name) ? "" : name;
+}
+
+const ALIAS_TARGETS = new Set([...ALIAS.values()].map((name) => name.toLowerCase()));
+
+// existingSlugs is the set of drug-page slugs already on the site. An alias is kept only when
+// that canonical page is already there; otherwise the mangled label is dropped.
+export function resolvedNames(title, existingSlugs) {
+  const names = cleanDrugNames(title);
+  if (!existingSlugs) return names;
+  return names.filter((name) => !ALIAS_TARGETS.has(name.toLowerCase()) || existingSlugs.has(drugSlug(name)));
 }
 
 export function cleanDrugNames(value) {
