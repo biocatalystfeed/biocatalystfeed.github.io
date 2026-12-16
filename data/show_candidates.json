@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:46:59.004Z",
+  "generated_at": "2026-12-16T21:21:15.438Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -589,6 +589,23 @@
       "first_seen": "2026-12-11T15:40:31.094Z"
     },
     {
+      "show": "Today",
+      "tier": "A",
+      "title": "Health Trends to Take Into 2027 (and Which to Leave Behind)",
+      "url": "https://www.youtube.com/watch?v=CNUwwhOQzSI",
+      "published": "2026-12-16T18:00:23.000Z",
+      "score": 0.37,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.37,
+      "matched": [
+        "brain",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
       "show": "Bryan Johnson",
       "tier": "B",
       "title": "final food 4 hours before sleep",
@@ -737,6 +754,234 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Grinch on TODAY",
+      "url": "https://www.youtube.com/shorts/PgP42_WUXfk",
+      "published": "2026-12-16T21:00:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Version of Las Vegas Sphere Will Come to Orlando",
+      "url": "https://www.youtube.com/watch?v=sxEemlxAl68",
+      "published": "2026-12-16T20:30:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Novel Idea: Great Gift Picks for the Book Lovers on Your List",
+      "url": "https://www.youtube.com/watch?v=bA1VlEcFARU",
+      "published": "2026-12-16T20:30:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "DeVon Franklin on Bringing True Stories to Screen",
+      "url": "https://www.youtube.com/shorts/U6jPY-eMyA4",
+      "published": "2026-12-16T20:01:25.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See Mentalist Oz Pearlman Reads TODAY Anchors’ Minds",
+      "url": "https://www.youtube.com/watch?v=x-uJWn-Gbo4",
+      "published": "2026-12-16T20:00:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The Grinch Makes 70th Anniversary Announcement on TODAY",
+      "url": "https://www.youtube.com/watch?v=wxl0mXxEzAg",
+      "published": "2026-12-16T19:15:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hoda Kotb Shares Hilarious Holiday Card Mishap",
+      "url": "https://www.youtube.com/watch?v=TdquuNJ9zgo",
+      "published": "2026-12-16T19:00:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Devon Franklin Talks True Story Behind ‘Give Me Some Sugah’",
+      "url": "https://www.youtube.com/watch?v=e5STAWbmZEg",
+      "published": "2026-12-16T19:00:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Willem Dafoe Reacts to the Internet Calling Him ‘Willem DaFINE’",
+      "url": "https://www.youtube.com/shorts/-hOw6TTgiWY",
+      "published": "2026-12-16T19:00:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "DeVon Franklin Talks True Story Behind ‘Give Me Some Sugah’",
+      "url": "https://www.youtube.com/shorts/7DEcKPHscrk",
+      "published": "2026-12-16T18:30:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2597 - Timothy Alberino",
+      "url": "https://www.youtube.com/watch?v=N89O4mRcFa0",
+      "published": "2026-12-16T18:00:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Teacher Recreates Iconic ‘Elf’ Moment for Students",
+      "url": "https://www.youtube.com/watch?v=ySDEiMtYDh8",
+      "published": "2026-12-16T17:30:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Willem Dafoe Talks ‘Werwulf, Reflects on 50-Year Acting Career",
+      "url": "https://www.youtube.com/watch?v=Ys0uFMDYV7w",
+      "published": "2026-12-16T17:30:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pat Sajack Wants to Host the '7th Hour of TODAY' 😂",
+      "url": "https://www.youtube.com/shorts/t6RQhyAXRaE",
+      "published": "2026-12-16T17:30:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Christmas Lights on Your Car Could Put You on the Naughty List",
+      "url": "https://www.youtube.com/watch?v=E-ZmDvrZ97U",
+      "published": "2026-12-16T17:00:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-16T21:21:15.438Z"
     },
     {
       "show": "Today",
@@ -3047,257 +3292,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘The White Lotus’ Season 4 to Return With Fan-Favorite Cast",
-      "url": "https://www.youtube.com/watch?v=myAWizeb_4I",
-      "published": "2026-12-08T15:00:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "Ex-FanDuel VIP host claims betting apps feast on addicts",
-      "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling",
-      "published": "2026-12-08T14:50:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ruby Franke’s Children Urge Parole Board to Deny Release",
-      "url": "https://www.youtube.com/watch?v=GUm0DD26F_8",
-      "published": "2026-12-08T14:30:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Cincinnati Zoo Welcomes Baby Giraffe Named for a Music Star",
-      "url": "https://www.youtube.com/watch?v=gJD-R8OmJ-U",
-      "published": "2026-12-08T14:00:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘The Odyssey,’ Taylor Swift, ‘Beef,’ Score Golden Globe Nods",
-      "url": "https://www.youtube.com/watch?v=d0KV8K2dg10",
-      "published": "2026-12-08T13:48:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Cindy Crawford Opens Up About Loss of Son: ‘I’m Not Okay’",
-      "url": "https://www.youtube.com/watch?v=uGxFAbErjQg",
-      "published": "2026-12-08T13:30:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Kennedy Center Honors Hosted at Different Venue For First Time",
-      "url": "https://www.youtube.com/watch?v=DtFvXMNc734",
-      "published": "2026-12-08T13:30:02.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See the Stunning First Images From NASA’s New Telescope",
-      "url": "https://www.youtube.com/watch?v=1tUcGbISQ7E",
-      "published": "2026-12-08T13:01:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Deep-Sea Vessel to Search for Malaysia Airlines Flight MH370",
-      "url": "https://www.youtube.com/watch?v=YloNsT_tVVo",
-      "published": "2026-12-08T12:47:42.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Microsoft Calls for Laws on ‘Most Dangerous’ AI Capabilities",
-      "url": "https://www.youtube.com/watch?v=EgpqVmScgYg",
-      "published": "2026-12-08T12:43:43.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Dylan Dreyer's Kids Not on Screens",
-      "url": "https://www.youtube.com/shorts/7reqWFQHld4",
-      "published": "2026-12-07T23:01:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T02:29:53.055Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Mindy Kaling Opens Up About Use of GLP-1, Health Journey",
-      "url": "https://www.youtube.com/watch?v=ex7gijWqxEI",
-      "published": "2026-12-07T22:00:07.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "glp-1",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T02:29:53.055Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Kate Flannery Talks Memoir, Upcoming ‘The Office’ Reunion, More",
-      "url": "https://www.youtube.com/watch?v=XO-MUpjf86A",
-      "published": "2026-12-07T21:00:21.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T02:29:53.055Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Sylvester Stallone Chats With ‘I Play Rocky’ Star Anthony Ippolito",
-      "url": "https://www.youtube.com/watch?v=NApjNWUD7Zk",
-      "published": "2026-12-07T20:30:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T02:29:53.055Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Cameron Diaz Has Not Seen ‘The Holiday’ in 20 Years",
-      "url": "https://www.youtube.com/shorts/yLo5v6WsyXk",
-      "published": "2026-12-07T20:00:55.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T02:29:53.055Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jennifer Hudson Gets Pope Leo to Show a Little ‘R-E-S-P-E-C-T’",
-      "url": "https://www.youtube.com/watch?v=Gl-_fVblsIw",
-      "published": "2026-12-07T19:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T02:29:53.055Z"
     }
   ]
 }
