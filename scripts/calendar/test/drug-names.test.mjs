@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { cleanDrugNames, drugSlug, isPlaceholderDrug, tidyDrugLists } from "../drug-names.mjs";
+import { cleanDrugNames, drugSlug, isPlaceholderDrug, resolvedNames, tidyDrugLists } from "../drug-names.mjs";
 
 test("placeholder arms and test drugs are dropped", () => {
   for (const name of [
@@ -20,9 +20,15 @@ test("placeholder arms and test drugs are dropped", () => {
     "Comparator Anvumetostat Test",
     "vehicle",
     "control",
+    "Delayed Treatment",
+    "Cytokine support",
+    "MUCINEX 12HR COLD & FEVER MULTI-SYMPTOM",
+    "MUCINEX 12HR COLD &amp; FEVER MULTI-SYMPTOM",
   ]) {
     assert.deepEqual(cleanDrugNames(name), [], name);
   }
+  assert.deepEqual(cleanDrugNames("caffeine"), ["caffeine"]);
+  assert.deepEqual(cleanDrugNames("CAPEOX"), ["CAPEOX"]);
   assert.equal(isPlaceholderDrug("Test Drug 13"), true);
 });
 
@@ -56,6 +62,17 @@ test("packed drug lists split and ambiguous lists stay or drop", () => {
   assert.deepEqual(drugSlug("Furmonertinib"), "furmonertinib");
   assert.deepEqual(drugSlug("WD-890"), "wd-890");
   assert.deepEqual(drugSlug("nab-paclitaxel"), "nab-paclitaxel");
+});
+
+test("a mangled CagriSema arm maps only when that page already exists", () => {
+  assert.deepEqual(cleanDrugNames("CagriSema (Cagrilintide B"), ["CagriSema"]);
+  assert.deepEqual(cleanDrugNames("CagriSema Cagrilintide B"), ["CagriSema"]);
+  assert.deepEqual(resolvedNames("CagriSema Cagrilintide B", new Set()), []);
+  assert.deepEqual(resolvedNames("CagriSema (Cagrilintide B", new Set(["semaglutide"])), []);
+  assert.deepEqual(resolvedNames("CagriSema Cagrilintide B", new Set(["cagrisema"])), ["CagriSema"]);
+  assert.deepEqual(resolvedNames("caffeine", new Set()), ["caffeine"]);
+  assert.deepEqual(resolvedNames("CAPEOX", new Set()), ["CAPEOX"]);
+  assert.deepEqual(resolvedNames("Delayed Treatment", new Set(["cagrisema"])), []);
 });
 
 test("drug-list cleanup leaves CSS selectors alone", () => {
