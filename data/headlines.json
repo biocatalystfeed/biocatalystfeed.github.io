@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-16T20:25:31.872Z",
+  "generated_at": "2026-12-16T22:24:57.534Z",
   "event_date": "2026-12-16",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,16 +23,16 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/media/76860/download"
     },
     {
       "id": "purple-book",
       "enabled": true,
-      "status": "ok",
-      "fetched": 3,
-      "note": "Changes section of November 2026 (https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv). The full-database section of the file is not turned into headlines."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-December-data-download.csv"
     },
     {
       "id": "federal-register-adcom",
@@ -60,7 +60,7 @@
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "note": "503 from https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2026-11-01+TO+2026-12-16%5D+AND+%28TITLE%3A%22phase+3%22+OR+TITLE%3A%22phase+III%22%29+AND+%28TITLE%3Atrial+OR+TITLE%3Astudy+OR+TITLE%3Arandomized+OR+TITLE%3Arandomised%29&format=json&resultType=core&pageSize=15&sort=P_PDATE_D+desc"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -93,9 +93,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "ok",
-      "fetched": 9,
-      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
+      "status": "error",
+      "fetched": 0,
+      "note": "502 from https://biocatalystfeed-api.biocatalystfeed.workers.dev/papers?q=FIRST_PDATE%3A%5B2026-11-25%20TO%202026-12-16%5D%20AND%20(TITLE%3A%22protein%20language%22%20OR%20TITLE%3A%22machine%20learning%22%20OR%20TITLE%3ACRISPR%20OR%20TITLE%3A%22single-cell%22)"
     },
     {
       "id": "bcf-ai-discovery",
@@ -121,9 +121,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "ok",
-      "fetched": 10,
-      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
       "id": "nih-news",
@@ -601,21 +601,6 @@
       "linked_url": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 4d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
       "headline": "FDA posts an approval before the brand name",
       "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
@@ -646,19 +631,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
-      "headline": "MHRA published its Business Plan for 2026/2027",
-      "blurb": "MHRA embraces new technology to support innovation and get treatments to patients faster.",
-      "source_url": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-15",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 15d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
@@ -676,19 +661,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
-      "headline": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
-      "blurb": "Atybry is an inhaled medicine used.",
-      "source_url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-15",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 15d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -706,21 +691,6 @@
       "scout_source": "ema"
     },
     {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 15d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
-    },
-    {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
       "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
@@ -736,19 +706,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 15d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
+      "id": "mhra:https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+      "headline": "MHRA published its Business Plan for 2026/2027",
+      "blurb": "MHRA embraces new technology to support innovation and get treatments to patients faster.",
+      "source_url": "https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-15",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "openfda-crl:CRL_NDA220668_20261125.pdf",
@@ -766,49 +736,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-15",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; 1d old +6 = 76. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-10",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "purple-book:125825:new:2026-10-30",
-      "headline": "Voceryq gets a Purple Book license",
-      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
+      "id": "mhra:https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
+      "headline": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
+      "blurb": "Atybry is an inhaled medicine used.",
+      "source_url": "https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
       "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-10-30",
-      "significance": 82,
-      "significance_rationale": "purple-351a 88; 47d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-15",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "purple-book"
+      "scout_source": "mhra"
     },
     {
       "id": "nih-reporter:11388995",
@@ -839,21 +779,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
-    },
-    {
-      "id": "bcf-papers:MED:43118797",
-      "headline": "DNA Nanotweezer-mediated CRISPR/Cas12a activation for ultrasensitive SERS detection of miRNA based on CsPbBr₃@OPA@AuNPs nanocomposites",
-      "blurb": "Published 2026-11-26 in Spectrochim Acta A Mol Biomol Spectrosc (MED 43118797).",
-      "source_url": "https://doi.org/10.1016/j.saa.2026.129222",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-11-26",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 20d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
     },
     {
       "id": "medrxiv:10.64898/2026.12.09.26370094",
@@ -916,21 +841,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-03",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 13d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
@@ -961,34 +871,19 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "sec-edgar:0000078003-26-000139",
-      "headline": "Pfizer Inc discloses a Regulation FD disclosure in an 8-K",
-      "blurb": "Pfizer Inc disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0000078003-26-000139.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/0000078003-26-000139-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-15",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
-      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
-      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "headline": "Advancing computer-use agents for healthcare teams",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-11-23",
-      "significance": 70,
-      "significance_rationale": "fda-press 70; 23d old 0 = 70. FDA press release. Topic tier 3 ×1 (breast cancer).",
+      "source_name": "OpenAI News",
+      "published_at": "2026-11-16",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 30d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "fda-press"
+      "scout_source": "openai-news"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -1006,19 +901,19 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "headline": "Advancing computer-use agents for healthcare teams",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-11-16",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 30d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "id": "sec-edgar:0000078003-26-000139",
+      "headline": "Pfizer Inc discloses a Regulation FD disclosure in an 8-K",
+      "blurb": "Pfizer Inc disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0000078003-26-000139.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/0000078003-26-000139-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-15",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openai-news"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.23698v1",
@@ -1124,21 +1019,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "bcf-papers:MED:43179018",
-      "headline": "Identification and Validation of Stress Granule-Related Genes",
-      "blurb": "Published 2026-12-04 in Cardiol Res (MED 43179018).",
-      "source_url": "https://doi.org/10.14740/cr2324",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-04",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     },
     {
       "id": "openfda-drugsfda:ANDA218803:2026-12-08:ORIG:1",
