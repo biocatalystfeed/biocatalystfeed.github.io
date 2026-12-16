@@ -9,8 +9,23 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:82b5f4a7a902630c59de@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:EXP CRL: Fulvestrant Injection
+DESCRIPTION:CRL 2026-12-07: Eagle Pharmaceuticals\, Inc. NDA 220045 (Fulves
+ trant Injection)\nConfidence: confirmed\nTicker EXP (confidence 0.6)\nSour
+ ce: https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf\nScheduli
+ ng/reference data from public records\; dates can move. Not investment\, l
+ egal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf
+CATEGORIES:crl,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:9d566f24435e8a3612c0@biocat.ai
-DTSTAMP:20261209T175910Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:EXP CRL: Fulvestrant Injection

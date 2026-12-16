@@ -8,4 +8,21 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bfe4951790d72c74321c@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:NAMS P2 readout (est.): VINCENT
+DESCRIPTION:Impact of Obicetrapib and Obicetrapib Plus Repatha on Lp(a) Lev
+ els\nNCT06496243 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: NewAmsterdam 
+ Pharma\nPrimary completion date (ESTIMATED)\; top-line results usually fol
+ low later.\nDate precision: month (shown on the first day)\nTicker NAMS (c
+ onfidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT06496243\nSche
+ duling/reference data from public records\; dates can move. Not investment
+ \, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06496243
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
 END:VCALENDAR

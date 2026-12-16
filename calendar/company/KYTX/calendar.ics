@@ -8,4 +8,21 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
  . Not investment\, legal or medical advice.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bdc406bc451aa46e82ba@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:KYTX PDUFA (company-disclosed): PDUFA June 15\, 2027 - Kyverna Ther
+ apeutics\, Inc.
+DESCRIPTION:PDUFA June 15\, 2027 - Kyverna Therapeutics\, Inc.\nConfidence:
+  company-disclosed\nTicker KYTX (confidence 1.0)\nSource: https://www.sec.
+ gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm\nSchedu
+ ling/reference data from public records\; dates can move. Not investment\,
+  legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx
+ -ex99_1.htm
+CATEGORIES:pdufa,company-disclosed
+END:VEVENT
 END:VCALENDAR

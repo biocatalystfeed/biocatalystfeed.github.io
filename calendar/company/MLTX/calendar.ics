@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:98a73efb0a1eb55126a7@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:MLTX P3 readout (est.): IZAR-2
@@ -26,21 +26,36 @@ URL:https://clinicaltrials.gov/study/NCT06641089
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
-UID:7419082befd4a75f488a@biocat.ai
-DTSTAMP:20261209T175909Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:MLTX PDUFA (company-disclosed): PDUFA November 2026 - MoonLake Immu
- notherapeutics
-DESCRIPTION:PDUFA November 2026 - MoonLake Immunotherapeutics\nConfidence: 
- company-disclosed\nDate precision: month (shown on the first day)\nTicker 
- MLTX (confidence 1.0)\nSource: https://www.sec.gov/Archives/edgar/data/182
- 1586/000121390026070362/ea029539901ex99-1.htm\nScheduling/reference data f
- rom public records\; dates can move. Not investment\, legal or medical adv
- ice.
+UID:5a5dbd3f99463625746f@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:MLTX PDUFA (company-disclosed): onelokimab
+DESCRIPTION:PDUFA September 30\, 2027 - MoonLake Immunotherapeutics (onelok
+ imab)\nConfidence: company-disclosed\nTicker MLTX (confidence 1.0)\nSource
+ : https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031
+ 5472-8k_moonlake.htm\nScheduling/reference data from public records\; date
+ s can move. Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
-URL:https://www.sec.gov/Archives/edgar/data/1821586/000121390026070362/ea02
- 9539901ex99-1.htm
+URL:https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea03
+ 15472-8k_moonlake.htm
+CATEGORIES:pdufa,company-disclosed
+END:VEVENT
+BEGIN:VEVENT
+UID:7419082befd4a75f488a@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:MLTX PDUFA (company-disclosed): PDUFA DECEMBER 15\, 2026 - MoonLake
+  Immunotherapeutics
+DESCRIPTION:PDUFA DECEMBER 15\, 2026 - MoonLake Immunotherapeutics\nConfide
+ nce: company-disclosed\nTicker MLTX (confidence 1.0)\nSource: https://www.
+ sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.h
+ tm\nScheduling/reference data from public records\; dates can move. Not in
+ vestment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea03
+ 1547201ex99-1.htm
 CATEGORIES:pdufa,company-disclosed
 END:VEVENT
 END:VCALENDAR

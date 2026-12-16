@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:5706de3fb54b2e0f8981@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:TAK P3 readout (est.): A Trial of TAK-861 for the Treatment of Narc
@@ -27,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:1b7e1d97f0940c50819c@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:TAK P3 readout (est.): A Study to Evaluate the Safety and Tolerabil
@@ -50,7 +50,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4b33593894ecbcdad1@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:TAK P2 readout (est.): A Study of Zasocitinib in Adults With Hidrad
@@ -67,7 +67,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:9daab703f82916dfc778@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:TAK P3 readout (est.): A Study of Teduglutide in Chinese Adults Wit
@@ -84,7 +84,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ba6eb5f7e8d50cfe63@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:TAK P2 readout (est.): A Study on the Safety of TAK-279 and Whether
@@ -92,18 +92,35 @@ SUMMARY:TAK P2 readout (est.): A Study on the Safety of TAK-279 and Whether
  o Severely Active Crohn's Disease
 DESCRIPTION:A Study on the Safety of TAK-279 and Whether it Can Reduce Infl
  ammation in the Bowel of Participants With Moderately to Severely Active C
- rohn's Disease\nNCT06233461 | PHASE2 | RECRUITING | sponsor: Takeda\nPrima
- ry completion date (ESTIMATED)\; top-line results usually follow later.\nT
- icker TAK (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT06
- 233461\nScheduling/reference data from public records\; dates can move. No
- t investment\, legal or medical advice.
+ rohn's Disease\nNCT06233461 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Ta
+ keda\nPrimary completion date (ESTIMATED)\; top-line results usually follo
+ w later.\nTicker TAK (confidence 0.9)\nSource: https://clinicaltrials.gov/
+ study/NCT06233461\nScheduling/reference data from public records\; dates c
+ an move. Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
 URL:https://clinicaltrials.gov/study/NCT06233461
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:94c7268c1e00fd42d070@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:TAK P3 readout (est.): A Study of TAK-755 in Participants With Cong
+ enital Thrombotic Thrombocytopenic Purpura
+DESCRIPTION:A Study of TAK-755 in Participants With Congenital Thrombotic T
+ hrombocytopenic Purpura\nNCT04683003 | PHASE3 | ACTIVE_NOT_RECRUITING | sp
+ onsor: Takeda\nPrimary completion date (ESTIMATED)\; top-line results usua
+ lly follow later.\nTicker TAK (confidence 0.9)\nSource: https://clinicaltr
+ ials.gov/study/NCT04683003\nScheduling/reference data from public records\
+ ; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT04683003
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:d231270d89944eaf7f57@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:TAK APPROVAL: MIMRYLO
@@ -119,7 +136,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:1a55b1c8a3bad1fb3e36@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:TAK APPROVAL: ORZEYFUL
