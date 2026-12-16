@@ -9,8 +9,26 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:e8cf52ee86af1a370aa8@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:RYTM P3 readout (est.): A Trial of Setmelanotide in Patients With C
+ ongenital Hypothalamic Obesity (Sub-study of NCT05774756)
+DESCRIPTION:A Trial of Setmelanotide in Patients With Congenital Hypothalam
+ ic Obesity (Sub-study of NCT05774756)\nNCT06760546 | PHASE3 | RECRUITING |
+  sponsor: Rhythm Pharmaceuticals\, Inc.\nPrimary completion date (ESTIMATE
+ D)\; top-line results usually follow later.\nTicker RYTM (confidence 0.9)\
+ nSource: https://clinicaltrials.gov/study/NCT06760546\nScheduling/referenc
+ e data from public records\; dates can move. Not investment\, legal or med
+ ical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT06760546
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:3940127fc06bf184b2f3@biocat.ai
-DTSTAMP:20261209T175910Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:RYTM APPROVAL: IMCIVREE

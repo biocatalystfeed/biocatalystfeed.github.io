@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9e2ec8e40c40b33e01b9@biocat.ai
-DTSTAMP:20261209T175910Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:BHVN PDUFA (company-disclosed): PDUFA first quarter of 2027 - Bioha
@@ -24,5 +24,24 @@ TRANSP:TRANSPARENT
 URL:https://www.sec.gov/Archives/edgar/data/1935979/000193597926000083/bhvn
  -20261022.htm
 CATEGORIES:pdufa,company-disclosed
+END:VEVENT
+BEGIN:VEVENT
+UID:6c8350da561242214b8c@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:BHVN ADCOM (scheduled): AdCom 2027-02-08: Peripheral and Central Ne
+ rvous System Drugs Advisory Committee - NDA 210862
+DESCRIPTION:AdCom 2027-02-08: Peripheral and Central Nervous System Drugs A
+ dvisory Committee - NDA 210862\nConfidence: scheduled\nTicker BHVN (confid
+ ence 0.9)\nSource: https://www.federalregister.gov/documents/2026/12/15/20
+ 26-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-no
+ tice-of-meeting-establishment-of-a\nScheduling/reference data from public 
+ records\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.federalregister.gov/documents/2026/12/15/2026-25515/periphe
+ ral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-
+ establishment-of-a
+CATEGORIES:adcom,scheduled
 END:VEVENT
 END:VCALENDAR

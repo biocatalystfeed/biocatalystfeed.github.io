@@ -9,26 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:e60954abfbb724172f7b@biocat.ai
-DTSTAMP:20261209T175909Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:QNRX P2/P3 readout (est.): Open Label\, Safety and Efficacy Study o
- f QRX003 Lotion in Subjects With Netherton Syndrome
-DESCRIPTION:Open Label\, Safety and Efficacy Study of QRX003 Lotion in Subj
- ects With Netherton Syndrome\nNCT05789056 | PHASE2/PHASE3 | RECRUITING | s
- ponsor: Quoin Pharmaceuticals\nPrimary completion date (ESTIMATED)\; top-l
- ine results usually follow later.\nTicker QNRX (confidence 0.9)\nSource: h
- ttps://clinicaltrials.gov/study/NCT05789056\nScheduling/reference data fro
- m public records\; dates can move. Not investment\, legal or medical advic
- e.
-TRANSP:TRANSPARENT
-URL:https://clinicaltrials.gov/study/NCT05789056
-CATEGORIES:readout,ESTIMATED
-END:VEVENT
-BEGIN:VEVENT
 UID:7cb8baf4d94811d73085@biocat.ai
-DTSTAMP:20261209T175909Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:QNRX P2/P3 readout (est.): Phase 2/3 Clinical Study of QRX003 Lotio

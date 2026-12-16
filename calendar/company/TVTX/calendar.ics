@@ -9,8 +9,24 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:3f886ca72841f2fbe402@biocat.ai
+DTSTAMP:20261216T180401Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:TVTX P2 readout (est.): EPPIK
+DESCRIPTION:Study of Sparsentan Treatment in Pediatrics With Proteinuric Gl
+ omerular Diseases\nNCT05003986 | PHASE2 | RECRUITING | sponsor: Travere Th
+ erapeutics\, Inc.\nPrimary completion date (ESTIMATED)\; top-line results 
+ usually follow later.\nTicker TVTX (confidence 0.9)\nSource: https://clini
+ caltrials.gov/study/NCT05003986\nScheduling/reference data from public rec
+ ords\; dates can move. Not investment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT05003986
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
 UID:1d8e3b8961af5f8daa48@biocat.ai
-DTSTAMP:20261209T175910Z
+DTSTAMP:20261216T180401Z
 DTSTART;VALUE=DATE:20260413
 DTEND;VALUE=DATE:20260414
 SUMMARY:TVTX APPROVAL: FILSPARI
