@@ -1,3 +1,6 @@
+# Proposed GitHub Actions workflow. To enable daily refreshes, move this file to .github/workflows/hosted-snapshots.yml
+# (needs a token with the workflow scope). Until then the weekly BCF improve run refreshes data/hosted by running
+# scripts/hosted/snapshot.py.
 name: Hosted data snapshots
 
 # Daily compact JSON snapshots of FDA REMS and Health Canada SUR for the hosted MCP endpoint (see
