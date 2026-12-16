@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-16T06:24:02.512Z",
+  "generated_at": "2026-12-16T08:24:56.728Z",
   "event_date": "2026-12-16",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "401 from https://www.fda.gov/media/76860/download"
+      "status": "ok",
+      "fetched": 8,
+      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
     },
     {
       "id": "purple-book",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "fetched": 0,
-      "note": "fetch failed"
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
@@ -121,9 +121,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+      "status": "ok",
+      "fetched": 10,
+      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
     },
     {
       "id": "nih-news",
@@ -429,19 +429,19 @@
       "scout_source": "bcf-articles",
       "label": "BioCat explainer",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA17399/PIA17399~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA17399",
-        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Nothing Sleepy About These Hollows!",
-        "width": 640,
-        "height": 628,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/ZXSpectrum48k.jpg/960px-ZXSpectrum48k.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:ZXSpectrum48k.jpg",
+        "credit": "Bill Bertram",
+        "licence": "CC BY-SA 2.5",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+        "alt": "Sinclair 48K ZX Spectrum computer (1982)",
+        "width": 960,
+        "height": 705,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Nothing\""
+        "reason": "drug \"Sinclair\"",
+        "provider": "commons"
       }
     },
     {
@@ -581,6 +581,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 4d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "x:https://x.com/neuralink/status/2132920221686169985",
       "headline": "Neuralink shares a patient story of building with thoughts after spinal cord injury",
       "blurb": "The post describes one participant using a Neuralink implant to build with his thoughts; it links no paper, trial record or regulator notice, so no outcomes are verified. https://x.com/neuralink/status/2132920221686169985",
@@ -612,19 +627,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "sec-edgar:0000078003-26-000139",
-      "headline": "Pfizer Inc discloses a Regulation FD disclosure in an 8-K",
-      "blurb": "Pfizer Inc disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0000078003-26-000139.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/0000078003-26-000139-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "source_type": "news",
+      "source_name": "FDA press releases",
       "published_at": "2026-12-15",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
+      "significance": 76,
+      "significance_rationale": "fda-press 70; 1d old +6 = 76. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "fda-press"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
@@ -642,6 +657,21 @@
       "scout_source": "mhra"
     },
     {
+      "id": "sec-edgar:0000078003-26-000139",
+      "headline": "Pfizer Inc discloses a Regulation FD disclosure in an 8-K",
+      "blurb": "Pfizer Inc disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0000078003-26-000139.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000139/0000078003-26-000139-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-15",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
       "id": "x:https://x.com/BioPharmaDive/status/2132884364140728795",
       "headline": "Merck's next-gen immune drug 'underwhelms' in ulcerative colitis study",
       "blurb": "Tulisokibart succeeded in Phase 3 testing, but analysts questioned its effect size and its ability to compete with other inflammatory bowel disease medicines. https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/",
@@ -656,6 +686,37 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.biopharmadive.com/news/merck-tl1a-tulisokibart-ulcerative-colitis-atlas-study-results/877349/"
+    },
+    {
+      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
+      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
+      "blurb": "Cogent, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-11-24",
+      "significance": 98,
+      "significance_rationale": "fda-nme 90; priority-review +8; 22d old 0 = 98. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2132880212111040730",
+      "headline": "AI sleuths flag hundreds of suspect papers, including three by Nobel laureate David Baker",
+      "blurb": "STAT reports researchers used AI to spot data apparently generated by random number generators, and say they expect many more such findings in the coming weeks. https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "source_url": "https://x.com/statnews/status/2132880212111040730",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-15",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.23698v1",
@@ -704,19 +765,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "openfda-drugsfda:NDA221283:2026-11-24:ORIG:1",
-      "headline": "Cogent's Ekitna (bezuclastinib) wins FDA approval, a KIT inhibitor for adults with advanced GIST",
-      "blurb": "Cogent, application NDA 221283, approved 2026-11-24. Labeled for adults with advanced gastrointestinal stromal tumors (GIST) after prior imatinib, with sunitinib.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221283",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-11-24",
-      "significance": 98,
-      "significance_rationale": "fda-nme 90; priority-review +8; 22d old 0 = 98. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (fda approval).",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 6d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "ema"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.23914v1",
@@ -734,15 +795,15 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 6d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 6d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -763,37 +824,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://www.biospace.com/drug-development/bms-milvexian-suffers-stunning-stroke-failure-clouding-growth-picture"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 6d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2132316810678505872",
-      "headline": "New heart disease prevention guidance runs from infancy to old age",
-      "blurb": "Ten medical societies' updated guidelines call for preventing heart disease across the whole life course, starting before conception and childhood and continuing into old age. https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/",
-      "source_url": "https://x.com/statnews/status/2132316810678505872",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-14",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/10/new-cardiovascular-disease-prevention-guidelines-infancy-to-old-age/"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -1006,6 +1036,21 @@
       "scout_source": "openai-news"
     },
     {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-03",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 13d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
+    },
+    {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
       "headline": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "blurb": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more.",
@@ -1036,19 +1081,19 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "headline": "Advancing computer-use agents for healthcare teams",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
+      "headline": "FDA approves a new treatment for Early-Stage Breast Cancer in More Than 20",
+      "blurb": "The FDA today approved Wilserdly (giredestrant), used alone after surgery in adults with estrogen receptor–positive, HER2-negative breast cancer — the most common subtype.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years",
       "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-11-16",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 30d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "source_name": "FDA press releases",
+      "published_at": "2026-11-23",
+      "significance": 70,
+      "significance_rationale": "fda-press 70; 23d old 0 = 70. FDA press release. Topic tier 3 ×1 (breast cancer).",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openai-news"
+      "scout_source": "fda-press"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -1064,6 +1109,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
+    },
+    {
+      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "headline": "Advancing computer-use agents for healthcare teams",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "source_type": "news",
+      "source_name": "OpenAI News",
+      "published_at": "2026-11-16",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 30d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openai-news"
     },
     {
       "id": "medrxiv:10.64898/2026.12.09.26370055",
@@ -1154,51 +1214,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "sec-edgar:0001213900-26-127645",
-      "headline": "MoonLake Immunotherapeutics discloses a director or officer change in an 8-K",
-      "blurb": "MoonLake Immunotherapeutics disclosed a director or officer change. Accession 0001213900-26-127645.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026127645/0001213900-26-127645-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-08",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 8d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
-      "tier": 2,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA218299:2026-12-07:ORIG:1",
-      "headline": "FDA lists an approval for Selenium Sulfide",
-      "blurb": "Indication not yet published. Rising, application ANDA 218299, approved 2026-12-07.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218299",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-07",
-      "significance": 33,
-      "significance_rationale": "fda-anda 30; 9d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "sec-edgar:0001193125-26-488949",
-      "headline": "Ultragenyx Pharmaceutical Inc. discloses a director or officer change in an 8-K",
-      "blurb": "Ultragenyx Pharmaceutical Inc. disclosed a director or officer change. Accession 0001193125-26-488949.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/0001193125-26-488949-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-07",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 9d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
-      "tier": 2,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "scout_source": "sec-edgar-8k"
     }
   ]
 }
