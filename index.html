@@ -161,10 +161,8 @@ biocatalystfeed-mcp</code></pre>
   <p class="note center">Self-hosting is free. The hosted MCP endpoint is free for up to 200 tool calls per IP per day (resets at 00:00 UTC). Higher-limit hosted and Business plans are coming.</p>
 </div></section>
 
-<!-- Weekly email digest signup: FEATURE-FLAGGED OFF (hidden). Approved by Alexander 2026-12-16. Before un-hiding: email
-     provider account + verified biocat.ai sending domain, DIGEST_ENABLED=1 on the bcf-mcp worker, a real postal address
-     in every email (CAN-SPAM), and a PRIVACY.md update (the policy says no accounts; this collects email addresses). -->
-<section class="alt" id="digest" hidden data-feature="digest"><div class="wrap narrow">
+<!-- Weekly email digest signup: live since 2026-12-16 (Alexander approved turning it on). Double opt-in via the bcf-mcp worker. -->
+<section class="alt" id="digest" data-feature="digest"><div class="wrap narrow">
   <h2>Weekly digest</h2>
   <p>One email a week with public regulatory records: FDA advisory committee meetings, Class I drug recalls, REMS changes and Health Canada reviews, each linked to its source. Informational only, not medical or investment advice.</p>
   <form method="post" action="https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe" class="cta">
