@@ -112,6 +112,35 @@
       "blurb": "Biopharma Dive calls it the latest major setback for a field where several programs have already been slowed by serious safety concerns.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2132553679861633409",
+      "linkedUrl": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/",
+      "postedAt": "2026-12-14",
+      "headline": "Myeloma researchers grapple with a word that once felt unreachable: cure",
+      "blurb": "Experts have set the first official definition of a cure for multiple myeloma, and newer therapies are fueling hope for blood cancer patients.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2132922296285143321",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
+      "postedAt": "2026-12-15",
+      "headline": "Cancer blood screening tests: too good to be true?",
+      "blurb": "A Lifespan magazine article asks whether a simple blood draw can really screen for several cancers at once, in an era of whole-genome and whole-body testing.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2132920221686169985",
+      "linkedUrl": "https://x.com/neuralink/status/2132920221686169985",
+      "postedAt": "2026-12-15",
+      "headline": "Neuralink shares a patient story of building with thoughts after spinal cord injury",
+      "blurb": "The post describes one participant using a Neuralink implant to build with his thoughts; it links no paper, trial record or regulator notice, so no outcomes are verified.",
+      "kind": "other"
     }
   ]
 }
