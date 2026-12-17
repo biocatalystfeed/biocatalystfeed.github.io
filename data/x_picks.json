@@ -3,6 +3,57 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "broadinstitute",
+      "postUrl": "https://x.com/broadinstitute/status/2133213180105023787",
+      "linkedUrl": "https://www.broadinstitute.org/news/new-consortium-builds-next-generation-ai-models-virtual-tissues",
+      "postedAt": "2026-12-16",
+      "headline": "Broad Institute launches consortium to build AI models of virtual tissues",
+      "blurb": "Schmidt Center researchers are developing causal foundation models for spatial biology, aiming to help predict what drives disease.",
+      "kind": "model",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "broadinstitute",
+      "postUrl": "https://x.com/broadinstitute/status/2133309166324502648",
+      "linkedUrl": "https://www.broadinstitute.org/news/single-cell-multi-omic-method-reveals-how-brain-cells-change-age",
+      "postedAt": "2026-12-16",
+      "headline": "Single-cell, multi-omic method reveals how brain cells change with age",
+      "blurb": "The spatial technique qRIBOmap measures mRNAs and their translation into protein within the same cells, which could point to new disease mechanisms.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2133274373427793970",
+      "linkedUrl": "https://www.nature.com/articles/s42255-026-01676-9",
+      "postedAt": "2026-12-16",
+      "headline": "Feeding dendritic cell anti-cancer defences: omega-3 fats shield cells from ferroptosis",
+      "blurb": "A Nature Metabolism highlight reports that n-3, but not n-6, polyunsaturated fatty acids protect dendritic cells from ferroptosis in studies of anti-tumour immunity.",
+      "kind": "paper",
+      "blurbSource": "page-description",
+      "doi": "10.1038/s42255-026-01676-9"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2133298497503834242",
+      "linkedUrl": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+      "postedAt": "2026-12-16",
+      "headline": "Xenon bounces back with surprise win in depression study",
+      "blurb": "A drug program recently slowed by safety concerns beat investor expectations in a late-stage trial, easing some worries about its future.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "BioPharmaDive",
+      "postUrl": "https://x.com/BioPharmaDive/status/2133286149070205197",
+      "linkedUrl": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+      "postedAt": "2026-12-16",
+      "headline": "Alkermes reports new data for sleep drug in idiopathic hypersomnia",
+      "blurb": "Study results reinforced, for some analysts, that Alkermes leads a market described as a multibillion-dollar opportunity.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2132892148735332703",
       "linkedUrl": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/",
@@ -29,47 +80,6 @@
       "postedAt": "2026-12-15",
       "headline": "Merck's next-gen immune drug 'underwhelms' in ulcerative colitis study",
       "blurb": "Tulisokibart succeeded in Phase 3 testing, but analysts questioned its effect size and its ability to compete with other inflammatory bowel disease medicines.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2132503831145742726",
-      "linkedUrl": "https://www.nature.com/articles/s41564-026-02532-y",
-      "postedAt": "2026-12-14",
-      "headline": "Ageing-related gut microbial metabolites alter RNA splicing and chromatin accessibility in mouse brain",
-      "blurb": "A Nature Microbiology study mined human cohort data for metabolites that change with age, then tested four in mice, finding effects on brain gene regulation tied to ageing.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41564-026-02532-y"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2132536134961926170",
-      "linkedUrl": "https://www.biospace.com/fda/fda-approves-saols-kindosys-as-first-ever-treatment-for-ultrarare-mitochondrial-disease",
-      "postedAt": "2026-12-14",
-      "headline": "FDA approves Saol's Kindosys as first treatment for ultrarare mitochondrial disease",
-      "blurb": "BioSpace reports the sodium dichloroacetate approval came over a year after the agency's earlier rebuff and five months after meetings that outlined a path forward.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2132588691864567923",
-      "linkedUrl": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
-      "postedAt": "2026-12-14",
-      "headline": "Oruka hits 'home run' as psoriasis drug shows potential for once-yearly dosing",
-      "blurb": "New study results beat both analyst expectations and benchmarks tied to AbbVie's Skyrizi, according to Biopharma Dive's report on the data.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2132553351296651302",
-      "linkedUrl": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
-      "postedAt": "2026-12-14",
-      "headline": "Cabaletta halts testing of autoimmune cell therapy after patient death",
-      "blurb": "Biopharma Dive calls it the latest major setback for a field where several programs have already been slowed by serious safety concerns.",
       "kind": "other",
       "blurbSource": "page-description"
     },
