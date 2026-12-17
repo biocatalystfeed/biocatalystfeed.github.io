@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-17T10:25:28.632Z",
+  "generated_at": "2026-12-17T12:25:46.061Z",
   "event_date": "2026-12-17",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,16 +51,16 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "fetched": 0,
-      "note": "fetch failed"
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 400,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles, and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -365,7 +365,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s43587-026-01284-y"
+      "linked_url": "https://www.nature.com/articles/s43587-026-01284-y",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
+        "credit": "H.-P.Haack, Leipzig",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "width": 960,
+        "height": 1337,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT06730061:2026-12-17",
@@ -414,34 +429,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43183058",
-      "headline": "The Role of Nrf2 in Immunosenescence",
-      "blurb": "Immunosenescence, defined as the senescence-associated progressive decline in immune function, represents a fundamental feature of biological aging and underlies the increased susceptibility to age-related diseases. Published in Journal of leukocyte biology.",
-      "source_url": "https://doi.org/10.1093/jleuko/qiag154",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-14",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immunosenescence).",
+      "id": "x:https://x.com/JoinLifespan/status/2132863006623043829",
+      "headline": "How a 117-year-old bent the rules of aging",
+      "blurb": "This magazine piece profiles Maria Branyas Morera, who died in 2024 at 117, and what was found in her blood and saliva. https://lifespan.com/blogs/magazine/how-a-117-year-old-bent-the-rules-of-aging",
+      "source_url": "https://x.com/JoinLifespan/status/2132863006623043829",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-15",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Immunosenescence.jpg/960px-Immunosenescence.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Immunosenescence.jpg",
-        "credit": "Raquelbusto",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Immunosenescence is the gradual deterioration of the immune system due to the natural advance of age. There are several factors that contribute to this and, in the image, we can se",
-        "width": 960,
-        "height": 641,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Immunosenescence\"",
-        "provider": "commons"
-      }
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/how-a-117-year-old-bent-the-rules-of-aging"
     },
     {
       "id": "clinicaltrials-calendar:NCT06268886:2026-12-17",
@@ -459,19 +460,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:PPR:PPR1392410",
-      "headline": "Dissecting cellular remodeling and molecular responses in human immune aging with PRIMORA",
-      "blurb": "Single-cell atlases are a common reference for human immune aging, yet annotating new data directly, separating proportion shifts from continuous within-type changes, and linking gene.",
-      "source_url": "https://doi.org/10.64898/2026.12.10.773106",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-14",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immune aging).",
+      "id": "x:https://x.com/davidasinclair/status/2132922296285143321",
+      "headline": "Cancer blood screening tests: too good to be true?",
+      "blurb": "A Lifespan magazine article asks whether a simple blood draw can really screen for several cancers at once, in an era of whole-genome and whole-body testing. https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
+      "source_url": "https://x.com/davidasinclair/status/2132922296285143321",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-15",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (lifespan).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean"
     },
     {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
@@ -487,68 +489,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "europepmc:MED:43164093",
-      "headline": "Fermented foods, gut microbiota and inflammaging: a nutrient- and bioactive-based perspective on healthy ageing",
-      "blurb": "From ageing animal models, mixed-age adult populations and studies specifically involving older adults, examining reported microbiota, metabolite and immune outcomes for their potential relevance. Published in Food & function.",
-      "source_url": "https://doi.org/10.1039/d6fo04500f",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-10",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 7d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/JoinLifespan/status/2132863006623043829",
-      "headline": "How a 117-year-old bent the rules of aging",
-      "blurb": "This magazine piece profiles Maria Branyas Morera, who died in 2024 at 117, and what was found in her blood and saliva. https://lifespan.com/blogs/magazine/how-a-117-year-old-bent-the-rules-of-aging",
-      "source_url": "https://x.com/JoinLifespan/status/2132863006623043829",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-15",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/how-a-117-year-old-bent-the-rules-of-aging"
-    },
-    {
-      "id": "europepmc:MED:43161474",
-      "headline": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance",
-      "blurb": "Identify a cGAS-STING-MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS-STING may restore protective microglial function. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11362-1",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-09",
-      "significance": 69,
-      "significance_rationale": "paper-journal 66; 8d old +3 = 69. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/davidasinclair/status/2132922296285143321",
-      "headline": "Cancer blood screening tests: too good to be true?",
-      "blurb": "A Lifespan magazine article asks whether a simple blood draw can really screen for several cancers at once, in an era of whole-genome and whole-body testing. https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
-      "source_url": "https://x.com/davidasinclair/status/2132922296285143321",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-15",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (lifespan).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean"
     },
     {
       "id": "adcom:2026-25515:meeting",
@@ -628,6 +568,21 @@
       "linked_url": "https://x.com/neuralink/status/2133257973879480412"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 7d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "sec-edgar:0001193125-26-498652",
       "headline": "Xenon Pharmaceuticals Inc. discloses a Regulation FD disclosure in an 8-K",
       "blurb": "Xenon Pharmaceuticals Inc. disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0001193125-26-498652.",
@@ -641,6 +596,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 94,
+      "significance_rationale": "ema-opinion 84; conditional +4; 7d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/BioPharmaDive/status/2133286149070205197",
@@ -659,15 +629,15 @@
       "linked_url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 7d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance": 90,
+      "significance_rationale": "ema-opinion 84; 7d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -688,66 +658,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 7d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.26986v1",
-      "headline": "From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study",
-      "blurb": "Predicting drug metabolism from first principles remains a major challenge in pharmaceutical research, owing to the complex electronic structure of catalytic centers and their interplay. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.26986v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-16",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 90,
-      "significance_rationale": "ema-opinion 84; 7d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.27101v1",
-      "headline": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
-      "blurb": "An environment-aware charge assignment method, XP-ESP, is proposed to improve binding affinity ranking in congeneric series of small molecules binding to protein targets, which is. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.27101v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-16",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11464932",
@@ -795,6 +705,21 @@
       "scout_source": "nih-reporter"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.26986v1",
+      "headline": "From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study",
+      "blurb": "Predicting drug metabolism from first principles remains a major challenge in pharmaceutical research, owing to the complex electronic structure of catalytic centers and their interplay. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.26986v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-16",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "bcf-papers:MED:43164769",
       "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
       "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
@@ -808,6 +733,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "bcf-papers"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.27101v1",
+      "headline": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
+      "blurb": "An environment-aware charge assignment method, XP-ESP, is proposed to improve binding affinity ranking in congeneric series of small molecules binding to protein targets, which is. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.27101v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-16",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-crl:CRL_NDA220668_20261125.pdf",
@@ -1200,19 +1140,34 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "openfda-drugsfda:ANDA218432:2026-12-07:ORIG:1",
-      "headline": "Losartan Potassium And Hydrochlorothiazide receives FDA approval",
-      "blurb": "Indication not yet published. Msn, application ANDA 218432, approved 2026-12-07.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218432",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
+      "id": "sec-edgar:0001213900-26-127645",
+      "headline": "MoonLake Immunotherapeutics discloses a director or officer change in an 8-K",
+      "blurb": "MoonLake Immunotherapeutics disclosed a director or officer change. Accession 0001213900-26-127645.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026127645/0001213900-26-127645-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-08",
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 9d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
+      "tier": 2,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "sec-edgar:0001193125-26-488949",
+      "headline": "Ultragenyx Pharmaceutical Inc. discloses a director or officer change in an 8-K",
+      "blurb": "Ultragenyx Pharmaceutical Inc. disclosed a director or officer change. Accession 0001193125-26-488949.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/0001193125-26-488949-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
       "published_at": "2026-12-07",
-      "significance": 33,
-      "significance_rationale": "fda-anda 30; 10d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
+      "tier": 2,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "sec-edgar-8k"
     }
   ]
 }
