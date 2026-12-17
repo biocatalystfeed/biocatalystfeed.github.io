@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-17T04:25:27.560Z",
+  "generated_at": "2026-12-17T06:23:46.162Z",
   "event_date": "2026-12-17",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -44,9 +44,9 @@
     {
       "id": "ema",
       "enabled": true,
-      "status": "ok",
-      "fetched": 26,
-      "note": "EMA daily medicines JSON. Variation decisions are not used; European Commission decision dates on already-authorised medicines are ignored. Source: European Medicines Agency."
+      "status": "error",
+      "fetched": 0,
+      "note": "Expected double-quoted property name in JSON at position 3987368 (line 63426 column 11)"
     },
     {
       "id": "health-canada-noc",
@@ -60,7 +60,7 @@
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "note": "503 from https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2026-11-02+TO+2026-12-17%5D+AND+%28TITLE%3A%22phase+3%22+OR+TITLE%3A%22phase+III%22%29+AND+%28TITLE%3Atrial+OR+TITLE%3Astudy+OR+TITLE%3Arandomized+OR+TITLE%3Arandomised%29&format=json&resultType=core&pageSize=15&sort=P_PDATE_D+desc"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -100,9 +100,9 @@
     {
       "id": "bcf-ai-discovery",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "status": "ok",
+      "fetched": 6,
+      "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
       "id": "nih-reporter",
@@ -491,6 +491,21 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "source_type": "regulator",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 53d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "federal-register-adcom"
+    },
+    {
       "id": "x:https://x.com/EricTopol/status/2133211294023254115",
       "headline": "CRISPR was meant to transform medicine. What's holding it back?",
       "blurb": "Nature reports that researchers expect a new era of gene-editing therapies, while several hurdles still stand in the way of scaling the approach. https://www.nature.com/articles/d41586-026-04036-5",
@@ -507,19 +522,19 @@
       "linked_url": "https://www.nature.com/articles/d41586-026-04036-5"
     },
     {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
       "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 53d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 3d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/neuralink/status/2133257973879480412",
@@ -536,21 +551,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://x.com/neuralink/status/2133257973879480412"
-    },
-    {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 3d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
     },
     {
       "id": "sec-edgar:0001193125-26-498652",
@@ -615,19 +615,19 @@
       "linked_url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 7d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.26986v1",
+      "headline": "From Enzyme Modeling to Fault-Tolerant Quantum Computing: A Case Study",
+      "blurb": "Predicting drug metabolism from first principles remains a major challenge in pharmaceutical research, owing to the complex electronic structure of catalytic centers and their interplay. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.26986v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-16",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11464932",
@@ -645,19 +645,19 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 94,
-      "significance_rationale": "ema-opinion 84; conditional +4; 7d old +6 = 94. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.27101v1",
+      "headline": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
+      "blurb": "An environment-aware charge assignment method, XP-ESP, is proposed to improve binding affinity ranking in congeneric series of small molecules binding to protein targets, which is. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.27101v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-16",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11663639",
@@ -673,21 +673,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "nih-reporter"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 90,
-      "significance_rationale": "ema-opinion 84; 7d old +6 = 90. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -808,6 +793,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+      "headline": "New medical device regulations to strengthen patient safety laid before Parliament",
+      "blurb": "Patients will benefit from stronger safety requirements and better information about medical devices under new regulations laid before Parliament today (14 December).",
+      "source_url": "https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-14",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 3d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -975,19 +975,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "biorxiv:10.64898/2026.09.15.751932",
-      "headline": "Unifying molecular and reaction representations via bond-electron pretraining with LARK",
-      "blurb": "Molecular foundation models typically learn from static structures or ground-state quantum properties that miss transition-state bond lability, whereas reaction encoders require paired equations unavailable when. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.15.751932",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-11",
-      "significance": 56,
-      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 2,
+      "id": "bcf-ai:hydrogen-1.0",
+      "headline": "Hydrogen-1.0 model release from Deep Principle",
+      "blurb": "This card points at the MIT-licensed BF16 weights; quantized variants are published separately. AI model release. Not a peer-reviewed experimental finding.",
+      "source_url": "https://blog.deepprinciple.com/introducing-hydrogen-1.0/",
+      "source_type": "model",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-11-06",
+      "significance": 62,
+      "significance_rationale": "ai-model 62; 41d old 0 = 62. Curated AI model-release card from the BioCatalystFeed AI discovery endpoint. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "biorxiv"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "medrxiv:10.64898/2026.12.10.26370199",
@@ -1005,6 +1005,36 @@
       "scout_source": "medrxiv"
     },
     {
+      "id": "biorxiv:10.64898/2026.09.15.751932",
+      "headline": "Unifying molecular and reaction representations via bond-electron pretraining with LARK",
+      "blurb": "Molecular foundation models typically learn from static structures or ground-state quantum properties that miss transition-state bond lability, whereas reaction encoders require paired equations unavailable when. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.09.15.751932",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-11",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA218803:2026-12-08:ORIG:1",
+      "headline": "Valganciclovir Hydrochloride receives FDA approval",
+      "blurb": "Indication not yet published. Epic Pharma Llc, application ANDA 218803, approved 2026-12-08.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218803",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-08",
+      "significance": 33,
+      "significance_rationale": "fda-anda 30; 9d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
       "id": "biorxiv:10.64898/2026.12.03.771194",
       "headline": "Reliance on an Individuals Longitudinal Data Relative to Population Data",
       "blurb": "As well as possible extensions of the approaches taken. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1018,6 +1048,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA218432:2026-12-07:ORIG:1",
+      "headline": "Losartan Potassium And Hydrochlorothiazide receives FDA approval",
+      "blurb": "Indication not yet published. Msn, application ANDA 218432, approved 2026-12-07.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218432",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-07",
+      "significance": 33,
+      "significance_rationale": "fda-anda 30; 10d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "sec-edgar:0001213900-26-127645",
