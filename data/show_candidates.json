@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T06:28:30.263Z",
+  "generated_at": "2026-12-17T13:41:09.152Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -346,6 +346,25 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+      "url": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
+      "published": "2026-12-17T09:00:00.000Z",
+      "score": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 1,
+      "matched": [
+        "brain",
+        "drug",
+        "medicine",
+        "memory"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
       "show": "Latent Space",
       "tier": "B",
       "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
@@ -465,6 +484,23 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+      "url": "https://www.youtube.com/watch?v=mdYvVIWqg_8",
+      "published": "2026-12-17T08:00:09.000Z",
+      "score": 0.65,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.65,
+      "matched": [
+        "brain",
+        "business"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-17T13:41:09.152Z"
     },
     {
       "show": "Modern Wisdom",
@@ -771,6 +807,144 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump’s Last-Minute Veto of Epstein Bill Sparks Bipartisan Outrage",
+      "url": "https://www.youtube.com/watch?v=-cGpfgGCdvM",
+      "published": "2026-12-17T13:00:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Lutnick to Face Grilling Over Nvidia Chips Smuggled Into China",
+      "url": "https://www.youtube.com/watch?v=4dzZv6m_qTI",
+      "published": "2026-12-17T12:37:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Headlines | December 17, 2026",
+      "url": "https://www.youtube.com/shorts/2u4BHSVFgk0",
+      "published": "2026-12-17T12:20:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Prince Surprises Bryant Gumbel On His Last Day at TODAY",
+      "url": "https://www.youtube.com/shorts/sbgcUzZzo2M",
+      "published": "2026-12-17T11:00:03.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "1983: Cabbage Patch Kids Craze Takes Over Holiday Season",
+      "url": "https://www.youtube.com/watch?v=Yd3PB6iPmb0",
+      "published": "2026-12-17T10:00:14.000Z",
+      "score": 0,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0,
+      "matched": [
+        "stock"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "breakfast of champions",
+      "url": "https://www.youtube.com/shorts/w4y5CEN4gNE",
+      "published": "2026-12-16T23:54:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pat Sajak Addresses Rumors He’s Joining TODAY",
+      "url": "https://www.youtube.com/watch?v=TTc-WDZS7ds",
+      "published": "2026-12-16T23:30:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Johnny Depp Tell-All Docuseries to Release on Netflix in 2027",
+      "url": "https://www.youtube.com/watch?v=-b0HJBSbAks",
+      "published": "2026-12-16T22:00:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Philanthropist MacKenzie Scott Gifts $1 Billion to Feeding America",
+      "url": "https://www.youtube.com/watch?v=xOVkWGnxYFg",
+      "published": "2026-12-16T22:00:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-17T13:41:09.152Z"
     },
     {
       "show": "Today",
@@ -3129,170 +3303,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-09T11:54:21.531Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Her Mom Died 5 Weeks Ago, But She Left Behind an Advent Calendar Full of Memories",
-      "url": "https://www.youtube.com/shorts/k8W11o7tWlQ",
-      "published": "2026-12-09T00:00:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-09T11:54:21.531Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Tom Blyth and Bradley Whitford Meet-Cute",
-      "url": "https://www.youtube.com/shorts/ApvuG7VuSY0",
-      "published": "2026-12-08T22:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-09T11:54:21.531Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Kate Flannery Shares The Toughest Stunt She Did On 'The Office'",
-      "url": "https://www.youtube.com/shorts/k1O3QsfLRt0",
-      "published": "2026-12-08T20:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-09T11:54:21.531Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "COULD $5 CHANGE YOUR LIFE?",
-      "url": "https://www.youtube.com/shorts/NBbZhhkQXrs",
-      "published": "2026-12-08T19:45:03.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-09T11:54:21.531Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2593 - Dave Stewart",
-      "url": "https://www.youtube.com/watch?v=bS7CtHGEGjc",
-      "published": "2026-12-08T18:00:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Tina Fey and Rachel Dratch Talk NBC 100, Friendship, More",
-      "url": "https://www.youtube.com/watch?v=mPZcURpJv1A",
-      "published": "2026-12-08T17:05:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Artemis III is Assembled",
-      "url": "https://www.youtube.com/shorts/dchR5SVxtBw",
-      "published": "2026-12-08T16:30:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Smucker’s Celebrates 100 Years of NBC",
-      "url": "https://www.youtube.com/watch?v=2MGkyRTN2Xg",
-      "published": "2026-12-08T16:23:33.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Get a Look at GE Vernova’s Innovators Play Land",
-      "url": "https://www.youtube.com/watch?v=2FZT5fBPxRc",
-      "published": "2026-12-08T16:00:25.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
-    },
-    {
-      "show": "Latent Space",
-      "tier": "B",
-      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-      "url": "https://latent.space/p/apify",
-      "published": "2026-12-08T16:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Bradley Whitford, Tom Blyth on ‘A Few Good Men’ Broadway Show",
-      "url": "https://www.youtube.com/watch?v=My2xApVecvI",
-      "published": "2026-12-08T15:03:40.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-08T18:58:22.609Z"
     }
   ]
 }
