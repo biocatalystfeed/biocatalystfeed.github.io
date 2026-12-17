@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clinicaltrials.gov https://www.ebi.ac.uk https://api.biocatalystfeed.com https://*.workers.dev; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clinicaltrials.gov https://www.ebi.ac.uk https://api.biocatalystfeed.com https://*.workers.dev; base-uri 'self'; form-action https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BioCatalystFeed: source-available biotech catalyst and research tracker</title>
@@ -28,7 +28,7 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="brand" href="#"><img class="logo" src="/assets/brand/logo-mark.svg" alt="" width="22" height="22">BioCatalystFeed</a>
-  <nav><a href="#demo">Demo</a><a href="/calendar/">Readout calendar</a><a href="/headlines/">Headlines</a><a href="#tracks">Sources</a><a href="#quickstart">Quickstart</a><a href="#pricing">Pricing</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a><a href="https://discord.gg/xPWSA6GzG2" target="_blank" rel="noopener">Discord</a></nav>
+  <nav><a href="#demo">Demo</a><a href="/calendar/">Readout calendar</a><a href="/headlines/">Headlines</a><a href="#digest">Digest</a><a href="#tracks">Sources</a><a href="#quickstart">Quickstart</a><a href="#pricing">Pricing</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a><a href="https://discord.gg/xPWSA6GzG2" target="_blank" rel="noopener">Discord</a></nav>
 </div></header>
 
 <main>
@@ -42,6 +42,22 @@
     <code class="install" id="install">pip install biocatalystfeed</code>
     <a class="btn" href="#quickstart">Get started</a>
     <a class="btn ghost" href="mailto:contact@biocat.ai?subject=BioCatalystFeed%20waitlist&body=Please%20add%20me%20to%20the%20hosted%2FBusiness%20waitlist.">Join the waitlist</a>
+  </div>
+</div></section>
+
+<!-- Weekly email digest signup: live since 2026-12-16 (Alexander approved turning it on). Double opt-in via the bcf-mcp worker. -->
+<section class="digest" id="digest" data-feature="digest"><div class="wrap">
+  <div class="digest-copy">
+    <h2>Weekly digest</h2>
+    <p>One email a week with public regulatory records: FDA advisory committee meetings, Class I drug recalls, REMS changes and Health Canada reviews, each linked to its source. Informational only, not medical or investment advice.</p>
+  </div>
+  <div class="digest-signup">
+    <form method="post" action="https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe" class="cta">
+      <input id="digest-email" class="digest-email" name="email" aria-label="Email address" type="email" required autocomplete="email" placeholder="you@example.com">
+      <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+    <p class="note">We send a confirmation link first. Every email has a one-click unsubscribe link. We store only your address and subscription status.</p>
   </div>
 </div></section>
 
@@ -159,18 +175,6 @@ biocatalystfeed-mcp</code></pre>
     <div class="card price"><h3>Business</h3><p class="amt">Coming soon</p><p>Team seats, higher limits and support.</p><a class="btn ghost" href="mailto:contact@biocat.ai?subject=Business%20waitlist">Join waitlist</a></div>
   </div>
   <p class="note center">Self-hosting is free. The hosted MCP endpoint is free for up to 200 tool calls per IP per day (resets at 00:00 UTC). Higher-limit hosted and Business plans are coming.</p>
-</div></section>
-
-<!-- Weekly email digest signup: live since 2026-12-16 (Alexander approved turning it on). Double opt-in via the bcf-mcp worker. -->
-<section class="alt" id="digest" data-feature="digest"><div class="wrap narrow">
-  <h2>Weekly digest</h2>
-  <p>One email a week with public regulatory records: FDA advisory committee meetings, Class I drug recalls, REMS changes and Health Canada reviews, each linked to its source. Informational only, not medical or investment advice.</p>
-  <form method="post" action="https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe" class="cta">
-    <input id="digest-email" name="email" aria-label="Email address" type="email" required autocomplete="email" placeholder="you@example.com" style="padding:10px 12px;border:1px solid #cbd5e1;border-radius:8px;min-width:240px">
-    <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
-    <button class="btn" type="submit">Subscribe</button>
-  </form>
-  <p class="note">We send a confirmation link first. Every email has a one-click unsubscribe link. We store only your address and subscription status.</p>
 </div></section>
 
 <section class="community" id="community"><div class="wrap">
