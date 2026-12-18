@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:25:08.738Z",
+  "generated_at": "2026-12-18T05:49:38.301Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "error",
-      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -435,6 +435,36 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno",
+      "published": "2026-12-17T02:22:56.000Z",
+      "score": 0.776,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.776,
+      "matched": [
+        "brain",
+        "gene therapy",
+        "crispr",
+        "fda",
+        "alphafold",
+        "antibody",
+        "drug",
+        "disease",
+        "medicine",
+        "patient",
+        "cancer",
+        "immune",
+        "alzheimer",
+        "dementia",
+        "parkinson"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-18T05:49:38.301Z"
+    },
+    {
       "show": "Huberman Lab",
       "tier": "A",
       "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
@@ -624,6 +654,23 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents",
+      "published": "2026-12-17T14:07:52.000Z",
+      "score": 0.456,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.456,
+      "matched": [
+        "brain",
+        "memory"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T05:49:38.301Z"
     },
     {
       "show": "Latent Space",
@@ -826,6 +873,52 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Monica Barbaro Talks ‘Artificial,’ Taking Cast on Tour of Hometown",
+      "url": "https://www.youtube.com/watch?v=bu4SzAiVJRw",
+      "published": "2026-12-18T00:15:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T05:49:38.301Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Strategies to Take the Stress Out of the Holiday Season",
+      "url": "https://www.youtube.com/watch?v=_n42qsTFAek",
+      "published": "2026-12-17T23:15:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T05:49:38.301Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "the harry potter trio being just like their characters",
+      "url": "https://www.youtube.com/shorts/KCmQW76-r6g",
+      "published": "2026-12-17T23:00:53.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T05:49:38.301Z"
     },
     {
       "show": "Today",
@@ -3222,86 +3315,6 @@
       "title": "Nick Cannon on Co-Parenting With 6 Women: ‘I Champion Them’",
       "url": "https://www.youtube.com/watch?v=5vZ5fsBIsAc",
       "published": "2026-12-10T15:45:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Tostito’s to Give Away Super Bowl Tickets for Life to 1 Lucky Fan",
-      "url": "https://www.youtube.com/watch?v=iQfOXwqSTS8",
-      "published": "2026-12-10T15:30:36.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jamie Foxx Builds Olympic Boxing Team in ’Fight for ‘84’ Trailer",
-      "url": "https://www.youtube.com/watch?v=_4IrZKDGA94",
-      "published": "2026-12-10T14:30:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Fake Vintage Jewelry Sales on the Rise, NBC Investigation Finds",
-      "url": "https://www.youtube.com/watch?v=IwWqaHXnpUE",
-      "published": "2026-12-10T14:17:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nick Cannon on his Relationship With his 12 Kids: ‘They’re the Parents’",
-      "url": "https://www.youtube.com/shorts/JMonEKFKeMs",
-      "published": "2026-12-10T14:15:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Princess Diana’s ‘Revenge Dress’ Sells for Record $7.2 Million",
-      "url": "https://www.youtube.com/watch?v=WymJShtQ2w4",
-      "published": "2026-12-10T14:00:39.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
