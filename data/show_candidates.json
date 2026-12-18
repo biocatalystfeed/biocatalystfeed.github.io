@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T13:15:01.611Z",
+  "generated_at": "2026-12-18T22:22:03.193Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -97,7 +97,7 @@
     {
       "show": "Modern Wisdom",
       "tier": "B",
-      "title": "How To Turn Your Pain Into Greatness - Sylvester Stallone - #1190",
+      "title": "“I Spent 80 Years at War With Myself” - Sylvester Stallone - #1190",
       "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB5822089400.mp3",
       "published": "2026-12-17T06:00:00.000Z",
       "score": 1,
@@ -873,6 +873,259 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Why the Holiday Season is the Perfect Time to Practice Gratitude",
+      "url": "https://www.youtube.com/watch?v=xCfmwXHbslE",
+      "published": "2026-12-18T21:00:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Macy’s Helps Transform the TODAY Plaza Into Winter Wonderland",
+      "url": "https://www.youtube.com/watch?v=OBJDJ96OW_Q",
+      "published": "2026-12-18T19:00:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hoda Kotb Shares Inside Look at ‘Sing Your Heart Out’ Special",
+      "url": "https://www.youtube.com/watch?v=Hd8i7spoPgE",
+      "published": "2026-12-18T19:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Social Media Star Jack Edwards on the New Chapter in His Life",
+      "url": "https://www.youtube.com/watch?v=jZ0mSGttp-4",
+      "published": "2026-12-18T19:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Airport Employees Help Young Girl Reunite With Lost Stuffy",
+      "url": "https://www.youtube.com/shorts/reAnkvuTb74",
+      "published": "2026-12-18T19:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Steve Kornacki Previews Detroit Lions-Minnesota Vikings Game",
+      "url": "https://www.youtube.com/watch?v=j1QYNcAW0HA",
+      "published": "2026-12-18T18:00:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2599 - Lucy Biggers",
+      "url": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
+      "published": "2026-12-18T18:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The Do’s and Don’ts of Healthy Hair for Men and Women",
+      "url": "https://www.youtube.com/watch?v=Siyr1iQ5Mwc",
+      "published": "2026-12-18T18:00:01.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "hair loss",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "why does this willem dafoe shot feel so long?",
+      "url": "https://www.youtube.com/shorts/hUUT7xz6B6w",
+      "published": "2026-12-18T17:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Final Weekend of Holiday Shopping: Where to Find Deals",
+      "url": "https://www.youtube.com/watch?v=3LoJ8Bil6KA",
+      "published": "2026-12-18T16:03:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "3rd Hour of TODAY Hosts Look Back on the Fun They Had in 2026",
+      "url": "https://www.youtube.com/watch?v=4n8pYI5LB2U",
+      "published": "2026-12-18T16:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hoda Kotb Shares Inside Look at ‘Sing Your Heart Out’ Special",
+      "url": "https://www.youtube.com/shorts/WEtxvwW4UyE",
+      "published": "2026-12-18T16:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Shines Light on Merriest Main Street in New Orleans",
+      "url": "https://www.youtube.com/watch?v=GurET0yaqcs",
+      "published": "2026-12-18T15:30:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
+      "url": "https://www.youtube.com/watch?v=Z1cFw9Ggbms",
+      "published": "2026-12-18T15:00:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Shines Light on Merriest Main Street in New Orleans",
+      "url": "https://www.youtube.com/shorts/wpe0T5DJHeA",
+      "published": "2026-12-18T15:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY in 2026: Look Back at All the Fun We Had",
+      "url": "https://www.youtube.com/watch?v=9uwN0mxI3J0",
+      "published": "2026-12-18T14:41:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T22:22:03.193Z"
     },
     {
       "show": "Today",
@@ -3076,254 +3329,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Scrutiny Into Embattled Nvidia CEO Jensen Huang Intensifies",
-      "url": "https://www.youtube.com/watch?v=HcA6XCZmeI8",
-      "published": "2026-12-11T13:35:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Luigi Mangione Moved After Allegedly Trying to Smuggle USB Drive",
-      "url": "https://www.youtube.com/watch?v=H0I2qgY3L64",
-      "published": "2026-12-11T13:35:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "The Party Planning Committee Back Together For NBC100",
-      "url": "https://www.youtube.com/shorts/ctKwgDreGBA",
-      "published": "2026-12-11T13:30:27.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "NBC 100: Meet Our Singing Pages",
-      "url": "https://www.youtube.com/shorts/BF6j8Ab2J9s",
-      "published": "2026-12-10T22:02:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "what’s worth it and what’s not",
-      "url": "https://www.youtube.com/shorts/soPqRZp6-qc",
-      "published": "2026-12-10T21:39:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nick Cannon Shares the Jingle That Helps Him Remember All His 12 Kids’ Names",
-      "url": "https://www.youtube.com/shorts/IYZURIeIWAM",
-      "published": "2026-12-10T21:01:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Teddy Swims Performs ‘Perfect Man’ Live on TODAY",
-      "url": "https://www.youtube.com/shorts/MD7KEAwPvhs",
-      "published": "2026-12-10T19:01:46.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nick Cannon on Facing 'Broken Home' Criticism",
-      "url": "https://www.youtube.com/shorts/yqWHUxKsSUc",
-      "published": "2026-12-10T18:01:46.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Bring Holiday Cheer Home With These Matching Pajama Sets",
-      "url": "https://www.youtube.com/watch?v=4Ds4P6LDBjw",
-      "published": "2026-12-10T18:00:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
-      "url": "https://www.youtube.com/watch?v=3SgEFvDzIxs",
-      "published": "2026-12-10T18:00:02.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "AJ AND FURY FOUGHT FOR A ROLEX?!",
-      "url": "https://www.youtube.com/shorts/oGv_Taypfro",
-      "published": "2026-12-10T17:00:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Are ‘Food Comas’ a Real Response to Eating an Indulgent Meal?",
-      "url": "https://www.youtube.com/watch?v=Uc4xXsaL5Pw",
-      "published": "2026-12-10T17:00:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nick Cannon Opens Up About Co-Parenting His 12 Children",
-      "url": "https://www.youtube.com/watch?v=hngcfY0ohAA",
-      "published": "2026-12-10T16:30:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See Which TODAY Staff Made Variety’s List of the Top NBC Stars",
-      "url": "https://www.youtube.com/watch?v=C4nKDXdSWrQ",
-      "published": "2026-12-10T16:00:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "New Breast Cancer Studies Offer Ways to Avoid Harsh Treatments",
-      "url": "https://www.youtube.com/watch?v=kpY0DGnMd78",
-      "published": "2026-12-10T16:00:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "cancer",
-        "drug",
-        "medical",
-        "patient",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nick Cannon on Co-Parenting With 6 Women: ‘I Champion Them’",
-      "url": "https://www.youtube.com/watch?v=5vZ5fsBIsAc",
-      "published": "2026-12-10T15:45:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-10T23:25:25.268Z"
     }
   ]
 }
