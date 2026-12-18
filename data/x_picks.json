@@ -220,6 +220,36 @@
       "blurb": "STAT says the therapy, Glemway, is the first approved obesity drug aimed at the amylin hormone and is set to launch in January.",
       "kind": "approval",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "embl",
+      "postUrl": "https://x.com/embl/status/2133855593148403717",
+      "linkedUrl": "https://www.embl.org/news/science-technology/from-follower-to-leader-cellular-bioengineering-helps-researchers-crack-symmetry-breaking/",
+      "postedAt": "2026-12-18",
+      "headline": "From follower to leader: cellular bioengineering helps researchers crack symmetry-breaking",
+      "blurb": "A three-pronged investigation shows that the cell membrane and its associated proteins play a much more active role in controlling cell shape and polarity than previously known.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "_BrightFocus",
+      "postUrl": "https://x.com/_BrightFocus/status/2133716878883262862",
+      "linkedUrl": "https://www.brightfocus.org/grant/mapping-the-innate-immune-landscape-of-the-human-optic-nerve-head-in-glaucoma",
+      "postedAt": "2026-12-18",
+      "headline": "The immune landscape of the human optic nerve head",
+      "blurb": "A BrightFocus-funded project examines resident myeloid cells in the optic nerve head and how they change in glaucoma, aiming to clarify vision loss.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "endpts",
+      "postUrl": "https://x.com/endpts/status/2133629274464944579",
+      "linkedUrl": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
+      "postedAt": "2026-12-17",
+      "headline": "In vivo CAR-Ts from Umoja and Legend fight cancer from the inside out",
+      "blurb": "Umoja Biopharma and Legend Biotech shared early data at ASH on engineered viruses designed to generate CAR-T cells inside the body.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
