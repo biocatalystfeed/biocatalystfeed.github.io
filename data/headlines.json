@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-18T08:25:08.156Z",
+  "generated_at": "2026-12-18T10:27:16.647Z",
   "event_date": "2026-12-18",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 439,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles, and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
+      "status": "error",
+      "fetched": 0,
+      "note": "503 from https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=FIRST_PDATE%3A%5B2026-11-03+TO+2026-12-18%5D+AND+%28TITLE%3A%22phase+3%22+OR+TITLE%3A%22phase+III%22%29+AND+%28TITLE%3Atrial+OR+TITLE%3Astudy+OR+TITLE%3Arandomized+OR+TITLE%3Arandomised%29&format=json&resultType=core&pageSize=15&sort=P_PDATE_D+desc"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -93,9 +93,9 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "ok",
-      "fetched": 9,
-      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
+      "status": "error",
+      "fetched": 0,
+      "note": "502 from https://biocatalystfeed-api.biocatalystfeed.workers.dev/papers?q=FIRST_PDATE%3A%5B2026-11-27%20TO%202026-12-18%5D%20AND%20(TITLE%3A%22protein%20language%22%20OR%20TITLE%3A%22machine%20learning%22%20OR%20TITLE%3ACRISPR%20OR%20TITLE%3A%22single-cell%22)"
     },
     {
       "id": "bcf-ai-discovery",
@@ -399,6 +399,21 @@
       "linked_url": "https://www.nature.com/articles/s41586-026-11443-1"
     },
     {
+      "id": "mhra:https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+      "headline": "Eat, drink and be wary: stay safe this festive season",
+      "blurb": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.",
+      "source_url": "https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-18",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
+    },
+    {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
       "headline": "Phase 3 Confirm study in Alzheimer's disease reaches primary completion Dec 31",
       "blurb": "Eisai is testing confirm in alzheimer's disease.",
@@ -429,21 +444,6 @@
       }
     },
     {
-      "id": "europepmc:MED:43199586",
-      "headline": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
-      "blurb": "Gene expression is regulated at both the transcriptional and translational levels to fine-tune protein production and modulate cellular states. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11434-2",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-16",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 2d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "x:https://x.com/EricTopol/status/2133222905186328667",
       "headline": "DNA methylation links aging to Alzheimer's neuropathology in the human prefrontal cortex",
       "blurb": "Researchers built a lifespan DNA methylation atlas of the human prefrontal cortex through a Chinese multi-omics project and examined how methylation connects aging with Alzheimer's pathology. https://www.nature.com/articles/s43587-026-01284-y",
@@ -458,52 +458,6 @@
       "topic_weight": 2.8,
       "scout_source": "x",
       "linked_url": "https://www.nature.com/articles/s43587-026-01284-y"
-    },
-    {
-      "id": "europepmc:MED:43183058",
-      "headline": "The Role of Nrf2 in Immunosenescence",
-      "blurb": "Immunosenescence, defined as the senescence-associated progressive decline in immune function, represents a fundamental feature of biological aging and underlies the increased susceptibility to age-related diseases. Published in Journal of leukocyte biology.",
-      "source_url": "https://doi.org/10.1093/jleuko/qiag154",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-14",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 4d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immunosenescence).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/JoinLifespan/status/2133238649588220389",
-      "headline": "Can you really learn your biological age from a wearable?",
-      "blurb": "A Lifespan magazine writer looks at whether the biological age a WHOOP band reports, seven years younger in this case, deserves trust. https://lifespan.com/blogs/magazine/can-you-really-learn-your-biological-age-from-a-wearable",
-      "source_url": "https://x.com/JoinLifespan/status/2133238649588220389",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-16",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (biological age).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/can-you-really-learn-your-biological-age-from-a-wearable"
-    },
-    {
-      "id": "europepmc:MED:43161474",
-      "headline": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance",
-      "blurb": "Identify a cGAS-STING-MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS-STING may restore protective microglial function. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11362-1",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-09",
-      "significance": 69,
-      "significance_rationale": "paper-journal 66; 9d old +3 = 69. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT05653453:2026-12-25",
@@ -521,19 +475,20 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43161479",
-      "headline": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
-      "blurb": "Identify age-associated DC dysfunction as a modifiable barrier to mRNA vaccination and provide a mechanistic proof of concept for temporally coordinated improvement of antigen-presenting cell. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11131-0",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-09",
-      "significance": 69,
-      "significance_rationale": "paper-journal 66; 9d old +3 = 69. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (vaccination in aged).",
+      "id": "x:https://x.com/JoinLifespan/status/2133238649588220389",
+      "headline": "Can you really learn your biological age from a wearable?",
+      "blurb": "A Lifespan magazine writer looks at whether the biological age a WHOOP band reports, seven years younger in this case, deserves trust. https://lifespan.com/blogs/magazine/can-you-really-learn-your-biological-age-from-a-wearable",
+      "source_url": "https://x.com/JoinLifespan/status/2133238649588220389",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-16",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (biological age).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/can-you-really-learn-your-biological-age-from-a-wearable"
     },
     {
       "id": "clinicaltrials-calendar:NCT06740630:2026-12-25",
@@ -581,6 +536,21 @@
       "scout_source": "orange-book"
     },
     {
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA posts an approval before the brand name",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 4d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
       "id": "sec-edgar:0001193125-26-501509",
       "headline": "Eledon Pharmaceuticals, Inc. discloses termination of a material agreement in an 8-K",
       "blurb": "Eledon Pharmaceuticals, Inc. disclosed termination of a material agreement and other events. Accession 0001193125-26-501509.",
@@ -612,19 +582,19 @@
       "linked_url": "https://www.anthropic.com/conjectures"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA posts an approval before the brand name",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 4d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2133563222154461336",
@@ -643,19 +613,19 @@
       "linked_url": "https://www.nature.com/articles/d41586-026-04074-z"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.28687v1",
-      "headline": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
-      "blurb": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.28687v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-17",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/NIH/status/2133579128427135083",
@@ -674,10 +644,10 @@
       "linked_url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29214v1",
-      "headline": "Logical Distillation of Transformer Encoders",
-      "blurb": "An algorithm that distills transformer encoders into logical formulas. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.29214v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.28687v1",
+      "headline": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+      "blurb": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.28687v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-17",
@@ -705,10 +675,10 @@
       "linked_url": "https://www.nih.gov/news-events/nih-research-matters/tissue-regeneration-help-healing"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29218v1",
-      "headline": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
-      "blurb": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.29218v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29214v1",
+      "headline": "Logical Distillation of Transformer Encoders",
+      "blurb": "An algorithm that distills transformer encoders into logical formulas. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.29214v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-17",
@@ -718,66 +688,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 17d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 17d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -795,6 +705,36 @@
       "scout_source": "ema"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29218v1",
+      "headline": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "blurb": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.29218v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-17",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 17d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
       "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
@@ -804,6 +744,36 @@
       "published_at": "2026-12-07",
       "significance": 85,
       "significance_rationale": "fda-crl 82; 11d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-crl"
+    },
+    {
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 17d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
+      "id": "openfda-crl:CRL_NDA220668_20261125.pdf",
+      "headline": "FDA sends Zydus Therapeutics, Inc. a complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220668, letter date Nov 25.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220668_20261125.pdf",
+      "source_type": "regulator",
+      "source_name": "FDA complete response letters (openFDA)",
+      "published_at": "2026-11-25",
+      "significance": 82,
+      "significance_rationale": "fda-crl 82; 23d old 0 = 82. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -823,21 +793,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
-    },
-    {
-      "id": "openfda-crl:CRL_NDA220668_20261125.pdf",
-      "headline": "FDA sends Zydus Therapeutics, Inc. a complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220668, letter date Nov 25.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220668_20261125.pdf",
-      "source_type": "regulator",
-      "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-11-25",
-      "significance": 82,
-      "significance_rationale": "fda-crl 82; 23d old 0 = 82. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-crl"
     },
     {
       "id": "nih-reporter:11388995",
@@ -870,19 +825,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
+      "id": "medrxiv:10.64898/2026.11.18.26368437",
+      "headline": "Brain Cell-Type-Specific X-Chromosome Gene Regulation Reveals Sex-Biased Candidate Genes in Neurodegeneration",
+      "blurb": "Suggest escape from X chromosome inactivation contributes to sex differences in brain gene expression relevant to neurodegeneration. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368437",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-10",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 8d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-14",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 4d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (neurodegeneration).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/treprostinil-atybry-approved-to-treat-pulmonary-hypertension-associated-with-interstitial-lung-disease",
@@ -898,66 +853,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
-    },
-    {
-      "id": "bcf-papers:MED:43154409",
-      "headline": "Recombinase polymerase amplification coupled with CRISPR/Cas12a enables rapid visual detection",
-      "blurb": "Published 2026-12-08 in Microb Pathog (MED 43154409).",
-      "source_url": "https://doi.org/10.1016/j.micpath.2026.108960",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-08",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 10d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "mhra:https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
-      "headline": "New medical device regulations to strengthen patient safety laid before Parliament",
-      "blurb": "Patients will benefit from stronger safety requirements and better information about medical devices under new regulations laid before Parliament today (14 December).",
-      "source_url": "https://www.gov.uk/government/news/new-medical-device-regulations-to-strengthen-patient-safety-laid-before-parliament",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-14",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 4d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
-      "id": "bcf-papers:MED:43193071",
-      "headline": "Multi-omics and CRISPR-Cas9 reveal metabolic adaptation strategies for extreme high-glucose tolerance in Clavispora lusitaniae",
-      "blurb": "Published 2026-12-05 in Food Res Int (MED 43193071).",
-      "source_url": "https://doi.org/10.1016/j.foodres.2026.121376",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-05",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 13d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.18.26368437",
-      "headline": "Brain Cell-Type-Specific X-Chromosome Gene Regulation Reveals Sex-Biased Candidate Genes in Neurodegeneration",
-      "blurb": "Suggest escape from X chromosome inactivation contributes to sex differences in brain gene expression relevant to neurodegeneration. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368437",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-14",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 4d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (neurodegeneration).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
     },
     {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -1200,19 +1095,19 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "openfda-drugsfda:ANDA218803:2026-12-08:ORIG:1",
-      "headline": "Valganciclovir Hydrochloride receives FDA approval",
-      "blurb": "Indication not yet published. Epic Pharma Llc, application ANDA 218803, approved 2026-12-08.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218803",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
+      "id": "sec-edgar:0001213900-26-127645",
+      "headline": "MoonLake Immunotherapeutics discloses a director or officer change in an 8-K",
+      "blurb": "MoonLake Immunotherapeutics disclosed a director or officer change. Accession 0001213900-26-127645.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026127645/0001213900-26-127645-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
       "published_at": "2026-12-08",
-      "significance": 33,
-      "significance_rationale": "fda-anda 30; 10d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 4 ×0.7 (officer change).",
+      "tier": 2,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "scout_source": "sec-edgar-8k"
     }
   ]
 }
