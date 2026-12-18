@@ -4,16 +4,6 @@
   "picks": [
     {
       "handle": "broadinstitute",
-      "postUrl": "https://x.com/broadinstitute/status/2133213180105023787",
-      "linkedUrl": "https://www.broadinstitute.org/news/new-consortium-builds-next-generation-ai-models-virtual-tissues",
-      "postedAt": "2026-12-16",
-      "headline": "Broad Institute launches consortium to build AI models of virtual tissues",
-      "blurb": "Schmidt Center researchers are developing causal foundation models for spatial biology, aiming to help predict what drives disease.",
-      "kind": "model",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "broadinstitute",
       "postUrl": "https://x.com/broadinstitute/status/2133309166324502648",
       "linkedUrl": "https://www.broadinstitute.org/news/single-cell-multi-omic-method-reveals-how-brain-cells-change-age",
       "postedAt": "2026-12-16",
@@ -39,76 +29,6 @@
       "postedAt": "2026-12-16",
       "headline": "Alkermes reports new data for sleep drug in idiopathic hypersomnia",
       "blurb": "Study results reinforced, for some analysts, that Alkermes leads a market described as a multibillion-dollar opportunity.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2133222905186328667",
-      "linkedUrl": "https://www.nature.com/articles/s43587-026-01284-y",
-      "postedAt": "2026-12-16",
-      "headline": "DNA methylation links aging to Alzheimer's neuropathology in the human prefrontal cortex",
-      "blurb": "Researchers built a lifespan DNA methylation atlas of the human prefrontal cortex through a Chinese multi-omics project and examined how methylation connects aging with Alzheimer's pathology.",
-      "kind": "paper",
-      "blurbSource": "page-description",
-      "doi": "10.1038/s43587-026-01284-y"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2133211294023254115",
-      "linkedUrl": "https://www.nature.com/articles/d41586-026-04036-5",
-      "postedAt": "2026-12-16",
-      "headline": "CRISPR was meant to transform medicine. What's holding it back?",
-      "blurb": "Nature reports that researchers expect a new era of gene-editing therapies, while several hurdles still stand in the way of scaling the approach.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2133238649588220389",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/can-you-really-learn-your-biological-age-from-a-wearable",
-      "postedAt": "2026-12-16",
-      "headline": "Can you really learn your biological age from a wearable?",
-      "blurb": "A Lifespan magazine writer looks at whether the biological age a WHOOP band reports, seven years younger in this case, deserves trust.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2133247408683278833",
-      "linkedUrl": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
-      "postedAt": "2026-12-16",
-      "headline": "Researchers lay bare AI's limitations in biology at an international machine learning conference",
-      "blurb": "STAT reports that researchers at a machine-learning conference showed how AI models struggle to understand biology and biological data.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2133257973879480412",
-      "linkedUrl": "https://x.com/neuralink/status/2133257973879480412",
-      "postedAt": "2026-12-16",
-      "headline": "Neuralink points to a LIFE feature on its third participant, who has ALS",
-      "blurb": "The post describes a magazine feature on a participant living with ALS and his family; it links no paper, trial record or regulator notice, so no outcomes are verified.",
-      "kind": "other"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2133245767695393222",
-      "linkedUrl": "https://www.biospace.com/fda/fda-rejects-praxis-epilepsy-drug-as-analysts-eye-larger-essential-tremor-opportunity",
-      "postedAt": "2026-12-16",
-      "headline": "FDA rejects Praxis' epilepsy drug as analysts eye larger essential tremor opportunity",
-      "blurb": "BioSpace says the agency's complete response letter cited study design and analysis issues, and analysts are looking ahead to a January decision on another Praxis candidate.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2133253319783051775",
-      "linkedUrl": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy",
-      "postedAt": "2026-12-16",
-      "headline": "Kyverna's CAR T gets quick FDA review, sparking hope for autoimmune cell therapy",
-      "blurb": "After a year of trial deaths reported by other developers, the FDA is now reviewing Kyverna's CAR T therapy for stiff person syndrome, BioSpace reports.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -170,16 +90,6 @@
       "headline": "Bryan Johnson says deep-sleep brain waste-clearing waves weaken after age 60",
       "blurb": "The post compares sleep-related fluid waves in young adults and people over 60; it did not link a paper, trial record or regulator notice, so nothing is verified.",
       "kind": "other"
-    },
-    {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2133207167616381078",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/cahoots-tau-teams-rna-binding-protein-reins-transcripts",
-      "postedAt": "2026-12-16",
-      "headline": "In cahoots: Tau teams up with RNA-binding protein, reins in transcripts",
-      "blurb": "Alzforum describes a preprint in which pathogenic mutant tau binds mRNA in human neurons with the help of hnRNPA2B1, altering splicing and RNA levels.",
-      "kind": "other",
-      "blurbSource": "page-description"
     },
     {
       "handle": "alzforum",
@@ -248,6 +158,37 @@
       "postedAt": "2026-12-17",
       "headline": "In vivo CAR-Ts from Umoja and Legend fight cancer from the inside out",
       "blurb": "Umoja Biopharma and Legend Biotech shared early data at ASH on engineered viruses designed to generate CAR-T cells inside the body.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2133999210835878127",
+      "linkedUrl": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
+      "postedAt": "2026-12-18",
+      "headline": "FDA proposes rule to speed up clinical trials, names participants in pilot program",
+      "blurb": "The agency outlined the proposal on Friday and listed nine companies taking part in a related pilot aimed at shorter development timelines.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2133941154949603675",
+      "linkedUrl": "https://www.science.org/doi/10.1126/science.aeh8575",
+      "postedAt": "2026-12-18",
+      "headline": "Protecting patient privacy in clinical foundation models",
+      "blurb": "The Science piece reviews technical and legal strategies that can help limit unintended leakage of personal data from such models.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/science.aeh8575"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2133947894189179344",
+      "linkedUrl": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
+      "postedAt": "2026-12-18",
+      "headline": "Zealand suspends long-acting GIP trial for 'strategic reasons'",
+      "blurb": "A federal database shows the company paused a Phase 1 study of ZP6590, a GIP agonist meant to be paired with other peptides.",
       "kind": "other",
       "blurbSource": "page-description"
     }
