@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-18T20:23:23.979Z",
+  "generated_at": "2026-12-18T22:15:32.988Z",
   "event_date": "2026-12-18",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 260,
-      "note": "openFDA drugsfda applications with an approval dated 20260909 to 20261218, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (15 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 258,
+      "note": "openFDA drugsfda applications with an approval dated 20260909 to 20261218, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (14 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -122,7 +122,7 @@
       "id": "fda-press",
       "enabled": true,
       "status": "ok",
-      "fetched": 10,
+      "fetched": 11,
       "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
     },
     {
@@ -504,19 +504,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
-      "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; in 0d +6 = 76. FDA press release. Topic tier 3 ×1.",
+      "id": "clinicaltrials-calendar:NCT05653453:2026-12-25",
+      "headline": "Phase 3 Tumor study in locally advanced pancreatic cancer reaches primary completion Dec 25",
+      "blurb": "Jiangsu Healthy is testing tumor in locally advanced pancreatic cancer.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05653453",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-25",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "fda-press"
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
@@ -534,10 +534,10 @@
       "scout_source": "mhra"
     },
     {
-      "id": "clinicaltrials-calendar:NCT05653453:2026-12-25",
-      "headline": "Phase 3 Tumor study in locally advanced pancreatic cancer reaches primary completion Dec 25",
-      "blurb": "Jiangsu Healthy is testing tumor in locally advanced pancreatic cancer.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05653453",
+      "id": "clinicaltrials-calendar:NCT06740630:2026-12-25",
+      "headline": "Phase 3 chickenpox vaccine study reaches primary completion Dec 25",
+      "blurb": "GlaxoSmithKline is testing the immune response and safety of an investigational chickenpox vaccine when given to healthy.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06740630",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
       "published_at": "2026-12-25",
@@ -547,6 +547,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
+      "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-18",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; in 0d +6 = 76. FDA press release. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
     },
     {
       "id": "adcom:2026-25515:meeting",
@@ -564,19 +579,34 @@
       "scout_source": "federal-register-adcom"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06740630:2026-12-25",
-      "headline": "Phase 3 chickenpox vaccine study reaches primary completion Dec 25",
-      "blurb": "GlaxoSmithKline is testing the immune response and safety of an investigational chickenpox vaccine when given to healthy.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06740630",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-25",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-18",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; in 0d +6 = 76. FDA press release. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "fda-press"
+    },
+    {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 2d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2133941154949603675",
@@ -595,19 +625,19 @@
       "linked_url": "https://www.science.org/doi/10.1126/science.aeh8575"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 2d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "id": "bcf-papers:MED:43204782",
+      "headline": "Erratum: Machine learning models of noninvasive tests",
+      "blurb": "Published 2026-12-18 in Hepatol Commun (MED 43204782).",
+      "source_url": "https://doi.org/10.1097/hc9.0000000000001113",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-18",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; in 0d +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "bcf-papers"
     },
     {
       "id": "x:https://x.com/_BrightFocus/status/2133716878883262862",
@@ -626,19 +656,19 @@
       "linked_url": "https://www.brightfocus.org/grant/mapping-the-innate-immune-landscape-of-the-human-optic-nerve-head-in-glaucoma"
     },
     {
-      "id": "bcf-papers:MED:43204782",
-      "headline": "Erratum: Machine learning models of noninvasive tests",
-      "blurb": "Published 2026-12-18 in Hepatol Commun (MED 43204782).",
-      "source_url": "https://doi.org/10.1097/hc9.0000000000001113",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-18",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; in 0d +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA posts an approval before the brand name",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 4d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-papers"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/biospace/status/2133947894189179344",
@@ -657,19 +687,19 @@
       "linked_url": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA posts an approval before the brand name",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 4d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/embl/status/2133855593148403717",
@@ -688,15 +718,15 @@
       "linked_url": "https://www.embl.org/news/science-technology/from-follower-to-leader-cellular-bioengineering-helps-researchers-crack-symmetry-breaking/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -719,21 +749,6 @@
       "linked_url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 8d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
       "headline": "Praxis Precision Medicines receives an FDA complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
@@ -747,21 +762,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "purple-book:761488:new:2026-11-13",
-      "headline": "Purple Book lists a new license for Klygefa",
-      "blurb": "The Purple Book records a new biologics license for Klygefa (gefurulimab-gaks). BLA 761488, date Nov 13, Alexion Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761488",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-11-13",
-      "significance": 88,
-      "significance_rationale": "purple-351a 88; 35d old 0 = 88. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "purple-book"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -944,52 +944,6 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "sec-edgar:0001193125-26-501509",
-      "headline": "Eledon Pharmaceuticals, Inc. discloses termination of a material agreement in an 8-K",
-      "blurb": "Eledon Pharmaceuticals, Inc. disclosed termination of a material agreement and other events. Accession 0001193125-26-501509.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/0001193125-26-501509-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-17",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
-      "blurb": "FDA today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-03",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 15d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
-      "id": "x:https://x.com/AnthropicAI/status/2133613460378243115",
-      "headline": "Anthropic introduces Claude Conjectures, an open catalog of biology ideas",
-      "blurb": "The company shares a catalog of candidate biology ideas that its scientists found with Claude, along with up to $100 million in grants for testing them. https://www.anthropic.com/conjectures",
-      "source_url": "https://x.com/AnthropicAI/status/2133613460378243115",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-17",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.anthropic.com/conjectures"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -1078,6 +1032,37 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
+    },
+    {
+      "id": "sec-edgar:0001193125-26-501509",
+      "headline": "Eledon Pharmaceuticals, Inc. discloses termination of a material agreement in an 8-K",
+      "blurb": "Eledon Pharmaceuticals, Inc. disclosed termination of a material agreement and other events. Accession 0001193125-26-501509.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/0001193125-26-501509-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-17",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "x:https://x.com/AnthropicAI/status/2133613460378243115",
+      "headline": "Anthropic introduces Claude Conjectures, an open catalog of biology ideas",
+      "blurb": "The company shares a catalog of candidate biology ideas that its scientists found with Claude, along with up to $100 million in grants for testing them. https://www.anthropic.com/conjectures",
+      "source_url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-17",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.anthropic.com/conjectures"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.28687v1",
@@ -1198,6 +1183,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA212943:2026-12-15:ORIG:2",
+      "headline": "FDA approves Tofacitinib Citrate for adults with: Moderately to severely active",
+      "blurb": "The FDA record is for adults with: Moderately to severely active rheumatoid arthritis (RA), who have had an inadequate response or, with biologic. Ajanta Pharma Ltd, application ANDA 212943, approved 2026-12-15.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212943",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-15",
+      "significance": 36,
+      "significance_rationale": "fda-anda 30; 3d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "biorxiv:10.64898/2026.12.11.773280",
