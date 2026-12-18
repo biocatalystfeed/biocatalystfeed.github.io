@@ -43,25 +43,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2132922296285143321",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
-      "postedAt": "2026-12-15",
-      "headline": "Cancer blood screening tests: too good to be true?",
-      "blurb": "A Lifespan magazine article asks whether a simple blood draw can really screen for several cancers at once, in an era of whole-genome and whole-body testing.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2132920221686169985",
-      "linkedUrl": "https://x.com/neuralink/status/2132920221686169985",
-      "postedAt": "2026-12-15",
-      "headline": "Neuralink shares a patient story of building with thoughts after spinal cord injury",
-      "blurb": "The post describes one participant using a Neuralink implant to build with his thoughts; it links no paper, trial record or regulator notice, so no outcomes are verified.",
-      "kind": "other"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2133222905186328667",
       "linkedUrl": "https://www.nature.com/articles/s43587-026-01284-y",
@@ -189,6 +170,56 @@
       "headline": "Bryan Johnson says deep-sleep brain waste-clearing waves weaken after age 60",
       "blurb": "The post compares sleep-related fluid waves in young adults and people over 60; it did not link a paper, trial record or regulator notice, so nothing is verified.",
       "kind": "other"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2133207167616381078",
+      "linkedUrl": "https://www.alzforum.org/news/research-news/cahoots-tau-teams-rna-binding-protein-reins-transcripts",
+      "postedAt": "2026-12-16",
+      "headline": "In cahoots: Tau teams up with RNA-binding protein, reins in transcripts",
+      "blurb": "Alzforum describes a preprint in which pathogenic mutant tau binds mRNA in human neurons with the help of hnRNPA2B1, altering splicing and RNA levels.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2133483330876178498",
+      "linkedUrl": "https://www.alzforum.org/news/research-news/inflammatory-signaling-muddles-microglial-amyloid-clearance",
+      "postedAt": "2026-12-17",
+      "headline": "Inflammatory signaling muddles microglial amyloid clearance",
+      "blurb": "Alzforum covers a Nature mouse study in which cGAS-STING inflammatory signaling rises with age and coincides with weaker microglial uptake of amyloid.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "NIH",
+      "postUrl": "https://x.com/NIH/status/2133579128427135083",
+      "linkedUrl": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
+      "postedAt": "2026-12-17",
+      "headline": "Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture",
+      "blurb": "An NIH-funded consortium mapped mouse brain networks in unusually fine detail.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "NIH",
+      "postUrl": "https://x.com/NIH/status/2133628804052463643",
+      "linkedUrl": "https://www.nih.gov/news-events/nih-research-matters/tissue-regeneration-help-healing",
+      "postedAt": "2026-12-17",
+      "headline": "Tissue regeneration to help healing",
+      "blurb": "An NIH feature looks at regenerative medicine research on how the body replaces cells that no longer work well.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2133691760630984818",
+      "linkedUrl": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
+      "postedAt": "2026-12-17",
+      "headline": "FDA approves next-generation weight loss treatment from Novo Nordisk",
+      "blurb": "STAT says the therapy, Glemway, is the first approved obesity drug aimed at the amylin hormone and is set to launch in January.",
+      "kind": "approval",
+      "blurbSource": "page-description"
     }
   ]
 }
