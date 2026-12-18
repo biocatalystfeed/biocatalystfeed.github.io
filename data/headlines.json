@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-18T00:25:14.159Z",
+  "generated_at": "2026-12-18T02:23:43.638Z",
   "event_date": "2026-12-18",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -59,7 +59,7 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 441,
+      "fetched": 439,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles, and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
     },
     {
@@ -491,37 +491,6 @@
       "linked_url": "https://lifespan.com/blogs/magazine/can-you-really-learn-your-biological-age-from-a-wearable"
     },
     {
-      "id": "europepmc:PPR:PPR1392410",
-      "headline": "Dissecting cellular remodeling and molecular responses in human immune aging with PRIMORA",
-      "blurb": "Single-cell atlases are a common reference for human immune aging, yet annotating new data directly, separating proportion shifts from continuous within-type changes, and linking gene.",
-      "source_url": "https://doi.org/10.64898/2026.12.10.773106",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-14",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 4d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immune aging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/davidasinclair/status/2132922296285143321",
-      "headline": "Cancer blood screening tests: too good to be true?",
-      "blurb": "A Lifespan magazine article asks whether a simple blood draw can really screen for several cancers at once, in an era of whole-genome and whole-body testing. https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean",
-      "source_url": "https://x.com/davidasinclair/status/2132922296285143321",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-15",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 3d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (lifespan).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/cancer-dna-blood-tests-what-do-they-mean"
-    },
-    {
       "id": "europepmc:MED:43161474",
       "headline": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance",
       "blurb": "Identify a cGAS-STING-MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS-STING may restore protective microglial function. Published in Nature.",
@@ -552,19 +521,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
-      "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 52d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "id": "europepmc:MED:43161479",
+      "headline": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+      "blurb": "Identify age-associated DC dysfunction as a modifiable barrier to mRNA vaccination and provide a mechanistic proof of concept for temporally coordinated improvement of antigen-presenting cell. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11131-0",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-09",
+      "significance": 69,
+      "significance_rationale": "paper-journal 66; 9d old +3 = 69. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (vaccination in aged).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT06740630:2026-12-25",
@@ -580,6 +549,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "source_type": "regulator",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 52d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "federal-register-adcom"
     },
     {
       "id": "orange-book:209569:2026-12-20",
@@ -613,19 +597,19 @@
       "linked_url": "https://www.anthropic.com/conjectures"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA posts an approval before the brand name",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 4d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.27676v1",
+      "headline": "Scalable and universal biomolecular inverse folding with ComplexMPNN",
+      "blurb": "Inverse folding uses a target biomolecular structure to design sequences that can fold into it. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.27676v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-17",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2133563222154461336",
@@ -644,6 +628,37 @@
       "linked_url": "https://www.nature.com/articles/d41586-026-04074-z"
     },
     {
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA posts an approval before the brand name",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 4d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "x:https://x.com/NIH/status/2133579128427135083",
+      "headline": "Expansive blueprint of neuronal circuitry reveals hidden rules of brain architecture",
+      "blurb": "An NIH-funded consortium mapped mouse brain networks in unusually fine detail. https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
+      "source_url": "https://x.com/NIH/status/2133579128427135083",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-17",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+    },
+    {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
       "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
       "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
@@ -659,10 +674,10 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/bryan_johnson/status/2133585826974187528",
-      "headline": "Bryan Johnson says deep-sleep brain waste-clearing waves weaken after age 60",
-      "blurb": "The post compares sleep-related fluid waves in young adults and people over 60; it did not link a paper, trial record or regulator notice, so nothing is verified. https://x.com/bryan_johnson/status/2133585826974187528",
-      "source_url": "https://x.com/bryan_johnson/status/2133585826974187528",
+      "id": "x:https://x.com/NIH/status/2133628804052463643",
+      "headline": "Tissue regeneration to help healing",
+      "blurb": "An NIH feature looks at regenerative medicine research on how the body replaces cells that no longer work well. https://www.nih.gov/news-events/nih-research-matters/tissue-regeneration-help-healing",
+      "source_url": "https://x.com/NIH/status/2133628804052463643",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-17",
@@ -672,7 +687,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://x.com/bryan_johnson/status/2133585826974187528"
+      "linked_url": "https://www.nih.gov/news-events/nih-research-matters/tissue-regeneration-help-healing"
     },
     {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
@@ -1183,21 +1198,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.27101v1",
-      "headline": "Environment-Aware Partial Charges for Relative Binding Free Energy Calculations",
-      "blurb": "An environment-aware charge assignment method, XP-ESP, is proposed to improve binding affinity ranking in congeneric series of small molecules binding to protein targets, which is. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.27101v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-16",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-drugsfda:ANDA218803:2026-12-08:ORIG:1",
