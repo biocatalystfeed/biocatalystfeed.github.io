@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-19T02:24:07.936Z",
+  "generated_at": "2026-12-19T04:24:35.230Z",
   "event_date": "2026-12-19",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 5,
+      "fetched": 1,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -115,8 +115,8 @@
       "id": "sec-edgar-8k",
       "enabled": true,
       "status": "ok",
-      "fetched": 27,
-      "note": "SEC EDGAR daily index Form 8-K rows for 97 tickers already listed in calendar/calendar.json. 6 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
+      "fetched": 31,
+      "note": "SEC EDGAR daily index Form 8-K rows for 97 tickers already listed in calendar/calendar.json. 5 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
     },
     {
       "id": "fda-press",
@@ -366,19 +366,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
+        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA02355",
+        "credit": "NASA/JPL/MSSS",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
+        "width": 435,
+        "height": 640,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Confirm\""
       }
     },
     {
@@ -475,6 +475,21 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "source_type": "regulator",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 51d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "federal-register-adcom"
+    },
+    {
       "id": "mhra:https://www.gov.uk/government/news/eat-drink-and-be-wary-stay-safe-this-festive-season",
       "headline": "Eat, drink and be wary: stay safe this festive season",
       "blurb": "The Medicines and Healthcare products Regulatory Agency (MHRA) shares festive food and drink safety advice for people who take medicines or use medical devices.",
@@ -490,19 +505,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
       "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 51d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 1d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
+      "scout_source": "orange-book"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
@@ -535,19 +550,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 1d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "id": "sec-edgar:0001193125-26-503338",
+      "headline": "Kodiak Sciences Inc. discloses other events in an 8-K",
+      "blurb": "Kodiak Sciences Inc. disclosed other events and financial statements and exhibits. Accession 0001193125-26-503338.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/0001193125-26-503338-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-18",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
@@ -1005,21 +1020,6 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "sec-edgar:0001193125-26-501509",
-      "headline": "Eledon Pharmaceuticals, Inc. discloses termination of a material agreement in an 8-K",
-      "blurb": "Eledon Pharmaceuticals, Inc. disclosed termination of a material agreement and other events. Accession 0001193125-26-501509.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501509/0001193125-26-501509-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-17",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 2d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
       "id": "medrxiv:10.1101/2025.09.03.25335009",
       "headline": "Causal Machine Learning for Radiation Risk Estimation: A Proof-of-Principle Application to Mortality",
       "blurb": "Modern flexible causal machine learning (CML), such as Causal Forest Double/Debiased Machine Learning (CF-DML), aims to estimate causal effects without reliance on a prespecified parametric. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1108,51 +1108,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.28687v1",
-      "headline": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
-      "blurb": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.28687v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-17",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA212943:2026-12-15:ORIG:2",
-      "headline": "FDA approves Tofacitinib Citrate for adults with: Moderately to severely active",
-      "blurb": "The FDA record is for adults with: Moderately to severely active rheumatoid arthritis (RA), who have had an inadequate response or, with biologic. Ajanta Pharma Ltd, application ANDA 212943, approved 2026-12-15.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212943",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-15",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 4d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29214v1",
-      "headline": "Logical Distillation of Transformer Encoders",
-      "blurb": "An algorithm that distills transformer encoders into logical formulas. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.29214v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-17",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "sec-edgar:0001193125-26-494471",
