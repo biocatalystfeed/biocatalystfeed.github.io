@@ -42,16 +42,6 @@
       "kind": "other"
     },
     {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2133483330876178498",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/inflammatory-signaling-muddles-microglial-amyloid-clearance",
-      "postedAt": "2026-12-17",
-      "headline": "Inflammatory signaling muddles microglial amyloid clearance",
-      "blurb": "Alzforum covers a Nature mouse study in which cGAS-STING inflammatory signaling rises with age and coincides with weaker microglial uptake of amyloid.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "NIH",
       "postUrl": "https://x.com/NIH/status/2133579128427135083",
       "linkedUrl": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture",
@@ -128,6 +118,48 @@
       "postedAt": "2026-12-17",
       "headline": "How your brain's reward circuits drive your choices",
       "blurb": "In a Huberman Lab Essentials episode, neuroscientist Robert Malenka explains how dopamine and serotonin circuits shape motivation, addiction and social connection.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2134218671820030059",
+      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
+      "postedAt": "2026-12-19",
+      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+      "blurb": "Researchers describe a radiofluorinated PET tracer, and an interim phase I/II analysis found its signals correlated with tissue markers of senescence in cancer patients.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1016/j.cell.2026.11.032"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2133941154949603675",
+      "linkedUrl": "https://www.science.org/doi/10.1126/science.aeh8575",
+      "postedAt": "2026-12-18",
+      "headline": "Protecting patient privacy in clinical foundation models",
+      "blurb": "A Science perspective says technical and legal strategies can help limit unintended leakage of personal data from models trained on clinical records.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1126/science.aeh8575"
+    },
+    {
+      "handle": "embl",
+      "postUrl": "https://x.com/embl/status/2133855593148403717",
+      "linkedUrl": "https://www.embl.org/news/science-technology/from-follower-to-leader-cellular-bioengineering-helps-researchers-crack-symmetry-breaking/",
+      "postedAt": "2026-12-18",
+      "headline": "From follower to leader: cellular bioengineering helps researchers crack symmetry-breaking",
+      "blurb": "EMBL researchers combined lab, cell and computational experiments and found the membrane and its proteins play a more active role in cell shape and polarity than thought.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2133575198947332534",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/a-drug-slashed-lp-a-by-78-why-didnt-it-prevent-heart-attacks",
+      "postedAt": "2026-12-17",
+      "headline": "A drug slashed Lp(a) by 78%. Why didn't it prevent heart attacks?",
+      "blurb": "The article examines the phase III Lp(a) HORIZON trial, which tested whether pelacarsen could prevent heart attacks, strokes and other cardiovascular events.",
       "kind": "other",
       "blurbSource": "page-description"
     }
