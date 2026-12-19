@@ -13,16 +13,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2133522459681001882",
-      "linkedUrl": "https://www.nature.com/articles/s41586-026-11443-1",
-      "postedAt": "2026-12-17",
-      "headline": "O-acetyl-ADP-ribose suppresses fatty acid oxidation via ACADM inhibition",
-      "blurb": "The Nature paper examines how a metabolite produced by NAD+-dependent sirtuin enzymes affects fatty acid oxidation through the enzyme ACADM.",
-      "kind": "paper",
-      "blurbSource": "abstract"
-    },
-    {
       "handle": "AnthropicAI",
       "postUrl": "https://x.com/AnthropicAI/status/2133613460378243115",
       "linkedUrl": "https://www.anthropic.com/conjectures",
@@ -30,16 +20,6 @@
       "headline": "Anthropic introduces Claude Conjectures, an open catalog of biology ideas",
       "blurb": "The company shares a catalog of candidate biology ideas that its scientists found with Claude, along with up to $100 million in grants for testing them.",
       "kind": "model",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2133575198947332534",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/a-drug-slashed-lp-a-by-78-why-didnt-it-prevent-heart-attacks",
-      "postedAt": "2026-12-17",
-      "headline": "A drug slashed Lp(a) by 78%. Why didn't it prevent heart attacks?",
-      "blurb": "The magazine reviews results of the Lp(a) HORIZON phase III trial, which tested whether pelacarsen could prevent cardiovascular events.",
-      "kind": "other",
       "blurbSource": "page-description"
     },
     {
@@ -102,26 +82,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "embl",
-      "postUrl": "https://x.com/embl/status/2133855593148403717",
-      "linkedUrl": "https://www.embl.org/news/science-technology/from-follower-to-leader-cellular-bioengineering-helps-researchers-crack-symmetry-breaking/",
-      "postedAt": "2026-12-18",
-      "headline": "From follower to leader: cellular bioengineering helps researchers crack symmetry-breaking",
-      "blurb": "A three-pronged investigation shows that the cell membrane and its associated proteins play a much more active role in controlling cell shape and polarity than previously known.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "_BrightFocus",
-      "postUrl": "https://x.com/_BrightFocus/status/2133716878883262862",
-      "linkedUrl": "https://www.brightfocus.org/grant/mapping-the-innate-immune-landscape-of-the-human-optic-nerve-head-in-glaucoma",
-      "postedAt": "2026-12-18",
-      "headline": "The immune landscape of the human optic nerve head",
-      "blurb": "A BrightFocus-funded project examines resident myeloid cells in the optic nerve head and how they change in glaucoma, aiming to clarify vision loss.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "endpts",
       "postUrl": "https://x.com/endpts/status/2133629274464944579",
       "linkedUrl": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
@@ -142,52 +102,32 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2133941154949603675",
-      "linkedUrl": "https://www.science.org/doi/10.1126/science.aeh8575",
+      "handle": "FDA",
+      "postUrl": "https://x.com/FDA/status/2134066075251753405",
+      "linkedUrl": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
       "postedAt": "2026-12-18",
-      "headline": "Protecting patient privacy in clinical foundation models",
-      "blurb": "The Science piece reviews technical and legal strategies that can help limit unintended leakage of personal data from such models.",
+      "headline": "FDA grants first authorizations for xylazine detection tests for human use",
+      "blurb": "The agency cleared drugs-of-abuse tests intended for preliminary detection of xylazine in urine samples.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "alzforum",
+      "postUrl": "https://x.com/alzforum/status/2133917729392415077",
+      "linkedUrl": "https://www.alzforum.org/news/research-news/tdp-43-tips-balance-app-splicing",
+      "postedAt": "2026-12-18",
+      "headline": "TDP-43 tips the balance of APP splicing",
+      "blurb": "A peer-reviewed Nature study from the Weizmann Institute links TDP-43 clumps in Alzheimer's brains to longer APP transcripts that favor amyloid production.",
       "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/science.aeh8575"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2133947894189179344",
-      "linkedUrl": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
-      "postedAt": "2026-12-18",
-      "headline": "Zealand suspends long-acting GIP trial for 'strategic reasons'",
-      "blurb": "A federal database shows the company paused a Phase 1 study of ZP6590, a GIP agonist meant to be paired with other peptides.",
-      "kind": "other",
       "blurbSource": "page-description"
     },
     {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2134004912187171196",
-      "linkedUrl": "https://x.com/neuralink/status/2134004912187171196",
-      "postedAt": "2026-12-18",
-      "headline": "Neuralink says trial participant Alex uses his implant to design and build things",
-      "blurb": "The video shows a clinical trial participant using the implant for design work; the post did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
-      "handle": "MHRAgovuk",
-      "postUrl": "https://x.com/MHRAgovuk/status/2133932974659793040",
-      "linkedUrl": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
-      "postedAt": "2026-12-18",
-      "headline": "MHRA issues Class 1 recall of two Uniphyllin 200mg tablet batches",
-      "blurb": "Ennogen IP is recalling batches 10029464 and 10029465 as a precaution after stability testing found faster than expected drug release.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "latentspacepod",
-      "postUrl": "https://x.com/latentspacepod/status/2133394505697227042",
-      "linkedUrl": "https://latent.space/p/dyno/",
+      "handle": "hubermanlab",
+      "postUrl": "https://x.com/hubermanlab/status/2133577980320370860",
+      "linkedUrl": "https://www.hubermanlab.com/episode/essentials-how-your-brains-reward-circuits-shape-behavior-and-addiction-robert-malenka",
       "postedAt": "2026-12-17",
-      "headline": "A GPU for biology: Adrian Veres and Sam Sinai of Dyno Therapeutics",
-      "blurb": "The Latent Space conversation covers how the cofounders think about AI models that could spare biologists some experiments.",
+      "headline": "How your brain's reward circuits drive your choices",
+      "blurb": "In a Huberman Lab Essentials episode, neuroscientist Robert Malenka explains how dopamine and serotonin circuits shape motivation, addiction and social connection.",
       "kind": "other",
       "blurbSource": "page-description"
     }
