@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T05:39:36.320Z",
+  "generated_at": "2026-12-19T12:41:17.529Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -94,6 +94,23 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "Ancient Rome, Christianity & Charles Dickens - Tom Holland - #1191",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB8704856999.mp3",
+      "published": "2026-12-19T06:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "longevity",
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-19T12:41:17.529Z"
+    },
     {
       "show": "Modern Wisdom",
       "tier": "B",
@@ -3304,22 +3321,6 @@
       "title": "New Data Breach Involves Sensitive Information of Celebs, Royals",
       "url": "https://www.youtube.com/watch?v=z-yDi9qJobE",
       "published": "2026-12-11T13:35:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Gadi Eisenkot Becomes Israel’s Prime Minister, Ousting Netanyahu",
-      "url": "https://www.youtube.com/watch?v=VHEH_bw1XEQ",
-      "published": "2026-12-11T13:35:27.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
