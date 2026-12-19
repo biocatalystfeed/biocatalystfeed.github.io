@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:41:17.529Z",
+  "generated_at": "2026-12-19T21:37:47.458Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -890,6 +890,20 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jonathan Bennett on Telling LGBTQ+ Stories on the Hallmark Channel",
+      "url": "https://www.youtube.com/shorts/MemyZRD_FeA",
+      "published": "2026-12-19T17:00:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-19T21:37:47.458Z"
     },
     {
       "show": "Today",
@@ -3305,22 +3319,6 @@
       "title": "Early Risers Get to See Rockefeller Center Tree Lighting Every Day",
       "url": "https://www.youtube.com/watch?v=_xhjkbmwpV8",
       "published": "2026-12-11T13:45:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "New Data Breach Involves Sensitive Information of Celebs, Royals",
-      "url": "https://www.youtube.com/watch?v=z-yDi9qJobE",
-      "published": "2026-12-11T13:35:30.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
