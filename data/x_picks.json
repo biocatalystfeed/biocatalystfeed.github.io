@@ -3,36 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "broadinstitute",
-      "postUrl": "https://x.com/broadinstitute/status/2133309166324502648",
-      "linkedUrl": "https://www.broadinstitute.org/news/single-cell-multi-omic-method-reveals-how-brain-cells-change-age",
-      "postedAt": "2026-12-16",
-      "headline": "Single-cell, multi-omic method reveals how brain cells change with age",
-      "blurb": "The spatial technique qRIBOmap measures mRNAs and their translation into protein within the same cells, which could point to new disease mechanisms.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2133298497503834242",
-      "linkedUrl": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
-      "postedAt": "2026-12-16",
-      "headline": "Xenon bounces back with surprise win in depression study",
-      "blurb": "A drug program recently slowed by safety concerns beat investor expectations in a late-stage trial, easing some worries about its future.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "BioPharmaDive",
-      "postUrl": "https://x.com/BioPharmaDive/status/2133286149070205197",
-      "linkedUrl": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
-      "postedAt": "2026-12-16",
-      "headline": "Alkermes reports new data for sleep drug in idiopathic hypersomnia",
-      "blurb": "Study results reinforced, for some analysts, that Alkermes leads a market described as a multibillion-dollar opportunity.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2133563222154461336",
       "linkedUrl": "https://www.nature.com/articles/d41586-026-04074-z",
@@ -189,6 +159,35 @@
       "postedAt": "2026-12-18",
       "headline": "Zealand suspends long-acting GIP trial for 'strategic reasons'",
       "blurb": "A federal database shows the company paused a Phase 1 study of ZP6590, a GIP agonist meant to be paired with other peptides.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2134004912187171196",
+      "linkedUrl": "https://x.com/neuralink/status/2134004912187171196",
+      "postedAt": "2026-12-18",
+      "headline": "Neuralink says trial participant Alex uses his implant to design and build things",
+      "blurb": "The video shows a clinical trial participant using the implant for design work; the post did not link a paper, trial record or regulator notice.",
+      "kind": "other"
+    },
+    {
+      "handle": "MHRAgovuk",
+      "postUrl": "https://x.com/MHRAgovuk/status/2133932974659793040",
+      "linkedUrl": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+      "postedAt": "2026-12-18",
+      "headline": "MHRA issues Class 1 recall of two Uniphyllin 200mg tablet batches",
+      "blurb": "Ennogen IP is recalling batches 10029464 and 10029465 as a precaution after stability testing found faster than expected drug release.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "latentspacepod",
+      "postUrl": "https://x.com/latentspacepod/status/2133394505697227042",
+      "linkedUrl": "https://latent.space/p/dyno/",
+      "postedAt": "2026-12-17",
+      "headline": "A GPU for biology: Adrian Veres and Sam Sinai of Dyno Therapeutics",
+      "blurb": "The Latent Space conversation covers how the cofounders think about AI models that could spare biologists some experiments.",
       "kind": "other",
       "blurbSource": "page-description"
     }
