@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terms of Service · BioCatalystFeed</title>
+<meta name="description" content="Terms of Service for the BioCatalystFeed hosted services, including the hosted MCP endpoint and biocat.ai.">
+<link rel="canonical" href="https://biocat.ai/terms/">
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>.doc{max-width:820px;margin:auto;padding:40px 20px 64px}.doc h1{font-size:32px}.doc h2{margin-top:1.8em;font-size:22px}.doc li{margin:.3em 0}.doc .src{color:#64748b;font-size:14px}</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><img class="logo" src="/assets/brand/logo-mark.svg" alt="" width="22" height="22">BioCatalystFeed</a>
+  <nav><a href="/mcp/">MCP connector</a><a href="/calendar/">Readout calendar</a><a href="/headlines/">Headlines</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a></nav>
+</div></header>
+<main class="doc">
+<h1>BioCatalystFeed Hosted Services: Terms of Service</h1>
+<p><em>Effective: 2026-10-21</em></p>
+<p>These terms cover the hosted BioCatalystFeed services operated by the BioCatalystFeed project ("BioCatalystFeed", "we", "us"): the public hosted MCP endpoint (Cloudflare Workers, <code>/mcp</code>) and BioCatalystFeed listings on third-party marketplaces such as Apify (together, "the Service"). The software is licensed separately (Business Source License 1.1 for 0.4.0 and later; Apache-2.0 for 0.3.6 and earlier); these terms do not restrict your rights under those licences. If you run the software yourself, only the licence and the data sources' own terms apply.</p>
+<p>By using the Service you agree to these terms. If you do not agree, do not use the Service.</p>
+<h2>1. What the Service is</h2>
+<p>The Service retrieves public data and returns it to you in a structured form. The hosted MCP endpoint offers a read-only subset of tools that query ClinicalTrials.gov, openFDA, PubMed, and the Federal Register. The full software and marketplace versions may also use the European Medicines Agency (EMA), NIH RePORTER, Europe PMC, bioRxiv/medRxiv, and SEC EDGAR. We don't create the underlying data, and we are not affiliated with or endorsed by any of these sources.</p>
+<h2>2. Not advice</h2>
+<p><strong>Nothing in the Service is investment, legal, or medical advice.</strong> Data may be incomplete, delayed, or wrong. PDUFA dates are unverified candidates extracted from SEC filings. Check primary sources before you rely on anything. You alone are responsible for your decisions.</p>
+<h2>3. No account; eligibility</h2>
+<p>The hosted MCP endpoint needs no account. Marketplace use requires an account with that marketplace under its terms. You must be at least 18, or the age of majority where you live, to use the Service.</p>
+<h2>4. Fair use and rate limits</h2>
+<p>The hosted endpoint is free and rate-limited per IP address (currently 200 tool calls per UTC day and 30 requests per minute; requests over the limit get HTTP 429). We may change limits at any time. Don't: break the law; try to get around rate limits (for example by rotating IP addresses); overload, scan, or attack the Service; resell or redistribute raw Service output as a competing data feed; or use the Service to break any data source's terms or infringe third-party rights in records (for example preprint licences). We may block traffic that does any of these.</p>
+<h2>5. Data-source terms and attribution</h2>
+<p>Data comes from third parties under their own terms, which also apply to you, including:</p>
+<ul><li><strong>ClinicalTrials.gov</strong> (U.S. National Library of Medicine): no implied NLM endorsement.</li><li><strong>openFDA</strong>: "Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)." Not validated for clinical or production use.</li><li><strong>PubMed / NCBI</strong>: citation metadata; abstracts may be under publisher copyright.</li><li><strong>Federal Register</strong> (Office of the Federal Register, NARA): U.S. government works.</li><li><strong>European Medicines Agency</strong>: "Source: European Medicines Agency (EMA), https://www.ema.europa.eu." Reproduced under EMA's copyright and limited reproduction notice; reuse requires acknowledging EMA as the source. EMA does not endorse BioCatalystFeed.</li><li>Others used by the full software (NIH RePORTER, Europe PMC, bioRxiv/medRxiv, SEC EDGAR fair-access policy).</li></ul>
+<p>See <code>NOTICE</code> for the full list.</p>
+<h2>6. Paid marketplace use</h2>
+<p>The hosted MCP endpoint is free. If you use BioCatalystFeed through a paid marketplace listing, the price, billing, renewal, and refunds are set by that listing and the marketplace's terms. We'll give at least 30 days' notice of price changes on our own listings.</p>
+<h2>7. Availability and changes</h2>
+<p>The Service is provided without an uptime commitment. Upstream sources change or go offline; we may change, limit, suspend, or discontinue the Service or any feature at any time.</p>
+<h2>8. Disclaimer of warranties</h2>
+<p>THE SERVICE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, AND NON-INFRINGEMENT.</p>
+<h2>9. Limitation of liability</h2>
+<p>TO THE EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR TRADING LOSSES OR LOST PROFITS. OUR TOTAL LIABILITY IS LIMITED TO THE GREATER OF THE AMOUNT YOU PAID US IN THE 12 MONTHS BEFORE THE CLAIM OR US$50.</p>
+<h2>10. Indemnity</h2>
+<p>You will indemnify us against claims arising from your misuse of the Service or your breach of these terms.</p>
+<h2>11. Termination</h2>
+<p>You may stop using the Service at any time. We may block or suspend access that breaches these terms.</p>
+<h2>12. Governing law</h2>
+<p>These terms are governed by the laws of Florida, United States, without regard to conflict-of-law rules; disputes go to the courts of that state, except where the law where you live gives you the right to bring a claim locally.</p>
+<h2>13. Changes to these terms</h2>
+<p>We'll post updates in this file with a new effective date. Continued use after an update means you accept it.</p>
+<h2>Contact</h2>
+<p><a href="mailto:contact@biocat.ai">contact@biocat.ai</a></p>
+<p class="src">Canonical source: <a href="https://github.com/biocatalystfeed/biocatalystfeed/blob/main/TERMS.md">TERMS.md on GitHub</a>.</p>
+</main>
+<footer><div class="wrap">
+  <span>© BioCatalystFeed</span>
+  <nav><a href="mailto:contact@biocat.ai">contact@biocat.ai</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/mcp/">MCP connector</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a></nav>
+  <p class="disc">Data comes from public sources and is for information only. Not medical or investment advice.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · BioCatalystFeed</title>
+<meta name="description" content="Privacy Policy for the BioCatalystFeed hosted services, including the hosted MCP endpoint and biocat.ai.">
+<link rel="canonical" href="https://biocat.ai/privacy/">
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<style>.doc{max-width:820px;margin:auto;padding:40px 20px 64px}.doc h1{font-size:32px}.doc h2{margin-top:1.8em;font-size:22px}.doc li{margin:.3em 0}.doc .src{color:#64748b;font-size:14px}</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><img class="logo" src="/assets/brand/logo-mark.svg" alt="" width="22" height="22">BioCatalystFeed</a>
+  <nav><a href="/mcp/">MCP connector</a><a href="/calendar/">Readout calendar</a><a href="/headlines/">Headlines</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a></nav>
+</div></header>
+<main class="doc">
+<h1>BioCatalystFeed Hosted Services: Privacy Policy</h1>
+<p><em>Effective: 2026-12-16</em></p>
+<p><strong>Who we are.</strong> The BioCatalystFeed services are operated by <strong>Principled Investments LLC</strong> (BioCatalystFeed is its trade name; "BioCatalystFeed", "we", "us"), 7901 4th St N, STE 300, St. Petersburg, FL 33702, USA.</p>
+<p>This policy covers the hosted BioCatalystFeed services: the public hosted MCP endpoint, the biocat.ai website, the optional weekly email digest, and BioCatalystFeed marketplace listings (such as Apify). <strong>The open-source CLI/MCP server you run yourself sends nothing to us.</strong> It talks only to the public data sources you query.</p>
+<h2>Hosted MCP endpoint</h2>
+<ul><li><strong>No account, no cookies, no trackers.</strong> We don't ask for your name or email.</li><li><strong>Rate limiting:</strong> your IP address is used as the key for per-IP rate limiting. A small counter (window start time and request count) is kept in a Cloudflare Durable Object named after your IP address and is deleted automatically about one minute after the window ends. It is not stored as a log.</li><li><strong>Our own logging:</strong> our code does not log request bodies, tool arguments, or results.</li><li><strong>Our hosting provider:</strong> the endpoint runs on Cloudflare Workers. Cloudflare processes each request (including IP address, user agent, URL path, and timing) to deliver and secure it, and may keep request metadata and aggregate analytics under its own privacy policy. We have turned off Cloudflare's Workers Logs for this endpoint, so we keep no request logs. If we ever switch them on briefly to fix a problem, they hold request metadata (not bodies) and are deleted automatically after 3 days.</li><li><strong>Upstream queries:</strong> to answer a tool call, the endpoint sends your query terms (for example a drug or sponsor name) to the relevant public source (ClinicalTrials.gov, openFDA, PubMed, Federal Register). These requests carry no information that identifies you; they identify BioCatalystFeed and give <a href="mailto:contact@biocat.ai">contact@biocat.ai</a> as the contact.</li></ul>
+<h2>Website (biocat.ai)</h2>
+<p>The biocat.ai website has no accounts, no cookies and no advertising or analytics trackers of ours. Its pages are served as static files. Apart from the optional weekly email digest described below, the website collects nothing from you.</p>
+<h2>Weekly email digest (optional)</h2>
+<ul><li><strong>What we collect.</strong> If you choose to subscribe to the weekly email digest, we collect only the email address you submit and confirm. We use double opt-in: we send a confirmation link, and you are subscribed only after you confirm.</li><li><strong>How we use it.</strong> We use the address only to send the digest. We never sell or share it.</li><li><strong>Who processes it.</strong> Digest emails are sent through Resend, which acts as our email processor and handles the address only to deliver those emails.</li><li><strong>What we store.</strong> The address, its confirmation status (pending, confirmed or unsubscribed) and the times of those changes.</li><li><strong>Unsubscribe.</strong> Every digest has a one-click unsubscribe link. After you unsubscribe we stop sending the digest.</li><li><strong>Deletion.</strong> Email <a href="mailto:contact@biocat.ai">contact@biocat.ai</a> to have your address and its stored status deleted.</li><li>The digest is optional. You can sign up with the weekly digest form on biocat.ai.</li></ul>
+<h2>MCP tools and the site</h2>
+<p>The MCP tools (hosted and self-hosted) and the biocat.ai website collect nothing else from you. The hosted endpoint handles your IP address only for rate limiting, as described above, and never asks for your name or email.</p>
+<h2>Marketplace listings</h2>
+<p>When you use BioCatalystFeed through a marketplace such as Apify, the marketplace handles your account, billing, and payment data under its own privacy policy. We see only what it shares with us (for example run inputs, run logs, and plan or usage information), and we use it only to run, support, and fix the service. We never receive full card numbers.</p>
+<h2>What we don't do</h2>
+<p>We don't sell or rent personal data, email addresses or your queries, use your queries to trade or tip anyone off, or run advertising trackers.</p>
+<h2>Sharing</h2>
+<p>Only with the providers that run the Service (Cloudflare for hosting; Resend for sending the optional weekly email digest; the marketplace you chose), or when the law requires it.</p>
+<h2>Retention</h2>
+<p>Rate-limit counters: about one minute. Request logs: none kept (Workers Logs off; if briefly enabled for debugging, deleted after 3 days). Marketplace data: as set by the marketplace, and for any data we keep, no longer than 90 days unless needed for billing or legal records. Weekly email digest: the address and its status are kept while you are subscribed, or until you ask us to delete them; an unsubscribed address is kept only as needed to make sure it is not emailed again.</p>
+<h2>Your rights</h2>
+<p>Contact us to ask about, access, or delete data relating to you. Because the hosted endpoint has no accounts, we may not be able to link data to you without details such as your IP address and time of use. Depending on where you live (for example under the GDPR or CCPA), you may have more rights, including the right to complain to a regulator.</p>
+<h2>Security</h2>
+<p>Encryption in transit (HTTPS only), least-privilege access, and secrets kept out of code. No system is perfectly secure.</p>
+<h2>Children</h2>
+<p>The Service isn't for anyone under 18.</p>
+<h2>International transfers</h2>
+<p>Cloudflare serves requests from its global network, and data may be processed in the United States and other countries. Where the law requires a transfer mechanism (for example Standard Contractual Clauses), we rely on our providers' mechanisms.</p>
+<h2>Changes</h2>
+<p>We'll post updates in this file with a new effective date.</p>
+<h2>Contact</h2>
+<p>Principled Investments LLC (BioCatalystFeed) 7901 4th St N, STE 300 St. Petersburg, FL 33702, USA <a href="mailto:contact@biocat.ai">contact@biocat.ai</a></p>
+<p class="src">Canonical source: <a href="https://github.com/biocatalystfeed/biocatalystfeed/blob/main/PRIVACY.md">PRIVACY.md on GitHub</a>.</p>
+</main>
+<footer><div class="wrap">
+  <span>© BioCatalystFeed</span>
+  <nav><a href="mailto:contact@biocat.ai">contact@biocat.ai</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="/mcp/">MCP connector</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a></nav>
+  <p class="disc">Data comes from public sources and is for information only. Not medical or investment advice.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BioCatalystFeed MCP connector: hosted remote endpoint · BioCatalystFeed</title>
+<meta name="description" content="Connect AI assistants to BioCatalystFeed's hosted remote MCP endpoint at https://mcp.biocat.ai/mcp. Read-only biotech data from ClinicalTrials.gov, FDA, SEC EDGAR, Federal Register, Health Canada and PubMed. No API key needed.">
+<link rel="canonical" href="https://biocat.ai/mcp/">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BioCatalystFeed">
+<meta property="og:title" content="BioCatalystFeed MCP connector">
+<meta property="og:description" content="Hosted remote MCP endpoint for biotech catalysts and regulatory data. Read-only, no API key.">
+<meta property="og:url" content="https://biocat.ai/mcp/">
+<meta property="og:image" content="https://biocat.ai/assets/brand/og-image.png">
+<link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<style>
+.doc{max-width:860px;margin:auto;padding:40px 20px 64px}
+.doc h1{font-size:34px;margin:.2em 0 .3em}
+.doc h2{margin-top:2em;font-size:24px}
+.doc h3{margin-top:1.4em;font-size:18px}
+.doc table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+.doc td,.doc th{border-bottom:1px solid #e2e8f0;padding:7px 8px;text-align:left;vertical-align:top}
+.doc th{background:#f8fafc}
+.doc .endpoint{font-size:17px}
+.doc ol.prompts li{margin:.4em 0}
+.doc .muted{color:#64748b;font-size:14px}
+.doc .cta{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><img class="logo" src="/assets/brand/logo-mark.svg" alt="" width="22" height="22">BioCatalystFeed</a>
+  <nav><a href="/calendar/">Readout calendar</a><a href="/headlines/">Headlines</a><a href="/#quickstart">Quickstart</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a></nav>
+</div></header>
+
+<main class="doc">
+<p class="eyebrow">MCP connector · hosted remote endpoint</p>
+<h1>BioCatalystFeed for AI assistants</h1>
+<p style="font-size:19px;color:#475569;max-width:760px">Give Claude, Cursor, Grok Bot and other MCP clients read-only access to public biotech catalyst and regulatory data: clinical trials, FDA decisions and letters, advisory committees, REMS, recalls, Health Canada submissions, papers and retraction checks. Every record links back to its primary source.</p>
+
+<h2 id="endpoint">Endpoint</h2>
+<table>
+<tr><th>URL</th><td><code class="endpoint">https://mcp.biocat.ai/mcp</code></td></tr>
+<tr><th>Transport</th><td>MCP Streamable HTTP (stateless; JSON responses to <code>POST</code>)</td></tr>
+<tr><th>Authentication</th><td>None. The public tier is read-only and needs no API key or account.</td></tr>
+<tr><th>Rate limits</th><td>30 requests per minute and 200 tool calls per UTC day, per IP address. Over the limit the endpoint returns HTTP 429.</td></tr>
+<tr><th>Tools</th><td>15 read-only tools (listed below). Nothing is written, sent or changed on your behalf.</td></tr>
+</table>
+<p class="muted">The custom domain <code>mcp.biocat.ai</code> is being set up. Until it is live, the same endpoint answers at <code>https://bcf-mcp.lively-recipe-5a12.workers.dev/mcp</code>.</p>
+
+<h2 id="install">Install</h2>
+<h3>Cursor / Grok Bot</h3>
+<div class="cta"><a class="btn" href="cursor://anysphere.cursor-deeplink/mcp/install?name=biocatalystfeed&amp;config=eyJ1cmwiOiJodHRwczovL21jcC5iaW9jYXQuYWkvbWNwIn0%3D">Add to Cursor</a></div>
+<p>Or add this to <code>~/.cursor/mcp.json</code> (or the project's <code>.cursor/mcp.json</code>):</p>
+<pre>{
+  "mcpServers": {
+    "biocatalystfeed": {
+      "url": "https://mcp.biocat.ai/mcp"
+    }
+  }
+}</pre>
+
+<h3>Claude (web, desktop, mobile)</h3>
+<p>In Claude, open <b>Settings → Connectors → Add custom connector</b>, name it <code>BioCatalystFeed</code>, enter <code>https://mcp.biocat.ai/mcp</code> and leave authentication empty. On Team and Enterprise plans an Owner adds it under <b>Organization settings → Connectors</b>.</p>
+
+<h3>Claude Code</h3>
+<pre>claude mcp add --transport http biocatalystfeed https://mcp.biocat.ai/mcp</pre>
+
+<h3>Other MCP clients</h3>
+<p>Any client that supports remote Streamable HTTP servers can use the same URL. For clients that only launch local (stdio) servers, bridge it with <code>mcp-remote</code>:</p>
+<pre>{
+  "mcpServers": {
+    "biocatalystfeed": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.biocat.ai/mcp"]
+    }
+  }
+}</pre>
+<p>Prefer to run everything yourself? The full source-available CLI and MCP server (69 tools, including local watches) installs with <code>pip install biocatalystfeed</code>.</p>
+
+<h2 id="examples">Example prompts</h2>
+<ol class="prompts">
+  <li>"Which industry Phase 3 trials in obesity have a primary completion date in the next 60 days? Link each ClinicalTrials.gov record."</li>
+  <li>"Show the upcoming FDA decision events for the next 120 days: company-disclosed PDUFA dates, advisory committee meetings, approvals and complete response letters."</li>
+  <li>"What deficiency topics did FDA raise in complete response letters issued since January 2026, and which of those applications have since been approved?"</li>
+  <li>"Give me a landscape of ALS: which sponsors have active trials, by phase, who entered recently, and which trials stopped in the last six months?"</li>
+  <li>"Check these papers for retractions or expressions of concern before I cite them: PMID 9500320 and DOI 10.1056/NEJMoa2021436."</li>
+</ol>
+
+<h2 id="tools">Hosted tools</h2>
+<table>
+<thead><tr><th>Tool</th><th>Title</th><th>What it returns</th><th>Primary source</th></tr></thead>
+<tbody>
+<tr><td><code>search_trials</code></td><td>Search clinical trials</td><td>Trials by sponsor, condition, intervention, phase and status, most recently updated first.</td><td>ClinicalTrials.gov</td></tr>
+<tr><td><code>get_trial</code></td><td>Get a clinical trial by NCT ID</td><td>One trial record.</td><td>ClinicalTrials.gov</td></tr>
+<tr><td><code>readout_calendar</code></td><td>Clinical trial readout calendar</td><td>Trials whose primary completion date falls in a window (sponsor-reported; estimated dates often slip).</td><td>ClinicalTrials.gov</td></tr>
+<tr><td><code>trials_at_risk</code></td><td>Trials at risk (stopped, overdue or stale)</td><td>Suspended, terminated or withdrawn trials, and active trials past an estimated completion date.</td><td>ClinicalTrials.gov</td></tr>
+<tr><td><code>condition_landscape</code></td><td>Disease landscape by sponsor and phase</td><td>Sponsors active in one condition, phase distribution, new entrants and recent stops.</td><td>ClinicalTrials.gov</td></tr>
+<tr><td><code>condition_momentum</code></td><td>Compare disease areas by trial momentum</td><td>Side-by-side trial activity for up to 8 conditions.</td><td>ClinicalTrials.gov</td></tr>
+<tr><td><code>fda_approvals</code></td><td>FDA drug approvals by sponsor (Drugs@FDA)</td><td>Drugs@FDA applications and submissions for a sponsor.</td><td>openFDA (Drugs@FDA)</td></tr>
+<tr><td><code>fda_complete_response_letters</code></td><td>FDA complete response letters</td><td>CRLs for NDAs/BLAs with deficiency topics and application status.</td><td>openFDA</td></tr>
+<tr><td><code>fda_drug_recalls</code></td><td>FDA drug recalls</td><td>Drug enforcement reports with classification, status and reason.</td><td>openFDA</td></tr>
+<tr><td><code>rems_programs</code></td><td>FDA REMS safety programs</td><td>REMS programs with products, application numbers and key dates. A REMS is a safety program, not an approval.</td><td>FDA REMS@FDA</td></tr>
+<tr><td><code>fda_decisions</code></td><td>FDA decision calendar (PDUFA dates, AdComs, approvals, CRLs)</td><td>Upcoming and recent FDA decision events. PDUFA dates are company-disclosed in SEC filings and unverified.</td><td>SEC EDGAR, Federal Register, openFDA</td></tr>
+<tr><td><code>fda_adcom_meetings</code></td><td>FDA advisory committee meeting notices</td><td>Meeting notices, newest first.</td><td>Federal Register</td></tr>
+<tr><td><code>health_canada_submissions</code></td><td>Health Canada drug submissions under review</td><td>New drug submissions accepted into review and how completed ones ended. Accepted into review is not an approval.</td><td>Health Canada</td></tr>
+<tr><td><code>search_papers</code></td><td>Search biomedical papers (PubMed)</td><td>Citation metadata and links.</td><td>PubMed (NCBI), Europe PMC</td></tr>
+<tr><td><code>paper_retraction_check</code></td><td>Paper retraction check</td><td>Retraction, partial retraction or expression-of-concern status for up to 50 PMIDs or DOIs.</td><td>PubMed, Crossref (incl. Retraction Watch), OpenAlex</td></tr>
+</tbody>
+</table>
+<p class="muted">Records carry <code>source_url</code>, <code>verified_as_of</code> and <code>verify_hash</code> so answers can be checked against the original record. The self-hosted package adds more sources, such as the FDA Orange Book, Purple Book, orphan designations and SEC 8-K licensing deal terms.</p>
+
+<h2 id="sources">Sources and attribution</h2>
+<ul>
+  <li><b>ClinicalTrials.gov</b>, U.S. National Library of Medicine. No implied NLM endorsement.</li>
+  <li><b>openFDA</b>: data provided by the U.S. Food and Drug Administration (<a href="https://open.fda.gov">open.fda.gov</a>), including Drugs@FDA, complete response letters and drug enforcement reports. Not validated for clinical or production use. FDA REMS@FDA data files.</li>
+  <li><b>SEC EDGAR</b>, U.S. Securities and Exchange Commission, accessed under the SEC fair-access policy.</li>
+  <li><b>Federal Register</b>, Office of the Federal Register, National Archives.</li>
+  <li><b>Health Canada</b> Submissions Under Review lists, Open Government Licence – Canada.</li>
+  <li><b>PubMed</b> / NCBI E-utilities; Europe PMC; Crossref metadata (including Retraction Watch records); OpenAlex.</li>
+</ul>
+<p>BioCatalystFeed is not affiliated with or endorsed by any of these sources.</p>
+
+<h2 id="limits">Limits, privacy and support</h2>
+<ul>
+  <li>Free public tier: 30 requests per minute and 200 tool calls per UTC day per IP. Need more? Write to <a href="mailto:contact@biocat.ai">contact@biocat.ai</a> or self-host.</li>
+  <li>No account, no cookies, no trackers. IP addresses are used only for rate limiting. See the <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Service</a>.</li>
+  <li>Browser requests to the endpoint are accepted only from trusted origins; ordinary MCP clients send no browser origin and are unaffected.</li>
+  <li>Support: <a href="mailto:contact@biocat.ai">contact@biocat.ai</a> · <a href="https://github.com/biocatalystfeed/biocatalystfeed/issues">GitHub issues</a> · <a href="https://discord.gg/xPWSA6GzG2" rel="noopener">Discord</a></li>
+</ul>
+<p class="disc">Data comes from public sources and is for information only. Not medical or investment advice.</p>
+</main>
+
+<footer><div class="wrap">
+  <span>© BioCatalystFeed</span>
+  <nav><a href="mailto:contact@biocat.ai">contact@biocat.ai</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a><a href="https://github.com/biocatalystfeed/biocatalystfeed">GitHub</a><a href="https://discord.gg/xPWSA6GzG2" target="_blank" rel="noopener">Discord</a></nav>
+  <p class="disc">Data comes from public sources and is for information only. Not medical or investment advice.</p>
+</div></footer>
+</body>
+</html>
