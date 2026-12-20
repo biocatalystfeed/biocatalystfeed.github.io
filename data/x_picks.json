@@ -114,16 +114,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2133738016732582352",
-      "linkedUrl": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/",
-      "postedAt": "2026-12-18",
-      "headline": "CDC circulates draft plan to halt measles outbreaks and regain elimination status",
-      "blurb": "The draft strategy leans heavily on vaccination to curb the U.S. outbreak, including enrolling more vaccine providers in a government-run program.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "biospace",
       "postUrl": "https://x.com/biospace/status/2133947894189179344",
       "linkedUrl": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
