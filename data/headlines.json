@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-20T14:23:05.085Z",
+  "generated_at": "2026-12-20T16:23:42.815Z",
   "event_date": "2026-12-20",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
+      "status": "error",
       "fetched": 0,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "note": "fetch failed"
     },
     {
       "id": "europepmc",
@@ -368,18 +368,18 @@
       "linked_url": "https://lifespan.com/blogs/magazine/can-breathing-more-or-less-oxygen-make-you-live-longer"
     },
     {
-      "id": "clinicaltrials-calendar:NCT07208058:2026-12-20",
-      "headline": "Phase 3 MAS study reaches primary completion Dec 20",
-      "blurb": "TJ Biopharma is testing MAS in relapsed/refractory rheumatic and immunologic disease-associated haemophagocytic lymphohistiocytosis.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07208058",
+      "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
+      "headline": "Phase 3 Confirm study in Alzheimer's disease reaches primary completion Dec 31",
+      "blurb": "Eisai is testing confirm in alzheimer's disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03887455",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-20",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 0d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "published_at": "2026-12-31",
+      "significance": 81,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 11d +3 = 81. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
       "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar"
     },
     {
@@ -395,36 +395,21 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA01656",
-        "credit": "NASA/JPL/DLR",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
-        "width": 640,
-        "height": 297,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Spatial\""
-      }
+      "scout_source": "europepmc"
     },
     {
-      "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
-      "headline": "Phase 3 Confirm study in Alzheimer's disease reaches primary completion Dec 31",
-      "blurb": "Eisai is testing confirm in alzheimer's disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03887455",
+      "id": "clinicaltrials-calendar:NCT07208058:2026-12-20",
+      "headline": "Phase 3 MAS study reaches primary completion Dec 20",
+      "blurb": "TJ Biopharma is testing MAS in relapsed/refractory rheumatic and immunologic disease-associated haemophagocytic lymphohistiocytosis.",
+      "source_url": "https://clinicaltrials.gov/study/NCT07208058",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-31",
-      "significance": 81,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 11d +3 = 81. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (alzheimer).",
+      "published_at": "2026-12-20",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 0d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
     },
     {
@@ -592,7 +577,11 @@
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "ema",
+      "image_entity": {
+        "kind": "inn",
+        "name": "norucholic acid"
+      }
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
@@ -622,7 +611,11 @@
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "ema",
+      "image_entity": {
+        "kind": "inn",
+        "name": "sonrotoclax"
+      }
     },
     {
       "id": "x:https://x.com/alzforum/status/2133917729392415077",
@@ -653,7 +646,11 @@
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "ema",
+      "image_entity": {
+        "kind": "inn",
+        "name": "garetosmab"
+      }
     },
     {
       "id": "x:https://x.com/neuralink/status/2134004912187171196",
@@ -717,22 +714,6 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2134359209181643003",
-      "headline": "Measles must be eradicated globally — country-wide eliminations are too fragile",
-      "blurb": "The Nature piece says losing measles-free status in the United States should push global efforts beyond elimination within individual countries. https://www.nature.com/articles/d41586-026-04033-8",
-      "source_url": "https://x.com/EricTopol/status/2134359209181643003",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-19",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/d41586-026-04033-8"
-    },
-    {
       "id": "purple-book:125825:new:2026-10-30",
       "headline": "Voceryq gets a Purple Book license",
       "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
@@ -746,22 +727,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
-    },
-    {
-      "id": "x:https://x.com/davidasinclair/status/2134218671820030059",
-      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
-      "blurb": "Researchers describe a radiofluorinated PET tracer, and an interim phase I/II analysis found its signals correlated with tissue markers of senescence in cancer patients. https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
-      "source_url": "https://x.com/davidasinclair/status/2134218671820030059",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-19",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
     },
     {
       "id": "nih-reporter:11388995",
@@ -794,19 +759,20 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-10",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 10d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "id": "x:https://x.com/EricTopol/status/2134359209181643003",
+      "headline": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "blurb": "The Nature piece says losing measles-free status in the United States should push global efforts beyond elimination within individual countries. https://www.nature.com/articles/d41586-026-04033-8",
+      "source_url": "https://x.com/EricTopol/status/2134359209181643003",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-19",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/d41586-026-04033-8"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
@@ -824,19 +790,20 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43154409",
-      "headline": "Recombinase polymerase amplification coupled with CRISPR/Cas12a enables rapid visual detection",
-      "blurb": "Published 2026-12-08 in Microb Pathog (MED 43154409).",
-      "source_url": "https://doi.org/10.1016/j.micpath.2026.108960",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-08",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "id": "x:https://x.com/davidasinclair/status/2134218671820030059",
+      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+      "blurb": "Researchers describe a radiofluorinated PET tracer, and an interim phase I/II analysis found its signals correlated with tissue markers of senescence in cancer patients. https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
+      "source_url": "https://x.com/davidasinclair/status/2134218671820030059",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-19",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
@@ -854,15 +821,15 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43193071",
-      "headline": "Multi-omics and CRISPR-Cas9 reveal metabolic adaptation strategies for extreme high-glucose tolerance in Clavispora lusitaniae",
-      "blurb": "Published 2026-12-05 in Food Res Int (MED 43193071).",
-      "source_url": "https://doi.org/10.1016/j.foodres.2026.121376",
+      "id": "bcf-papers:MED:43164769",
+      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
+      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
+      "source_url": "https://doi.org/10.70962/jhi.20260128",
       "source_type": "paper",
       "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-05",
+      "published_at": "2026-12-10",
       "significance": 59,
-      "significance_rationale": "paper-ai 56; 15d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "significance_rationale": "paper-ai 56; 10d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
@@ -884,19 +851,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "blurb": "Lab tests found evidence of binding across five targets.",
-      "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-11-24",
-      "significance": 78,
-      "significance_rationale": "ai-news 68; ai-biology-release +10; 26d old 0 = 78. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openai-news"
+      "id": "bcf-papers:MED:43154409",
+      "headline": "Recombinase polymerase amplification coupled with CRISPR/Cas12a enables rapid visual detection",
+      "blurb": "Published 2026-12-08 in Microb Pathog (MED 43154409).",
+      "source_url": "https://doi.org/10.1016/j.micpath.2026.108960",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-08",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
     },
     {
       "id": "medrxiv:10.64898/2026.11.18.26368437",
@@ -912,6 +879,36 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "medrxiv"
+    },
+    {
+      "id": "bcf-papers:MED:43193071",
+      "headline": "Multi-omics and CRISPR-Cas9 reveal metabolic adaptation strategies for extreme high-glucose tolerance in Clavispora lusitaniae",
+      "blurb": "Published 2026-12-05 in Food Res Int (MED 43193071).",
+      "source_url": "https://doi.org/10.1016/j.foodres.2026.121376",
+      "source_type": "paper",
+      "source_name": "Europe PMC via BioCatalystFeed papers API",
+      "published_at": "2026-12-05",
+      "significance": 59,
+      "significance_rationale": "paper-ai 56; 15d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "tier": 2,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "bcf-papers"
+    },
+    {
+      "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "blurb": "Lab tests found evidence of binding across five targets.",
+      "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source_type": "news",
+      "source_name": "OpenAI News",
+      "published_at": "2026-11-24",
+      "significance": 78,
+      "significance_rationale": "ai-news 68; ai-biology-release +10; 26d old 0 = 78. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openai-news"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
@@ -1212,7 +1209,11 @@
       "tier": 1,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "openfda-drugsfda",
+      "image_entity": {
+        "kind": "inn",
+        "name": "Tofacitinib Citrate"
+      }
     }
   ]
 }
