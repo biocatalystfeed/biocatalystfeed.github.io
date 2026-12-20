@@ -4,16 +4,6 @@
   "picks": [
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2133691760630984818",
-      "linkedUrl": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/",
-      "postedAt": "2026-12-17",
-      "headline": "FDA approves next-generation weight loss treatment from Novo Nordisk",
-      "blurb": "STAT says the therapy, Glemway, is the first approved obesity drug aimed at the amylin hormone and is set to launch in January.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2133999210835878127",
       "linkedUrl": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/",
       "postedAt": "2026-12-18",
@@ -112,6 +102,56 @@
       "headline": "Neuralink shared how a trial participant uses his implant to design and build things",
       "blurb": "The post shows a video of the participant working with the implant; it did not link a paper, trial record or regulator notice.",
       "kind": "other"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2134059183653753030",
+      "linkedUrl": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/",
+      "postedAt": "2026-12-18",
+      "headline": "Hawaiʻi shortage of clinical trials leaves some cancer patients with few options",
+      "blurb": "Rural patients there face long trips and too few specialists, and a new cancer center hopes to bring early-phase studies closer to home.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2133738016732582352",
+      "linkedUrl": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/",
+      "postedAt": "2026-12-18",
+      "headline": "CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+      "blurb": "The draft strategy leans heavily on vaccination to curb the U.S. outbreak, including enrolling more vaccine providers in a government-run program.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2133947894189179344",
+      "linkedUrl": "https://www.biospace.com/drug-development/zealand-suspends-long-acting-gip-trial-for-strategic-reasons",
+      "postedAt": "2026-12-18",
+      "headline": "Zealand suspends long-acting GIP trial for ‘strategic reasons’",
+      "blurb": "The company paused a Phase 1 study of ZP6590, a GIP agonist designed to be paired with other peptides, after lukewarm obesity readouts for its other assets.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2133932817235018056",
+      "linkedUrl": "https://www.biospace.com/fda/novo-gains-fda-clearance-for-glemway-the-first-amylin-combo-for-weight-loss",
+      "postedAt": "2026-12-18",
+      "headline": "Novo gains FDA clearance for Glemway, the first amylin combo for weight loss",
+      "blurb": "BioSpace says the drug, formerly called CagriSema, is planned for U.S. launch in January, with an initial dose priced at $149.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2133925245832581294",
+      "linkedUrl": "https://www.biospace.com/business/gsk-buys-clement-for-up-to-1-4b-to-bolster-respiratory-pipeline",
+      "postedAt": "2026-12-18",
+      "headline": "GSK buys Clement for up to $1.4B to bolster respiratory pipeline",
+      "blurb": "The acquisition brings GSK the bispecific antibody CMT-133, aimed at underlying inflammation in asthma and chronic obstructive pulmonary disease.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
