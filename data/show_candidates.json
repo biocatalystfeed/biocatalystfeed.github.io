@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:46:50.638Z",
+  "generated_at": "2026-12-20T21:52:25.289Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -114,7 +114,7 @@
     {
       "show": "Modern Wisdom",
       "tier": "B",
-      "title": "“I Spent 80 Years at War With Myself” - Sylvester Stallone - #1190",
+      "title": "How To Turn Your Pain Into Greatness - Sylvester Stallone - #1190",
       "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB5822089400.mp3",
       "published": "2026-12-17T06:00:00.000Z",
       "score": 1,
@@ -625,6 +625,22 @@
       "first_seen": "2026-12-07T08:50:31.119Z"
     },
     {
+      "show": "Today",
+      "tier": "A",
+      "title": "Runners Compete in Marathon Around IKEA Store",
+      "url": "https://www.youtube.com/watch?v=TRAZHEZ3bdc",
+      "published": "2026-12-20T14:45:52.000Z",
+      "score": 0.52,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.52,
+      "matched": [
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
       "show": "Modern Wisdom",
       "tier": "B",
       "title": "Why Ambitious Men Struggle To Find Love - Riley Green (live performance) - #1188",
@@ -890,6 +906,134 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What Will Trump’s Final 2 Years Look Like as He Faces Limits?",
+      "url": "https://www.youtube.com/watch?v=WBadAhpX2Ao",
+      "published": "2026-12-20T14:57:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "NBC New York Anchor Celebrates 70th Birthday in Sunday Mug Shot",
+      "url": "https://www.youtube.com/watch?v=EoTntvqyVcc",
+      "published": "2026-12-20T14:46:44.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Robert Singleton, Educator and Civil Rights Pioneer, Dies at 90",
+      "url": "https://www.youtube.com/watch?v=aLp1_8m5_YM",
+      "published": "2026-12-20T14:40:51.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Willie Geist Says Goodbye to ‘Morning Joe’ Team",
+      "url": "https://www.youtube.com/watch?v=BWqKig40Tkg",
+      "published": "2026-12-20T14:37:34.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hollywood Roars Back as 2026 Box Office Numbers Skyrocket",
+      "url": "https://www.youtube.com/watch?v=uwfKAZJiiqE",
+      "published": "2026-12-20T14:34:55.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "box office"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Netanyahu Urges Violent Protests to Continue Against Eisenkot",
+      "url": "https://www.youtube.com/watch?v=ITOJhwLZRrM",
+      "published": "2026-12-20T14:27:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
+      "url": "https://www.youtube.com/watch?v=of2tGqPUfnk",
+      "published": "2026-12-20T14:25:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Travel in Full Swing: How the Weather Will Impact Your Trip",
+      "url": "https://www.youtube.com/watch?v=fO0Uz5Az7I4",
+      "published": "2026-12-20T14:20:53.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Rihanna Gives Sheinelle Jones a Pep Talk | Best of TODAY 2026",
+      "url": "https://www.youtube.com/shorts/XhKVZTtp7-I",
+      "published": "2026-12-20T13:00:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-20T21:52:25.289Z"
     },
     {
       "show": "Today",
@@ -3173,161 +3317,6 @@
       "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See all the Highlights From NBC’s 100th Anniversary Special",
-      "url": "https://www.youtube.com/watch?v=bTP-itlJ5S4",
-      "published": "2026-12-11T15:30:33.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "memory",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Gymnast Suni Lee Talks Vaulting Herself to LA28 and New Project",
-      "url": "https://www.youtube.com/watch?v=sPx2DfJPBxE",
-      "published": "2026-12-11T15:01:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Don McLean, ‘American Pie’ Songwriter, Dies at 81",
-      "url": "https://www.youtube.com/watch?v=Jjto3s8fp2E",
-      "published": "2026-12-11T15:00:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Michael Phelps and Simone Biles at NBC100",
-      "url": "https://www.youtube.com/shorts/kqqGooo8Yqo",
-      "published": "2026-12-11T15:00:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "New Data Breach Involves Sensitive Information of Celebs, Royals",
-      "url": "https://www.youtube.com/watch?v=trcT8EY0UZc",
-      "published": "2026-12-11T14:59:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "\"The Good Place,\" \"Cheers\" and \"Frasier\" Reunion",
-      "url": "https://www.youtube.com/shorts/NoQUQTjdu18",
-      "published": "2026-12-11T14:30:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "What Are the Political Stakes in the Nvidia Scandal?",
-      "url": "https://www.youtube.com/watch?v=CYzshFpiO28",
-      "published": "2026-12-11T14:15:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Kate Hudson and Goldie Hawn",
-      "url": "https://www.youtube.com/shorts/kWUofczvxoc",
-      "published": "2026-12-11T14:00:02.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Kate Middleton Shares Holiday Message About ‘Showing Up’",
-      "url": "https://www.youtube.com/watch?v=w_2TYh2U6YM",
-      "published": "2026-12-11T13:45:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Early Risers Get to See Rockefeller Center Tree Lighting Every Day",
-      "url": "https://www.youtube.com/watch?v=_xhjkbmwpV8",
-      "published": "2026-12-11T13:45:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-11T15:40:31.094Z"
     }
   ]
 }
