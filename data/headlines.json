@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-20T20:55:36.595Z",
+  "generated_at": "2026-12-20T23:45:04.669Z",
   "event_date": "2026-12-20",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -382,19 +382,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
+        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA02355",
+        "credit": "NASA/JPL/MSSS",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
+        "width": 435,
+        "height": 640,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Confirm\""
       }
     },
     {
@@ -441,22 +441,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Bengali_wikinews_review_flowchart.png/500px-Bengali_wikinews_review_flowchart.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Bengali_wikinews_review_flowchart.png",
-        "credit": "Asked42",
-        "licence": "CC BY 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
-        "alt": "Bengali wikinews article review process",
-        "width": 500,
-        "height": 590,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Review\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT07208058:2026-12-20",
@@ -534,21 +519,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "orange-book:209569:2026-12-20",
-      "headline": "Tissueblue: Orange Book protection date Dec 20",
-      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2026-12-20",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 0d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
       "id": "adcom:2026-25515:meeting",
       "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
       "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
@@ -562,6 +532,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "federal-register-adcom"
+    },
+    {
+      "id": "orange-book:209569:2026-12-20",
+      "headline": "Tissueblue: Orange Book protection date Dec 20",
+      "blurb": "NDA 209569. Applicant listed as Dutch Ophthalmic Research Center International Bv.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=209569",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2026-12-20",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 0d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2134667088165994541",
@@ -595,22 +580,6 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "x:https://x.com/JoinLifespan/status/2134330678460272679",
-      "headline": "Can a flickering light slow Alzheimer's?",
-      "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease. https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers",
-      "source_url": "https://x.com/JoinLifespan/status/2134330678460272679",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-19",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers"
-    },
-    {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
       "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
       "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
@@ -620,37 +589,6 @@
       "published_at": "2026-12-10",
       "significance": 91,
       "significance_rationale": "ema-opinion 84; conditional +4; 10d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "x:https://x.com/alzforum/status/2134405030773928190",
-      "headline": "Alzheimer's disease uncouples ligand-receptor connectome",
-      "blurb": "McGill researchers mapped cell-type ligand-receptor communication across 109 brain regions and found disrupted signaling in Alzheimer's brain samples. https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome",
-      "source_url": "https://x.com/alzforum/status/2134405030773928190",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-19",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 10d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -672,6 +610,37 @@
       "scout_source": "openfda-crl"
     },
     {
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 10d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "x:https://x.com/JoinLifespan/status/2134330678460272679",
+      "headline": "Can a flickering light slow Alzheimer's?",
+      "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease. https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers",
+      "source_url": "https://x.com/JoinLifespan/status/2134330678460272679",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-19",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers"
+    },
+    {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
       "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
       "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
@@ -685,6 +654,37 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
+    },
+    {
+      "id": "x:https://x.com/alzforum/status/2134405030773928190",
+      "headline": "Alzheimer's disease uncouples ligand-receptor connectome",
+      "blurb": "McGill researchers mapped cell-type ligand-receptor communication across 109 brain regions and found disrupted signaling in Alzheimer's brain samples. https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome",
+      "source_url": "https://x.com/alzforum/status/2134405030773928190",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-19",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome"
+    },
+    {
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 19d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
     },
     {
       "id": "x:https://x.com/neuralink/status/2134004912187171196",
@@ -703,10 +703,10 @@
       "linked_url": "https://x.com/neuralink/status/2134004912187171196"
     },
     {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -731,21 +731,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 19d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
@@ -1018,20 +1003,19 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2134359209181643003",
-      "headline": "Measles must be eradicated globally — country-wide eliminations are too fragile",
-      "blurb": "The Nature piece says losing measles-free status in the United States should push global efforts beyond elimination within individual countries. https://www.nature.com/articles/d41586-026-04033-8",
-      "source_url": "https://x.com/EricTopol/status/2134359209181643003",
+      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "headline": "Advancing computer-use agents for healthcare teams",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-19",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "source_name": "OpenAI News",
+      "published_at": "2026-11-16",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 34d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/d41586-026-04033-8"
+      "scout_source": "openai-news"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -1049,10 +1033,10 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "x:https://x.com/davidasinclair/status/2134218671820030059",
-      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
-      "blurb": "Researchers describe a radiofluorinated PET tracer, and an interim phase I/II analysis found its signals correlated with tissue markers of senescence in cancer patients. https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
-      "source_url": "https://x.com/davidasinclair/status/2134218671820030059",
+      "id": "x:https://x.com/EricTopol/status/2134359209181643003",
+      "headline": "Measles must be eradicated globally — country-wide eliminations are too fragile",
+      "blurb": "The Nature piece says losing measles-free status in the United States should push global efforts beyond elimination within individual countries. https://www.nature.com/articles/d41586-026-04033-8",
+      "source_url": "https://x.com/EricTopol/status/2134359209181643003",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-19",
@@ -1062,22 +1046,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
-    },
-    {
-      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "headline": "Advancing computer-use agents for healthcare teams",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-11-16",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 34d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openai-news"
+      "linked_url": "https://www.nature.com/articles/d41586-026-04033-8"
     },
     {
       "id": "sec-edgar:0001193125-26-503338",
@@ -1093,6 +1062,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "x:https://x.com/davidasinclair/status/2134218671820030059",
+      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
+      "blurb": "Researchers describe a radiofluorinated PET tracer, and an interim phase I/II analysis found its signals correlated with tissue markers of senescence in cancer patients. https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
+      "source_url": "https://x.com/davidasinclair/status/2134218671820030059",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-19",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
     },
     {
       "id": "medrxiv:10.64898/2026.12.10.26370192",
