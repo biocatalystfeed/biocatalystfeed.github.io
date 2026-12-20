@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:37:47.458Z",
+  "generated_at": "2026-12-20T05:33:18.598Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -26,8 +26,8 @@
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
     },
     {
       "name": "60 Minutes",
