@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-20T04:23:22.535Z",
+  "generated_at": "2026-12-20T06:25:19.567Z",
   "event_date": "2026-12-20",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -93,15 +93,15 @@
     {
       "id": "bcf-papers",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
+      "status": "error",
+      "fetched": 0,
+      "note": "502 from https://biocatalystfeed-api.biocatalystfeed.workers.dev/papers?q=FIRST_PDATE%3A%5B2026-11-29%20TO%202026-12-20%5D%20AND%20(TITLE%3A%22protein%20language%22%20OR%20TITLE%3A%22machine%20learning%22%20OR%20TITLE%3ACRISPR%20OR%20TITLE%3A%22single-cell%22)"
     },
     {
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 1,
+      "fetched": 5,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -503,20 +503,19 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/JoinLifespan/status/2134330678460272679",
-      "headline": "Can a flickering light slow Alzheimer's?",
-      "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease. https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers",
-      "source_url": "https://x.com/JoinLifespan/status/2134330678460272679",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-19",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "source_type": "regulator",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 50d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers"
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "federal-register-adcom"
     },
     {
       "id": "europepmc:MED:43206376",
@@ -534,19 +533,35 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
-      "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 50d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "id": "x:https://x.com/JoinLifespan/status/2134330678460272679",
+      "headline": "Can a flickering light slow Alzheimer's?",
+      "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease. https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers",
+      "source_url": "https://x.com/JoinLifespan/status/2134330678460272679",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-19",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
       "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers"
+    },
+    {
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA posts an approval before the brand name",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 6d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2134218671820030059",
@@ -563,21 +578,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
-    },
-    {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA posts an approval before the brand name",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 6d old +6 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
@@ -762,19 +762,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
+      "id": "medrxiv:10.64898/2026.12.12.26370320",
+      "headline": "Attenuated gait-phase-related spectral dynamics in early Parkinson's disease",
+      "blurb": "During dual-task walking, all participants walked more slowly and showed increased stride time, double-support time, and swing-phase variability. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370320",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-10",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 10d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-15",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (parkinson).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
@@ -792,19 +792,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43154409",
-      "headline": "Recombinase polymerase amplification coupled with CRISPR/Cas12a enables rapid visual detection",
-      "blurb": "Published 2026-12-08 in Microb Pathog (MED 43154409).",
-      "source_url": "https://doi.org/10.1016/j.micpath.2026.108960",
+      "id": "medrxiv:10.64898/2026.11.18.26368437",
+      "headline": "Brain Cell-Type-Specific X-Chromosome Gene Regulation Reveals Sex-Biased Candidate Genes in Neurodegeneration",
+      "blurb": "Suggest escape from X chromosome inactivation contributes to sex differences in brain gene expression relevant to neurodegeneration. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368437",
       "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-08",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 12d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-14",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (neurodegeneration).",
       "tier": 2,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "scout_source": "medrxiv"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-published-its-business-plan-for-20262027",
@@ -822,36 +822,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43193071",
-      "headline": "Multi-omics and CRISPR-Cas9 reveal metabolic adaptation strategies for extreme high-glucose tolerance in Clavispora lusitaniae",
-      "blurb": "Published 2026-12-05 in Food Res Int (MED 43193071).",
-      "source_url": "https://doi.org/10.1016/j.foodres.2026.121376",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-05",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 15d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.12.12.26370320",
-      "headline": "Attenuated gait-phase-related spectral dynamics in early Parkinson's disease",
-      "blurb": "During dual-task walking, all participants walked more slowly and showed increased stride time, double-support time, and swing-phase variability. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.12.26370320",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-15",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 5d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (parkinson).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
-    },
-    {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "blurb": "Lab tests found evidence of binding across five targets.",
@@ -865,21 +835,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.11.18.26368437",
-      "headline": "Brain Cell-Type-Specific X-Chromosome Gene Regulation Reveals Sex-Biased Candidate Genes in Neurodegeneration",
-      "blurb": "Suggest escape from X chromosome inactivation contributes to sex differences in brain gene expression relevant to neurodegeneration. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.11.18.26368437",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-14",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (neurodegeneration).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
@@ -1140,19 +1095,19 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "sec-edgar:0001140361-26-047707",
-      "headline": "Ionis Pharmaceuticals Inc discloses bylaw or charter amendments in an 8-K",
-      "blurb": "Ionis Pharmaceuticals Inc disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001140361-26-047707.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/0001140361-26-047707-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-10",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 2,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.28687v1",
+      "headline": "EnzymeForge: Enzyme Function Prediction Under Entry-Disjoint Evaluation",
+      "blurb": "Computational enzyme function prediction annotates protein sequences that lack experimental characterization, but on standard benchmarks, most test enzymes have a close homolog in the training. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.28687v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-17",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "biorxiv:10.64898/2026.08.03.742388",
@@ -1168,6 +1123,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29214v1",
+      "headline": "Logical Distillation of Transformer Encoders",
+      "blurb": "An algorithm that distills transformer encoders into logical formulas. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.29214v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-17",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "sec-edgar:0001140361-26-047707",
+      "headline": "Ionis Pharmaceuticals Inc discloses bylaw or charter amendments in an 8-K",
+      "blurb": "Ionis Pharmaceuticals Inc disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001140361-26-047707.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/0001140361-26-047707-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-10",
+      "significance": 43,
+      "significance_rationale": "sec-8k 58; routine-filing -18; 10d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
+      "tier": 2,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "openfda-drugsfda:ANDA212943:2026-12-15:ORIG:2",
@@ -1198,21 +1183,6 @@
       "topic_tier": 4,
       "topic_weight": 0.7,
       "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA218658:2026-12-14:ORIG:1",
-      "headline": "FDA posts an approval before the brand name",
-      "blurb": "Indication not yet published. Zydus Pharms Usa Inc, application ANDA 218658, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218658",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     }
   ]
 }
