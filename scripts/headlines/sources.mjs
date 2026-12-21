@@ -47,6 +47,16 @@ const JOURNAL_LIST = `JOURNAL:"N Engl J Med" OR JOURNAL:"Lancet" OR JOURNAL:"JAM
 const JOURNAL_NOISE_QUERY = `NOT (PUB_TYPE:"published erratum" OR PUB_TYPE:erratum OR PUB_TYPE:correction OR TITLE:"Author Correction" OR TITLE:"Publisher Correction" OR TITLE:"Department of Error" OR TITLE:Erratum OR DOI:10.1038/d41586*)`;
 // One extra title query. 25 rows keeps the aging-immunity set smaller than the journal list.
 export const AGING_PAGE_SIZE = 25;
+// AI-in-biology Europe PMC title query. Bare TITLE:agent is omitted so
+// chemotherapeutic, therapeutic, and contrast-agent papers stay out.
+// TITLE:biology and TITLE:biological are included because TITLE:biolog does
+// not match those tokens, and titles such as "biological phenomena" use them.
+export const EUROPE_PMC_AI_TITLE = `TITLE:"machine learning" OR TITLE:"deep learning" OR TITLE:"protein language" OR TITLE:"artificial intelligence" OR TITLE:agentic OR TITLE:"ai agent" OR TITLE:"ai agents" OR TITLE:llm OR TITLE:llms OR TITLE:"large language model" OR TITLE:"large language models"`;
+export const EUROPE_PMC_AI_BIO = `TITLE:protein OR TITLE:genom OR TITLE:molecul OR TITLE:drug OR TITLE:cell OR TITLE:biolog OR TITLE:biology OR TITLE:biological`;
+
+export function europePmcAiQuery(from, today) {
+  return `FIRST_PDATE:[${from} TO ${today}] AND (${EUROPE_PMC_AI_TITLE}) AND (${EUROPE_PMC_AI_BIO})`;
+}
 
 const CONSENT_DATE = "2026-11-17";
 
@@ -930,7 +940,7 @@ async function fetchEuropePmc(ctx) {
   const journalQuery = `FIRST_PDATE:[${recentFrom} TO ${ctx.today}] AND SRC:MED AND (${JOURNAL_LIST}) AND ${JOURNAL_NOISE_QUERY}`;
   // Drop corrections, errata, and Nature news before any later per-source cap.
   const journals = (await europeQuery(ctx.polite, journalQuery, JOURNAL_PAGE_SIZE, JOURNAL_MAX_PAGES)).filter((record) => !isJournalNoise(record));
-  const ai = await europeQuery(ctx.polite, `FIRST_PDATE:[${recentFrom} TO ${ctx.today}] AND (TITLE:"machine learning" OR TITLE:"deep learning" OR TITLE:"protein language" OR TITLE:"artificial intelligence") AND (TITLE:protein OR TITLE:genom OR TITLE:molecul OR TITLE:drug OR TITLE:cell OR TITLE:biolog)`, 12);
+  const ai = await europeQuery(ctx.polite, europePmcAiQuery(recentFrom, ctx.today), 12);
   const agingQuery = `FIRST_PDATE:[${recentFrom} TO ${ctx.today}] AND (TITLE:immunosenescence OR TITLE:immunosenescent OR TITLE:inflammaging OR TITLE:"immune aging" OR TITLE:"immune ageing" OR TITLE:"immune senescence" OR TITLE:"thymic involution" OR TITLE:"thymus involution" OR (TITLE:aged AND (TITLE:mice OR TITLE:mouse OR TITLE:murine) AND (TITLE:vaccine OR TITLE:vaccination OR TITLE:immune OR TITLE:dendritic)) OR (TITLE:aged AND (TITLE:vaccine OR TITLE:vaccination OR TITLE:dendritic) NOT TITLE:children NOT TITLE:infant NOT TITLE:pediatric NOT TITLE:paediatric) OR ((TITLE:"older adults" OR TITLE:"older adult") AND (TITLE:vaccine OR TITLE:vaccination OR TITLE:"vaccine response"))) NOT (PUB_TYPE:letter OR PUB_TYPE:editorial OR PUB_TYPE:comment OR PUB_TYPE:"published erratum" OR PUB_TYPE:abstract OR TITLE:"Author Correction" OR TITLE:"Department of Error")`;
   const aging = (await europeQuery(ctx.polite, agingQuery, AGING_PAGE_SIZE)).filter((record) => {
     const title = String(record.title || "").replace(/<[^>]+>/g, " ");
@@ -948,7 +958,7 @@ async function fetchEuropePmc(ctx) {
   ];
   return {
     items,
-    note: "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles, and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages.",
+    note: "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages.",
   };
 }
 

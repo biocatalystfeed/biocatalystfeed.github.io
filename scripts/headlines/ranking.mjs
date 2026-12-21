@@ -158,6 +158,9 @@ export const RULES = {
     "pivotal-readout": 8,
     "clinical-readout": 16,
     "regulatory-event": 14,
+    // Lab-feed AI posts and major AI-biology X picks attach this. X picks used
+    // to ship with an empty adjustments list, so a flagship release stayed at
+    // the x-pick base of 58.
     "ai-biology-release": 10,
     "routine-filing": -18,
     "corporate-noise": -42,

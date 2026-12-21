@@ -8,6 +8,7 @@ import {
   isoFromRfc822,
   modelCopy,
   OUTCOME_CLAIM,
+  aiBiologyTitle,
   offTopicText,
   paperRecords,
   personName,
@@ -33,8 +34,8 @@ const NIH_FEEDS = [
 const TICKERS_URL = "https://www.sec.gov/files/company_tickers.json";
 const DRUGISH = /\b(drug|biologic|approv|clinical|therap|vaccine|gene|cancer|oncolog|antibod|inhibitor|immunotherap|neurolog|rare disease|orphan|cell and gene)\b/i;
 const FOODISH = /\b(food|infant formula|tobacco|cosmetic|restaurant|animal feed)\b/i;
-const AI_TITLE = /\b(machine learning|deep learning|artificial intelligence|neural network|protein language|foundation model|transformer|generative|alphafold|large language)\b/i;
 const BIO_CATS = /^(bioinformatics|genomics|synthetic biology|systems biology|pharmacology and toxicology|bioengineering)$/i;
+// molecular biology stays off BIO_CATS. Those preprints pass only when the title matches aiBiologyTitle.
 const MED_CATS = /pharmacolog|genetic|genomic|oncolog|immunolog|infectious|endocrin|cardiovascular|hematolog|neurolog|gastroenterolog|nephrolog|dermatolog|respiratory|ophthalmolog|transplant|rheumatolog/;
 const MED_TITLE = /\b(trial|phase|drug|therap|vaccine|antibod|gene|inhibitor|biologic|dose|patient|randomi[sz]ed)\b/i;
 const GRANT_QUERIES = ["gene therapy", "cell therapy", "monoclonal antibody", "CRISPR", "drug discovery"];
@@ -403,7 +404,7 @@ export function preprintItems(records, server) {
     if (offTopicText(title)) continue;
     if (OUTCOME_CLAIM.test(title)) continue;
     const category = String(record.category || "").replace(/\s+/g, " ").trim();
-    const ai = AI_TITLE.test(title);
+    const ai = aiBiologyTitle(title);
     const med = server === "medrxiv";
     if (med) {
       if (!ai && !(MED_CATS.test(category) && MED_TITLE.test(title))) continue;
@@ -453,7 +454,7 @@ export function aiDiscoveryItems(records, today) {
     const url = urls.paper || urls.blog || urls.weights || urls.page || urls.code || "";
     const curated = record.provenance === "curated-seed" || record.source_tier === "model_release";
     const tags = Array.isArray(record.tags) ? record.tags.join(", ") : "";
-    if (!curated && !AI_TITLE.test(title) && !/q-bio|chem-ph|mtrl-sci|protein|genom|molecul|drug|enzyme|antibody|chemist/i.test(`${title} ${tags}`)) continue;
+    if (!curated && !aiBiologyTitle(title) && !/q-bio|chem-ph|mtrl-sci|protein|genom|molecul|drug|enzyme|antibody|chemist/i.test(`${title} ${tags}`)) continue;
     const id = `bcf-ai:${key}`;
     const copy = curated
       ? modelCopy(id, {
@@ -767,7 +768,7 @@ async function fetchPreprint(ctx, server) {
   }
   return {
     items: kept,
-    note: `${server} details API, ${from} to ${ctx.today}, ${scanned} metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles.`,
+    note: `${server} details API, ${from} to ${ctx.today}, ${scanned} metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles. A molecular biology bioRxiv preprint is kept only when the title matches those AI-method terms.`,
   };
 }
 
@@ -781,7 +782,7 @@ async function fetchMedrxiv(ctx) {
 
 async function fetchWorkerPapers(ctx) {
   const from = addDays(ctx.today, -21);
-  const query = `FIRST_PDATE:[${from} TO ${ctx.today}] AND (TITLE:"protein language" OR TITLE:"machine learning" OR TITLE:CRISPR OR TITLE:"single-cell")`;
+  const query = `FIRST_PDATE:[${from} TO ${ctx.today}] AND (TITLE:"protein language" OR TITLE:"machine learning" OR TITLE:CRISPR OR TITLE:"single-cell" OR TITLE:agentic OR TITLE:"ai agent" OR TITLE:"ai agents" OR TITLE:llm OR TITLE:llms OR TITLE:"large language model" OR TITLE:"large language models")`;
   const payload = await ctx.polite.getJson(`${WORKER}/papers?q=${encodeURIComponent(query)}`);
   return {
     items: paperRecords(payload?.resultList?.result || [], {

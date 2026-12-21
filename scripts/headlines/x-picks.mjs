@@ -17,6 +17,40 @@ export const HANDLE_KEYWORDS = new Map(
   ),
 );
 const KINDS = new Set(["paper", "approval", "model", "other"]);
+// Flagship AI-lab and bio-AI group accounts. Researcher and news handles stay
+// off this list so ordinary commentary does not receive the release boost.
+export const MAJOR_AI_BIO_HANDLES = new Set([
+  "googledeepmind",
+  "isomorphiclabs",
+  "arcinstitute",
+  "openai",
+  "anthropicai",
+  "aiatmeta",
+  "nvidiahealth",
+  "nvidiaai",
+  "msftresearch",
+  "allen_ai",
+  "evoscaleai",
+  "uwproteindesign",
+  "futurehousesf",
+  "recursionpharma",
+  "insilicomed",
+  "genesismolai",
+  "orbital_ind",
+  "deepprinciple",
+]);
+const AI_BIO_RELEASE = /\b(?:releases?|released|releasing|launch(?:es|ed|ing)?|introduc(?:e|es|ed|ing)|catalogs?|platforms?|conjectures?|models?|weights)\b/i;
+const AI_BIO_MARK = /\b(?:ai|llm|llms|agentic|alphafold|claude conjectures)\b/i;
+
+export function majorAiBiologyXPick(pick, handle) {
+  const key = String(handle || pick?.handle || "").replace(/^@/, "").trim().toLowerCase();
+  if (!MAJOR_AI_BIO_HANDLES.has(key)) return false;
+  const text = `${pick?.headline || ""} ${pick?.blurb || ""} ${pick?.linkedTitle || ""}`;
+  if (!BIO_TOPIC.test(text) && !AI_BIO_MARK.test(text)) return false;
+  if (String(pick?.kind || "") === "model") return true;
+  return AI_BIO_RELEASE.test(text);
+}
+
 const X_STATUS = /^https:\/\/(?:www\.)?(?:x|twitter)\.com\/[^/?#]+\/status\/\d+/i;
 const BLURB_SOURCES = new Set(["page-description", "abstract", "crossref"]);
 const DOI = /^10\.\d{4,9}\/\S+$/;
@@ -207,7 +241,7 @@ export function xPickItems(file, existingUrls = []) {
       published_at: postedAt,
       scout_source: "x",
       rule: "x-pick",
-      adjustments: [],
+      adjustments: majorAiBiologyXPick(pick, handleKey) ? ["ai-biology-release"] : [],
       x_handle: handleKey,
       ...(passive ? { passive: true, deferTop: true } : {}),
       dedupe_key: `linked:${key}:${handleKey}`,
