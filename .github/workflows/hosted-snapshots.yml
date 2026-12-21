@@ -1,6 +1,6 @@
 name: Hosted data snapshots
 
-# Daily compact JSON snapshots of FDA REMS and Health Canada SUR for the hosted MCP endpoint (see
+# Daily compact JSON snapshots of FDA REMS, Health Canada SUR, and Health Canada NOC for the hosted MCP endpoint (see
 # scripts/hosted/snapshot.py). Files change only when the source data changes. A push made with GITHUB_TOKEN does not
 # start other workflows.
 on:
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   snapshot:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,7 +38,7 @@ jobs:
             echo "No snapshot changes."
             exit 0
           fi
-          git commit -m "Update hosted data snapshots (FDA REMS, Health Canada SUR)"
+          git commit -m "Update hosted data snapshots (FDA REMS, Health Canada SUR, Health Canada NOC)"
           for attempt in 1 2 3; do
             git pull --rebase --autostash origin main
             if git push; then
