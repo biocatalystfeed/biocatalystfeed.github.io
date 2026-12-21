@@ -122,17 +122,259 @@ export function grantItems(records) {
 }
 
 const ROUTINE_ITEMS = new Set(["2.02", "5.02", "5.03", "5.07", "9.01"]);
+const CLINICAL_EVENT = /\b(?:phase\s*(?:1\/2|2\/3|[123]|i{1,3})|pivotal|topline|top-line|interim (?:results|data|analysis)|primary endpoint|clinical (?:results|data|update)|proof of concept)\b/i;
+const REGULATORY_EVENT = /\b(?:complete response letter|\bcrl\b|pdufa|(?:nda|bla)s?\b|fda (?:approv(?:al|es|ed)|accept(?:s|ed|ance)|clear(?:s|ed|ance)|review)|ema (?:approv|authoris)|marketing authori[sz]ation|clinical hold|trial authori[sz]ation|orphan drug)\b/i;
+const STRONG_REGULATORY = /\b(?:complete response letter|\bcrl\b|pdufa|clinical hold|fda (?:approv(?:al|es|ed)|accept(?:s|ed|ance))|marketing authori[sz]ation)\b/i;
+const CORPORATE_NOISE = /\b(?:underwrit\w*|public offering|registered offering|follow-on offering|at[- ]the[- ]market|\batm\b|shelf registration|prospectus supplement|dividend|earnings|financial results|quarterly results|revenue guidance|full-year .{0,20}guidance|merger|acquisition|to acquire|board of directors|appoint(?:s|ed|ment)|chief executive officer|annual meeting|shareholder meeting|special meeting|reorganization|restructuring|workforce reduction|investor conference|to participate at|to present at)\b/i;
+
+export function classifySecDisclosure(text, itemCodes = []) {
+  const blob = String(text || "");
+  if (STRONG_REGULATORY.test(blob)) return "regulatory";
+  if (CLINICAL_EVENT.test(blob)) return "clinical";
+  if (REGULATORY_EVENT.test(blob)) return "regulatory";
+  if (CORPORATE_NOISE.test(blob)) return "corporate";
+  const codes = Array.isArray(itemCodes) ? itemCodes : [];
+  const substantive = codes.filter((code) => code !== "9.01");
+  if (substantive.length && substantive.every((code) => ROUTINE_ITEMS.has(code) || (code === "7.01" && substantive.includes("2.02")))) {
+    return "corporate";
+  }
+  return "other";
+}
+
+export function ciksForItemLookup(rows) {
+  const seen = [];
+  const have = new Set();
+  for (const row of rows || []) {
+    const cik = String(row?.cik || "");
+    if (!cik || have.has(cik)) continue;
+    have.add(cik);
+    seen.push(cik);
+  }
+  return seen;
+}
+
+function decodeHtml(value) {
+  return String(value || "")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&nbsp;|&#160;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&quot;/gi, "\"")
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&ndash;|&mdash;/gi, "-")
+    .replace(/\u00a0|\u2009|\u202f/g, " ");
+}
+
+function htmlLines(html) {
+  const text = decodeHtml(String(html || "")
+    .replace(/<script[^>]*>[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style[^>]*>[\s\S]*?<\/style>/gi, " ")
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/(?:p|div|h[1-6]|li|tr|table)>/gi, "\n")
+    .replace(/<[^>]+>/g, " "));
+  return text.split(/\n+/).map((line) => line.replace(/\s+/g, " ").trim()).filter(Boolean);
+}
+
+function cellText(value) {
+  return decodeHtml(String(value || "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim();
+}
+
+export function exhibitsFromIndexJson(payload) {
+  const raw = payload?.directory?.item || [];
+  const list = Array.isArray(raw) ? raw : [raw];
+  return list.map((item) => ({
+    name: String(item?.name || "").trim(),
+    type: String(item?.type || "").trim(),
+    description: String(item?.description || "").trim(),
+  })).filter((item) => item.name);
+}
+
+export function exhibitsFromIndexHtml(html) {
+  const rows = [];
+  for (const match of String(html || "").matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+    const cells = [...match[1].matchAll(/<t[dh]\b[^>]*>([\s\S]*?)<\/t[dh]>/gi)].map((cell) => cellText(cell[1]));
+    if (cells.length < 4) continue;
+    if (/^seq$/i.test(cells[0]) || /^description$/i.test(cells[1])) continue;
+    const document = cells[2].replace(/\s+iXBRL$/i, "").trim();
+    if (!document) continue;
+    rows.push({ name: document, type: cells[3], description: cells[1] });
+  }
+  return rows;
+}
+
+function isReadableDoc(name) {
+  return /\.(?:htm|html|txt)$/i.test(name) && !/-index(?:-headers)?\.html?$/i.test(name) && !/\.xml$/i.test(name);
+}
+
+function exhibitRank(row) {
+  const label = `${row.type || ""} ${row.description || ""}`;
+  const name = String(row.name || "");
+  if (!isReadableDoc(name)) return 99;
+  if (/\bEX-99\.0?1\b/i.test(label)) return 1;
+  if (/(?:^|[^a-z0-9])(?:ex|dex|exh)[-_]?99[-_.]?1(?:[^0-9]|$)/i.test(name) || /ex991/i.test(name)) return 2;
+  if (/\bEX-99\.0?2\b/i.test(label)) return 3;
+  if (/(?:^|[^a-z0-9])(?:ex|dex|exh)[-_]?99[-_.]?2(?:[^0-9]|$)/i.test(name) || /ex992/i.test(name)) return 4;
+  if (/(?:^|[^a-z0-9])(?:ex|dex|exh)[-_]?99/i.test(name) || /exhibit[-_]?99/i.test(name)) return 5;
+  if (/press[-_]?release/i.test(name) && /(?:ex-?)?99/i.test(label)) return 6;
+  return 99;
+}
+
+export function choosePressExhibit(indexJson, indexHtml) {
+  const merged = new Map();
+  const preferExhibitLabel = (next, prev) => {
+    if (/\bEX-99(?:\.\d+)?\b/i.test(next || "")) return next;
+    if (/\bEX-99(?:\.\d+)?\b/i.test(prev || "")) return prev;
+    if (/^(?:8-K|8-K\/A)$/i.test(next || "")) return next;
+    if (/^(?:8-K|8-K\/A)$/i.test(prev || "")) return prev;
+    return next || prev || "";
+  };
+  for (const row of [...exhibitsFromIndexJson(indexJson), ...exhibitsFromIndexHtml(indexHtml)]) {
+    const prev = merged.get(row.name) || { name: row.name, type: "", description: "" };
+    merged.set(row.name, {
+      name: row.name,
+      type: preferExhibitLabel(row.type, prev.type),
+      description: preferExhibitLabel(row.description, prev.description),
+    });
+  }
+  const ranked = [...merged.values()]
+    .map((row) => ({ row, rank: exhibitRank(row) }))
+    .filter((item) => item.rank < 99)
+    .sort((a, b) => a.rank - b.rank || a.row.name.localeCompare(b.row.name));
+  return ranked[0]?.row || null;
+}
+
+export function primaryDocumentFromIndex(indexJson, indexHtml, fallback = "") {
+  if (fallback) return fallback;
+  const rows = [...exhibitsFromIndexHtml(indexHtml), ...exhibitsFromIndexJson(indexJson)];
+  const hit = rows.find((row) => /^(?:8-K|8-K\/A)$/i.test(row.type) || /^(?:8-K|8-K\/A)$/i.test(row.description));
+  if (hit?.name && isReadableDoc(hit.name)) return hit.name;
+  return "";
+}
+
+function skipPressLine(line) {
+  return /^(?:ex-?99(?:\.\d+)?|document|exhibit\s+99(?:\.\d+)?|\d+|graphic)$/i.test(line)
+    || /^[\w.-]+\.(?:htm|html|txt)$/i.test(line);
+}
+
+function looksLikeDateline(line) {
+  return /\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?\s+\d{1,2},\s+20\d{2}\b/i.test(line)
+    && /--|—|–|-/.test(line);
+}
+
+function looksLikeBullet(line) {
+  return /^(?:[•●▪∙·\u2022\u2023\u25E6\u2043\u2219\u0095]|[-*]\s)/.test(line);
+}
+
+function titleContinuation(prev, next) {
+  if (!prev || !next) return false;
+  if (/^[a-z(]/.test(next)) return true;
+  if (/^(?:Phase|Study|Trial|Type|of|in|for|and|to|with|from)\b/.test(next)) return true;
+  if (wordCountSafe(next) <= 5) return true;
+  return /\b(?:from|of|for|in|and|the|a|an|with|to)$/i.test(prev);
+}
+
+export function extractPressRelease(html) {
+  const lines = htmlLines(html).filter((line) => !skipPressLine(line));
+  if (!lines.length) return { title: "", lead: "" };
+  const titleParts = [];
+  let index = 0;
+  while (index < lines.length && titleParts.join(" ").split(/\s+/).filter(Boolean).length < 28) {
+    const line = lines[index].split(/\s+[•●▪∙·\u2022\u0095]\s+/)[0].trim();
+    if (!line || looksLikeBullet(lines[index]) || looksLikeDateline(line)) break;
+    if (/^about\b/i.test(line) || /^forward[- ]looking/i.test(line)) break;
+    if (titleParts.length && !titleContinuation(titleParts.at(-1), line) && wordCountSafe(titleParts.join(" ")) >= 8) break;
+    titleParts.push(line);
+    index += 1;
+    if (/[.!?]$/.test(line) && titleParts.join(" ").split(/\s+/).length >= 6) break;
+  }
+  const title = titleParts.join(" ").replace(/\s+/g, " ").trim();
+  let lead = "";
+  for (let i = index; i < lines.length; i++) {
+    const line = lines[i];
+    if (/^about\b/i.test(line) || /^forward[- ]looking/i.test(line) || /^cautionary note/i.test(line)) break;
+    if (looksLikeDateline(line) || /\btoday announced\b/i.test(line)) {
+      const parts = [line];
+      for (let j = i + 1; j < lines.length && wordCountSafe(parts.join(" ")) < 55; j++) {
+        if (looksLikeBullet(lines[j]) || /^about\b/i.test(lines[j]) || /^forward[- ]looking/i.test(lines[j])) break;
+        parts.push(lines[j]);
+        const joined = parts.join(" ");
+        if (/[.!?]["”]?$/.test(joined) && !/\b(?:Inc|Corp|Ltd|U\.S|No)\.$/.test(joined) && wordCountSafe(joined) >= 18) break;
+      }
+      lead = parts.join(" ");
+      break;
+    }
+  }
+  if (!lead) {
+    const bullet = lines.slice(index).find((line) => looksLikeBullet(line));
+    lead = (bullet || lines[index] || "").replace(/^(?:[•●▪∙·\u2022\u0095]|[-*]\s)\s*/, "").trim();
+  }
+  return { title, lead };
+}
+
+function wordCountSafe(value) {
+  return String(value || "").trim().split(/\s+/).filter(Boolean).length;
+}
+
+export function extractEightKItems(html, itemCodes = []) {
+  const text = htmlLines(html).join(" ");
+  const wanted = (itemCodes || []).filter((code) => code === "7.01" || code === "8.01");
+  const codes = wanted.length ? wanted : ["7.01", "8.01"];
+  const chunks = [];
+  for (const code of codes) {
+    const pattern = new RegExp(`Item\\s+${code.replace(".", "\\.")}[\\s\\S]*?(?=Item\\s+\\d+\\.\\d+|SIGNATURE\\b|$)`, "i");
+    const match = pattern.exec(text);
+    if (match) chunks.push(match[0].replace(new RegExp(`^Item\\s+${code.replace(".", "\\.")}\\.?\\s*(?:Regulation FD Disclosure|Other Events)?\\.?\\s*`, "i"), "").trim());
+  }
+  const body = chunks.join(" ").replace(/\s+/g, " ").trim();
+  if (!body) return { title: "", lead: "", body: "" };
+  const sentences = body
+    .replace(/\b(?:Inc|Corp|Ltd|Co|Dr|Mr|Ms|Mrs|U\.S\.A|U\.S|No)\./gi, (token) => token.replaceAll(".", "\u0000"))
+    .split(/(?<=[.!?])\s+/)
+    .map((bit) => bit.replace(/\u0000/g, ".").replace(/^(?:[•●▪∙]|[-*]\s)\s*/, "").trim())
+    .filter((bit) => wordCountSafe(bit) >= 6);
+  const ranked = sentences.find((bit) => STRONG_REGULATORY.test(bit))
+    || sentences.find((bit) => CLINICAL_EVENT.test(bit) || REGULATORY_EVENT.test(bit))
+    || sentences[0]
+    || "";
+  const title = ranked.replace(/^(?:On\s+[A-Z][a-z]+\s+\d{1,2},\s+20\d{2},\s+)/, "").trim();
+  const lead = sentences[0] || ranked;
+  return { title, lead, body };
+}
+
+export function filingDocumentUrl(cik, accession, filename) {
+  const nodash = String(accession || "").replaceAll("-", "");
+  const cikNum = String(Number(cik));
+  const name = String(filename || "").split("/").pop();
+  if (!nodash || !cikNum || cikNum === "NaN" || !name) return "";
+  return `https://www.sec.gov/Archives/edgar/data/${cikNum}/${nodash}/${name}`;
+}
+
+export function filingIndexJsonUrl(cik, accession) {
+  const nodash = String(accession || "").replaceAll("-", "");
+  const cikNum = String(Number(cik));
+  if (!nodash || !cikNum || cikNum === "NaN") return "";
+  return `https://www.sec.gov/Archives/edgar/data/${cikNum}/${nodash}/index.json`;
+}
 
 export function secItems(rows) {
   const built = [];
   for (const row of rows) {
     const id = `sec-edgar:${row.accession}`;
+    const disclosure = `${row.pressTitle || ""} ${row.pressLead || ""} ${row.itemText || ""}`;
+    const kind = classifySecDisclosure(disclosure, row.itemCodes || []);
+    if (kind === "corporate") continue;
     const copy = secCopy(id, row);
     if (!copy) continue;
     const codes = row.itemCodes || [];
     const substantive = codes.filter((code) => code !== "9.01");
     const routine = substantive.length > 0 && substantive.every((code) => ROUTINE_ITEMS.has(code) || (code === "7.01" && substantive.includes("2.02")));
-    const adjustments = routine ? ["routine-filing"] : [];
+    const adjustments = [];
+    if (kind === "clinical") adjustments.push("clinical-readout");
+    if (kind === "regulatory") adjustments.push("regulatory-event");
+    if (kind === "clinical" && /\b(?:phase\s*(?:3|iii)|pivotal)\b/i.test(disclosure)) adjustments.push("pivotal-readout");
+    if (routine && kind === "other") adjustments.push("routine-filing");
     built.push({
       id,
       headline: copy.headline,
@@ -412,9 +654,10 @@ async function fetchSec(ctx) {
   const from = addDays(ctx.today, -12);
   const recent = hits.filter((row) => row.date >= from && row.date <= ctx.today && row.url);
   await attachSecItems(ctx.polite, recent);
+  await attachSecPress(ctx.polite, recent);
   return {
     items: secItems(recent),
-    note: `SEC EDGAR daily index Form 8-K rows for ${wanted.size} tickers already listed in calendar/calendar.json. ${missingDays} index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied.`,
+    note: `SEC EDGAR daily index Form 8-K rows for ${wanted.size} tickers already listed in calendar/calendar.json. ${missingDays} index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for every matched company. Item 7.01 and 8.01 filings are opened for an EX-99 press release, or for the Item 7.01/8.01 body when no exhibit is furnished. Headlines use the extracted title. Clinical readouts and regulatory updates rank above routine corporate filings such as offerings, dividends, and earnings.`,
   };
 }
 
@@ -425,7 +668,7 @@ async function attachSecItems(polite, rows) {
     list.push(row);
     byCik.set(row.cik, list);
   }
-  const ciks = [...byCik.keys()].slice(0, 20);
+  const ciks = ciksForItemLookup(rows);
   for (const cik of ciks) {
     const padded = String(cik).padStart(10, "0");
     try {
@@ -436,16 +679,73 @@ async function attachSecItems(polite, rows) {
       const forms = recent.form || [];
       const accessions = recent.accessionNumber || [];
       const items = recent.items || [];
+      const primary = recent.primaryDocument || [];
       const index = new Map();
       for (let i = 0; i < forms.length; i++) {
-        if (forms[i] === "8-K" || forms[i] === "8-K/A") index.set(accessions[i], String(items[i] || ""));
+        if (forms[i] === "8-K" || forms[i] === "8-K/A") {
+          index.set(accessions[i], { items: String(items[i] || ""), primary: String(primary[i] || "") });
+        }
       }
       for (const row of byCik.get(cik) || []) {
-        row.itemCodes = (index.get(row.accession) || "").split(",").map((code) => code.trim()).filter(Boolean);
+        const hit = index.get(row.accession) || { items: "", primary: "" };
+        row.itemCodes = hit.items.split(",").map((code) => code.trim()).filter(Boolean);
+        row.primaryDocument = hit.primary;
       }
     } catch {
       /* One company's submissions file should not fail the SEC source. */
     }
+  }
+}
+
+async function attachSecPress(polite, rows) {
+  for (const row of rows) {
+    const codes = row.itemCodes || [];
+    if (!codes.includes("7.01") && !codes.includes("8.01")) continue;
+    try {
+      await enrichSecFiling(polite, row);
+    } catch {
+      /* One filing body should not fail the SEC source. */
+    }
+  }
+}
+
+async function enrichSecFiling(polite, row) {
+  const indexUrl = filingIndexJsonUrl(row.cik, row.accession);
+  let indexJson = null;
+  if (indexUrl) {
+    const buf = await secGet(polite, indexUrl);
+    if (buf) {
+      try { indexJson = JSON.parse(buf.toString("utf8")); } catch { indexJson = null; }
+    }
+  }
+  let indexHtml = "";
+  const htmlBuf = row.url ? await secGet(polite, row.url) : null;
+  if (htmlBuf) indexHtml = htmlBuf.toString("utf8");
+  const exhibit = choosePressExhibit(indexJson, indexHtml);
+  if (exhibit?.name) {
+    const exhibitUrl = filingDocumentUrl(row.cik, row.accession, exhibit.name);
+    const exhibitBuf = exhibitUrl ? await secGet(polite, exhibitUrl) : null;
+    if (exhibitBuf) {
+      const extracted = extractPressRelease(exhibitBuf.toString("utf8"));
+      if (extracted.title || extracted.lead) {
+        row.pressTitle = extracted.title;
+        row.pressLead = extracted.lead;
+        row.url = exhibitUrl;
+        return;
+      }
+    }
+  }
+  const primary = primaryDocumentFromIndex(indexJson, indexHtml, row.primaryDocument);
+  const primaryUrl = filingDocumentUrl(row.cik, row.accession, primary);
+  if (!primaryUrl) return;
+  const primaryBuf = await secGet(polite, primaryUrl);
+  if (!primaryBuf) return;
+  const extracted = extractEightKItems(primaryBuf.toString("utf8"), row.itemCodes || []);
+  row.itemText = extracted.body || "";
+  if (extracted.title || extracted.lead) {
+    row.pressTitle = extracted.title;
+    row.pressLead = extracted.lead;
+    row.url = primaryUrl;
   }
 }
 

@@ -1062,11 +1062,66 @@ export function grantCopy(id, facts) {
   return compose(id, templates);
 }
 
+function usableSecTitle(value) {
+  const text = sentenceCase(String(value || "").replace(/^(?:[•●▪∙]|[-*]\s)\s*/, "").replace(/\s+/g, " ").trim().replace(/\.+$/, ""));
+  if (!text || wordCount(text) < 4) return "";
+  if (factualViolation(text)) return "";
+  if (/^(?:item\s+\d|form 8-k|united states|securities and exchange)/i.test(text)) return "";
+  return text;
+}
+
+function clipSecLead(lead, avoid) {
+  let text = String(lead || "")
+    .replace(/^.*?20\d{2}(?:\s*\([^)]*\))?\s*(?:--|—|–|-)\s*/, "")
+    .replace(/^.*?\btoday announced\b/i, "The company announced")
+    .replace(/\s+/g, " ")
+    .trim();
+  const sentence = (text
+    .replace(/\b(?:Inc|Corp|Ltd|Co|Dr|Mr|Ms|Mrs|U\.S\.A|U\.S|No)\./gi, (token) => token.replaceAll(".", "\u0000"))
+    .split(/(?<=[.!?])\s+/)[0] || text).replace(/\u0000/g, ".").replace(/[.!?]+$/, "").trim();
+  let words = sentence.split(/\s+/).filter(Boolean);
+  if (words.length > 25) words = words.slice(0, 25);
+  while (words.length > 8 && (danglingEnd(words.join(" ")) || /['’]s$/i.test(words.at(-1) || ""))) words.pop();
+  const clipped = words.join(" ").replace(/[,:;]\s*$/g, "");
+  if (wordCount(clipped) < 6 || danglingEnd(clipped) || /^[\s(]/.test(clipped)) return "";
+  if (avoid && echoesHeadline(avoid, clipped)) return "";
+  if (factualViolation(clipped)) return "";
+  return `${clipped.charAt(0).toUpperCase()}${clipped.slice(1)}.`;
+}
+
+function secHeadlineFromTitle(title) {
+  const clean = usableSecTitle(title);
+  if (!clean) return "";
+  if (wordCount(clean) <= HEADLINE_WORD_MAX && !danglingEnd(clean)) return clean;
+  const shortened = shortenHeadline(clean);
+  if (shortened.headline && wordCount(shortened.headline) >= 4 && !danglingEnd(shortened.headline) && !factualViolation(shortened.headline)) {
+    return sentenceCase(shortened.headline);
+  }
+  return "";
+}
+
 export function secCopy(id, facts) {
   const form = facts.amended ? "an amended 8-K" : "an 8-K";
   const codes = Array.isArray(facts.itemCodes) ? facts.itemCodes : [];
   const described = codes.map((code) => ITEM_NAMES[code]).filter(Boolean);
   const leadItem = described[0] || "";
+  const extracted = secHeadlineFromTitle(facts.pressTitle);
+  if (extracted) {
+    const finding = clipSecLead(facts.pressLead || "", extracted);
+    const filed = facts.date ? `Filed ${humanDate(facts.date)} on Form 8-K` : "Furnished on Form 8-K";
+    const fallback = sentences(filed, facts.company ? `${facts.company} furnished the update` : "");
+    let blurb = finding && !/^[\s(]/.test(finding) ? sentences(finding, filed) : fallback;
+    if (!blurb || echoesHeadline(extracted, blurb) || factualViolation(blurb)) blurb = fallback;
+    if (blurb && !echoesHeadline(extracted, blurb) && !factualViolation(blurb) && !factualViolation(extracted)) {
+      const templates = [
+        () => ({ headline: extracted, blurb }),
+        () => ({ headline: extracted, blurb }),
+        () => ({ headline: extracted, blurb }),
+      ];
+      const made = compose(id, templates);
+      if (made) return made;
+    }
+  }
   const what = leadItem
     ? `${facts.company} discloses ${leadItem} in ${form}`
     : `${facts.company} files ${form}`;
