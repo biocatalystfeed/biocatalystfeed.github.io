@@ -66,6 +66,15 @@ footer a{color:#cbd5e1;text-decoration:underline}.disc{width:100%;margin:8px 0 0
 @media(max-width:440px){html{scroll-padding-top:108px}.nav .wrap{height:auto;flex-wrap:wrap;padding-top:8px;padding-bottom:8px;row-gap:2px}.nav nav{flex:1 0 100%}}
 @media(max-width:360px){.nav .wrap{gap:8px}}
 .back{color:#34d399}
+.calendar-digest{margin:10px 0 12px;padding:8px 10px;border:1px solid #ddd;background:#f8fafc;border-radius:6px}
+.calendar-digest h2{margin:0 0 4px;font-size:15px;line-height:1.3;font-weight:650}
+.calendar-digest p{margin:0 0 6px;font-size:13px;line-height:1.4;color:#334155}
+.calendar-digest form{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0;position:relative}
+.calendar-digest input[type=email]{flex:1 1 180px;min-width:min(100%,180px);padding:6px 8px;border:1px solid #cbd5e1;border-radius:6px;background:#fff;color:#0f172a;font:inherit;font-size:14px}
+.calendar-digest input[type=email]:focus{outline:2px solid #10b981;border-color:transparent}
+.calendar-digest button{padding:6px 12px;border:0;border-radius:6px;background:#10b981;color:#04130d;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.calendar-digest .note{margin:4px 0 0;font-size:12px;line-height:1.35;color:#64748b}
+@media(max-width:640px){.calendar-digest{margin:8px 0 10px;padding:6px 8px}.calendar-digest h2{font-size:14px}.calendar-digest p{font-size:12px}}
 
 .global{position:relative;margin:10px 0 0;font-size:14px;color:#475569}
 .global-row{display:flex;align-items:center;gap:12px}
