@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "FDA",
-      "postUrl": "https://x.com/FDA/status/2134066075251753405",
-      "linkedUrl": "https://www.fda.gov/news-events/press-announcements/fda-grants-first-authorizations-xylazine-detection-tests-human-use",
-      "postedAt": "2026-12-18",
-      "headline": "FDA grants first authorizations for xylazine detection tests for human use",
-      "blurb": "The agency cleared drugs-of-abuse tests intended for preliminary detection of xylazine in urine samples.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2134218671820030059",
       "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
@@ -40,25 +30,6 @@
       "postedAt": "2026-12-19",
       "headline": "Can a flickering light slow Alzheimer's?",
       "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2134004912187171196",
-      "linkedUrl": "https://x.com/neuralink/status/2134004912187171196",
-      "postedAt": "2026-12-18",
-      "headline": "Neuralink shared how a trial participant uses his implant to design and build things",
-      "blurb": "The post shows a video of the participant working with the implant; it did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2134059183653753030",
-      "linkedUrl": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-rural-patients-clinical-trials/",
-      "postedAt": "2026-12-18",
-      "headline": "Hawaiʻi shortage of clinical trials leaves some cancer patients with few options",
-      "blurb": "Rural patients there face long trips and too few specialists, and a new cancer center hopes to bring early-phase studies closer to home.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -104,32 +75,43 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "_BrightFocus",
-      "postUrl": "https://x.com/_BrightFocus/status/2134039778848809448",
-      "linkedUrl": "https://www.brightfocus.org/resource/how-other-health-conditions-can-affect-glaucoma/",
-      "postedAt": "2026-12-18",
-      "headline": "How other health conditions can affect glaucoma",
-      "blurb": "Ophthalmologist Nitasha Gupta discusses links between glaucoma and overall health, including common medical conditions and medication interactions.",
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2134812706142364100",
+      "linkedUrl": "https://www.nature.com/articles/s41514-026-00625-w",
+      "postedAt": "2026-12-21",
+      "headline": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
+      "blurb": "A genetic analysis of DNA methylation, protein and metabolite clocks found limited genome-wide sharing, suggesting they capture partly distinct aspects of aging.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41514-026-00625-w"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2134784664157982838",
+      "linkedUrl": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+      "postedAt": "2026-12-20",
+      "headline": "mRNA cancer vaccine shows efficacy against bladder cancer",
+      "blurb": "Adding intismeran autogene to Merck's immunotherapy Keytruda outperformed Keytruda alone in high-risk muscle-invasive urothelial cancer.",
       "kind": "other",
       "blurbSource": "page-description"
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2134052587758330049",
-      "linkedUrl": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/",
-      "postedAt": "2026-12-18",
-      "headline": "Patients should be very careful about running medical scans through AI",
-      "blurb": "A radiologist's column says long waits for imaging results, driven by a shortage of radiologists, are pushing patients to seek answers on their own.",
+      "postUrl": "https://x.com/statnews/status/2134774783543800286",
+      "linkedUrl": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
+      "postedAt": "2026-12-20",
+      "headline": "Sunscreen causes cancer? How science was twisted online",
+      "blurb": "Influencers misrepresented a McGill study to claim falsely that regular sunscreen use causes skin cancer, and the piece traces how the claim spread.",
       "kind": "other",
       "blurbSource": "page-description"
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2134041649609072980",
-      "linkedUrl": "https://www.statnews.com/2026/12/18/cancer-care-hawaii-patient-stories-specialist-shortage-travel-issues/",
-      "postedAt": "2026-12-18",
-      "headline": "Cancer care in Hawaii: patients detail difficulties in accessing care",
-      "blurb": "Three patients describe navigating doctor shortages, travel between islands and limited resources to get cancer treatment.",
+      "postUrl": "https://x.com/statnews/status/2134742506050879549",
+      "linkedUrl": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
+      "postedAt": "2026-12-20",
+      "headline": "Congress passes major health bill, confirms surgeon general",
+      "blurb": "The Senate approved a bipartisan health package after two Republicans dropped their opposition, and Nicole Saphier was confirmed as surgeon general.",
       "kind": "other",
       "blurbSource": "page-description"
     }
