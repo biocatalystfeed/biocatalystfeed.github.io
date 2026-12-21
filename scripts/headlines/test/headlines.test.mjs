@@ -7,7 +7,8 @@ import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
 import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
-import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, purpleCopy, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, purpleCopy, secCopy, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { choosePressExhibit, ciksForItemLookup, classifySecDisclosure, extractEightKItems, extractPressRelease, filingDocumentUrl, secItems } from "../more-sources.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
@@ -2091,5 +2092,279 @@ test("Searching stays hidden once a search result is shown", () => {
   assert.equal(searchStatusNote(0), "No results.");
   assert.equal(searchStatusNote(0, { failed: true }), "Search is unavailable.");
   assert.equal(searchStatusNote(1, { failed: true }), "");
+});
+
+const DENALI_INDEX_JSON = {
+  directory: {
+    item: [
+      { name: "dnli-20261207.htm", type: "text.gif" },
+      { name: "ex9912026pressrelease12726.htm", type: "text.gif" },
+    ],
+  },
+};
+const DENALI_INDEX_HTML = `
+<table>
+<tr><th>Seq</th><th>Description</th><th>Document</th><th>Type</th><th>Size</th></tr>
+<tr><td>1</td><td>8-K</td><td><a href="dnli-20261207.htm">dnli-20261207.htm</a> iXBRL</td><td>8-K</td><td>31217</td></tr>
+<tr><td>2</td><td>EX-99.1</td><td><a href="ex9912026pressrelease12726.htm">ex9912026pressrelease12726.htm</a></td><td>EX-99.1</td><td>23559</td></tr>
+</table>`;
+const DENALI_EX991 = `
+<html><body>
+<p>EX-99.1</p>
+<p>Exhibit 99.1</p>
+<p>Denali Therapeutics Announces Positive Topline Results from Pivotal Phase 1/2 Study of Zafinofusp Alfa (DNL126) in Sanfilippo Syndrome Type A (MPS IIIA)</p>
+<p>• Study met its primary endpoint, with a greater than 90% mean reduction from baseline in cerebrospinal fluid heparan sulfate</p>
+<p>SOUTH SAN FRANCISCO, Calif., December 7, 2026 -- Denali Therapeutics Inc. (Nasdaq: DNLI) today announced topline results from the pivotal, open-label Phase 1/2 study of its investigational therapy zafinofusp alfa (DNL126).</p>
+</body></html>`;
+
+const XENON_INDEX_JSON = {
+  directory: {
+    item: [
+      { name: "d155590d8k.htm", type: "text.gif" },
+      { name: "d155590dex991.htm", type: "text.gif" },
+      { name: "d155590dex992.htm", type: "text.gif" },
+    ],
+  },
+};
+const XENON_EX991 = `
+<html><body>
+<p>EX-99.1</p>
+<p>Exhibit 99.1</p>
+<p>Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder</p>
+<p>• X-NOVA2 met primary endpoint with a statistically significant difference from placebo in HAMD-17 score at week six</p>
+<p>VANCOUVER, BC and BOSTON, MA, December 16, 2026 (GLOBE NEWSWIRE) — Xenon Pharmaceuticals Inc. (Nasdaq: XENE) today announced topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder.</p>
+</body></html>`;
+
+const KRYSTAL_INDEX_HTML = `
+<table>
+<tr><th>Seq</th><th>Description</th><th>Document</th><th>Type</th><th>Size</th></tr>
+<tr><td>1</td><td>8-K</td><td>krys-20261216.htm</td><td>8-K</td><td>30650</td></tr>
+<tr><td>2</td><td>EX-99.1</td><td>kb111halite-1dataupdateprf.htm</td><td>EX-99.1</td><td>25179</td></tr>
+<tr><td>3</td><td>EX-99.2</td><td>kb111halite-1dataupdatef.htm</td><td>EX-99.2</td><td>30954</td></tr>
+</table>`;
+const KRYSTAL_INDEX_JSON = {
+  directory: {
+    item: [
+      { name: "krys-20261216.htm", type: "text.gif" },
+      { name: "kb111halite-1dataupdateprf.htm", type: "text.gif" },
+      { name: "kb111halite-1dataupdatef.htm", type: "text.gif" },
+    ],
+  },
+};
+const KRYSTAL_EX991 = `
+<html><body>
+<p>Exhibit 99.1</p>
+<p>Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept for KB111 in Patients with Hailey-Hailey Disease</p>
+<p>PITTSBURGH, December 16, 2026 (GLOBE NEWSWIRE) – Krystal Biotech, Inc. (NASDAQ: KRYS) today announced a clinical update from HALITE-1, the Company’s clinical study evaluating KB111 in patients with Hailey-Hailey disease.</p>
+</body></html>`;
+
+const ARDELYX_INDEX_HTML = `
+<table>
+<tr><th>Seq</th><th>Description</th><th>Document</th><th>Type</th><th>Size</th></tr>
+<tr><td>1</td><td>8-K</td><td>ardx-20261201.htm</td><td>8-K</td><td>30095</td></tr>
+<tr><td>2</td><td>EX-99.1</td><td>pressrelease120326.htm</td><td>EX-99.1</td><td>13573</td></tr>
+</table>`;
+const ARDELYX_EX991 = `
+<html><body>
+<p>Exhibit 99.1</p>
+<p>Ardelyx Announces Strategic Reorganization to Drive Growth and Long-Term Value Creation</p>
+<p>WALTHAM, Mass., December 3, 2026 – Ardelyx, Inc. (Nasdaq: ARDX) today announced a strategic reorganization and reaffirmed full-year 2026 revenue guidance.</p>
+</body></html>`;
+
+const PRAXIS_8K = `
+<html><body>
+<p>FORM 8-K</p>
+<p>Item 8.01. Other Events.</p>
+<p>On December 15, 2026, Praxis Precision Medicines, Inc. provided the following regulatory update in relation to the FDA review of the New Drug Applications for ulixacaltamide and relutrigine.</p>
+<p>The FDA has issued a complete response letter for the relutrigine NDA for SCN2A and SCN8A DEEs.</p>
+<p>SIGNATURE</p>
+</body></html>`;
+
+const KODIAK_8K = `
+<html><body>
+<p>Item 8.01 Other Events.</p>
+<p>On December 16, 2026, Kodiak Sciences Inc. entered into an underwriting agreement for a public offering of common stock pursuant to an effective shelf registration statement.</p>
+<p>SIGNATURE</p>
+</body></html>`;
+
+test("SEC item-code lookup covers every matched company, not a 20-company cap", () => {
+  const rows = Array.from({ length: 25 }, (_, index) => ({ cik: String(1000 + index) }));
+  rows.push({ cik: "1000" });
+  assert.equal(ciksForItemLookup(rows).length, 25);
+  const source = fs.readFileSync(path.join(root, "scripts/headlines/more-sources.mjs"), "utf8");
+  assert.doesNotMatch(source, /slice\(0,\s*20\)/);
+});
+
+test("EX-99.1 clinical readouts become factual headlines and rank above generic 8-Ks", () => {
+  const denaliExhibit = choosePressExhibit(DENALI_INDEX_JSON, DENALI_INDEX_HTML);
+  assert.equal(denaliExhibit.name, "ex9912026pressrelease12726.htm");
+  const denali = extractPressRelease(DENALI_EX991);
+  assert.match(denali.title, /Denali Therapeutics Announces Positive Topline Results/i);
+  assert.match(denali.lead, /today announced topline results/i);
+  const xenonExhibit = choosePressExhibit(XENON_INDEX_JSON, "");
+  assert.equal(xenonExhibit.name, "d155590dex991.htm");
+  const xenon = extractPressRelease(XENON_EX991);
+  assert.match(xenon.title, /Phase 3 X-NOVA2/i);
+  const denaliItems = secItems([{
+    company: "Denali Therapeutics Inc.",
+    accession: "0001714899-26-000123",
+    date: "2026-12-07",
+    url: filingDocumentUrl("1714899", "0001714899-26-000123", denaliExhibit.name),
+    itemCodes: ["7.01", "9.01"],
+    pressTitle: denali.title,
+    pressLead: denali.lead,
+  }]);
+  assert.equal(denaliItems.length, 1);
+  assert.match(denaliItems[0].headline, /Denali Therapeutics Announces Positive Topline Results/i);
+  assert.doesNotMatch(denaliItems[0].headline, /discloses other events|Regulation FD/i);
+  assert.equal(denaliItems[0].source_url, "https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/ex9912026pressrelease12726.htm");
+  assert.ok(denaliItems[0].adjustments.includes("clinical-readout"));
+  assert.ok(denaliItems[0].adjustments.includes("pivotal-readout"));
+  assert.equal(factualViolation(denaliItems[0].headline), "");
+  assert.equal(factualViolation(denaliItems[0].blurb), "");
+  assert.equal(echoesHeadline(denaliItems[0].headline, denaliItems[0].blurb), false);
+  const xenonItems = secItems([{
+    company: "Xenon Pharmaceuticals Inc.",
+    accession: "0001193125-26-498652",
+    date: "2026-12-16",
+    url: "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+    itemCodes: ["7.01", "9.01"],
+    pressTitle: xenon.title,
+    pressLead: xenon.lead,
+  }]);
+  assert.equal(xenonItems.length, 1);
+  assert.match(xenonItems[0].headline, /Xenon Announces Positive Topline Data/i);
+  assert.ok(xenonItems[0].adjustments.includes("clinical-readout"));
+  assert.ok(xenonItems[0].adjustments.includes("pivotal-readout"));
+  const today = "2026-12-16";
+  const clinical = scoreItem({ id: xenonItems[0].id, rule: "sec-8k", adjustments: xenonItems[0].adjustments, published_at: today }, today, new Map());
+  const generic = scoreItem({ id: "sec-generic", rule: "sec-8k", adjustments: [], published_at: today }, today, new Map());
+  assert.ok(clinical.significance > generic.significance);
+});
+
+test("loosely named EX-99 exhibits are found from index type or filename", () => {
+  const krystal = choosePressExhibit(KRYSTAL_INDEX_JSON, KRYSTAL_INDEX_HTML);
+  assert.equal(krystal.name, "kb111halite-1dataupdateprf.htm");
+  assert.doesNotMatch(krystal.name, /ex/i);
+  const extracted = extractPressRelease(KRYSTAL_EX991);
+  assert.match(extracted.title, /Krystal Biotech Announces Positive Clinical Results/i);
+  const items = secItems([{
+    company: "Krystal Biotech, Inc.",
+    accession: "0001711279-26-000076",
+    date: "2026-12-16",
+    url: filingDocumentUrl("1711279", "0001711279-26-000076", krystal.name),
+    itemCodes: ["7.01", "9.01"],
+    pressTitle: extracted.title,
+    pressLead: extracted.lead,
+  }]);
+  assert.equal(items.length, 1);
+  assert.match(items[0].headline, /Krystal Biotech Announces Positive Clinical Results/i);
+  assert.ok(items[0].adjustments.includes("clinical-readout"));
+  const ardelyx = choosePressExhibit({ directory: { item: [{ name: "pressrelease120326.htm", type: "text.gif" }] } }, ARDELYX_INDEX_HTML);
+  assert.equal(ardelyx.name, "pressrelease120326.htm");
+  const slidesOnly = choosePressExhibit({
+    directory: { item: [{ name: "d155590dex992.htm", type: "text.gif" }] },
+  }, "<table><tr><td>3</td><td>EX-99.2</td><td>d155590dex992.htm</td><td>EX-99.2</td><td>1</td></tr></table>");
+  assert.equal(slidesOnly.name, "d155590dex992.htm");
+});
+
+test("body-only Item 8.01 regulatory news is read when no exhibit exists", () => {
+  const extracted = extractEightKItems(PRAXIS_8K, ["8.01"]);
+  assert.match(extracted.body, /complete response letter/i);
+  assert.match(extracted.title, /complete response letter/i);
+  const items = secItems([{
+    company: "Praxis Precision Medicines, Inc.",
+    accession: "0001689548-26-000099",
+    date: "2026-12-16",
+    url: "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
+    itemCodes: ["8.01"],
+    pressTitle: extracted.title,
+    pressLead: extracted.lead,
+    itemText: extracted.body,
+  }]);
+  assert.equal(items.length, 1);
+  assert.match(items[0].headline, /complete response letter/i);
+  assert.doesNotMatch(items[0].headline, /discloses other events/i);
+  assert.ok(items[0].adjustments.includes("regulatory-event"));
+  assert.equal(items[0].source_url, "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm");
+});
+
+test("corporate-noise 8-Ks are filtered and penalized", () => {
+  const offering = extractEightKItems(KODIAK_8K, ["8.01"]);
+  assert.equal(classifySecDisclosure(`${offering.title} ${offering.body}`, ["8.01"]), "corporate");
+  const filtered = secItems([{
+    company: "Kodiak Sciences Inc.",
+    accession: "0001193125-26-503338",
+    date: "2026-12-18",
+    url: "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/d134209d8k.htm",
+    itemCodes: ["8.01"],
+    pressTitle: offering.title,
+    pressLead: offering.lead,
+    itemText: offering.body,
+  }]);
+  assert.equal(filtered.length, 0);
+  const dividend = secItems([{
+    company: "Example Pharma Inc.",
+    accession: "0000000000-26-000001",
+    date: "2026-12-18",
+    url: "https://www.sec.gov/Archives/edgar/data/1/000000000026000001/ex991.htm",
+    itemCodes: ["7.01", "9.01"],
+    pressTitle: "Example Pharma Declares Quarterly Cash Dividend",
+    pressLead: "The board declared a cash dividend of $0.10 per share.",
+  }]);
+  assert.equal(dividend.length, 0);
+  const today = "2026-12-18";
+  const noise = scoreItem({ id: "noise", rule: "sec-8k", adjustments: ["corporate-noise"], published_at: today }, today, new Map());
+  const readout = scoreItem({ id: "readout", rule: "sec-8k", adjustments: ["clinical-readout"], published_at: today }, today, new Map());
+  assert.ok(noise.significance < RULES.minScore);
+  assert.ok(readout.significance > noise.significance);
+});
+
+test("SEC copy falls back to clean generic wording when extraction yields nothing usable", () => {
+  const copy = secCopy("sec-edgar:0001193125-26-503338", {
+    company: "Kodiak Sciences Inc.",
+    amended: false,
+    itemCodes: ["8.01", "9.01"],
+    accession: "0001193125-26-503338",
+    pressTitle: "",
+    pressLead: "",
+  });
+  assert.match(copy.headline, /Kodiak Sciences Inc\. discloses other events in an 8-K/);
+  assert.match(copy.blurb, /Accession 0001193125-26-503338/);
+  const items = secItems([{
+    company: "Kodiak Sciences Inc.",
+    accession: "0001193125-26-503338",
+    date: "2026-12-18",
+    url: "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/0001193125-26-503338-index.html",
+    itemCodes: ["8.01", "9.01"],
+    pressTitle: "EX-99.1",
+    pressLead: "",
+  }]);
+  assert.equal(items.length, 1);
+  assert.match(items[0].headline, /discloses other events in an 8-K/);
+  assert.equal(factualViolation(items[0].headline), "");
+});
+
+test("X picks may link to SEC filings and tracked company IR hosts", () => {
+  const allow = JSON.parse(fs.readFileSync(path.join(root, "scripts/headlines/x-allowlist.json"), "utf8"));
+  assert.ok(allow.linkedHosts.includes("sec.gov"));
+  assert.equal(hostAllowed("https://www.sec.gov/Archives/edgar/data/1714899/000171489926000123/ex9912026pressrelease12726.htm"), true);
+  assert.equal(hostAllowed("https://sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm"), true);
+  assert.equal(hostAllowed("https://investors.denalitherapeutics.com/news-releases/news-release-details/example"), true);
+  assert.equal(hostAllowed("https://ir.krystalbio.com/news-releases"), true);
+  assert.equal(hostAllowed("https://investor.praxismedicines.com/press-releases"), true);
+  const picked = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "NIH",
+      postUrl: "https://x.com/NIH/status/2128000000000000001",
+      linkedUrl: "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
+      postedAt: "2026-12-16",
+      headline: "Praxis files an FDA complete response update",
+      blurb: "The filing describes the agency letter on the relutrigine application.",
+      kind: "other",
+    }],
+  });
+  assert.equal(picked.length, 1);
 });
 
