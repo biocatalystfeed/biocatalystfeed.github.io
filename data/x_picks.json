@@ -3,17 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2134218671820030059",
-      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
-      "postedAt": "2026-12-19",
-      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
-      "blurb": "Researchers describe a radiofluorinated PET tracer, and an interim phase I/II analysis found its signals correlated with tissue markers of senescence in cancer patients.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1016/j.cell.2026.11.032"
-    },
-    {
       "handle": "JoinLifespan",
       "postUrl": "https://x.com/JoinLifespan/status/2134280592904614318",
       "linkedUrl": "https://lifespan.com/blogs/magazine/can-breathing-more-or-less-oxygen-make-you-live-longer",
@@ -107,11 +96,11 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2134742506050879549",
-      "linkedUrl": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
-      "postedAt": "2026-12-20",
-      "headline": "Congress passes major health bill, confirms surgeon general",
-      "blurb": "The Senate approved a bipartisan health package after two Republicans dropped their opposition, and Nicole Saphier was confirmed as surgeon general.",
+      "postUrl": "https://x.com/statnews/status/2134966167215202751",
+      "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+      "postedAt": "2026-12-21",
+      "headline": "Longevity means brain health for those at genetic risk of Alzheimer's",
+      "blurb": "People facing a genetic risk of Alzheimer's often treat brain health as the measure of a long life, and experts worry prevention businesses are exploiting that fear.",
       "kind": "other",
       "blurbSource": "page-description"
     }
