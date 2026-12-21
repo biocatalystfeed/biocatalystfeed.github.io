@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:08:58.635Z",
+  "generated_at": "2026-12-21T16:01:57.490Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -94,6 +94,28 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+      "url": "https://www.hubermanlab.com/episode/how-psychedelics-change-your-brain-gul-dolen",
+      "published": "2026-12-21T09:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "lifespan",
+        "longevity",
+        "brain",
+        "clinical trial",
+        "fda",
+        "mental health",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
     {
       "show": "Modern Wisdom",
       "tier": "B",
@@ -972,6 +994,150 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Reports of Injuries Linked to Squishy Toys: What to Know",
+      "url": "https://www.youtube.com/watch?v=RlvWN8zkhKw",
+      "published": "2026-12-21T15:30:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Frankie Valli, Lead Singer of The Four Seasons, Dies at 92",
+      "url": "https://www.youtube.com/watch?v=DQZcGez91gk",
+      "published": "2026-12-21T14:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "JD Vance Hits Back at Hecklers During Conservative Conference",
+      "url": "https://www.youtube.com/watch?v=V2EZ2Q6529w",
+      "published": "2026-12-21T13:45:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "OpenAI Pauses One of its Models After it Goes Rogue",
+      "url": "https://www.youtube.com/watch?v=H3yv5I9_ZlQ",
+      "published": "2026-12-21T13:33:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Severe Storms Threaten Holiday Travel at Airports Across the US",
+      "url": "https://www.youtube.com/watch?v=3MDr1MingTA",
+      "published": "2026-12-21T13:33:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Philip Anthony Mitchell on Faith, Fatherhood & His Critics",
+      "url": "https://www.youtube.com/watch?v=VQiCeG0gfR8",
+      "published": "2026-12-21T11:00:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How Allen Levi’s ‘’Theo of Golden’ Became a 5 Million-Copy Bestseller",
+      "url": "https://www.youtube.com/watch?v=beuD88ksS0o",
+      "published": "2026-12-21T11:00:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Best of 2026: Gwyneth Paltrow Calls Arugula A Dairy Substitute",
+      "url": "https://www.youtube.com/shorts/63DTGN-er7k",
+      "published": "2026-12-21T11:00:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
+      "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc",
+      "published": "2026-12-21T08:00:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "memory",
+        "business",
+        "market"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-21T16:01:57.490Z"
     },
     {
       "show": "Today",
@@ -3173,166 +3339,6 @@
       "weighted_score": 0,
       "matched": [
         "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Al Roker Does An Impression of Jerry Seinfeld",
-      "url": "https://www.youtube.com/shorts/ZNrno_RaRRk",
-      "published": "2026-12-11T19:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nutribullet Recalls 31.5M Blenders After Reports of Cuts and Burns",
-      "url": "https://www.youtube.com/watch?v=kQ2zzxtxRyM",
-      "published": "2026-12-11T18:07:06.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Scott Hamilton and His Teenage Son Share Figure Skating Passion",
-      "url": "https://www.youtube.com/shorts/NYb7EAK2N5k",
-      "published": "2026-12-11T18:00:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Exclusive: Get a Look at Netflix’s ‘Narnia: The Magician’s Nephew’",
-      "url": "https://www.youtube.com/watch?v=onMdijga0OE",
-      "published": "2026-12-11T18:00:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "JRE MMA Show #190 with Arman Tsarukyan",
-      "url": "https://www.youtube.com/watch?v=zBhEoGRhM0s",
-      "published": "2026-12-11T18:00:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "What Would Craig Melvin Be Doin if He Wasn't a TODAY Show Anchor?",
-      "url": "https://www.youtube.com/shorts/PoeQMri3iAY",
-      "published": "2026-12-11T17:15:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘La Bamba’-Singing Subway Dad Opens Up About Cancer Battle",
-      "url": "https://www.youtube.com/watch?v=WrigUVm6O_o",
-      "published": "2026-12-11T17:00:25.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "cancer",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Scott Hamilton Breaks Down Figure Skating’s Grand Prix Finals",
-      "url": "https://www.youtube.com/watch?v=ag8njz5k_5Q",
-      "published": "2026-12-11T16:54:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See the Trailer for ‘How to Train Your Dragon 2’",
-      "url": "https://www.youtube.com/watch?v=wLQsOmkjaZY",
-      "published": "2026-12-11T16:53:55.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lamorne Morris Talks Voicing ‘Garfield,’ Return to ‘Jumanji,’ More",
-      "url": "https://www.youtube.com/watch?v=Sc1E9vps4Fw",
-      "published": "2026-12-11T16:49:23.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business",
-        "red carpet"
       ],
       "verdict": "skip",
       "first_seen": "2026-12-12T09:53:18.811Z"
