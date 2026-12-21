@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:52:25.289Z",
+  "generated_at": "2026-12-21T06:08:58.635Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
@@ -94,6 +94,55 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "The Life-Changing Philosophy That History Tried To Bury - Jonny Thomson - #1192",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB8223962211.mp3",
+      "published": "2026-12-21T06:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "longevity",
+        "brain",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-21T06:08:58.635Z"
+    },
+    {
+      "show": "The Drive",
+      "tier": "A",
+      "title": "Magnesium: risks of deficiency, how to correct it, supplement options, & more (AMA #54 rebroadcast)",
+      "url": "https://www.youtube.com/watch?v=VRNPv0WUcBg",
+      "published": "2026-12-21T05:00:36.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "lifespan",
+        "healthspan",
+        "longevity",
+        "aging",
+        "brain",
+        "cognitive",
+        "drug",
+        "disease",
+        "medicine",
+        "medical",
+        "patient",
+        "cancer",
+        "cardiovascular",
+        "mental health",
+        "sleep",
+        "alzheimer"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-21T06:08:58.635Z"
+    },
     {
       "show": "Modern Wisdom",
       "tier": "B",
@@ -480,6 +529,23 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-18T05:49:38.301Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "12/20/2026: Up In Smoke, Singapore, Olivia Rodrigo",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/8685957/8685957_2026-09-24-162757.192.mp3?rssID=5945",
+      "published": "2026-12-21T02:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.741,
+      "matched": [
+        "fda",
+        "drug"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-21T06:08:58.635Z"
     },
     {
       "show": "Huberman Lab",
@@ -3268,53 +3334,6 @@
         "business",
         "red carpet"
       ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lamorne Morris gives Craig Melvin Advice After Being Named One of People's Sexiest Men",
-      "url": "https://www.youtube.com/shorts/FvR1sKbJ6G0",
-      "published": "2026-12-11T16:30:06.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Shines Light on Merriest Main Street in Belleville, IL",
-      "url": "https://www.youtube.com/watch?v=mH628CtbjOg",
-      "published": "2026-12-11T16:04:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business",
-        "market"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "Josh Allen says he has \"vivid dreams\" of a Bills championship",
-      "url": "https://www.cbsnews.com/news/josh-allen-ending-buffalo-bills-super-bowl-drought",
-      "published": "2026-12-11T15:40:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-12T09:53:18.811Z"
     }
