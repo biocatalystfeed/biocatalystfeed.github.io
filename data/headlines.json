@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-21T12:25:25.163Z",
+  "generated_at": "2026-12-21T14:25:12.154Z",
   "event_date": "2026-12-21",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -59,8 +59,8 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 448,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles, and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
+      "fetched": 449,
+      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
     },
     {
       "id": "clinicaltrials-calendar",
@@ -79,22 +79,22 @@
     {
       "id": "biorxiv",
       "enabled": true,
-      "status": "ok",
-      "fetched": 16,
-      "note": "biorxiv details API, 2026-12-15 to 2026-12-21, 60 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles."
+      "status": "error",
+      "fetched": 0,
+      "note": "fetch failed"
     },
     {
       "id": "medrxiv",
       "enabled": true,
       "status": "ok",
       "fetched": 16,
-      "note": "medrxiv details API, 2026-12-15 to 2026-12-21, 120 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles."
+      "note": "medrxiv details API, 2026-12-15 to 2026-12-21, 120 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles. A molecular biology bioRxiv preprint is kept only when the title matches those AI-method terms."
     },
     {
       "id": "bcf-papers",
       "enabled": true,
       "status": "ok",
-      "fetched": 9,
+      "fetched": 0,
       "note": "BioCatalystFeed Worker /papers, which proxies the Europe PMC search API. Same metadata terms as a direct Europe PMC call. Titles that assert efficacy are skipped. Duplicate DOIs collapse with the direct Europe PMC source."
     },
     {
@@ -115,8 +115,8 @@
       "id": "sec-edgar-8k",
       "enabled": true,
       "status": "ok",
-      "fetched": 27,
-      "note": "SEC EDGAR daily index Form 8-K rows for 97 tickers already listed in calendar/calendar.json. 6 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for the companies that already matched. Routine items such as earnings, officer changes, and exhibits-only filings are ranked lower. The filing text itself is not copied."
+      "fetched": 13,
+      "note": "SEC EDGAR daily index Form 8-K rows for 97 tickers already listed in calendar/calendar.json. 6 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for every matched company. Item 7.01 and 8.01 filings are opened for an EX-99 press release, or for the Item 7.01/8.01 body when no exhibit is furnished. Headlines use the extracted title. Clinical readouts and regulatory updates rank above routine corporate filings such as offerings, dividends, and earnings."
     },
     {
       "id": "fda-press",
@@ -382,20 +382,51 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
+        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA02355",
+        "credit": "NASA/JPL/MSSS",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
+        "width": 435,
+        "height": 640,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Confirm\""
       }
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2134966167215202751",
+      "headline": "Longevity means brain health for those at genetic risk of Alzheimer's",
+      "blurb": "People facing a genetic risk of Alzheimer's often treat brain health as the measure of a long life, and experts worry prevention businesses are exploiting that fear. https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+      "source_url": "https://x.com/statnews/status/2134966167215202751",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-21",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (longevity).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/"
+    },
+    {
+      "id": "europepmc:MED:43199586",
+      "headline": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
+      "blurb": "Gene expression is regulated at both the transcriptional and translational levels to fine-tune protein production and modulate cellular states. Published in Nature.",
+      "source_url": "https://doi.org/10.1038/s41586-026-11434-2",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-16",
+      "significance": 72,
+      "significance_rationale": "paper-journal 66; 5d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2134690305110589709",
@@ -414,15 +445,15 @@
       "linked_url": "https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts"
     },
     {
-      "id": "europepmc:MED:43199586",
-      "headline": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
-      "blurb": "Gene expression is regulated at both the transcriptional and translational levels to fine-tune protein production and modulate cellular states. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11434-2",
+      "id": "europepmc:MED:43209144",
+      "headline": "NF‑κB overactivation drives alveolar epithelial cell inflammaging: Pathogenic mechanisms and targeted interventions (Review)",
+      "blurb": "Natural lung aging is accompanied by complex molecular and physiological changes, among which abnormal activation of the nuclear factor‑κB (NF‑κB) signaling pathway and alveolar epithelial. Published in Molecular medicine reports.",
+      "source_url": "https://doi.org/10.3892/mmr.2026.14101",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-12-16",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 5d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
+      "published_at": "2026-12-18",
+      "significance": 70,
+      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
@@ -443,36 +474,6 @@
       "topic_weight": 2.8,
       "scout_source": "x",
       "linked_url": "https://lifespan.com/blogs/magazine/can-breathing-more-or-less-oxygen-make-you-live-longer"
-    },
-    {
-      "id": "europepmc:MED:43209144",
-      "headline": "NF‑κB overactivation drives alveolar epithelial cell inflammaging: Pathogenic mechanisms and targeted interventions (Review)",
-      "blurb": "Natural lung aging is accompanied by complex molecular and physiological changes, among which abnormal activation of the nuclear factor‑κB (NF‑κB) signaling pathway and alveolar epithelial. Published in Molecular medicine reports.",
-      "source_url": "https://doi.org/10.3892/mmr.2026.14101",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-18",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "bcf-papers:MED:43211125",
-      "headline": "Discussion: Machine Learning Approach to Predict Pain Outcomes following Primary and Secondary Targeted Muscle",
-      "blurb": "Published 2026-12-21 in Plast Reconstr Surg (MED 43211125).",
-      "source_url": "https://doi.org/10.1097/prs.0000000000012875",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-21",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; in 0d +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
     },
     {
       "id": "europepmc:MED:43211812",
@@ -535,19 +536,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "biorxiv:10.64898/2026.12.13.769411",
-      "headline": "Calibrating the saturating-removal model of aging from survival data: exact likelihood",
-      "blurb": "The saturating-removal (SR) model describes aging as damage that is produced at a rising rate, removed by a saturating process and perturbed by noise. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.769411",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-15",
-      "significance": 56,
-      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 1 ×2.8 (aging).",
-      "tier": 2,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "biorxiv"
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "source_type": "regulator",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 49d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "federal-register-adcom"
     },
     {
       "id": "clinicaltrials-calendar:NCT06212999:2026-12-26",
@@ -563,21 +564,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
-      "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 49d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
     },
     {
       "id": "orange-book:204630:2027-01-08",
@@ -625,20 +611,19 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2134667088165994541",
-      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
-      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy. https://www.nature.com/articles/s42255-026-01525-9",
-      "source_url": "https://x.com/EricTopol/status/2134667088165994541",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-20",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "sec-edgar:0001193125-26-498652",
+      "headline": "Xenon Announces Positive Topline Data",
+      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 88,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 5d old +6 = 88. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s42255-026-01525-9"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
@@ -656,22 +641,6 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/statnews/status/2134742506050879549",
-      "headline": "Congress passes major health bill, confirms surgeon general",
-      "blurb": "The Senate approved a bipartisan health package after two Republicans dropped their opposition, and Nicole Saphier was confirmed as surgeon general. https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/",
-      "source_url": "https://x.com/statnews/status/2134742506050879549",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-20",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/"
-    },
-    {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
       "headline": "Praxis Precision Medicines receives an FDA complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
@@ -685,22 +654,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2134774783543800286",
-      "headline": "Sunscreen causes cancer? How science was twisted online",
-      "blurb": "Influencers misrepresented a McGill study to claim falsely that regular sunscreen use causes skin cancer, and the piece traces how the claim spread. https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
-      "source_url": "https://x.com/statnews/status/2134774783543800286",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-20",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -718,20 +671,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/statnews/status/2134784664157982838",
-      "headline": "mRNA cancer vaccine shows efficacy against bladder cancer",
-      "blurb": "Adding intismeran autogene to Merck's immunotherapy Keytruda outperformed Keytruda alone in high-risk muscle-invasive urothelial cancer. https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
-      "source_url": "https://x.com/statnews/status/2134784664157982838",
+      "id": "x:https://x.com/JoinLifespan/status/2134330678460272679",
+      "headline": "Can a flickering light slow Alzheimer's?",
+      "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease. https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers",
+      "source_url": "https://x.com/JoinLifespan/status/2134330678460272679",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-12-20",
+      "published_at": "2026-12-19",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/"
+      "linked_url": "https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers"
     },
     {
       "id": "nih-reporter:11464932",
@@ -749,10 +702,10 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "x:https://x.com/JoinLifespan/status/2134330678460272679",
-      "headline": "Can a flickering light slow Alzheimer's?",
-      "blurb": "Lifespan describes MIT research led by neuroscientist Li-Huei Tsai testing whether light and sound pulsing 40 times a second might slow the disease. https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers",
-      "source_url": "https://x.com/JoinLifespan/status/2134330678460272679",
+      "id": "x:https://x.com/alzforum/status/2134405030773928190",
+      "headline": "Alzheimer's disease uncouples ligand-receptor connectome",
+      "blurb": "McGill researchers mapped cell-type ligand-receptor communication across 109 brain regions and found disrupted signaling in Alzheimer's brain samples. https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome",
+      "source_url": "https://x.com/alzforum/status/2134405030773928190",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-19",
@@ -762,7 +715,7 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/can-a-flickering-light-slow-alzheimers"
+      "linked_url": "https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome"
     },
     {
       "id": "nih-reporter:11663639",
@@ -795,6 +748,22 @@
       "scout_source": "openfda-crl"
     },
     {
+      "id": "x:https://x.com/EricTopol/status/2134667088165994541",
+      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
+      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy. https://www.nature.com/articles/s42255-026-01525-9",
+      "source_url": "https://x.com/EricTopol/status/2134667088165994541",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-20",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s42255-026-01525-9"
+    },
+    {
       "id": "purple-book:125825:new:2026-10-30",
       "headline": "Voceryq gets a Purple Book license",
       "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
@@ -808,6 +777,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2134774783543800286",
+      "headline": "Sunscreen causes cancer? How science was twisted online",
+      "blurb": "Influencers misrepresented a McGill study to claim falsely that regular sunscreen use causes skin cancer, and the piece traces how the claim spread. https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
+      "source_url": "https://x.com/statnews/status/2134774783543800286",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-20",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29947v1",
@@ -855,19 +840,19 @@
       "scout_source": "mhra"
     },
     {
-      "id": "bcf-papers:MED:43164769",
-      "headline": "CRISPR-mediated functional mapping of IL2RG variants in primary human T cells predicts X-linked SCID",
-      "blurb": "Published 2026-12-10 in J Hum Immun (MED 43164769).",
-      "source_url": "https://doi.org/10.70962/jhi.20260128",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-10",
-      "significance": 59,
-      "significance_rationale": "paper-ai 56; 11d old +3 = 59. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "bcf-papers"
+      "id": "sec-edgar:0001711279-26-000076",
+      "headline": "Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept",
+      "blurb": "The company announced a positive clinical update from HALITE-1, the Company’s clinical study evaluating KB111 in patients with Hailey-Hailey disease (HHD). Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/kb111halite-1dataupdateprf.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 80,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; 5d old +6 = 80. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
@@ -913,6 +898,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
+    },
+    {
+      "id": "sec-edgar:0001689548-26-000099",
+      "headline": "The FDA has issued a complete response letter",
+      "blurb": "On December 15, 2026, Praxis Precision Medicines, Inc. (the “Company”) provided the following regulatory update in relation to the U.S. Food and Drug. Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/prax-20261215.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 78,
+      "significance_rationale": "sec-8k 58; regulatory-event +14; 5d old +6 = 78. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -1065,85 +1065,10 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "sec-edgar:0001193125-26-503338",
-      "headline": "Kodiak Sciences Inc. discloses other events in an 8-K",
-      "blurb": "Kodiak Sciences Inc. disclosed other events and financial statements and exhibits. Accession 0001193125-26-503338.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1468748/000119312526503338/0001193125-26-503338-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-18",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 3d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "bcf-papers:MED:43204782",
-      "headline": "Erratum: Machine learning models of noninvasive tests",
-      "blurb": "Published 2026-12-18 in Hepatol Commun (MED 43204782).",
-      "source_url": "https://doi.org/10.1097/hc9.0000000000001113",
-      "source_type": "paper",
-      "source_name": "Europe PMC via BioCatalystFeed papers API",
-      "published_at": "2026-12-18",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 3d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-papers"
-    },
-    {
-      "id": "biorxiv:10.64898/2026.12.09.772775",
-      "headline": "Mighty Mouse: a pose foundation model for head-fixed mice that adapts without forgetting",
-      "blurb": "Across multiple experimental sessions from the International Brain Laboratory, the expanded keypoint set captured >40 dimensions of movement per session that could be reliably distinguished. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772775",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-15",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.10.26370192",
       "headline": "Hydrological Whiplash Hysteresis, WASH Infrastructure Decoupling Thresholds, and Mechanistic-Machine Learning Forecasting",
       "blurb": "BackgroundCholera (Vibrio cholerae O1/O139) imposes recurring, high-fatality epidemics across Sub-Saharan Africa, yet operational early warning is hindered by non-linear interactions between antecedent drought, extreme precipitation. Posted on medRxiv. Preprint, not peer-reviewed.",
       "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.10.26370192",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-15",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "biorxiv:10.64898/2026.12.12.773559",
-      "headline": "DeepFusion3D: A Noise-Aware Multimodal Deep Learning Framework for Detection of Transitions between States",
-      "blurb": "Abstract Single-particle tracking (SPT) enables direct observation of molecular motion, but identifying transitions between motion types in noisy 3D trajectories remains challenging. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773559",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-15",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.12.11.26370269",
-      "headline": "Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation",
-      "blurb": "We evaluated BioStatLLM against a baseline LLM on 20 clinically grounded statistical questions derived from the MIMIC-IV dataset on generating complete R Markdown analysis files. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370269",
       "source_type": "paper",
       "source_name": "medRxiv",
       "published_at": "2026-12-15",
@@ -1170,19 +1095,19 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "sec-edgar:0001140361-26-047707",
-      "headline": "Ionis Pharmaceuticals Inc discloses bylaw or charter amendments in an 8-K",
-      "blurb": "Ionis Pharmaceuticals Inc disclosed bylaw or charter amendments and financial statements and exhibits. Accession 0001140361-26-047707.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/874015/000114036126047707/0001140361-26-047707-index.html",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-10",
-      "significance": 43,
-      "significance_rationale": "sec-8k 58; routine-filing -18; 11d old +3 = 43. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Topic tier 3 ×1.",
-      "tier": 2,
+      "id": "medrxiv:10.64898/2026.12.11.26370269",
+      "headline": "Large Language Models for Statistical Analysis in Electronic Health Record-Based Real-World Evidence Generation",
+      "blurb": "We evaluated BioStatLLM against a baseline LLM on 20 clinically grounded statistical questions derived from the MIMIC-IV dataset on generating complete R Markdown analysis files. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370269",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-15",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "medrxiv"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29828v1",
@@ -1198,21 +1123,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA212943:2026-12-15:ORIG:2",
-      "headline": "FDA approves Tofacitinib Citrate for adults with: Moderately to severely active",
-      "blurb": "The FDA record is for adults with: Moderately to severely active rheumatoid arthritis (RA), who have had an inadequate response or, with biologic. Ajanta Pharma Ltd, application ANDA 212943, approved 2026-12-15.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212943",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-15",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     }
   ]
 }
