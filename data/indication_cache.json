@@ -1211,6 +1211,104 @@
         "openfda-label-application",
         "openfda-label-name"
       ]
+    },
+    "NDA220573": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA214410": {
+      "indication": "acute uncomplicated influenza in patients 5 years of age and older who have been symptomatic for no more than",
+      "classPhrase": "a 1 indications and usage xofluza is an influenza virus polymerase acidic (pa) endonuclease inhibitor indicated for: treatment of acute uncomplicated influenza in patients 5 years of age and older who have been symptomatic for no more than 48 hours and who are otherwise healthy or at high risk of developing influenza-related complications . ( 1.1 ) post-exposure prophylaxis of influenza in patients 5 years of age and older following contact with an individual who has influenza. ( 1.2 ) limitations of use influenza viruses change over time, and factors such as the virus type or subtype, emergence of resistance, or changes in viral virulence could diminish the clinical benefit of antiviral drugs. consider available information on drug susceptibility patterns for circulating influenza virus strains when deciding whether to use xofluza. ( 1.3 ) 1.1 treatment of influenza xofluza is indicated for treatment of acute uncomplicated influenza in patients 5 years of age and older who have been symptomatic for no more than 48 hours and who are otherwise healthy or at high risk of developing influenza-related complications 1 [see clinical studies (14.1 , 14.2 , and 14.3 ]. 1.2 post-exposure prophylaxis of influenza xofluza is indicated for post-exposure prophylaxis of influenza in persons 5 years of age and older following contact with an individual who has influenza [see clinical studies (14.4) ]. 1.3 limitations of use influenza viruses change over time, and factors such as the virus type or subtype, emergence of resistance, or changes in viral virulence could diminish the clinical benefit of antiviral drugs. consider available information on drug susceptibility patterns for circulating influenza virus strains when deciding whether to use xofluza [see warnings and precautions (5.2) , microbiology (12.4) and clinical studies (14) ] .",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA210854": {
+      "indication": "acute uncomplicated influenza in patients 5 years of age and older who have been symptomatic for no more than",
+      "classPhrase": "a 1 indications and usage xofluza is an influenza virus polymerase acidic (pa) endonuclease inhibitor indicated for: treatment of acute uncomplicated influenza in patients 5 years of age and older who have been symptomatic for no more than 48 hours and who are otherwise healthy or at high risk of developing influenza-related complications . ( 1.1 ) post-exposure prophylaxis of influenza in patients 5 years of age and older following contact with an individual who has influenza. ( 1.2 ) limitations of use influenza viruses change over time, and factors such as the virus type or subtype, emergence of resistance, or changes in viral virulence could diminish the clinical benefit of antiviral drugs. consider available information on drug susceptibility patterns for circulating influenza virus strains when deciding whether to use xofluza. ( 1.3 ) 1.1 treatment of influenza xofluza is indicated for treatment of acute uncomplicated influenza in patients 5 years of age and older who have been symptomatic for no more than 48 hours and who are otherwise healthy or at high risk of developing influenza-related complications 1 [see clinical studies (14.1 , 14.2 , and 14.3 ]. 1.2 post-exposure prophylaxis of influenza xofluza is indicated for post-exposure prophylaxis of influenza in persons 5 years of age and older following contact with an individual who has influenza [see clinical studies (14.4) ]. 1.3 limitations of use influenza viruses change over time, and factors such as the virus type or subtype, emergence of resistance, or changes in viral virulence could diminish the clinical benefit of antiviral drugs. consider available information on drug susceptibility patterns for circulating influenza virus strains when deciding whether to use xofluza [see warnings and precautions (5.2) , microbiology (12.4) and clinical studies (14) ] .",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA217806": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA215539": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA214724": {
+      "indication": "breast cancer after failure of combination chemotherapy for metastatic disease or relapse within 6 months of",
+      "classPhrase": "a microtubule inhibitor",
+      "combo": "cisplatin",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
+    },
+    "ANDA218955": {
+      "indication": "severe hypoglycemia in pediatric and adults with diabetes mellitus",
+      "classPhrase": "a 1 indications and usage glucagon for injection is an antihypoglycemic agent and a gastrointestinal motility inhibitor indicated: • for the treatment of severe hypoglycemia in pediatric and adult patients with diabetes. ( 1.1 ) • as a diagnostic aid for use during radiologic examinations to temporarily inhibit movement of the gastrointestinal tract in adult patients. ( 1.2 ) 1.1 severe hypoglycemia glucagon for injection is indicated for the treatment of severe hypoglycemia in pediatric and adult patients with diabetes mellitus. 1.2 diagnostic aid glucagon for injection is indicated as a diagnostic aid for use during radiologic examinations to temporarily inhibit movement of the gastrointestinal tract in adult patients.",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
+    },
+    "ANDA215844": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
     }
   }
 }

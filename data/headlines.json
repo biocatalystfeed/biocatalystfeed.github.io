@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-21T20:24:23.076Z",
+  "generated_at": "2026-12-21T22:24:44.198Z",
   "event_date": "2026-12-21",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 257,
-      "note": "openFDA drugsfda applications with an approval dated 20260912 to 20261221, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (12 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 265,
+      "note": "openFDA drugsfda applications with an approval dated 20260912 to 20261221, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (11 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -382,19 +382,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA02355",
-        "credit": "NASA/JPL/MSSS",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
-        "width": 435,
-        "height": 640,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
+        "credit": "H.-P.Haack, Leipzig",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "width": 960,
+        "height": 1337,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Confirm\""
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
       }
     },
     {
@@ -411,7 +411,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/"
+      "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Neuropathological_features_of_Alzheimer%27s_disease.png/960px-Neuropathological_features_of_Alzheimer%27s_disease.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuropathological_features_of_Alzheimer's_disease.png",
+        "credit": "Vidovic, N and Spittau, B",
+        "licence": "CC BY 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
+        "alt": "Diagram showing the pathology of Alzheimer's disease",
+        "width": 960,
+        "height": 756,
+        "hosting": "hotlink",
+        "type": "diagram",
+        "relevance": 3,
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "europepmc:MED:43199586",
@@ -426,7 +441,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA01656",
+        "credit": "NASA/JPL/DLR",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
+        "width": 640,
+        "height": 297,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "provider": "nasa",
+        "reason": "drug \"Spatial\""
+      }
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2134690305110589709",
@@ -460,36 +490,6 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
-      "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
-      "source_url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-21",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
-      "id": "europepmc:MED:43211812",
-      "headline": "Conserved and cell type-resolved architecture of human inflammaging across populations",
-      "blurb": "The effector axis increased with age across cohorts, whereas the regulatory axis showed weaker age dependence. Published in Mechanisms of ageing and development.",
-      "source_url": "https://doi.org/10.1016/j.mad.2026.112288",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-18",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "clinicaltrials-calendar:NCT06925594:2026-12-28",
       "headline": "Phase 3 TH-SC01 study in crohn's disease reaches its primary completion Dec 28",
       "blurb": "Jiangsu Topcel-KH is testing TH-SC01 in crohn's disease.",
@@ -505,15 +505,15 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43206376",
-      "headline": "Cost-effectiveness of bivalent RSVpreF vaccination in older adults in Spain using real-world effectiveness data",
-      "blurb": "In the base case, RSVpreF vaccination could prevent 68,159 hospitalizations, 88,903 outpatient cases, and 6,250 RSV-related deaths, with an ICER (incremental cost-effectiveness ratio) of €21,655/QALY. Published in Expert review of vaccines.",
-      "source_url": "https://doi.org/10.1080/14760584.2026.2778212",
+      "id": "europepmc:MED:43211812",
+      "headline": "Conserved and cell type-resolved architecture of human inflammaging across populations",
+      "blurb": "The effector axis increased with age across cohorts, whereas the regulatory axis showed weaker age dependence. Published in Mechanisms of ageing and development.",
+      "source_url": "https://doi.org/10.1016/j.mad.2026.112288",
       "source_type": "paper",
       "source_name": "Europe PMC",
-      "published_at": "2026-12-17",
+      "published_at": "2026-12-18",
       "significance": 70,
-      "significance_rationale": "paper-aging 64; 4d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (vaccination in older adults).",
+      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
@@ -535,19 +535,19 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "biorxiv:10.64898/2026.12.13.769411",
-      "headline": "Calibrating the saturating-removal model of aging from survival data: exact likelihood",
-      "blurb": "The saturating-removal (SR) model describes aging as damage that is produced at a rising rate, removed by a saturating process and perturbed by noise. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.769411",
+      "id": "europepmc:MED:43206376",
+      "headline": "Cost-effectiveness of bivalent RSVpreF vaccination in older adults in Spain using real-world effectiveness data",
+      "blurb": "In the base case, RSVpreF vaccination could prevent 68,159 hospitalizations, 88,903 outpatient cases, and 6,250 RSV-related deaths, with an ICER (incremental cost-effectiveness ratio) of €21,655/QALY. Published in Expert review of vaccines.",
+      "source_url": "https://doi.org/10.1080/14760584.2026.2778212",
       "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-15",
-      "significance": 56,
-      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 1 ×2.8 (aging).",
-      "tier": 2,
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-17",
+      "significance": 70,
+      "significance_rationale": "paper-aging 64; 4d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (vaccination in older adults).",
+      "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "biorxiv"
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT06212999:2026-12-26",
@@ -563,6 +563,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+      "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+      "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
+      "source_url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-21",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.13.769411",
+      "headline": "Calibrating the saturating-removal model of aging from survival data: exact likelihood",
+      "blurb": "The saturating-removal (SR) model describes aging as damage that is produced at a rising rate, removed by a saturating process and perturbed by noise. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.13.769411",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-15",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 1 ×2.8 (aging).",
+      "tier": 2,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "biorxiv"
     },
     {
       "id": "adcom:2026-25515:meeting",
@@ -628,7 +658,7 @@
     },
     {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA posts an approval before the brand name",
+      "headline": "FDA lists an approval for Khondaya",
       "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
       "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
       "source_type": "regulator",
@@ -1034,20 +1064,19 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2134667088165994541",
-      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
-      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy. https://www.nature.com/articles/s42255-026-01525-9",
-      "source_url": "https://x.com/EricTopol/status/2134667088165994541",
+      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "headline": "Advancing computer-use agents for healthcare teams",
+      "blurb": "Details are in the linked post.",
+      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
       "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-20",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "source_name": "OpenAI News",
+      "published_at": "2026-11-16",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 35d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s42255-026-01525-9"
+      "scout_source": "openai-news"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -1065,19 +1094,35 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "openai-news:https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "headline": "Advancing computer-use agents for healthcare teams",
-      "blurb": "Details are in the linked post.",
-      "source_url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+      "id": "x:https://x.com/EricTopol/status/2134667088165994541",
+      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
+      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy. https://www.nature.com/articles/s42255-026-01525-9",
+      "source_url": "https://x.com/EricTopol/status/2134667088165994541",
       "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-11-16",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 35d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "source_name": "X",
+      "published_at": "2026-12-20",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openai-news"
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s42255-026-01525-9"
+    },
+    {
+      "id": "purple-book:761501:new:2026-11-12",
+      "headline": "Purple Book adds Pebrilzo (pertuzumab-qcay)",
+      "blurb": "The Purple Book records a new biologics license for Pebrilzo (pertuzumab-qcay). BLA 761501, date Nov 12, Biocon Biologics Inc.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761501",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-11-12",
+      "significance": 66,
+      "significance_rationale": "purple-biosimilar 66; 39d old 0 = 66. New biosimilar in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
     },
     {
       "id": "biorxiv:10.64898/2026.12.09.772775",
@@ -1153,21 +1198,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA212943:2026-12-15:ORIG:2",
-      "headline": "FDA approves Tofacitinib Citrate for adults with: Moderately to severely active",
-      "blurb": "The FDA record is for adults with: Moderately to severely active rheumatoid arthritis (RA), who have had an inadequate response or, with biologic. Ajanta Pharma Ltd, application ANDA 212943, approved 2026-12-15.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212943",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-15",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29828v1",
