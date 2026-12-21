@@ -8,6 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { compileAreas } from "./areas.mjs";
+import { insertDigestSignup } from "./digest-signup.mjs";
 import {
   addSitemapUrls,
   assignTrialAreas,
@@ -167,6 +168,29 @@ function patchPages(plan) {
   return patched;
 }
 
+function walkCalendarHtml(dir, files = []) {
+  if (!fs.existsSync(dir)) return files;
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) walkCalendarHtml(full, files);
+    else if (entry.name === "index.html") files.push(full);
+  }
+  return files;
+}
+
+function patchDigestSignup() {
+  let patched = 0;
+  for (const file of walkCalendarHtml(calendar)) {
+    const html = read(file);
+    const next = insertDigestSignup(html);
+    if (next !== html) {
+      write(file, next);
+      patched += 1;
+    }
+  }
+  return patched;
+}
+
 function patchIndexes() {
   const depth1 = ["company", "drug", "condition", "month", "fda"];
   for (const name of depth1) {
@@ -213,6 +237,7 @@ export function buildEntitySite() {
   }
   const patched = patchPages(plan);
   patchIndexes();
+  const digestPatched = patchDigestSignup();
   const urls = sitemapLocs(plan);
   const lastmod = generatedAt.slice(0, 10);
   for (const file of [path.join(calendar, "sitemap.xml"), path.join(repo, "sitemap.xml")]) {
@@ -226,6 +251,7 @@ export function buildEntitySite() {
     mechanisms: plan.mechanisms.map((item) => ({ slug: item.slug, label: item.label, drugs: item.drugs.length })),
     alternatives: plan.alternatives.length,
     patched,
+    digestPatched,
     urls: urls.length,
     trials: trials.length,
     drugs: drugs.length,

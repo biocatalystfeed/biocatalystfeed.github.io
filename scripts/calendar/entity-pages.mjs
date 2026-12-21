@@ -23,6 +23,7 @@
 //   only. A class with fewer matches is omitted. Trial titles are not used.
 
 import { areasForText, compileAreas } from "./areas.mjs";
+import { DIGEST_CSS, insertDigestSignup } from "./digest-signup.mjs";
 import { cleanDrugNames, drugSlug, isPlaceholderDrug } from "./drug-names.mjs";
 import { loadMechanismCatalog, planMechanisms } from "./mechanisms.mjs";
 
@@ -111,7 +112,7 @@ const CEL_NOT_CELL = new Set(["surgicel"]);
 
 const ADC_STEMS = ["vedotin", "deruxtecan", "govitecan", "mafodotin", "soravtansine", "emtansine", "ozogamicin", "tesirine", "ixodotin"];
 
-const CSS = "table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}small{color:#777}.tag{font-size:12px;padding:1px 6px;border-radius:8px;background:#eef;white-space:nowrap}.cols{columns:3 260px}h2{margin-top:28px}";
+const CSS = "table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}small{color:#777}.tag{font-size:12px;padding:1px 6px;border-radius:8px;background:#eef;white-space:nowrap}.cols{columns:3 260px}h2{margin-top:28px}" + DIGEST_CSS;
 
 export function esc(value) {
   return String(value ?? "")
@@ -643,7 +644,7 @@ function nav(depth) {
 
 function shell({ title, description, path, body, generatedAt, depth, jsonld }) {
   const ld = jsonld ? `${jsonld}\n` : "";
-  return `<!doctype html>
+  return insertDigestSignup(`<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} - BioCatalystFeed</title>
 <meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(SITE + path)}">
@@ -659,7 +660,7 @@ company-disclosed and UNVERIFIED - read the filing; AdCom meetings come from Fed
 Generated ${esc(generatedAt)}. Same data: <code>bcf readouts search</code>, <code>bcf fda-decisions search</code>, MCP
 <code>readout_calendar</code> / <code>fda_decisions</code>. Not investment advice. Not medical advice.</small></p>
 </main></body></html>
-`;
+`);
 }
 
 function disclaimer() {
