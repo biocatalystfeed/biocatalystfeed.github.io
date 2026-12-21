@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-21T16:24:37.922Z",
+  "generated_at": "2026-12-21T18:28:01.721Z",
   "event_date": "2026-12-21",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 449,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -414,19 +414,19 @@
       "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/"
     },
     {
-      "id": "europepmc:MED:43199586",
-      "headline": "Spatial single-cell transcriptome-translatome co-profiling in the ageing brain",
-      "blurb": "Gene expression is regulated at both the transcriptional and translational levels to fine-tune protein production and modulate cellular states. Published in Nature.",
-      "source_url": "https://doi.org/10.1038/s41586-026-11434-2",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-16",
-      "significance": 72,
-      "significance_rationale": "paper-journal 66; 5d old +6 = 72. Europe PMC record from a journal on the high-impact list in the populator. Topic tier 1 ×2.8 (ageing).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+      "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
+      "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
+      "source_url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-21",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2134690305110589709",
@@ -445,34 +445,19 @@
       "linked_url": "https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
-      "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
-      "source_url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-21",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; in 0d +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (narrow approval).",
+      "id": "clinicaltrials-calendar:NCT06925594:2026-12-28",
+      "headline": "Phase 3 TH-SC01 study in crohn's disease reaches its primary completion Dec 28",
+      "blurb": "Jiangsu Topcel-KH is testing TH-SC01 in crohn's disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06925594",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-28",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
-      "id": "europepmc:MED:43209144",
-      "headline": "NF‑κB overactivation drives alveolar epithelial cell inflammaging: Pathogenic mechanisms and targeted interventions (Review)",
-      "blurb": "Natural lung aging is accompanied by complex molecular and physiological changes, among which abnormal activation of the nuclear factor‑κB (NF‑κB) signaling pathway and alveolar epithelial. Published in Molecular medicine reports.",
-      "source_url": "https://doi.org/10.3892/mmr.2026.14101",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-18",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2134280592904614318",
@@ -489,51 +474,6 @@
       "topic_weight": 2.8,
       "scout_source": "x",
       "linked_url": "https://lifespan.com/blogs/magazine/can-breathing-more-or-less-oxygen-make-you-live-longer"
-    },
-    {
-      "id": "europepmc:MED:43211812",
-      "headline": "Conserved and cell type-resolved architecture of human inflammaging across populations",
-      "blurb": "The effector axis increased with age across cohorts, whereas the regulatory axis showed weaker age dependence. Published in Mechanisms of ageing and development.",
-      "source_url": "https://doi.org/10.1016/j.mad.2026.112288",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-18",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT06925594:2026-12-28",
-      "headline": "Phase 3 TH-SC01 study in crohn's disease reaches its primary completion Dec 28",
-      "blurb": "Jiangsu Topcel-KH is testing TH-SC01 in crohn's disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06925594",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-28",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "europepmc:MED:43206376",
-      "headline": "Cost-effectiveness of bivalent RSVpreF vaccination in older adults in Spain using real-world effectiveness data",
-      "blurb": "In the base case, RSVpreF vaccination could prevent 68,159 hospitalizations, 88,903 outpatient cases, and 6,250 RSV-related deaths, with an ICER (incremental cost-effectiveness ratio) of €21,655/QALY. Published in Expert review of vaccines.",
-      "source_url": "https://doi.org/10.1080/14760584.2026.2778212",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-17",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 4d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (vaccination in older adults).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT04498117:2026-12-26",
@@ -868,22 +808,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2134667088165994541",
-      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
-      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy. https://www.nature.com/articles/s42255-026-01525-9",
-      "source_url": "https://x.com/EricTopol/status/2134667088165994541",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-20",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s42255-026-01525-9"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.12.26370320",
       "headline": "Attenuated gait-phase-related spectral dynamics in early Parkinson's disease",
       "blurb": "During dual-task walking, all participants walked more slowly and showed increased stride time, double-support time, and swing-phase variability. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -897,22 +821,6 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "medrxiv"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2134774783543800286",
-      "headline": "Sunscreen causes cancer? How science was twisted online",
-      "blurb": "Influencers misrepresented a McGill study to claim falsely that regular sunscreen use causes skin cancer, and the piece traces how the claim spread. https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
-      "source_url": "https://x.com/statnews/status/2134774783543800286",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-20",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/"
     },
     {
       "id": "sec-edgar:0001689548-26-000099",
@@ -960,19 +868,20 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "id": "x:https://x.com/EricTopol/status/2134667088165994541",
+      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
+      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy. https://www.nature.com/articles/s42255-026-01525-9",
+      "source_url": "https://x.com/EricTopol/status/2134667088165994541",
       "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-12-10",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "source_name": "X",
+      "published_at": "2026-12-20",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "deepmind"
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s42255-026-01525-9"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
@@ -990,19 +899,20 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "headline": "Reconstructing molecular structures with AI",
-      "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
-      "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "id": "x:https://x.com/statnews/status/2134774783543800286",
+      "headline": "Sunscreen causes cancer? How science was twisted online",
+      "blurb": "Influencers misrepresented a McGill study to claim falsely that regular sunscreen use causes skin cancer, and the piece traces how the claim spread. https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
+      "source_url": "https://x.com/statnews/status/2134774783543800286",
       "source_type": "news",
-      "source_name": "OpenAI News",
-      "published_at": "2026-12-10",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "source_name": "X",
+      "published_at": "2026-12-20",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openai-news"
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
@@ -1018,6 +928,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source_type": "news",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-10",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "deepmind"
+    },
+    {
+      "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "headline": "Reconstructing molecular structures with AI",
+      "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
+      "source_url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source_type": "news",
+      "source_name": "OpenAI News",
+      "published_at": "2026-12-10",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 11d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openai-news"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -1153,21 +1093,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA212943:2026-12-15:ORIG:2",
-      "headline": "FDA approves Tofacitinib Citrate for adults with: Moderately to severely active",
-      "blurb": "The FDA record is for adults with: Moderately to severely active rheumatoid arthritis (RA), who have had an inadequate response or, with biologic. Ajanta Pharma Ltd, application ANDA 212943, approved 2026-12-15.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=212943",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-15",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.29828v1",
