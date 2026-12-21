@@ -7,8 +7,8 @@ import { loadFeedback } from "../feedback.mjs";
 import { parseRobots, robotsDecision } from "../http.mjs";
 import { buildHeadlines, readLeadState, rewriteDatelineFallbacks } from "../populate.mjs";
 import { BREAKING_FULL_HOURS, BREAKING_MAX_BOOST, BREAKING_ZERO_HOURS, LEAD_EVENT_WINDOW_HOURS, LEAD_MAX_ITEM_HOURS, LEAD_ROTATION_BUCKET_HOURS, LEAD_ROTATION_POOL, LEAD_SIMILAR_RATIO, LEAD_WORTHY_FLOOR, RECENCY_FLOOR, RECENCY_HALF_LIFE_HOURS, RULES, TOP_SLOT_COUNT, TOP_SLOTS_MAX_AGE_HOURS, TOPIC_TOP_SLOT_MAX_AGE_HOURS, UNKNOWN_AGE_HOURS, ARTICLE_BOOST, assignLead, breakingBoost, capPassiveItems, capXAccounts, enforceTopSlots, leadScore, rankScore, recencyFactor, rotationBucket, sameXEvent, scoreItem, selectHeadlines, tierFor } from "../ranking.mjs";
-import { agingImmunityTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, purpleCopy, secCopy, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
-import { choosePressExhibit, ciksForItemLookup, classifySecDisclosure, extractEightKItems, extractPressRelease, filingDocumentUrl, secItems } from "../more-sources.mjs";
+import { agingImmunityTitle, aiBiologyTitle, echoesHeadline, emaCopy, fdaApprovalCopy, hashId, HEADLINE_WORD_MAX, humanDate, indicationPhrase, isJournalNoise, metaDescription, natureNewsTrial, OUTCOME_CLAIM, paperCopy, paperRecords, pressCopy, pressLead, pressProduct, purpleCopy, secCopy, shortenHeadline, shortenPaperHeadline, trialCopy, wordCount } from "../copy.mjs";
+import { choosePressExhibit, ciksForItemLookup, classifySecDisclosure, extractEightKItems, extractPressRelease, filingDocumentUrl, preprintItems, secItems } from "../more-sources.mjs";
 import { commonsImage, imageResponseOk, licenceOk, pageImage, placeImages, uploadThumb } from "../images.mjs";
 import { explainMatch, imageEntities, imageType, relevanceScore } from "../image-score.mjs";
 import { nasaImage } from "../image-sources/nasa.mjs";
@@ -16,14 +16,14 @@ import { openverseImage } from "../image-sources/openverse.mjs";
 import { IMAGE_SOURCES } from "../image-sources/terms.mjs";
 import { LOOKUP_ORDER, factsFromLabel, lookupIndication, summarizeClass, summarizeIndication } from "../indication.mjs";
 import { BIO_TOPIC, LAB_FEEDS } from "../lab-feeds.mjs";
-import { canonUrl, dedupeByCanonUrl, hostAllowed, xAccountHandle, xPickItems } from "../x-picks.mjs";
+import { canonUrl, dedupeByCanonUrl, hostAllowed, majorAiBiologyXPick, xAccountHandle, xPickItems } from "../x-picks.mjs";
 import { ARTICLE_LABEL, ARTICLE_MAX_AGE_DAYS, articleCandidates, readFeed, withoutArticleDuplicates } from "../bcf-articles.mjs";
 import { loadApproved } from "../../articles/build.mjs";
 import { xStatusUrl, tweetAuthor, tweetFallbackText, TWEET_RENDER_MS, formatDay, formatLocalDay, formatStamp, formatUpdatedTime, keepLastToken } from "../../../headlines/render.js";
 import { SEARCH_ROUTES, searchStatusNote, searchUrls } from "../../../headlines/search.js";
 import { accountsFromAllowlist, applyTrackedAccountFilter, bindTrackedDisclosure, markTrackedOpen, matchTrackedAccounts, rememberTrackedToggle, setTrackedSummary, trackedSearchRows, trackedSummaryText } from "../../../headlines/tracked-accounts.js";
 import { REGULATOR_SOURCES } from "../ranking.mjs";
-import { AGING_PAGE_SIZE, JOURNAL_MAX_PAGES, JOURNAL_PAGE_SIZE, SOURCES, adcomItems, crlItems, drugsfdaItems, emaItems, europePmcItems, orangeBookLoe, purpleBookItems } from "../sources.mjs";
+import { AGING_PAGE_SIZE, EUROPE_PMC_AI_TITLE, JOURNAL_MAX_PAGES, JOURNAL_PAGE_SIZE, SOURCES, adcomItems, crlItems, drugsfdaItems, emaItems, europePmcAiQuery, europePmcItems, orangeBookLoe, purpleBookItems } from "../sources.mjs";
 import { assertFactual, factualViolation } from "../text.mjs";
 
 const root = path.resolve(import.meta.dirname, "../../..");
@@ -2366,5 +2366,146 @@ test("X picks may link to SEC filings and tracked company IR hosts", () => {
     }],
   });
   assert.equal(picked.length, 1);
+});
+
+test("molecular biology bioRxiv AI titles pass and bare agent titles do not", () => {
+  const agentic = preprintItems([{
+    doi: "10.64898/2026.12.17.774882",
+    title: "Scaling agentic discovery reveals anomalous biological phenomena",
+    date: "2026-12-18",
+    category: "molecular biology",
+    version: "1",
+  }], "biorxiv");
+  assert.equal(agentic.length, 1);
+  assert.equal(agentic[0].rule, "paper-ai");
+  assert.match(agentic[0].headline, /agentic discovery/i);
+
+  const generic = preprintItems([{
+    doi: "10.1101/2026.12.18.000001",
+    title: "Crystal structure of a ribosomal protein complex in human cells",
+    date: "2026-12-18",
+    category: "molecular biology",
+    version: "1",
+  }], "biorxiv");
+  assert.equal(generic.length, 0);
+
+  const chemo = preprintItems([{
+    doi: "10.1101/2026.12.18.000002",
+    title: "A chemotherapeutic agent screen in ovarian cancer organoids",
+    date: "2026-12-18",
+    category: "molecular biology",
+    version: "1",
+  }], "biorxiv");
+  assert.equal(chemo.length, 0);
+
+  assert.equal(aiBiologyTitle("Scaling agentic discovery reveals anomalous biological phenomena"), true);
+  assert.equal(aiBiologyTitle("An AI agent maps protein complexes"), true);
+  assert.equal(aiBiologyTitle("AI agents read single-cell atlases"), true);
+  assert.equal(aiBiologyTitle("An LLM predicts enzyme function"), true);
+  assert.equal(aiBiologyTitle("LLMs annotate viral genomes"), true);
+  assert.equal(aiBiologyTitle("A large language model for protein design"), true);
+  assert.equal(aiBiologyTitle("Large language models for genome annotation"), true);
+  assert.equal(aiBiologyTitle("A chemotherapeutic agent screen in ovarian cancer organoids"), false);
+  assert.equal(aiBiologyTitle("Therapeutic agents targeting contrast agent clearance"), false);
+});
+
+test("Europe PMC AI query includes new AI-bio terms and omits bare agent", () => {
+  const query = europePmcAiQuery("2026-11-27", "2026-12-18");
+  for (const term of ["agentic", "\"ai agent\"", "\"ai agents\"", "llm", "llms", "\"large language model\"", "\"large language models\""]) {
+    assert.match(query, new RegExp(term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), term);
+  }
+  assert.doesNotMatch(query, /TITLE:agent\b/);
+  assert.doesNotMatch(query, /TITLE:"agent"/);
+  assert.doesNotMatch(query, /TITLE:agents\b/);
+  assert.doesNotMatch(EUROPE_PMC_AI_TITLE, /TITLE:agents?\b/);
+  assert.match(query, /TITLE:biological/);
+
+  const kept = paperRecords([{
+    id: "PPR1398089",
+    source: "PPR",
+    doi: "10.64898/2026.12.17.774882",
+    title: "Scaling agentic discovery reveals anomalous biological phenomena",
+    firstPublicationDate: "2026-12-18",
+  }, {
+    id: "chemo",
+    source: "MED",
+    doi: "10.1000/chemo",
+    title: "A chemotherapeutic agent screen in ovarian cancer organoids",
+    firstPublicationDate: "2026-12-18",
+  }, {
+    id: "llm",
+    source: "MED",
+    doi: "10.1000/llm",
+    title: "A large language model for protein design",
+    firstPublicationDate: "2026-12-18",
+  }], { mode: "ai", from: "2026-11-27", today: "2026-12-18", rule: "paper-ai" });
+  assert.deepEqual(kept.map((item) => item.source_url).sort(), [
+    "https://doi.org/10.1000/llm",
+    "https://doi.org/10.64898/2026.12.17.774882",
+  ]);
+});
+
+test("major AI-bio X picks receive the ai-biology-release boost", () => {
+  const today = "2026-12-18";
+  const anthropic = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "AnthropicAI",
+      postUrl: "https://x.com/AnthropicAI/status/2134000000000000001",
+      linkedUrl: "https://www.anthropic.com/conjectures",
+      linkedTitle: "Claude Conjectures",
+      postedAt: today,
+      headline: "Anthropic releases Claude Conjectures, a biology catalog",
+      blurb: "The catalog lists candidate discoveries from Claude agents working on public biological data.",
+      kind: "other",
+      blurbSource: "page-description",
+    }],
+  });
+  assert.equal(anthropic.length, 1);
+  assert.deepEqual(anthropic[0].adjustments, ["ai-biology-release"]);
+  const boosted = scoreItem(anthropic[0], today, new Map());
+  assert.match(boosted.significance_rationale, /ai-biology-release \+10/);
+  assert.equal(boosted.significance, 74);
+
+  const ordinary = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "statnews",
+      postUrl: "https://x.com/statnews/status/2134000000000000002",
+      linkedUrl: "https://www.statnews.com/2026/12/18/example",
+      postedAt: today,
+      headline: "STAT reports a hospital staffing vote",
+      blurb: "The note points at the published STAT story.",
+      kind: "other",
+      blurbSource: "page-description",
+    }],
+  });
+  assert.equal(ordinary.length, 1);
+  assert.deepEqual(ordinary[0].adjustments, []);
+  const plain = scoreItem(ordinary[0], today, new Map());
+  assert.doesNotMatch(plain.significance_rationale, /ai-biology-release/);
+  assert.equal(plain.significance, 64);
+
+  const commentary = xPickItems({
+    enabled: true,
+    picks: [{
+      handle: "AnthropicAI",
+      postUrl: "https://x.com/AnthropicAI/status/2134000000000000003",
+      linkedUrl: "https://www.anthropic.com/news/hiring",
+      postedAt: today,
+      headline: "Anthropic is hiring biologists in San Francisco",
+      blurb: "The post points at the company careers page.",
+      kind: "other",
+      blurbSource: "page-description",
+    }],
+  });
+  assert.equal(commentary.length, 1);
+  assert.deepEqual(commentary[0].adjustments, []);
+  assert.equal(majorAiBiologyXPick({
+    handle: "EricTopol",
+    kind: "other",
+    headline: "A large language model paper in Nature",
+    blurb: "The post points at the paper.",
+  }, "EricTopol"), false);
 });
 

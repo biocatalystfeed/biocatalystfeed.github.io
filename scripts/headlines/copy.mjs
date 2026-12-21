@@ -3,6 +3,15 @@ import { assertFactual, clip, factualViolation, httpUrl } from "./text.mjs";
 
 export const OUTCOME_CLAIM = /\b(effective|efficacy|superior|improved|benefit|success|safe and well)\b/i;
 
+// AI-in-biology title terms for bioRxiv, Europe PMC, and AI discovery.
+// Bare "agent" / "agents" stay out so therapeutic, chemotherapeutic, and
+// contrast-agent titles do not match.
+export const AI_BIO_TITLE = /\b(machine learning|deep learning|artificial intelligence|neural network|protein language|foundation model|transformer|generative|alphafold|large language(?: models?)?|agentic|ai agents?|llms?)\b/i;
+
+export function aiBiologyTitle(value) {
+  return AI_BIO_TITLE.test(String(value || ""));
+}
+
 // Title gate for the aging-immunity Europe PMC query. "Children aged N months" is not immune aging.
 export function agingImmunityTitle(value) {
   const title = String(value || "");
@@ -1212,7 +1221,7 @@ export function paperRecords(results, options = {}) {
     }
     const journal = String(record.journalTitle || record.journalInfo?.journal?.title || "").replace(/\s+/g, " ").trim();
     if (mode === "journal" && !journalAllowed(journal)) continue;
-    if (mode === "ai" && !/\b(machine learning|deep learning|artificial intelligence|protein language|foundation model|neural network|CRISPR|single-cell|genomic)\b/i.test(title)) continue;
+    if (mode === "ai" && !aiBiologyTitle(title) && !/\b(CRISPR|single-cell|genomic)\b/i.test(title)) continue;
     if (mode === "aging" && !agingImmunityTitle(title)) continue;
     const published = String(record.firstPublicationDate || "").slice(0, 10);
     if (options.from && (!published || published < options.from || (options.today && published > options.today))) continue;
