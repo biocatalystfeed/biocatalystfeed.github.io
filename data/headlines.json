@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-22T04:24:10.548Z",
+  "generated_at": "2026-12-22T06:24:39.980Z",
   "event_date": "2026-12-22",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 0,
+      "fetched": 3,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -398,18 +398,18 @@
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/%E6%98%8E%E5%98%89%E9%9D%96_%E5%89%94%E7%B4%85%E5%A3%BD%E5%AD%97%E7%B4%8B%E5%85%AB%E8%A7%92%E6%BC%86%E7%9B%A4-Dish_with_character_for_longevity_%28shou%29_MET_DP704215.jpg/960px-%E6%98%8E%E5%98%89%E9%9D%96_%E5%89%94%E7%B4%85%E5%A3%BD%E5%AD%97%E7%B4%8B%E5%85%AB%E8%A7%92%E6%BC%86%E7%9B%A4-Dish_with_character_for_longevity_%28shou%29_MET_DP704215.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:%E6%98%8E%E5%98%89%E9%9D%96_%E5%89%94%E7%B4%85%E5%A3%BD%E5%AD%97%E7%B4%8B%E5%85%AB%E8%A7%92%E6%BC%86%E7%9B%A4-Dish_with_character_for_longevity_(shou)_MET_DP704215.jpg",
+        "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art . See the Image and Da",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "China; Dish; Lacquer",
         "width": 960,
-        "height": 1337,
+        "height": 720,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
+        "reason": "drug \"Longevity\"",
         "provider": "commons"
       }
     },
@@ -442,22 +442,7 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Neuropathological_features_of_Alzheimer%27s_disease.png/960px-Neuropathological_features_of_Alzheimer%27s_disease.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuropathological_features_of_Alzheimer's_disease.png",
-        "credit": "Vidovic, N and Spittau, B",
-        "licence": "CC BY 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
-        "alt": "Diagram showing the pathology of Alzheimer's disease",
-        "width": 960,
-        "height": 756,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
-      }
+      "linked_url": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/"
     },
     {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
@@ -596,6 +581,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "orange-book:204630:2027-01-08",
+      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
+      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2027-01-08",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 17d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
       "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
       "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
@@ -626,36 +626,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "orange-book:204630:2027-01-08",
-      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
-      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-08",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 17d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
-      "id": "sec-edgar:0001193125-26-504465",
-      "headline": "News Release One Amgen Center Drive Thousand Oaks, CA 91320-1799 Telephone 805-447-1000 www.Amgen.com",
-      "blurb": "The company announced a broad, multiyear strategic research collaboration and license agreement to discover and develop targeted small interfering RNA (siRNA) medicines across multiple cell. Filed Dec 21 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-21",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
       "id": "x:https://x.com/EricTopol/status/2135022642252124216",
       "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
       "blurb": "A Cell paper describes a radiofluorinated PET tracer for senescence, with interim phase I/II trial data in cancer patients showing PET signals correlated with tissue markers. https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
@@ -672,10 +642,10 @@
       "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
     },
     {
-      "id": "sec-edgar:0001689548-26-000101",
-      "headline": "Praxis Precision Medicines, Inc. discloses a Regulation FD disclosure in an 8-K",
-      "blurb": "Praxis Precision Medicines, Inc. disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0001689548-26-000101.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/exhibit991.htm",
+      "id": "sec-edgar:0001193125-26-504465",
+      "headline": "News Release One Amgen Center Drive Thousand Oaks, CA 91320-1799 Telephone 805-447-1000 www.Amgen.com",
+      "blurb": "The company announced a broad, multiyear strategic research collaboration and license agreement to discover and develop targeted small interfering RNA (siRNA) medicines across multiple cell. Filed Dec 21 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
       "source_type": "filing",
       "source_name": "SEC EDGAR",
       "published_at": "2026-12-21",
@@ -703,19 +673,19 @@
       "linked_url": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 8d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "sec-edgar:0001689548-26-000101",
+      "headline": "Praxis Precision Medicines, Inc. discloses a Regulation FD disclosure in an 8-K",
+      "blurb": "Praxis Precision Medicines, Inc. disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0001689548-26-000101.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/exhibit991.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-21",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/endpts/status/2135023487236350163",
@@ -734,19 +704,19 @@
       "linked_url": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 12d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 8d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/endpts/status/2135045803735744824",
@@ -765,6 +735,51 @@
       "linked_url": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.33788v1",
+      "headline": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+      "blurb": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.33788v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-21",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 12d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "nih-reporter:11464932",
+      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
+      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "source_type": "grant",
+      "source_name": "NIH RePORTER",
+      "published_at": "2026-12-01",
+      "significance": 63,
+      "significance_rationale": "nih-grant 60; 21d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "nih-reporter"
+    },
+    {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
       "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
       "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
@@ -780,10 +795,10 @@
       "scout_source": "ema"
     },
     {
-      "id": "nih-reporter:11464932",
-      "headline": "CSHL Conference on Genome Engineering: CRISPR Frontiers (2026-2030)",
-      "blurb": "Cold Spring Harbor Laboratory received $25,000 in NIH funding (R13). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11464932",
+      "id": "nih-reporter:11663639",
+      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
+      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
+      "source_url": "https://reporter.nih.gov/project-details/11663639",
       "source_type": "grant",
       "source_name": "NIH RePORTER",
       "published_at": "2026-12-01",
@@ -808,21 +823,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
-    },
-    {
-      "id": "nih-reporter:11663639",
-      "headline": "Mechanistic Interrogation of Long Non-coding RNAs using Photocatalytic Proximity Labeling and CRISPR Phenotypic Profiling",
-      "blurb": "University Of Michigan At Ann Arbor received $248,999 in NIH funding (R00). Project start Dec 1.",
-      "source_url": "https://reporter.nih.gov/project-details/11663639",
-      "source_type": "grant",
-      "source_name": "NIH RePORTER",
-      "published_at": "2026-12-01",
-      "significance": 63,
-      "significance_rationale": "nih-grant 60; 21d old +3 = 63. NIH RePORTER project with a start date in the window. Topic tier 2 ×1.35 (crispr).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "nih-reporter"
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
@@ -1110,6 +1110,21 @@
       "scout_source": "deepmind"
     },
     {
+      "id": "purple-book:761501:new:2026-11-12",
+      "headline": "Purple Book adds Pebrilzo (pertuzumab-qcay)",
+      "blurb": "The Purple Book records a new biologics license for Pebrilzo (pertuzumab-qcay). BLA 761501, date Nov 12, Biocon Biologics Inc.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761501",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-11-12",
+      "significance": 66,
+      "significance_rationale": "purple-biosimilar 66; 40d old 0 = 66. New biosimilar in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
+    },
+    {
       "id": "medrxiv:10.64898/2026.12.15.26370499",
       "headline": "Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes",
       "blurb": "The addition of model-predicted metastatic status to an AJCC-8 T-stage T3 or higher (OR=96.00, 95%CI 12.98-2116.28, P<0.0001) significantly improved metastatic risk stratification compared with AJCC-8. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1138,6 +1153,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.32021v1",
+      "headline": "A Fold Within a Fold: Protecting Sensitive Biomolecular Designs via Protein Steganography",
+      "blurb": "AI-driven protein design increasingly relies on multi-stage workflows in which backbones and sequences pass among generative models, inverse-folding tools, structure predictors, shared infrastructure, and collaborators. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.32021v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-19",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 3d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.31546v1",
+      "headline": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+      "blurb": "Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.31546v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-18",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 4d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     }
   ]
 }
