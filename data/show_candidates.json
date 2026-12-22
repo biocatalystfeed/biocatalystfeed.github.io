@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T14:30:42.511Z",
+  "generated_at": "2026-12-22T23:29:06.873Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -994,6 +994,276 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See Paul Mescal and Barry Keoghan Transformed as Beatles",
+      "url": "https://www.youtube.com/watch?v=bxUmn4p0RtE",
+      "published": "2026-12-22T22:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "cold, dark and boring",
+      "url": "https://www.youtube.com/shorts/oUpEPE4fr0g",
+      "published": "2026-12-22T21:43:01.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Rihanna Brings Holiday Cheer to Flight Crew in Viral Video",
+      "url": "https://www.youtube.com/watch?v=PPz8bpHv0SE",
+      "published": "2026-12-22T21:00:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hilton CEO on New Line of Hotels, How AI is Changing the Industry",
+      "url": "https://www.youtube.com/watch?v=wiGABUJwrB8",
+      "published": "2026-12-22T20:45:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘The Pitt’ Clocks in for Season 3 in New Trailer",
+      "url": "https://www.youtube.com/watch?v=ii0arxzMcTk",
+      "published": "2026-12-22T20:30:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "medical",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Savannah Guthrie, Craig Melvin to Host ‘NBC 100: The Countdown’",
+      "url": "https://www.youtube.com/watch?v=AJYYqWoGgnc",
+      "published": "2026-12-22T20:30:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How to Choose the Perfect Plant for Everyone on Your Holiday List",
+      "url": "https://www.youtube.com/watch?v=o-Y4vslzW1Q",
+      "published": "2026-12-22T19:00:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Gene Wilder’s Nephew Talks New Doc on the Legendary Actor",
+      "url": "https://www.youtube.com/watch?v=xjyxR5aisSs",
+      "published": "2026-12-22T18:30:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "People Unveils the Biggest Moments of 2026 on TODAY",
+      "url": "https://www.youtube.com/watch?v=fPuxZiKXsC0",
+      "published": "2026-12-22T18:30:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "box office"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How Much Would Kevin McCallister’s Grocery Haul Cost in 2026?",
+      "url": "https://www.youtube.com/watch?v=KDkvSGVMfdI",
+      "published": "2026-12-22T18:30:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2600 - Matt McCusker",
+      "url": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
+      "published": "2026-12-22T18:00:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Most Notable Moments of 2026: Artemis Mission, Olympics, More",
+      "url": "https://www.youtube.com/watch?v=SleGoBAx2wo",
+      "published": "2026-12-22T17:15:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Christmas Dreams Come True for Music Students",
+      "url": "https://www.youtube.com/watch?v=ViLU7XHl2NM",
+      "published": "2026-12-22T16:30:37.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Britney Spears Defends Justin Timberlake Amid Doc Backlash",
+      "url": "https://www.youtube.com/watch?v=Z8cx243sDj8",
+      "published": "2026-12-22T16:30:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tips for Navigating the Hectic Holiday Rush if You Plan to Travel",
+      "url": "https://www.youtube.com/watch?v=IleD5OOm8no",
+      "published": "2026-12-22T16:20:44.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hilton CEO Chris Nassetta on Airbnb's Effect on the Hotel Industry",
+      "url": "https://www.youtube.com/shorts/SDm4FCOJNNY",
+      "published": "2026-12-22T16:00:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Weighs Turning Red Cross HQ Into His Presidential Library",
+      "url": "https://www.youtube.com/shorts/mWhUDhkhkxQ",
+      "published": "2026-12-22T15:25:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T23:29:06.873Z"
     },
     {
       "show": "Today",
@@ -3102,272 +3372,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Robert De Niro Hosts ‘Saturday Night Live’ With Surprise Guest",
-      "url": "https://www.youtube.com/watch?v=VGX8jI44sfU",
-      "published": "2026-12-14T14:30:36.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Royals Gather for Annual ‘Together at Christmas’ Carol Service",
-      "url": "https://www.youtube.com/watch?v=B2JBNJrtm5k",
-      "published": "2026-12-14T14:27:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Plaza Hotel Selects Winner of ‘Home Alone’ Look-Alike Contest",
-      "url": "https://www.youtube.com/watch?v=_pPRH6LQYic",
-      "published": "2026-12-14T14:22:06.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Rob and Michele Reiner's Son Speaks Out 1 Year After Their Deaths",
-      "url": "https://www.youtube.com/shorts/GaZOXIXxLrQ",
-      "published": "2026-12-14T14:00:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Iran Claims Attack on Kuwaiti Air Base Used by US Military",
-      "url": "https://www.youtube.com/watch?v=ro_Ud2A9ATs",
-      "published": "2026-12-14T13:51:07.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "George Clooney Meets Pope Leo XIV at the Vatican",
-      "url": "https://www.youtube.com/watch?v=CYAGnLU8h9o",
-      "published": "2026-12-14T13:50:51.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "99-Year-Old Veteran Earns College Degree: ‘It’s Never Too Late’",
-      "url": "https://www.youtube.com/watch?v=4B4m2k1Ax84",
-      "published": "2026-12-14T13:50:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Remembering ‘Six Million Dollar Man’ Star Lee Majors",
-      "url": "https://www.youtube.com/watch?v=9EtQb0oDKTU",
-      "published": "2026-12-14T13:50:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jake Reiner Opens Up About Bringing Purpose to His Grief",
-      "url": "https://www.youtube.com/watch?v=3P4VFy03BLg",
-      "published": "2026-12-14T13:34:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "New Details Emerge About Targeted Milwaukee Mosque Shooting",
-      "url": "https://www.youtube.com/watch?v=VgvHSg5bfmI",
-      "published": "2026-12-14T13:33:02.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "All 3 Teen Subway Attack Suspects Set to Appear in Court",
-      "url": "https://www.youtube.com/watch?v=IjH8L80DEz4",
-      "published": "2026-12-14T13:32:41.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
-      "url": "https://www.youtube.com/watch?v=WNm9JE-6Tb0",
-      "published": "2026-12-14T13:32:21.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Earthquake in Northwest China Leaves More Than 60 Dead",
-      "url": "https://www.youtube.com/watch?v=InzzO4rHDqQ",
-      "published": "2026-12-14T13:31:54.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Storm Moves East After Soaking South; Midwest Braces for Snow",
-      "url": "https://www.youtube.com/watch?v=lJG1olcPtu0",
-      "published": "2026-12-14T13:19:53.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
-      "url": "https://www.youtube.com/watch?v=12IVOM1pccw",
-      "published": "2026-12-14T08:00:28.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "marketing"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
-    },
-    {
-      "show": "Latent Space",
-      "tier": "B",
-      "title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
-      "url": "https://www.youtube.com/watch?v=c6005rsvdAg",
-      "published": "2026-12-13T22:14:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Andy Richter Shares Behind the Scenes Look at ‘Elf’ in New Book",
-      "url": "https://www.youtube.com/watch?v=pfLWHTSUm5E",
-      "published": "2026-12-13T16:19:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
     }
   ]
 }
