@@ -106,16 +106,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2135193350537957744",
-      "linkedUrl": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/",
-      "postedAt": "2026-12-22",
-      "headline": "NIH launches first long Covid drug trial for young people",
-      "blurb": "Researchers hope an addiction treatment will lower inflammation and, with it, fatigue; patients have sought more clinical trials for years.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "biospace",
       "postUrl": "https://x.com/biospace/status/2135080355442884650",
       "linkedUrl": "https://www.biospace.com/drug-delivery/fda-rejects-camurus-hansa-approval-filings-over-manufacturing-issues",
@@ -163,6 +153,38 @@
       "headline": "FDA's public health pillars: FY26 in action",
       "blurb": "The agency's fiscal 2026 recap covers food safety, supply chains and access to treatment options.",
       "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2135313783639728550",
+      "linkedUrl": "https://www.nature.com/articles/s41514-026-00510-6",
+      "postedAt": "2026-12-22",
+      "headline": "Senescence protein signatures predict dementia risk in two cohorts",
+      "blurb": "Blood protein scores tied to cellular senescence were associated with later dementia in two cohorts, and genetic analysis flagged TBCA as potentially causal.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41514-026-00510-6"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2135359448323604794",
+      "linkedUrl": "https://www.nature.com/articles/s41467-026-80419-6",
+      "postedAt": "2026-12-22",
+      "headline": "Cardiovascular risk linked to white matter lesion patterns and cognition",
+      "blurb": "Data from the 1000BRAINS and NAKO cohorts showed four lesion and cardiovascular-risk profiles that differed in affected arterial territories and cognitive performance.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41467-026-80419-6"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2135354166159589451",
+      "linkedUrl": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
+      "postedAt": "2026-12-22",
+      "headline": "FDA approves Gilead's multiple myeloma cell therapy Zenddmya",
+      "blurb": "STAT reports the new CAR-T treatment for the blood cancer sets up competition with another cell therapy.",
+      "kind": "approval",
       "blurbSource": "page-description"
     }
   ]
