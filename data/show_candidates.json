@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:57:55.579Z",
+  "generated_at": "2026-12-22T14:30:42.511Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -994,6 +994,86 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "A Not-So-Merry Price Tag: Inflation Drives Up Cost of Christmas",
+      "url": "https://www.youtube.com/watch?v=Eck0ngSzoME",
+      "published": "2026-12-22T14:00:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T14:30:42.511Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Weighs Turning Red Cross HQ Into His Presidential Library",
+      "url": "https://www.youtube.com/watch?v=_e8-dKnB6FE",
+      "published": "2026-12-22T13:41:48.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T14:30:42.511Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Administration Offers to Pay Married Stay-at-Home Parents",
+      "url": "https://www.youtube.com/watch?v=ItuewAn2qUs",
+      "published": "2026-12-22T13:41:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T14:30:42.511Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Powerful Storm System Threatens Final Holiday Travel Push",
+      "url": "https://www.youtube.com/watch?v=CzqGSGQyk40",
+      "published": "2026-12-22T13:40:34.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T14:30:42.511Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
+      "url": "https://www.youtube.com/watch?v=XjGeQeef1fw",
+      "published": "2026-12-22T13:40:34.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T14:30:42.511Z"
     },
     {
       "show": "Today",
@@ -3281,76 +3361,6 @@
       "title": "Andy Richter Shares Behind the Scenes Look at ‘Elf’ in New Book",
       "url": "https://www.youtube.com/watch?v=pfLWHTSUm5E",
       "published": "2026-12-13T16:19:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Viewer Celebrates 50th Birthday in Sunday Mug Shot",
-      "url": "https://www.youtube.com/watch?v=nUFJpyUkXTw",
-      "published": "2026-12-13T15:33:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Usher Records Daughter’s Atlanta Falcons Cheer Routine",
-      "url": "https://www.youtube.com/watch?v=-8Tb5e6ssZY",
-      "published": "2026-12-13T15:30:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Arnold Schwarzenegger on Bodybuilding, Political Career, More",
-      "url": "https://www.youtube.com/watch?v=Z0cWg2Qhahk",
-      "published": "2026-12-13T15:28:49.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Cpl. Thomas H. Begay, Navajo Code Talkers Member, Dies at 101",
-      "url": "https://www.youtube.com/watch?v=SJ_C0aafJCs",
-      "published": "2026-12-13T15:26:49.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Arnold Schwarzenegger on How Political Unity Can Be Restored",
-      "url": "https://www.youtube.com/watch?v=ITIJvjurGQc",
-      "published": "2026-12-13T15:23:08.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
