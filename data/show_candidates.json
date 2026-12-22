@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:01:57.490Z",
+  "generated_at": "2026-12-22T00:57:55.579Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -994,6 +994,258 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tips to Help You Stick to Your New Year’s Resolutions",
+      "url": "https://www.youtube.com/watch?v=SesD8VwzSfA",
+      "published": "2026-12-22T00:00:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Now You See Me Live’ Host Works His Magic Live on TODAY",
+      "url": "https://www.youtube.com/watch?v=jCMAube50UQ",
+      "published": "2026-12-21T20:00:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "how to fix mold",
+      "url": "https://www.youtube.com/shorts/o-AxbbcMQk8",
+      "published": "2026-12-21T19:48:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Why Matt Damon Believes He’s a Better Actor Than Ben Affleck",
+      "url": "https://www.youtube.com/watch?v=rICjINVscQY",
+      "published": "2026-12-21T19:00:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "HOW TO MAKE $10,000 A MONTH",
+      "url": "https://www.youtube.com/shorts/YZmnnUPWKp4",
+      "published": "2026-12-21T18:00:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Sandra Bullock: ‘While You Were Sleeping’ is a Christmas Movie",
+      "url": "https://www.youtube.com/watch?v=DWF2fqYV7mc",
+      "published": "2026-12-21T18:00:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "A December Debate: is 'While You Were Sleeping' a Christmas Movie?",
+      "url": "https://www.youtube.com/shorts/7TshnLLUv5U",
+      "published": "2026-12-21T18:00:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How Tennessee’s Blackberry Farm Resort Thrives After 50 Years",
+      "url": "https://www.youtube.com/watch?v=PruXTauKBXA",
+      "published": "2026-12-21T17:30:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Winter Solstice Explained Through Hot Chocolate",
+      "url": "https://www.youtube.com/shorts/i9aLOv9lQSo",
+      "published": "2026-12-21T17:30:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Magician Gabriella Lester Leaves TODAY’s Craig Melvin Stunned",
+      "url": "https://www.youtube.com/shorts/YcZoPUCFi9k",
+      "published": "2026-12-21T17:10:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Philip Anthony Mitchell Talks Faith, Fatherhood and His Critics",
+      "url": "https://www.youtube.com/watch?v=KcV4FMGE7n8",
+      "published": "2026-12-21T17:00:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How to Manage Debt From the Holiday Shopping Season",
+      "url": "https://www.youtube.com/watch?v=twkb-0u32W0",
+      "published": "2026-12-21T17:00:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "Extended Interview: Olivia Rodrigo",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9246954/9246954_2026-12-21-165454.192.mp3?rssID=5945",
+      "published": "2026-12-21T17:00:00.000Z",
+      "score": 0,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "A’Ja Wilson and Bam Adebayo Expecting First Child",
+      "url": "https://www.youtube.com/watch?v=8YqHw1oKvik",
+      "published": "2026-12-21T16:30:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See William and Kate’s Unconventional Christmas Card",
+      "url": "https://www.youtube.com/watch?v=GBTq6XZYMOw",
+      "published": "2026-12-21T16:30:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Magician Gabriella Lester Leaves TODAY’s Craig Melvin Stunned",
+      "url": "https://www.youtube.com/watch?v=OVkI69mtKOY",
+      "published": "2026-12-21T16:06:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-22T00:57:55.579Z"
     },
     {
       "show": "Today",
@@ -3106,242 +3358,6 @@
       "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Rise in Online Sports Betting Faces Many Fans With a Crisis",
-      "url": "https://www.youtube.com/watch?v=9VLi-DiUMxY",
-      "published": "2026-12-13T15:15:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "sports betting"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ohio State’s Jeremiah Smith Wins 2026 Heisman Trophy",
-      "url": "https://www.youtube.com/watch?v=JsRLc0NfA7o",
-      "published": "2026-12-13T15:07:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Pope Leo XIV Announces First New Cardinals of Papacy",
-      "url": "https://www.youtube.com/watch?v=5z1X_9Q2Hkk",
-      "published": "2026-12-13T15:02:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Republicans Win Two House Run-Offs in Louisiana",
-      "url": "https://www.youtube.com/watch?v=awsU9f7NDCk",
-      "published": "2026-12-13T14:58:48.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "What to Expect When the New House Majority Takes Effect in 2027",
-      "url": "https://www.youtube.com/watch?v=ep4Bbbhvf98",
-      "published": "2026-12-13T14:56:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Criticized for Hosting G20 Summit at Florida Property",
-      "url": "https://www.youtube.com/watch?v=huih8WoIqXI",
-      "published": "2026-12-13T14:51:43.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Volunteer Security Guard Hailed as Hero After Fatal Mosque Attack",
-      "url": "https://www.youtube.com/watch?v=M-HEfnXttv8",
-      "published": "2026-12-13T14:50:31.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Vigils Nationwide Honor Killed Immigrant Chef Jacky Liang",
-      "url": "https://www.youtube.com/watch?v=UaWRgZRiPc8",
-      "published": "2026-12-13T14:48:41.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Broadcasts Historic First Overseas Show From Paris in 1959",
-      "url": "https://www.youtube.com/watch?v=lpbjBbgt-aI",
-      "published": "2026-12-13T12:00:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T22:08:38.387Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Actors Share What They Love About Working With the Hallmark Channel",
-      "url": "https://www.youtube.com/shorts/-lmigZwRVMY",
-      "published": "2026-12-12T21:00:23.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T04:50:56.735Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Nick Cannon on the Success of ‘Wild N’ Out’",
-      "url": "https://www.youtube.com/shorts/oX461lyQvqI",
-      "published": "2026-12-12T18:00:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T04:50:56.735Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY 1996: Madonna on Whether She’ll Ever Be Judged Fairly",
-      "url": "https://www.youtube.com/watch?v=qW-sUt0sC8c",
-      "published": "2026-12-12T10:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-13T04:50:56.735Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ariana Grande and Al Roker Singing 'Bang Bang' on TODAY",
-      "url": "https://www.youtube.com/shorts/-rm2YdhwHBc",
-      "published": "2026-12-11T23:00:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Steve Kornacki Previews Green Bay Packers-Buffalo Bills Game",
-      "url": "https://www.youtube.com/watch?v=xVhvSrDJCJM",
-      "published": "2026-12-11T20:30:23.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lamorne Morris Says Jake Johnson is the Reason There is Not a ‘New Girl’ Reboot",
-      "url": "https://www.youtube.com/shorts/9nJuSSgZoxk",
-      "published": "2026-12-11T20:00:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Marcia Gay Harden Talks New Political Thriller, ‘Trinity’",
-      "url": "https://www.youtube.com/watch?v=QUY1nu2szts",
-      "published": "2026-12-11T19:00:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-12T09:53:18.811Z"
     }
   ]
 }
