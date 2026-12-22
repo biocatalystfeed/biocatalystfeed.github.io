@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-22T10:24:57.708Z",
+  "generated_at": "2026-12-22T12:24:47.749Z",
   "event_date": "2026-12-22",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -38,7 +38,7 @@
       "id": "federal-register-adcom",
       "enabled": true,
       "status": "ok",
-      "fetched": 1,
+      "fetched": 2,
       "note": "Meeting, amendment, postponement, and cancellation notices only. Nominations, renewals, and tobacco notices are dropped."
     },
     {
@@ -365,22 +365,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/from-the-south-pole-to-the-moon-christina-koch-on-adapting-aging-and-an-unplanned-career",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Christina_Ricci_by_David_Shankbone.jpg/960px-Christina_Ricci_by_David_Shankbone.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Christina_Ricci_by_David_Shankbone.jpg",
-        "credit": "David Shankbone",
-        "licence": "CC BY-SA 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "alt": "Christina Ricci at the premiere of Speed Racer at the 2008 Tribeca Film Festival",
-        "width": 960,
-        "height": 1274,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Christina\"",
-        "provider": "commons"
-      }
+      "linked_url": "https://lifespan.com/blogs/magazine/from-the-south-pole-to-the-moon-christina-koch-on-adapting-aging-and-an-unplanned-career"
     },
     {
       "id": "clinicaltrials-calendar:NCT06856577:2026-12-22",
@@ -442,22 +427,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Neuropathological_features_of_Alzheimer%27s_disease.png/960px-Neuropathological_features_of_Alzheimer%27s_disease.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuropathological_features_of_Alzheimer's_disease.png",
-        "credit": "Vidovic, N and Spittau, B",
-        "licence": "CC BY 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
-        "alt": "Diagram showing the pathology of Alzheimer's disease",
-        "width": 960,
-        "height": 756,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
-      }
+      "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/"
     },
     {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
@@ -506,20 +476,20 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/statnews/status/2135193350537957744",
-      "headline": "NIH launches first long Covid drug trial for young people",
-      "blurb": "Researchers hope an addiction treatment will lower inflammation and, with it, fatigue; patients have sought more clinical trials for years. https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/",
-      "source_url": "https://x.com/statnews/status/2135193350537957744",
+      "id": "x:https://x.com/JoinLifespan/status/2134690305110589709",
+      "headline": "What can we learn about aging from astronauts?",
+      "blurb": "The Lifespan essay opens with the Artemis crew's return from looping around the Moon and considers what spaceflight may reveal about aging on Earth. https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts",
+      "source_url": "https://x.com/JoinLifespan/status/2134690305110589709",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-12-22",
+      "published_at": "2026-12-20",
       "significance": 64,
-      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
       "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/"
+      "linked_url": "https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts"
     },
     {
       "id": "europepmc:MED:43209144",
@@ -537,20 +507,20 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/JoinLifespan/status/2134690305110589709",
-      "headline": "What can we learn about aging from astronauts?",
-      "blurb": "The Lifespan essay opens with the Artemis crew's return from looping around the Moon and considers what spaceflight may reveal about aging on Earth. https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts",
-      "source_url": "https://x.com/JoinLifespan/status/2134690305110589709",
+      "id": "x:https://x.com/statnews/status/2135193350537957744",
+      "headline": "NIH launches first long Covid drug trial for young people",
+      "blurb": "Researchers hope an addiction treatment will lower inflammation and, with it, fatigue; patients have sought more clinical trials for years. https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/",
+      "source_url": "https://x.com/statnews/status/2135193350537957744",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-12-20",
+      "published_at": "2026-12-22",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging).",
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
+      "topic_tier": 3,
+      "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts"
+      "linked_url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/"
     },
     {
       "id": "europepmc:MED:43211812",
@@ -611,6 +581,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "medrxiv:10.64898/2026.12.15.26369945",
+      "headline": "Effectiveness of adjuvanted RSVPreF3 vaccine against cardiorespiratory complications and mortality across two seasons among",
+      "blurb": "Suggest that RSV vaccination in older adults with COPD helps prevent not only RSV illness itself, but also serious health problems such as severe exacerbations. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26369945",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-16",
+      "significance": 58,
+      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 1 ×2.8 (vaccination in older adults).",
+      "tier": 2,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "medrxiv"
     },
     {
       "id": "adcom:2026-25515:meeting",
@@ -688,10 +673,55 @@
       "scout_source": "openfda-drugsfda"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 12d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "sec-edgar:0001193125-26-504465",
       "headline": "News Release One Amgen Center Drive Thousand Oaks, CA 91320-1799 Telephone 805-447-1000 www.Amgen.com",
       "blurb": "The company announced a broad, multiyear strategic research collaboration and license agreement to discover and develop targeted small interfering RNA (siRNA) medicines across multiple cell. Filed Dec 21 on Form 8-K.",
       "source_url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/amgn-ex99_1.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-21",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 12d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "sec-edgar:0001689548-26-000101",
+      "headline": "Praxis Precision Medicines, Inc. discloses a Regulation FD disclosure in an 8-K",
+      "blurb": "Praxis Precision Medicines, Inc. disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0001689548-26-000101.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/exhibit991.htm",
       "source_type": "filing",
       "source_name": "SEC EDGAR",
       "published_at": "2026-12-21",
@@ -719,19 +749,19 @@
       "linked_url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7"
     },
     {
-      "id": "sec-edgar:0001689548-26-000101",
-      "headline": "Praxis Precision Medicines, Inc. discloses a Regulation FD disclosure in an 8-K",
-      "blurb": "Praxis Precision Medicines, Inc. disclosed a Regulation FD disclosure and financial statements and exhibits. Accession 0001689548-26-000101.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000101/exhibit991.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-21",
-      "significance": 64,
-      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 12d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/FDA/status/2135050423488713004",
@@ -748,81 +778,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action"
-    },
-    {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 12d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.33788v1",
-      "headline": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
-      "blurb": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.33788v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-21",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 12d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.34612v1",
-      "headline": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
-      "blurb": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.34612v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-21",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 12d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "nih-reporter:11464932",
@@ -885,6 +840,21 @@
       "scout_source": "openfda-crl"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.33788v1",
+      "headline": "Online Search-Augmented Reinforcement Post-Training for All-Atom Protein Design",
+      "blurb": "Improving pretrained all-atom protein generators toward downstream biophysical objectives remains challenging. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.33788v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-21",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "medrxiv:10.64898/2026.11.16.26368224",
       "headline": "ADSMoE: A mixture-of-experts-based transformer autoencoder for discovering multimodal Alzheimer's disease subtypes",
       "blurb": "Subtype 1 showed relative cortical preservation and lower p-tau despite high cardiovascular comorbidity. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -898,6 +868,21 @@
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "medrxiv"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.34612v1",
+      "headline": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+      "blurb": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.34612v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-21",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
@@ -1153,21 +1138,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.12.15.26370499",
-      "headline": "Foundation model-based whole-slide image analysis in prediction of metastatic risk and clinical outcomes",
-      "blurb": "The addition of model-predicted metastatic status to an AJCC-8 T-stage T3 or higher (OR=96.00, 95%CI 12.98-2116.28, P<0.0001) significantly improved metastatic risk stratification compared with AJCC-8. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370499",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-17",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
     },
     {
       "id": "biorxiv:10.64898/2026.10.19.760131",
