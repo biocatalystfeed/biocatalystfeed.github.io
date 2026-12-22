@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2134405030773928190",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/alzheimers-disease-uncouples-ligand-receptor-connectome",
-      "postedAt": "2026-12-19",
-      "headline": "Alzheimer's disease uncouples ligand-receptor connectome",
-      "blurb": "McGill researchers mapped cell-type ligand-receptor communication across 109 brain regions and found disrupted signaling in Alzheimer's brain samples.",
-      "kind": "paper",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2134667088165994541",
       "linkedUrl": "https://www.nature.com/articles/s42255-026-01525-9",
@@ -102,6 +92,26 @@
       "postedAt": "2026-12-21",
       "headline": "Novartis' ianalumab fails as frontline therapy for immune blood disorder",
       "blurb": "The drug missed its Phase 3 goal in first-line immune thrombocytopenia less than a week after the FDA approved it as Khondaya for severe Sjögren's.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "_BrightFocus",
+      "postUrl": "https://x.com/_BrightFocus/status/2135164940646277382",
+      "linkedUrl": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/",
+      "postedAt": "2026-12-22",
+      "headline": "From schizophrenia to Alzheimer's: understanding the KarXT clinical trials",
+      "blurb": "BrightFocus looks at whether KarXT, approved for schizophrenia as Cobenfy, could help with some of the hardest symptoms of Alzheimer's, as explained by psychiatrist Paul Newhouse.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "IEEESpectrum",
+      "postUrl": "https://x.com/IEEESpectrum/status/2135012722576068625",
+      "linkedUrl": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+      "postedAt": "2026-12-21",
+      "headline": "Fully implantable cochlear implant devices are coming to market",
+      "blurb": "Three fully implanted hearing systems are expected to reach key milestones in 2027, using microphones under the skin or sensors on a tiny bone's vibrations.",
       "kind": "other",
       "blurbSource": "page-description"
     }
