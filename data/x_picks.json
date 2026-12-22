@@ -46,16 +46,6 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2134774783543800286",
-      "linkedUrl": "https://www.statnews.com/2026/12/18/how-health-misinformation-twisted-research-case-study-sunscreen-cancer/",
-      "postedAt": "2026-12-20",
-      "headline": "Sunscreen causes cancer? How science was twisted online",
-      "blurb": "Influencers misrepresented a McGill study to claim falsely that regular sunscreen use causes skin cancer, and the piece traces how the claim spread.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2134966167215202751",
       "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
       "postedAt": "2026-12-21",
@@ -112,6 +102,66 @@
       "postedAt": "2026-12-21",
       "headline": "Fully implantable cochlear implant devices are coming to market",
       "blurb": "Three fully implanted hearing systems are expected to reach key milestones in 2027, using microphones under the skin or sensors on a tiny bone's vibrations.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2135193350537957744",
+      "linkedUrl": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/",
+      "postedAt": "2026-12-22",
+      "headline": "NIH launches first long Covid drug trial for young people",
+      "blurb": "Researchers hope an addiction treatment will lower inflammation and, with it, fatigue; patients have sought more clinical trials for years.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135080355442884650",
+      "linkedUrl": "https://www.biospace.com/drug-delivery/fda-rejects-camurus-hansa-approval-filings-over-manufacturing-issues",
+      "postedAt": "2026-12-21",
+      "headline": "FDA rejects Camurus, Hansa approval filings over manufacturing issues",
+      "blurb": "Both companies received complete response letters after the agency found fault with production plants run by third parties.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135065259383640389",
+      "linkedUrl": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal",
+      "postedAt": "2026-12-21",
+      "headline": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset in China deal",
+      "blurb": "Up to $2.2 billion is on offer to Raynovent Biotech for several obesity assets, including late-stage dual-receptor agonist RAY1225.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135087907106959606",
+      "linkedUrl": "https://www.biospace.com/deals/amgens-souffle-pact-for-sirna-work-could-rise-over-7-billion",
+      "postedAt": "2026-12-21",
+      "headline": "Amgen's Soufflé pact for siRNA work could rise over $7 billion",
+      "blurb": "The complex agreement includes an equity payment to Soufflé Therapeutics and joint work on new siRNA medicines.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2135021991400788102",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/from-the-south-pole-to-the-moon-christina-koch-on-adapting-aging-and-an-unplanned-career",
+      "postedAt": "2026-12-21",
+      "headline": "Christina Koch on adapting, aging and an unplanned career",
+      "blurb": "The Lifespan profile traces the engineer's path through extreme environments, from a year at the South Pole to a flight around the Moon.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "FDA",
+      "postUrl": "https://x.com/FDA/status/2135050423488713004",
+      "linkedUrl": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
+      "postedAt": "2026-12-21",
+      "headline": "FDA's public health pillars: FY26 in action",
+      "blurb": "The agency's fiscal 2026 recap covers food safety, supply chains and access to treatment options.",
       "kind": "other",
       "blurbSource": "page-description"
     }
