@@ -3,27 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2134667088165994541",
-      "linkedUrl": "https://www.nature.com/articles/s42255-026-01525-9",
-      "postedAt": "2026-12-20",
-      "headline": "Gut microbiota responses to bariatric surgery tied to metabolic outcomes and diabetes remission",
-      "blurb": "A subanalysis of the randomized Oseberg trial profiled the faecal microbiome of people with obesity and type 2 diabetes before and 12 months after gastric bypass or sleeve gastrectomy.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s42255-026-01525-9"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2134690305110589709",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/what-can-we-learn-about-aging-from-astronauts",
-      "postedAt": "2026-12-20",
-      "headline": "What can we learn about aging from astronauts?",
-      "blurb": "The Lifespan essay opens with the Artemis crew's return from looping around the Moon and considers what spaceflight may reveal about aging on Earth.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2134812706142364100",
       "linkedUrl": "https://www.nature.com/articles/s41514-026-00625-w",
@@ -116,26 +95,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135065259383640389",
-      "linkedUrl": "https://www.biospace.com/deals/obesity-latecomer-abbvie-snags-phase-3-glp-1-gip-asset-with-up-to-2b-china-deal",
-      "postedAt": "2026-12-21",
-      "headline": "Obesity latecomer AbbVie snags Phase 3 GLP-1/GIP asset in China deal",
-      "blurb": "Up to $2.2 billion is on offer to Raynovent Biotech for several obesity assets, including late-stage dual-receptor agonist RAY1225.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135087907106959606",
-      "linkedUrl": "https://www.biospace.com/deals/amgens-souffle-pact-for-sirna-work-could-rise-over-7-billion",
-      "postedAt": "2026-12-21",
-      "headline": "Amgen's Soufflé pact for siRNA work could rise over $7 billion",
-      "blurb": "The complex agreement includes an equity payment to Soufflé Therapeutics and joint work on new siRNA medicines.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "JoinLifespan",
       "postUrl": "https://x.com/JoinLifespan/status/2135021991400788102",
       "linkedUrl": "https://lifespan.com/blogs/magazine/from-the-south-pole-to-the-moon-christina-koch-on-adapting-aging-and-an-unplanned-career",
@@ -185,6 +144,67 @@
       "headline": "FDA approves Gilead's multiple myeloma cell therapy Zenddmya",
       "blurb": "STAT reports the new CAR-T treatment for the blood cancer sets up competition with another cell therapy.",
       "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "elonmusk",
+      "postUrl": "https://x.com/elonmusk/status/2135450804199043284",
+      "linkedUrl": "https://x.com/elonmusk/status/2135450804199043284",
+      "postedAt": "2026-12-22",
+      "headline": "Elon Musk said Neuralink is many leagues ahead of other brain interfaces",
+      "blurb": "Musk described an invisible, skull-flush, inductively charged design; the post linked no paper, trial record or regulator notice to support the comparison.",
+      "kind": "other"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135367382067540433",
+      "linkedUrl": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
+      "postedAt": "2026-12-22",
+      "headline": "GSK halts enrollment for 5 ADC trials amid safety review",
+      "blurb": "The pause covers all Phase 3 studies of a Hansoh-licensed antibody-drug conjugate while GSK reassesses dosing; the safety signals are not confirmed.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135397446482067962",
+      "linkedUrl": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
+      "postedAt": "2026-12-22",
+      "headline": "AstraZeneca scraps volrustomig after Phase 3 setbacks",
+      "blurb": "The company is dropping the drug, once forecast to exceed $5 billion in peak sales, after a futility analysis in head and neck cancer.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2135378240906961185",
+      "linkedUrl": "https://www.nature.com/articles/s41746-026-03524-2",
+      "postedAt": "2026-12-22",
+      "headline": "Detection of type 2 diabetes from 20-second speech recordings",
+      "blurb": "A validation study of a voice-based prediction model reports results against self-reported diagnoses and, in a smaller subset, HbA1c blood tests.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41746-026-03524-2"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2135379490306232770",
+      "linkedUrl": "https://www.nature.com/articles/s41551-026-01856-8",
+      "postedAt": "2026-12-22",
+      "headline": "LLM-driven robotic ultrasound system undergoes large-scale clinical validation",
+      "blurb": "A two-center randomized crossover study with 301 participants compared a supervised autonomous scanning system with junior radiologists on completeness and image quality.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41551-026-01856-8"
+    },
+    {
+      "handle": "IEEESpectrum",
+      "postUrl": "https://x.com/IEEESpectrum/status/2135390525746266322",
+      "linkedUrl": "https://spectrum.ieee.org/top-biomedical-news-2026",
+      "postedAt": "2026-12-22",
+      "headline": "The top 5 biomedical stories of 2026",
+      "blurb": "IEEE Spectrum's year-end list spans cortisol wearables, a new cancer treatment and early users of exoskeletons and brain-computer interfaces.",
+      "kind": "other",
       "blurbSource": "page-description"
     }
   ]
