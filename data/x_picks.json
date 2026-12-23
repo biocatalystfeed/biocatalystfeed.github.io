@@ -3,17 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2134812706142364100",
-      "linkedUrl": "https://www.nature.com/articles/s41514-026-00625-w",
-      "postedAt": "2026-12-21",
-      "headline": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
-      "blurb": "A genetic analysis of DNA methylation, protein and metabolite clocks found limited genome-wide sharing, suggesting they capture partly distinct aspects of aging.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41514-026-00625-w"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2134966167215202751",
       "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
@@ -205,6 +194,17 @@
       "blurb": "David Sinclair's article takes up skepticism about biological age tests, asking what they measure and whether patients and physicians can trust them.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2135359448323604794",
+      "linkedUrl": "https://www.nature.com/articles/s41467-026-80419-6",
+      "postedAt": "2026-12-22",
+      "headline": "Cardiovascular risk and white matter lesion location tied to cognitive outcomes",
+      "blurb": "Clustering data from two German cohorts, researchers identified four reproducible patterns of brain lesions and cardiovascular risk that differed in arterial territories involved and in cognition.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1038/s41467-026-80419-6"
     }
   ]
 }
