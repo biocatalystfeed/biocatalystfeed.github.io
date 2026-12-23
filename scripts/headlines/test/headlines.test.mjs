@@ -376,6 +376,17 @@ test("wording is chosen from the item id and an indication leads", () => {
     headlines.add(copy.headline);
   }
   assert.ok(headlines.size >= 2);
+  const longIndication = fdaApprovalCopy("openfda-drugsfda:ANDA211127:2026-12-17:ORIG:1", {
+    brand: "Riociguat",
+    ingredient: "riociguat",
+    sponsor: "Alembic",
+    app: "ANDA 211127",
+    published: "2026-12-17",
+    indication: "adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4)",
+  });
+  assert.match(longIndication.headline, /Riociguat/);
+  assert.equal(echoesHeadline(longIndication.headline, longIndication.blurb), false, longIndication.blurb);
+  assert.match(longIndication.blurb, /ANDA 211127/);
   assert.equal(indicationPhrase("1 INDICATIONS AND USAGE Example is indicated for the treatment of adults with atopic dermatitis."), "the treatment of adults with atopic dermatitis");
   assert.equal(indicationPhrase("HIBSAGO is indicated in combination with other therapy for treatment of chronic hepatitis B virus (HBV) infection in adult patients without cirrhosis: who have been on therapy."), "treatment of chronic hepatitis B virus (HBV) infection in adult patients without cirrhosis");
   assert.equal(pressProduct("FDA today approved Sunharbo (asundexian) 50 mg tablets, the first factor XIa inhibitor to reduce the risk of stroke."), "Sunharbo (asundexian) 50 mg tablets");

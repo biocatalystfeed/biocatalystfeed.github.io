@@ -743,10 +743,27 @@ export function fdaApprovalCopy(id, facts) {
     sentences(stamp, second || `Labeled for ${use}`),
     sentences(`The FDA record is for ${use}`, stamp),
   ];
+  // A truncated indication in the headline is still the start of the label
+  // sentence. Repeating those six words fails the published-headline check,
+  // so the blurb keeps the application stamp when that happens.
+  const blurbFor = (headline, preferred) => {
+    if (!echoesHeadline(headline, preferred)) return preferred;
+    const spare = sentences(stamp || (when ? `Approved ${when}` : "FDA approval record"));
+    return spare && !echoesHeadline(headline, spare) ? spare : preferred;
+  };
   const templates = [
-    () => ({ headline: fitLead([`FDA approves ${named}${classBit} for ${headlineFocus}`, `FDA approves ${product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]), blurb: blurbs[0] }),
-    () => ({ headline: fitLead([`${named} wins FDA approval${classBit} for ${headlineFocus}`, `FDA approves ${product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]), blurb: blurbs[1] }),
-    () => ({ headline: fitLead([`FDA approves ${who || product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]), blurb: blurbs[2] }),
+    () => {
+      const headline = fitLead([`FDA approves ${named}${classBit} for ${headlineFocus}`, `FDA approves ${product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]);
+      return { headline, blurb: blurbFor(headline, blurbs[0]) };
+    },
+    () => {
+      const headline = fitLead([`${named} wins FDA approval${classBit} for ${headlineFocus}`, `FDA approves ${product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]);
+      return { headline, blurb: blurbFor(headline, blurbs[1]) };
+    },
+    () => {
+      const headline = fitLead([`FDA approves ${who || product}${classBit} for ${headlineFocus}`, `FDA approves ${product} for ${headlineFocus}`]);
+      return { headline, blurb: blurbFor(headline, blurbs[2]) };
+    },
   ];
   return compose(id, templates);
 }
