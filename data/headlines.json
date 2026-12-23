@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-23T04:24:24.794Z",
+  "generated_at": "2026-12-23T06:24:11.788Z",
   "event_date": "2026-12-23",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 3,
+      "fetched": 0,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -613,19 +613,19 @@
       "linked_url": "https://spectrum.ieee.org/top-biomedical-news-2026"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.36853v1",
-      "headline": "Scaling Hessian Interatomic Potentials via Self-Distillation",
-      "blurb": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.36853v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-22",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/_BrightFocus/status/2135164940646277382",
@@ -644,19 +644,19 @@
       "linked_url": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135313783639728550",
@@ -675,15 +675,15 @@
       "linked_url": "https://www.nature.com/articles/s41514-026-00510-6"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -705,16 +705,16 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 13d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
@@ -735,19 +735,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "id": "purple-book:125825:new:2026-10-30",
+      "headline": "Voceryq gets a Purple Book license",
+      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 13d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-10-30",
+      "significance": 82,
+      "significance_rationale": "purple-351a 88; 54d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "purple-book"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -763,21 +763,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "purple-book:125825:new:2026-10-30",
-      "headline": "Voceryq gets a Purple Book license",
-      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-10-30",
-      "significance": 82,
-      "significance_rationale": "purple-351a 88; 54d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "purple-book"
     },
     {
       "id": "nih-reporter:11464932",
@@ -1065,21 +1050,6 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "purple-book:761501:new:2026-11-12",
-      "headline": "Purple Book adds Pebrilzo (pertuzumab-qcay)",
-      "blurb": "The Purple Book records a new biologics license for Pebrilzo (pertuzumab-qcay). BLA 761501, date Nov 12, Biocon Biologics Inc.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761501",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-11-12",
-      "significance": 66,
-      "significance_rationale": "purple-biosimilar 66; 41d old 0 = 66. New biosimilar in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "purple-book"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.16.26369860",
       "headline": "CueCut: Non-Generative Event-Based Retrieval for Efficient Clinical Information Extraction from Longitudinal Health Records",
       "blurb": "MethodsWe compared CueCut with four locally hosted LLMs. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -1140,21 +1110,6 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.34612v1",
-      "headline": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
-      "blurb": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.34612v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-21",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "biorxiv:10.64898/2026.12.16.774509",
       "headline": "Probata: benchmarking protein language models for protein retrieval using experimentally supported activities",
       "blurb": "Highlight the potential of PLMs to identify proteins with a desired activity even when few characterized examples are available or known relatives are evolutionarily distant. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1168,21 +1123,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.35952v1",
-      "headline": "Geometric Deep Learning for Molecular Modelling and Design",
-      "blurb": "Molecules are the foundations of biological life and physical materials. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.35952v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-21",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     }
   ]
 }
