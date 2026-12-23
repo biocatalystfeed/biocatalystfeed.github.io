@@ -15,16 +15,6 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2134784664157982838",
-      "linkedUrl": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
-      "postedAt": "2026-12-20",
-      "headline": "mRNA cancer vaccine shows efficacy against bladder cancer",
-      "blurb": "Adding intismeran autogene to Merck's immunotherapy Keytruda outperformed Keytruda alone in high-risk muscle-invasive urothelial cancer.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2134966167215202751",
       "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
       "postedAt": "2026-12-21",
@@ -105,16 +95,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "FDA",
-      "postUrl": "https://x.com/FDA/status/2135050423488713004",
-      "linkedUrl": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
-      "postedAt": "2026-12-21",
-      "headline": "FDA's public health pillars: FY26 in action",
-      "blurb": "The agency's fiscal 2026 recap covers food safety, supply chains and access to treatment options.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2135313783639728550",
       "linkedUrl": "https://www.nature.com/articles/s41514-026-00510-6",
@@ -124,17 +104,6 @@
       "kind": "paper",
       "blurbSource": "abstract",
       "doi": "10.1038/s41514-026-00510-6"
-    },
-    {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2135359448323604794",
-      "linkedUrl": "https://www.nature.com/articles/s41467-026-80419-6",
-      "postedAt": "2026-12-22",
-      "headline": "Cardiovascular risk linked to white matter lesion patterns and cognition",
-      "blurb": "Data from the 1000BRAINS and NAKO cohorts showed four lesion and cardiovascular-risk profiles that differed in affected arterial territories and cognitive performance.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41467-026-80419-6"
     },
     {
       "handle": "statnews",
@@ -204,6 +173,36 @@
       "postedAt": "2026-12-22",
       "headline": "The top 5 biomedical stories of 2026",
       "blurb": "IEEE Spectrum's year-end list spans cortisol wearables, a new cancer treatment and early users of exoskeletons and brain-computer interfaces.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "elonmusk",
+      "postUrl": "https://x.com/elonmusk/status/2135451845967634938",
+      "linkedUrl": "https://x.com/elonmusk/status/2135451845967634938",
+      "postedAt": "2026-12-22",
+      "headline": "Elon Musk said Neuralink Blindsight is ready for a first human implant",
+      "blurb": "He says it has worked in monkeys for years; the post did not link a paper, trial record or regulator notice.",
+      "kind": "other"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2135496620212891932",
+      "linkedUrl": "https://doi.org/10.3389/fnut.2026.2059069",
+      "postedAt": "2026-12-22",
+      "headline": "Metabolomic profiling finds NMN and NAD+ precursor shortfall in diminished ovarian reserve",
+      "blurb": "A case-control study reports lower levels of several circulating metabolites in affected women and depleted NAD+ in their egg-supporting cells.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.3389/fnut.2026.2059069"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2135474685890711566",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/what-are-aging-clocks-really-telling-us",
+      "postedAt": "2026-12-22",
+      "headline": "What are aging clocks really telling us?",
+      "blurb": "David Sinclair's article takes up skepticism about biological age tests, asking what they measure and whether patients and physicians can trust them.",
       "kind": "other",
       "blurbSource": "page-description"
     }
