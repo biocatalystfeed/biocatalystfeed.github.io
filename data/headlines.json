@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-23T08:24:31.220Z",
+  "generated_at": "2026-12-23T10:24:17.865Z",
   "event_date": "2026-12-23",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -396,22 +396,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://doi.org/10.3389/fnut.2026.2059069",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Metabolomic_analyses_%284071450997%29.jpg/960px-Metabolomic_analyses_%284071450997%29.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Metabolomic_analyses_(4071450997).jpg",
-        "credit": "Oak Ridge National Laboratory",
-        "licence": "CC BY 2.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/2.0",
-        "alt": "Autosampler for a gas chromatograph-mass spectrometer that is used for rapid, small molecule analyses to determine the effects of DNA modification in plant and microbial species.",
-        "width": 960,
-        "height": 704,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Metabolomic\"",
-        "provider": "commons"
-      }
+      "linked_url": "https://doi.org/10.3389/fnut.2026.2059069"
     },
     {
       "id": "clinicaltrials-calendar:NCT05692180:2026-12-23",
@@ -441,7 +426,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA01656",
+        "credit": "NASA/JPL/DLR",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
+        "width": 640,
+        "height": 297,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "provider": "nasa",
+        "reason": "drug \"Spatial\""
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT07625670:2026-12-23",
@@ -566,6 +566,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "orange-book:204630:2027-01-08",
+      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
+      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2027-01-08",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "x:https://x.com/IEEESpectrum/status/2135390525746266322",
       "headline": "The top 5 biomedical stories of 2026",
       "blurb": "IEEE Spectrum's year-end list spans cortisol wearables, a new cancer treatment and early users of exoskeletons and brain-computer interfaces. https://spectrum.ieee.org/top-biomedical-news-2026",
@@ -582,19 +597,19 @@
       "linked_url": "https://spectrum.ieee.org/top-biomedical-news-2026"
     },
     {
-      "id": "orange-book:204630:2027-01-08",
-      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
-      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
       "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-08",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/_BrightFocus/status/2135164940646277382",
@@ -613,19 +628,19 @@
       "linked_url": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135313783639728550",
@@ -644,19 +659,19 @@
       "linked_url": "https://www.nature.com/articles/s41514-026-00510-6"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.36853v1",
-      "headline": "Scaling Hessian Interatomic Potentials via Self-Distillation",
-      "blurb": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.36853v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-22",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135359448323604794",
@@ -675,6 +690,36 @@
       "linked_url": "https://www.nature.com/articles/s41467-026-80419-6"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.36853v1",
+      "headline": "Scaling Hessian Interatomic Potentials via Self-Distillation",
+      "blurb": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.36853v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-22",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "sec-edgar:0001193125-26-498652",
+      "headline": "Xenon Announces Positive Topline Data",
+      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 88,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 7d old +6 = 88. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37254v1",
       "headline": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
       "blurb": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Posted on arXiv. Preprint, not peer-reviewed.",
@@ -690,16 +735,16 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 13d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
@@ -718,51 +763,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "sec-edgar:0001193125-26-498652",
-      "headline": "Xenon Announces Positive Topline Data",
-      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-16",
-      "significance": 88,
-      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 7d old +6 = 88. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 13d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
