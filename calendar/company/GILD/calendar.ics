@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9ee860ce0c0025306744@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:GILD P2 readout (est.): PALEKONA
@@ -27,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:51d330b198526f63033c@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:GILD P3 readout (est.): ASCENT-04
@@ -46,7 +46,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:3545faff2034f198a5a6@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:GILD P2 readout (est.): EVOKE-02
@@ -64,7 +64,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:898bd096471aa25840f9@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:GILD P2 readout (est.): VELOCITY-HNSCC
@@ -81,40 +81,8 @@ URL:https://clinicaltrials.gov/study/NCT06727565
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
-UID:ee3083ae65a1c90becf5@biocat.ai
-DTSTAMP:20261216T180401Z
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
-SUMMARY:GILD APPROVAL: SUNLENCA
-DESCRIPTION:Approved 2026-08-27: SUNLENCA (NDA215973 SUPPL24)\nConfidence: 
- confirmed\nTicker GILD (confidence 0.9)\nSource: https://www.accessdata.fd
- a.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215973\nSch
- eduling/reference data from public records\; dates can move. Not investmen
- t\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=215973
-CATEGORIES:approval,confirmed
-END:VEVENT
-BEGIN:VEVENT
-UID:bdc44aaece0fc0fe64cb@biocat.ai
-DTSTAMP:20261216T180401Z
-DTSTART;VALUE=DATE:20260827
-DTEND;VALUE=DATE:20260828
-SUMMARY:GILD APPROVAL: SUNLENCA
-DESCRIPTION:Approved 2026-08-27: SUNLENCA (NDA215974 SUPPL17)\nConfidence: 
- confirmed\nTicker GILD (confidence 0.9)\nSource: https://www.accessdata.fd
- a.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215974\nSch
- eduling/reference data from public records\; dates can move. Not investmen
- t\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=215974
-CATEGORIES:approval,confirmed
-END:VEVENT
-BEGIN:VEVENT
 UID:367d8b0a437877c77703@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:GILD APPROVAL: BIXLENVO
@@ -130,7 +98,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:14370f43179cb92a78d6@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260827
 DTEND;VALUE=DATE:20260828
 SUMMARY:GILD APPROVAL: BIXLENVO SUNLENCA STARTER PACK (COPACKAGED)
@@ -145,8 +113,40 @@ URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
+UID:ee3083ae65a1c90becf5@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:GILD APPROVAL: SUNLENCA
+DESCRIPTION:Approved 2026-08-27: SUNLENCA (NDA215973 SUPPL24)\nConfidence: 
+ confirmed\nTicker GILD (confidence 0.9)\nSource: https://www.accessdata.fd
+ a.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215973\nSch
+ eduling/reference data from public records\; dates can move. Not investmen
+ t\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=215973
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
+UID:bdc44aaece0fc0fe64cb@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20260827
+DTEND;VALUE=DATE:20260828
+SUMMARY:GILD APPROVAL: SUNLENCA
+DESCRIPTION:Approved 2026-08-27: SUNLENCA (NDA215974 SUPPL17)\nConfidence: 
+ confirmed\nTicker GILD (confidence 0.9)\nSource: https://www.accessdata.fd
+ a.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=215974\nSch
+ eduling/reference data from public records\; dates can move. Not investmen
+ t\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=215974
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:fb40689059f224aac192@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:GILD APPROVAL: HEPCLUDEX

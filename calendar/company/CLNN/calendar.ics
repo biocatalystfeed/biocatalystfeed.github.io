@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BioCatalystFeed//bcf//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BioCatalystFeed CLNN catalysts
+X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
+ . Not investment\, legal or medical advice.
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:bb8107c241e8d85598a8@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:CLNN PDUFA (company-disclosed): PDUFA June 9\, 2027 - Clene Inc.
+DESCRIPTION:PDUFA June 9\, 2027 - Clene Inc.\nConfidence: company-disclosed
+ \nTicker CLNN (confidence 1.0)\nSource: https://www.sec.gov/Archives/edgar
+ /data/1822791/000143774926040534/ex_1061035.htm\nScheduling/reference data
+  from public records\; dates can move. Not investment\, legal or medical a
+ dvice.
+TRANSP:TRANSPARENT
+URL:https://www.sec.gov/Archives/edgar/data/1822791/000143774926040534/ex_1
+ 061035.htm
+CATEGORIES:pdufa,company-disclosed
+END:VEVENT
+END:VCALENDAR

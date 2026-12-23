@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:22ad286ed7fcc89f8577@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:PFE P2 readout (est.): A Study to Learn About Ritlecitinib for the 
@@ -27,7 +27,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:0331a4bf8e69c4f3eb5d@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:PFE P2 readout (est.): PF-07104091 as a Single Agent and in Combina
@@ -44,7 +44,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:f0a4a8fc095e2ca1f302@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:PFE P3 readout (est.): Continued Access Study for Participants Deri
@@ -62,7 +62,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:e743e178ded34787a2fc@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:PFE P3 readout (est.): RENOIR
@@ -78,7 +78,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:cbfb9f7e3f7dfe29c744@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:PFE P3 readout (est.): A Phase 3 Study in India to Describe the Saf
@@ -95,7 +95,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:1197284c5a56495b465e@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:PFE P3 readout (est.): A Clinical Trial of Three Study Medicines (E
@@ -114,7 +114,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:5f9afb72cfcbbcbd316e@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:PFE P1/P2 readout (est.): A Study to Learn About the Study Medicine
@@ -133,7 +133,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:3df77d39d557d7d207e4@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:PFE P3 readout (est.): MEVPRO-1
@@ -151,7 +151,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:776334fd19a0441341bb@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:PFE P2 readout (est.): A Study to Learn About How a New Pneumococca
@@ -168,7 +168,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:df1701eaf6fb97b1aa6b@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
 SUMMARY:PFE P2 readout (est.): A Study to Learn About the Study Medicine Ca
@@ -184,24 +184,26 @@ URL:https://clinicaltrials.gov/study/NCT06977581
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
-UID:6c16a678184c1a0542d8@biocat.ai
-DTSTAMP:20261216T180401Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-SUMMARY:PFE APPROVAL: TALZENNA
-DESCRIPTION:Approved 2026-10-26: TALZENNA (NDA211651 SUPPL14)\nConfidence: 
- confirmed\nTicker PFE (confidence 0.9)\nSource: https://www.accessdata.fda
- .gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211651\nSche
- duling/reference data from public records\; dates can move. Not investment
- \, legal or medical advice.
+UID:69110f1daaef20e0633e@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:PFE P3 readout (est.): Evaluation of Oral Tofacitinib in Children A
+ ged 2 to 17 Years Old Suffering From Moderate to Severe Ulcerative Colitis
+DESCRIPTION:Evaluation of Oral Tofacitinib in Children Aged 2 to 17 Years O
+ ld Suffering From Moderate to Severe Ulcerative Colitis\nNCT04624230 | PHA
+ SE3 | ACTIVE_NOT_RECRUITING | sponsor: Pfizer\nPrimary completion date (ES
+ TIMATED)\; top-line results usually follow later.\nTicker PFE (confidence 
+ 0.9)\nSource: https://clinicaltrials.gov/study/NCT04624230\nScheduling/ref
+ erence data from public records\; dates can move. Not investment\, legal o
+ r medical advice.
 TRANSP:TRANSPARENT
-URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=211651
-CATEGORIES:approval,confirmed
+URL:https://clinicaltrials.gov/study/NCT04624230
+CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:ef114689b9b1673837aa@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:PFE APPROVAL: TALZENNA
@@ -216,24 +218,24 @@ URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
-UID:4dbc642f10a567472458@biocat.ai
-DTSTAMP:20261216T180401Z
-DTSTART;VALUE=DATE:20260624
-DTEND;VALUE=DATE:20260625
-SUMMARY:PFE APPROVAL: IBRANCE
-DESCRIPTION:Approved 2026-06-24: IBRANCE (NDA207103 SUPPL24)\nConfidence: c
- onfirmed\nTicker PFE (confidence 0.9)\nSource: https://www.accessdata.fda.
- gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207103\nSched
- uling/reference data from public records\; dates can move. Not investment\
- , legal or medical advice.
+UID:6c16a678184c1a0542d8@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:PFE APPROVAL: TALZENNA
+DESCRIPTION:Approved 2026-10-26: TALZENNA (NDA211651 SUPPL14)\nConfidence: 
+ confirmed\nTicker PFE (confidence 0.9)\nSource: https://www.accessdata.fda
+ .gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211651\nSche
+ duling/reference data from public records\; dates can move. Not investment
+ \, legal or medical advice.
 TRANSP:TRANSPARENT
 URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=207103
+ w.process&ApplNo=211651
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:c565fa7a8ac72ec0b1a7@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260624
 DTEND;VALUE=DATE:20260625
 SUMMARY:PFE APPROVAL: IBRANCE
@@ -248,8 +250,24 @@ URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
+UID:4dbc642f10a567472458@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:PFE APPROVAL: IBRANCE
+DESCRIPTION:Approved 2026-06-24: IBRANCE (NDA207103 SUPPL24)\nConfidence: c
+ onfirmed\nTicker PFE (confidence 0.9)\nSource: https://www.accessdata.fda.
+ gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=207103\nSched
+ uling/reference data from public records\; dates can move. Not investment\
+ , legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=207103
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:7a56c94d3cbc34c3fd7b@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
 SUMMARY:PFE APPROVAL: HYMPAVZI
@@ -265,7 +283,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:bf14c9292b3199548d74@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:PFE APPROVAL: XELJANZ
@@ -281,7 +299,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:4c98a90bfe3134ca09d9@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20260306
 DTEND;VALUE=DATE:20260307
 SUMMARY:PFE APPROVAL: XELJANZ XR
