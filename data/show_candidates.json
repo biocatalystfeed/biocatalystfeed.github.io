@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:14:21.118Z",
+  "generated_at": "2026-12-23T23:27:00.341Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "error",
-      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -453,6 +453,24 @@
       "first_seen": "2026-12-17T22:25:08.738Z"
     },
     {
+      "show": "Today",
+      "tier": "A",
+      "title": "How to Protect Your Brain Health During the Holidays",
+      "url": "https://www.youtube.com/watch?v=w3NBrYZ0jUg",
+      "published": "2026-12-23T16:30:00.000Z",
+      "score": 0.871,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "weighted_score": 1.176,
+      "matched": [
+        "brain",
+        "alzheimer",
+        "business"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
       "show": "Huberman Lab",
       "tier": "A",
       "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
@@ -470,6 +488,39 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-17T13:41:09.152Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno",
+      "published": "2026-12-17T02:22:56.000Z",
+      "score": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 1,
+      "matched": [
+        "brain",
+        "gene therapy",
+        "clinical trial",
+        "clinical trials",
+        "crispr",
+        "fda",
+        "alphafold",
+        "antibody",
+        "medicine",
+        "patient",
+        "drug",
+        "disease",
+        "cancer",
+        "immune",
+        "alzheimer",
+        "dementia",
+        "parkinson",
+        "business"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-18T05:49:38.301Z"
     },
     {
       "show": "Latent Space",
@@ -525,32 +576,22 @@
     {
       "show": "Latent Space",
       "tier": "B",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno",
-      "published": "2026-12-17T02:22:56.000Z",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai",
+      "published": "2026-12-21T16:00:00.000Z",
       "score": 0.776,
       "topic_tier": 3,
       "topic_weight": 1,
       "weighted_score": 0.776,
       "matched": [
         "brain",
-        "gene therapy",
-        "crispr",
-        "fda",
-        "alphafold",
-        "antibody",
-        "drug",
+        "clinical trial",
+        "clinical trials",
         "disease",
-        "medicine",
-        "patient",
-        "cancer",
-        "immune",
-        "alzheimer",
-        "dementia",
-        "parkinson"
+        "patient"
       ],
       "verdict": "candidate",
-      "first_seen": "2026-12-18T05:49:38.301Z"
+      "first_seen": "2026-12-23T23:27:00.341Z"
     },
     {
       "show": "60 Minutes",
@@ -779,23 +820,6 @@
     {
       "show": "Latent Space",
       "tier": "B",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "url": "https://latent.space/p/langchain-agents",
-      "published": "2026-12-17T14:07:52.000Z",
-      "score": 0.456,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0.456,
-      "matched": [
-        "brain",
-        "memory"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T05:49:38.301Z"
-    },
-    {
-      "show": "Latent Space",
-      "tier": "B",
       "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
       "url": "https://latent.space/p/harbor",
       "published": "2026-12-15T21:51:03.000Z",
@@ -978,6 +1002,24 @@
     {
       "show": "Latent Space",
       "tier": "B",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents",
+      "published": "2026-12-17T14:07:52.000Z",
+      "score": 0.141,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0.099,
+      "matched": [
+        "brain",
+        "memory",
+        "valuation"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-18T05:49:38.301Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
       "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
       "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
       "published": "2026-12-04T19:38:29.000Z",
@@ -994,6 +1036,263 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian",
+      "published": "2026-12-18T15:00:00.000Z",
+      "score": 0.056,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0.039,
+      "matched": [
+        "brain",
+        "memory",
+        "ipo",
+        "revenue"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How to Say ‘No’ to the Desire to Buy New Stuff",
+      "url": "https://www.youtube.com/watch?v=iGXKrynDBkw",
+      "published": "2026-12-23T19:00:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Winter Science Experiments: Elf Bubbles, Giant Snowflakes, More",
+      "url": "https://www.youtube.com/watch?v=jNlCLpVcqc4",
+      "published": "2026-12-23T18:00:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "JRE MMA Show #191 - Protect Ya Neck",
+      "url": "https://www.youtube.com/watch?v=3L9i7vaTkdM",
+      "published": "2026-12-23T18:00:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Andy Cohen and John Mayer Mistaken For Father and Son",
+      "url": "https://www.youtube.com/shorts/q5iaO7_FiLI",
+      "published": "2026-12-23T18:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "99-Year-Old Veteran Shares Journey to College Graduation",
+      "url": "https://www.youtube.com/watch?v=vNaZQImn_v4",
+      "published": "2026-12-23T17:00:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Little Boy's Impression of Marcello Hernandez",
+      "url": "https://www.youtube.com/shorts/6MKAGkSEIpc",
+      "published": "2026-12-23T17:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Home for Christmas? Flight Delays and Cancellations Expected",
+      "url": "https://www.youtube.com/watch?v=oEL52WrMZTY",
+      "published": "2026-12-23T16:59:37.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Skyler Gisondo on His Ogre Voice for ‘Shrek 5’",
+      "url": "https://www.youtube.com/shorts/rkwt5plyITA",
+      "published": "2026-12-23T16:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Gift Card Tips: Organization, Selling for Cash, More",
+      "url": "https://www.youtube.com/watch?v=HHkYSnMO3Wc",
+      "published": "2026-12-23T15:30:28.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How to Keep Your Family Safe During the Holiday ‘Triple-Demic’",
+      "url": "https://www.youtube.com/watch?v=uXvP9EzcJ20",
+      "published": "2026-12-23T15:08:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Clint Eastwood on His Definition of Success",
+      "url": "https://www.youtube.com/shorts/VWJU5nWtj6g",
+      "published": "2026-12-23T15:00:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Last-Minute Gift Ideas You Can Get Without Leaving Your Home",
+      "url": "https://www.youtube.com/watch?v=D0pMUyhgB80",
+      "published": "2026-12-23T14:27:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Andy Cohen Gets Mistaken for John Mayer’s Father!",
+      "url": "https://www.youtube.com/watch?v=QRo-MFBEQl0",
+      "published": "2026-12-23T14:15:40.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "12-Year-Old Does ‘SNL’-Inspired Sebastian Maniscalco Impression",
+      "url": "https://www.youtube.com/watch?v=CY_yuT0ZCDw",
+      "published": "2026-12-23T14:14:51.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Obsession’ Director Stars in New Movie ‘Anything But Ghosts’",
+      "url": "https://www.youtube.com/watch?v=nvAZTkWHPYw",
+      "published": "2026-12-23T14:14:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T23:27:00.341Z"
     },
     {
       "show": "Today",
@@ -3090,286 +3389,6 @@
       "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lily-Rose Depp on Valuing Her Personal Life",
-      "url": "https://www.youtube.com/shorts/KqexfTCqzHo",
-      "published": "2026-12-15T23:01:48.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Surgeon Shares Inspiring Career Journey of Redemption",
-      "url": "https://www.youtube.com/watch?v=Npt3J8Lg7UU",
-      "published": "2026-12-15T22:45:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "medical",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Dionne Warwick Announces Retirement in Emotional Post",
-      "url": "https://www.youtube.com/watch?v=fDzvRZ7jOLU",
-      "published": "2026-12-15T22:15:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘Rabbit Rabbit’ is the Latest Book from Jenna Bush Hager’s Imprint",
-      "url": "https://www.youtube.com/watch?v=t4UfVF1jmgE",
-      "published": "2026-12-15T21:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "College Student Wins Semester of Free Tuition in Basketball Challenge",
-      "url": "https://www.youtube.com/shorts/CLQIZuKpcNY",
-      "published": "2026-12-15T21:00:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See Who Won Season 30 of ‘The Voice’",
-      "url": "https://www.youtube.com/watch?v=BsdFPpe-Vk0",
-      "published": "2026-12-15T21:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘Jumanji: Open World’ Cast on What They’ll Miss Most from Series",
-      "url": "https://www.youtube.com/watch?v=1gRwokf8GDQ",
-      "published": "2026-12-15T20:30:06.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lily-Rose Depp Talks Gothic Horror Film ‘Werwulf’",
-      "url": "https://www.youtube.com/shorts/ntiSyVPUyqM",
-      "published": "2026-12-15T19:10:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "College Student Wins Semester of Free Tuition in Basketball Game",
-      "url": "https://www.youtube.com/watch?v=pCA5Lj2zbrc",
-      "published": "2026-12-15T19:00:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How Fans Can Get Involved in Picking NBA’s 2027 All-Star Lineup",
-      "url": "https://www.youtube.com/watch?v=IPhYkYjQl4I",
-      "published": "2026-12-15T19:00:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How to Audit and Clean Up Your Costly Subscriptions",
-      "url": "https://www.youtube.com/watch?v=tA5Tqz2dMjo",
-      "published": "2026-12-15T18:30:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "NBC’s Shaquille Brewster Opens Up About Wedding on TODAY",
-      "url": "https://www.youtube.com/watch?v=lPFHEk5b7ck",
-      "published": "2026-12-15T18:30:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "Entire police force resigns after bodycam shows woman's arrest",
-      "url": "https://www.cbsnews.com/news/body-cam-footage-traffic-stop-ends-oklahoma-town-police-force-resigning",
-      "published": "2026-12-15T18:12:14.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2596 - William Shatner",
-      "url": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
-      "published": "2026-12-15T18:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lily-Rose Depp Shares ‘Visceral’ First Reaction to ‘Werwulf’ Script",
-      "url": "https://www.youtube.com/watch?v=51Gv09UgI3c",
-      "published": "2026-12-15T17:30:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How UPS is Leaning on New Technology for Holiday Shipping",
-      "url": "https://www.youtube.com/watch?v=6NPaTHIZg1s",
-      "published": "2026-12-15T17:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Warren Buffett’s Will Reveals Recipients of $160 Billion Fortune",
-      "url": "https://www.youtube.com/watch?v=WZG2yiZ8RQg",
-      "published": "2026-12-15T14:00:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business",
-        "investor"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "New Video Shows Moments Leading up to Deadly Subway Attack",
-      "url": "https://www.youtube.com/watch?v=GzMPwp7O-lQ",
-      "published": "2026-12-15T13:45:36.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
     }
   ]
 }
