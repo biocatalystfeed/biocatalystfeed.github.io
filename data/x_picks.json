@@ -3,73 +3,12 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2135022642252124216",
-      "linkedUrl": "https://www.cell.com/cell/fulltext/S0092-8674(26)01446-7",
-      "postedAt": "2026-12-21",
-      "headline": "First-in-class positron emission tomography tracer for in vivo imaging of senescence",
-      "blurb": "A Cell paper describes a radiofluorinated PET tracer for senescence, with interim phase I/II trial data in cancer patients showing PET signals correlated with tissue markers.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.cell.2026.11.032"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2135045803735744824",
-      "linkedUrl": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
-      "postedAt": "2026-12-21",
-      "headline": "Mineralys' blood pressure drug wins approval but chasing AstraZeneca isn't easy",
-      "blurb": "Endpoints reports the FDA cleared Mineralys' hypertension pill and says building sales against AstraZeneca will be the harder task.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "endpts",
-      "postUrl": "https://x.com/endpts/status/2135023487236350163",
-      "linkedUrl": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
-      "postedAt": "2026-12-21",
-      "headline": "Novartis' ianalumab fails as frontline therapy for immune blood disorder",
-      "blurb": "The drug missed its Phase 3 goal in first-line immune thrombocytopenia less than a week after the FDA approved it as Khondaya for severe Sjögren's.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "_BrightFocus",
       "postUrl": "https://x.com/_BrightFocus/status/2135164940646277382",
       "linkedUrl": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/",
       "postedAt": "2026-12-22",
       "headline": "From schizophrenia to Alzheimer's: understanding the KarXT clinical trials",
       "blurb": "BrightFocus looks at whether KarXT, approved for schizophrenia as Cobenfy, could help with some of the hardest symptoms of Alzheimer's, as explained by psychiatrist Paul Newhouse.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "IEEESpectrum",
-      "postUrl": "https://x.com/IEEESpectrum/status/2135012722576068625",
-      "linkedUrl": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-      "postedAt": "2026-12-21",
-      "headline": "Fully implantable cochlear implant devices are coming to market",
-      "blurb": "Three fully implanted hearing systems are expected to reach key milestones in 2027, using microphones under the skin or sensors on a tiny bone's vibrations.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135080355442884650",
-      "linkedUrl": "https://www.biospace.com/drug-delivery/fda-rejects-camurus-hansa-approval-filings-over-manufacturing-issues",
-      "postedAt": "2026-12-21",
-      "headline": "FDA rejects Camurus, Hansa approval filings over manufacturing issues",
-      "blurb": "Both companies received complete response letters after the agency found fault with production plants run by third parties.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2135021991400788102",
-      "linkedUrl": "https://lifespan.com/blogs/magazine/from-the-south-pole-to-the-moon-christina-koch-on-adapting-aging-and-an-unplanned-career",
-      "postedAt": "2026-12-21",
-      "headline": "Christina Koch on adapting, aging and an unplanned career",
-      "blurb": "The Lifespan profile traces the engineer's path through extreme environments, from a year at the South Pole to a flight around the Moon.",
       "kind": "other",
       "blurbSource": "page-description"
     },
@@ -203,6 +142,26 @@
       "postedAt": "2026-12-22",
       "headline": "NIH announces trial of new long Covid treatment for young people",
       "blurb": "The study will test whether naltrexone, an addiction medicine, can ease severe fatigue; it is due to start in January and finish in 2029.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135767467477565729",
+      "linkedUrl": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment",
+      "postedAt": "2026-12-23",
+      "headline": "FDA accepts Merck-Moderna cancer vaccine, Compass psilocybin treatment",
+      "blurb": "The agency is now reviewing applications for what could become its first approved cancer vaccine and first approved classical psychedelic.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2135797591283507582",
+      "linkedUrl": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/",
+      "postedAt": "2026-12-23",
+      "headline": "CDC releases plan to eliminate measles again, says it will take years",
+      "blurb": "Public health leaders caution that reduced funding and conflicting vaccine messaging may slow the effort to regain elimination status.",
       "kind": "other",
       "blurbSource": "page-description"
     }
