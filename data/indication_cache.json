@@ -1309,6 +1309,65 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "NDA218328": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA220918": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA221170": {
+      "indication": "infections caused by susceptible isolates of the designated microorganisms in the specific conditions listed",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
+    },
+    "ANDA211127": {
+      "indication": "adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4) after",
+      "classPhrase": "",
+      "combo": "endothelin",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
+    },
+    "BLA761145": {
+      "indication": "adults with: multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone for induction",
+      "classPhrase": "a 1 indications and usage darzalex faspro is a combination of daratumumab, a cd38-directed cytolytic antibody, and hyaluronidase, an endoglycosidase, indicated for the treatment of adult patients with: multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone for induction and consolidation in newly diagnosed patients who are eligible for autologous stem cell transplant multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant multiple myeloma in combination with bortezomib, melphalan and prednisone in newly diagnosed patients who are ineligible for autologous stem cell transplant multiple myeloma in combination with lenalidomide and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant and in patients with relapsed or refractory multiple myeloma who have received at least one prior therapy multiple myeloma in combination with bortezomib, thalidomide, and dexamethasone in newly diagnosed patients who are eligible for autologous stem cell transplant multiple myeloma in combination with bortezomib and dexamethasone in patients who have received at least one prior therapy multiple myeloma in combination with pomalidomide and dexamethasone in patients who have received at least one prior line of therapy including lenalidomide and a proteasome inhibitor multiple myeloma in combination with carfilzomib and dexamethasone in patients with relapsed or refractory multiple myeloma who have received one to three prior lines of therapy multiple myeloma as monotherapy, in patients who have received at least three prior lines of therapy including a proteasome inhibitor (pi) and an immunomodulatory agent or who are double-refractory to a pi and an immunomodulatory agent high-risk smoldering multiple myeloma as monotherapy light chain (al) amyloidosis in combination with bortezomib, cyclophosphamide and dexamethasone in newly diagnosed patients. limitations of use: darzalex faspro is not indicated and is not recommended for the treatment of patients with light chain (al) amyloidosis who have nyha class iiib or class iv cardiac disease or mayo stage iiib outside of controlled clinical trials ( 1.3 ) 1.1 multiple myeloma darzalex faspro is indicated for the treatment of adult patients with [see clinical studies (14) ] : multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone for induction and consolidation in newly diagnosed patients who are eligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib, lenalidomide, and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib, melphalan and prednisone in newly diagnosed patients who are ineligible for autologous stem cell transplant. multiple myeloma in combination with lenalidomide and dexamethasone in newly diagnosed patients who are ineligible for autologous stem cell transplant and in patients with relapsed or refractory multiple myeloma who have received at least one prior therapy. multiple myeloma in combination with bortezomib, thalidomide, and dexamethasone in newly diagnosed patients who are eligible for autologous stem cell transplant. multiple myeloma in combination with bortezomib and dexamethasone in patients who have received at least one prior therapy. multiple myeloma in combination with pomalidomide and dexamethasone in patients who have received at least one prior line of therapy including lenalidomide and a proteasome inhibitor. multiple myeloma in combination with carfilzomib and dexamethasone in patients with relapsed or refractory multiple myeloma who have received one to three prior lines of therapy. multiple myeloma as monotherapy, in patients who have received at least three prior lines of therapy including a proteasome inhibitor (pi) and an immunomodulatory agent or who are double-refractory to a pi and an immunomodulatory agent. 1.2 high-risk smoldering multiple myeloma darzalex faspro as monotherapy is indicated for the treatment of adult patients with high-risk smoldering multiple myeloma. 1.3 light chain amyloidosis darzalex faspro in combination with bortezomib, cyclophosphamide and dexamethasone is indicated for the treatment of adult patients with newly diagnosed light chain (al) amyloidosis. limitations of use darzalex faspro is not indicated and is not recommended for the treatment of patients with light chain (al) amyloidosis who have nyha class iiib or class iv cardiac disease or mayo stage iiib outside of controlled clinical trials [see warnings and precautions (5.2) ] .",
+      "combo": "bortezomib",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
     }
   }
 }

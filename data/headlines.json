@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-23T06:24:11.788Z",
+  "generated_at": "2026-12-23T08:24:31.220Z",
   "event_date": "2026-12-23",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 265,
-      "note": "openFDA drugsfda applications with an approval dated 20260914 to 20261223, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (11 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 255,
+      "note": "openFDA drugsfda applications with an approval dated 20260914 to 20261223, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (14 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 0,
+      "fetched": 5,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -396,7 +396,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://doi.org/10.3389/fnut.2026.2059069"
+      "linked_url": "https://doi.org/10.3389/fnut.2026.2059069",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Metabolomic_analyses_%284071450997%29.jpg/960px-Metabolomic_analyses_%284071450997%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Metabolomic_analyses_(4071450997).jpg",
+        "credit": "Oak Ridge National Laboratory",
+        "licence": "CC BY 2.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/2.0",
+        "alt": "Autosampler for a gas chromatograph-mass spectrometer that is used for rapid, small molecule analyses to determine the effects of DNA modification in plant and microbial species.",
+        "width": 960,
+        "height": 704,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Metabolomic\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT05692180:2026-12-23",
@@ -426,22 +441,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA01656",
-        "credit": "NASA/JPL/DLR",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
-        "width": 640,
-        "height": 297,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Spatial\""
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT07625670:2026-12-23",
@@ -535,37 +535,6 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/davidasinclair/status/2134812706142364100",
-      "headline": "Cross-omic genetic architecture of epigenetic, proteomic, and metabolomic aging clocks",
-      "blurb": "A genetic analysis of DNA methylation, protein and metabolite clocks found limited genome-wide sharing, suggesting they capture partly distinct aspects of aging. https://www.nature.com/articles/s41514-026-00625-w",
-      "source_url": "https://x.com/davidasinclair/status/2134812706142364100",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-21",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (aging clock).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s41514-026-00625-w"
-    },
-    {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
-      "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 47d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
-    },
-    {
       "id": "x:https://x.com/statnews/status/2134966167215202751",
       "headline": "Longevity means brain health for those at genetic risk of Alzheimer's",
       "blurb": "People facing a genetic risk of Alzheimer's often treat brain health as the measure of a long life, and experts worry prevention businesses are exploiting that fear. https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
@@ -582,19 +551,19 @@
       "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/"
     },
     {
-      "id": "orange-book:204630:2027-01-08",
-      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
-      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
       "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-08",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 47d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "federal-register-adcom"
     },
     {
       "id": "x:https://x.com/IEEESpectrum/status/2135390525746266322",
@@ -613,19 +582,19 @@
       "linked_url": "https://spectrum.ieee.org/top-biomedical-news-2026"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "id": "orange-book:204630:2027-01-08",
+      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
+      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "source_name": "FDA Orange Book",
+      "published_at": "2027-01-08",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 16d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/_BrightFocus/status/2135164940646277382",
@@ -644,19 +613,19 @@
       "linked_url": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 9d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135313783639728550",
@@ -673,6 +642,82 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://www.nature.com/articles/s41514-026-00510-6"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.36853v1",
+      "headline": "Scaling Hessian Interatomic Potentials via Self-Distillation",
+      "blurb": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.36853v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-22",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "x:https://x.com/davidasinclair/status/2135359448323604794",
+      "headline": "Cardiovascular risk and white matter lesion location tied to cognitive outcomes",
+      "blurb": "Clustering data from two German cohorts, researchers identified four reproducible patterns of brain lesions and cardiovascular risk that differed in arterial territories involved and in cognition. https://www.nature.com/articles/s41467-026-80419-6",
+      "source_url": "https://x.com/davidasinclair/status/2135359448323604794",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-22",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://www.nature.com/articles/s41467-026-80419-6"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37254v1",
+      "headline": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
+      "blurb": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.37254v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-22",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 13d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37480v1",
+      "headline": "Non-parametric diffusion models for proteins",
+      "blurb": "Most modern generative protein design methods rely on neural networks. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.37480v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-22",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
@@ -1108,6 +1153,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA211127:2026-12-17:ORIG:1",
+      "headline": "FDA approves Alembic's Riociguat (riociguat) for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary",
+      "blurb": "Approved Dec 17 for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4) after, with endothelin. Alembic, application ANDA 211127, approved 2026-12-17.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211127",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-17",
+      "significance": 36,
+      "significance_rationale": "fda-anda 30; 6d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "biorxiv:10.64898/2026.12.16.774509",
