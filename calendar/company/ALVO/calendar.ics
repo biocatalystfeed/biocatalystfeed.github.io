@@ -9,24 +9,8 @@ X-WR-CALDESC:Scheduling/reference data from public records\; dates can move
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:49e1bbfc67c63713d0c1@biocat.ai
-DTSTAMP:20261216T180401Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:ALVO APPROVAL: GOMOSDI VICI
-DESCRIPTION:Approved 2026-12-04: GOMOSDI VICI (BLA761461 ORIG1)\nConfidence
- : confirmed\nTicker ALVO (confidence 0.6)\nSource: https://www.accessdata.
- fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761461\nS
- cheduling/reference data from public records\; dates can move. Not investm
- ent\, legal or medical advice.
-TRANSP:TRANSPARENT
-URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
- w.process&ApplNo=761461
-CATEGORIES:approval,confirmed
-END:VEVENT
-BEGIN:VEVENT
 UID:a450f9260becf9a5bc6e@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:ALVO APPROVAL: GOMOSDI
@@ -41,8 +25,24 @@ URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
 CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
+UID:49e1bbfc67c63713d0c1@biocat.ai
+DTSTAMP:20261223T180341Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:ALVO APPROVAL: GOMOSDI VICI
+DESCRIPTION:Approved 2026-12-04: GOMOSDI VICI (BLA761461 ORIG1)\nConfidence
+ : confirmed\nTicker ALVO (confidence 0.6)\nSource: https://www.accessdata.
+ fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761461\nS
+ cheduling/reference data from public records\; dates can move. Not investm
+ ent\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=761461
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:69aad56cae06c6d45867@biocat.ai
-DTSTAMP:20261216T180401Z
+DTSTAMP:20261223T180341Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:ALVO APPROVAL: JYELEI

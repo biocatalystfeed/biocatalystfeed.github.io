@@ -1172,7 +1172,7 @@
     {
       "id": "openfda-drugsfda:ANDA211127:2026-12-17:ORIG:1",
       "headline": "FDA approves Alembic's Riociguat (riociguat) for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary",
-      "blurb": "Approved Dec 17 for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary Hypertension (CTEPH) (WHO Group 4) after, with endothelin. Alembic, application ANDA 211127, approved 2026-12-17.",
+      "blurb": "Alembic, application ANDA 211127, approved 2026-12-17.",
       "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211127",
       "source_type": "regulator",
       "source_name": "FDA Drugs@FDA (openFDA)",
