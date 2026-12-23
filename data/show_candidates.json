@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T06:27:08.547Z",
+  "generated_at": "2026-12-23T14:14:21.118Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -994,6 +994,238 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Tipping 2026: How to Say Thanks Without Spending a Lot",
+      "url": "https://www.youtube.com/watch?v=BdXjfwuHqPw",
+      "published": "2026-12-23T13:43:19.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY to Celebrate 75 Years With Fan Fest: How to Get Tickets",
+      "url": "https://www.youtube.com/watch?v=Z9iFBy1nbYU",
+      "published": "2026-12-23T13:42:50.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Dave Karger Looks Back on Favorite Clint Eastwood Interviews",
+      "url": "https://www.youtube.com/watch?v=TjEYj4ZQLAk",
+      "published": "2026-12-23T13:42:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "SpaceX Completes Historic Double Catch of Returning Starship",
+      "url": "https://www.youtube.com/watch?v=k8gUS4aW0uU",
+      "published": "2026-12-23T13:42:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Clint Eastwood on How He'd Like to be Remembered",
+      "url": "https://www.youtube.com/shorts/a4cr9hz1yyY",
+      "published": "2026-12-23T13:31:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Remembering Clint Eastwood’s Time on TODAY",
+      "url": "https://www.youtube.com/watch?v=ITL775mMm-4",
+      "published": "2026-12-23T12:56:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Legendary Actor and Director Clint Eastwood Dies at 96",
+      "url": "https://www.youtube.com/shorts/LtS32va4NgQ",
+      "published": "2026-12-23T12:49:45.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Faces Backlash Over Sale of Historic Red Cross Building",
+      "url": "https://www.youtube.com/watch?v=qgJFwQqmQGw",
+      "published": "2026-12-23T12:46:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Says There Are ‘No Immediate Plans’ for Action Against Iran",
+      "url": "https://www.youtube.com/watch?v=iehw3FYnac8",
+      "published": "2026-12-23T12:40:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Home for Christmas? Flight Delays and Cancellations Expected",
+      "url": "https://www.youtube.com/watch?v=vGt7EeGz2is",
+      "published": "2026-12-23T12:33:36.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Severe Storms Wreak Havoc on Christmas Travel Across US",
+      "url": "https://www.youtube.com/watch?v=_qe_3Lkl_Uw",
+      "published": "2026-12-23T12:31:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Clint Eastwood, Legendary Actor and Filmmaker, Dies at 96",
+      "url": "https://www.youtube.com/watch?v=pPOPjd_qdMc",
+      "published": "2026-12-23T12:30:58.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Best of 2026: Antony Starr Reacts to \"The Boys\" Meme",
+      "url": "https://www.youtube.com/shorts/-a8UXEkbJiM",
+      "published": "2026-12-23T11:00:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Best of 2026: Drew Starkey Gets Surprised By Message From DJ Pauly D",
+      "url": "https://www.youtube.com/shorts/yJld7-j-REo",
+      "published": "2026-12-23T01:00:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jay-Z’s Daughter Rumi Carter Narrates Super Bowl Promo",
+      "url": "https://www.youtube.com/watch?v=5sZaetW2TMQ",
+      "published": "2026-12-23T00:30:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-23T14:14:21.118Z"
     },
     {
       "show": "Today",
@@ -3138,240 +3370,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Two Planes Collide on JFK Tarmac, Minor Injuries Reported",
-      "url": "https://www.youtube.com/shorts/NYrNkDBriac",
-      "published": "2026-12-15T13:30:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Russia’s Putin Makes Speech Via Videoconference at G20",
-      "url": "https://www.youtube.com/watch?v=D3G3oplIoUo",
-      "published": "2026-12-15T13:30:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Storm Brings Heavy Rain, Snow to Midwest and East Coast",
-      "url": "https://www.youtube.com/watch?v=nCai8OYmXp8",
-      "published": "2026-12-15T13:15:07.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Two Planes Collide on JFK Tarmac, 3 Passengers Suffer Injuries",
-      "url": "https://www.youtube.com/watch?v=8hyH2Fsz0wY",
-      "published": "2026-12-15T13:06:45.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Headlines | December 15, 2026",
-      "url": "https://www.youtube.com/shorts/gnEK9VP_nWc",
-      "published": "2026-12-15T12:25:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Dolly Parton Makes Her Very First Appearance on TODAY in 1978",
-      "url": "https://www.youtube.com/watch?v=reCm2ikPwGg",
-      "published": "2026-12-15T10:00:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Answering Kids' Questions",
-      "url": "https://www.youtube.com/shorts/5I7fqFNaliI",
-      "published": "2026-12-14T22:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Long Island Family Turns Their Home Into a 'Christmas Vacation' Wonderland",
-      "url": "https://www.youtube.com/shorts/zb92LHBiTGk",
-      "published": "2026-12-14T21:30:15.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Amanda Seyfried Would Work Savannah Guthrie's Job",
-      "url": "https://www.youtube.com/shorts/eXQ5Ae_s9tk",
-      "published": "2026-12-14T21:00:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ashlyn Harris Shares What Soccer Means to Her",
-      "url": "https://www.youtube.com/shorts/abMAAfNBa2A",
-      "published": "2026-12-14T20:00:31.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Amanda Seyfried Reacts to Her SNL Debut",
-      "url": "https://www.youtube.com/shorts/xv3u_ODENMA",
-      "published": "2026-12-14T19:00:21.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "December Watchlist: ‘The Debut,’ ‘Only Murders in London,’ More",
-      "url": "https://www.youtube.com/watch?v=V6vhjdEHZPM",
-      "published": "2026-12-14T18:00:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Draw Four! Uno Players Battle for $50,00 Grand Prize",
-      "url": "https://www.youtube.com/watch?v=Zb_Rp84YpAA",
-      "published": "2026-12-14T17:00:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "60 Minutes",
-      "tier": "A",
-      "title": "Extended Interview: Dario Amodei",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9202102/9202102_2026-12-14-165202.192.mp3?rssID=5945",
-      "published": "2026-12-14T17:00:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-15T14:21:28.655Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How the Laundry Team Tackles the NFL’s Dirtiest Job",
-      "url": "https://www.youtube.com/watch?v=8dn4gOcQeZk",
-      "published": "2026-12-14T14:30:52.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-14T14:49:09.374Z"
     }
   ]
 }
