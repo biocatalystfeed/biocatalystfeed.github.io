@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-24T02:24:26.246Z",
+  "generated_at": "2026-12-24T04:24:32.372Z",
   "event_date": "2026-12-24",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -88,7 +88,7 @@
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "500 from https://api.biorxiv.org/details/medrxiv/2026-12-18/2026-12-24/0"
+      "note": "500 from https://api.biorxiv.org/details/medrxiv/2026-12-18/2026-12-24/30"
     },
     {
       "id": "bcf-papers",
@@ -115,8 +115,8 @@
       "id": "sec-edgar-8k",
       "enabled": true,
       "status": "ok",
-      "fetched": 12,
-      "note": "SEC EDGAR daily index Form 8-K rows for 97 tickers already listed in calendar/calendar.json. 6 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for every matched company. Item 7.01 and 8.01 filings are opened for an EX-99 press release, or for the Item 7.01/8.01 body when no exhibit is furnished. Headlines use the extracted title. Clinical readouts and regulatory updates rank above routine corporate filings such as offerings, dividends, and earnings."
+      "fetched": 14,
+      "note": "SEC EDGAR daily index Form 8-K rows for 97 tickers already listed in calendar/calendar.json. 5 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for every matched company. Item 7.01 and 8.01 filings are opened for an EX-99 press release, or for the Item 7.01/8.01 body when no exhibit is furnished. Headlines use the extracted title. Clinical readouts and regulatory updates rank above routine corporate filings such as offerings, dividends, and earnings."
     },
     {
       "id": "fda-press",
@@ -352,6 +352,36 @@
   ],
   "items": [
     {
+      "id": "europepmc:PPR:PPR1401530",
+      "headline": "Stromal Rejuvenation and Extracellular Matrix Remodeling by Young Mesenchymal Stem Cells Counteract Immunosenescence",
+      "blurb": "Published 2026-12-23 in Europe PMC (PPR PPR1401530).",
+      "source_url": "https://doi.org/10.21203/rs.3.rs-12056833/v1",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-23",
+      "significance": 70,
+      "significance_rationale": "paper-aging 64; 1d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immunosenescence).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg/960px-Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pseudoangiomatous_stromal_hyperplasia_(PASH).jpg",
+        "credit": "Mikael Häggström , M.D.",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "Histopathology of pseudoangiomatous stromal hyperplasia (PASH). H&E stain",
+        "width": 960,
+        "height": 719,
+        "hosting": "hotlink",
+        "type": "micrograph",
+        "relevance": 3,
+        "reason": "drug \"Stromal\"",
+        "provider": "commons"
+      }
+    },
+    {
       "id": "clinicaltrials-calendar:NCT06008119:2026-12-24",
       "headline": "Phase 3 BRAF study in colorectal cancer metastatic reaches primary completion Dec 24",
       "blurb": "Shanghai Kechow is testing BRAF in colorectal cancer metastatic.",
@@ -488,19 +518,19 @@
       "linked_url": "https://lifespan.com/blogs/magazine/what-are-aging-clocks-really-telling-us"
     },
     {
-      "id": "europepmc:MED:43222404",
-      "headline": "Cumulative Early-Life Trauma Predicts Immune Aging Independent of Later Trauma: Evidence",
-      "blurb": "Each additional early-life trauma was associated with higher mean values of four of five markers of immune aging. Published in Biopsychosocial science and medicine.",
-      "source_url": "https://doi.org/10.1097/psy.0000000000001562",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-21",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 3d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immune aging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "id": "clinicaltrials-calendar:NCT03994471:2026-12-31",
+      "headline": "Phase 3 XyloCore study reaches its primary completion Dec 31",
+      "blurb": "Iperboreal Srl is testing XyloCore in end stage renal disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT03994471",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2026-12-31",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135496620212891932",
@@ -519,19 +549,19 @@
       "linked_url": "https://doi.org/10.3389/fnut.2026.2059069"
     },
     {
-      "id": "clinicaltrials-calendar:NCT03994471:2026-12-31",
-      "headline": "Phase 3 XyloCore study reaches its primary completion Dec 31",
-      "blurb": "Iperboreal Srl is testing XyloCore in end stage renal disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT03994471",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-31",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "adcom:2026-25515:meeting",
+      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
+      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
+      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
+      "source_type": "regulator",
+      "source_name": "Federal Register",
+      "published_at": "2027-02-08",
+      "significance": 74,
+      "significance_rationale": "adcom-meeting 74; in 46d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "federal-register-adcom"
     },
     {
       "id": "x:https://x.com/neuralink/status/2135851398940286983",
@@ -550,21 +580,6 @@
       "linked_url": "https://x.com/neuralink/status/2135851398940286983"
     },
     {
-      "id": "adcom:2026-25515:meeting",
-      "headline": "Peripheral and Central Nervous System Drugs Advisory Committee: FDA advisory meeting Feb 8",
-      "blurb": "Federal Register publication date 2026-12-15. Notice of Meeting; Establishment of a Public Docket; Request for Comments-New Drug Application 210862 for Troriluzole Oral Capsules.",
-      "source_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25515/peripheral-and-central-nervous-system-drugs-advisory-committee-notice-of-meeting-establishment-of-a",
-      "source_type": "regulator",
-      "source_name": "Federal Register",
-      "published_at": "2027-02-08",
-      "significance": 74,
-      "significance_rationale": "adcom-meeting 74; in 46d 0 = 74. Federal Register notice of an FDA advisory committee meeting. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "federal-register-adcom"
-    },
-    {
       "id": "orange-book:204630:2027-01-08",
       "headline": "Orange Book last listed protection for Provayblue is Jan 8",
       "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
@@ -578,6 +593,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "orange-book"
+    },
+    {
+      "id": "sec-edgar:0001213900-26-132110",
+      "headline": "Allarity Therapeutics, Inc. files an 8-K",
+      "blurb": "The SEC submissions index did not list an item code for this filing. Accession 0001213900-26-132110.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026132110/0001213900-26-132110-index.html",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-23",
+      "significance": 64,
+      "significance_rationale": "sec-8k 58; 1d old +6 = 64. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/biospace/status/2135767467477565729",
@@ -596,19 +626,19 @@
       "linked_url": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38357v1",
+      "headline": "Protein aggregation as a free-boundary problem. II. Parameters from a molecular structure and comparison",
+      "blurb": "Parameters of protein aggregation models are often fitted to kinetic data, which can hide errors of the approximations. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.38357v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/statnews/status/2135797591283507582",
@@ -625,6 +655,51 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38435v1",
+      "headline": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "blurb": "Artificial intelligence tools for de novo protein design are revolutionizing biology. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.38435v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39413v1",
+      "headline": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+      "blurb": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.39413v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
@@ -885,21 +960,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "sec-edgar:0001711279-26-000076",
-      "headline": "Krystal Biotech Announces Positive Clinical Results Demonstrating Clinical and Molecular Proof of Concept",
-      "blurb": "The company announced a positive clinical update from HALITE-1, the Company’s clinical study evaluating KB111 in patients with Hailey-Hailey disease (HHD). Filed Dec 16 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1711279/000171127926000076/kb111halite-1dataupdateprf.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-16",
-      "significance": 77,
-      "significance_rationale": "sec-8k 58; clinical-readout +16; 8d old +3 = 77. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
       "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
       "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
@@ -1033,51 +1093,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.36853v1",
-      "headline": "Scaling Hessian Interatomic Potentials via Self-Distillation",
-      "blurb": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.36853v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-22",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37254v1",
-      "headline": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
-      "blurb": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.37254v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-22",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37480v1",
-      "headline": "Non-parametric diffusion models for proteins",
-      "blurb": "Most modern generative protein design methods rely on neural networks. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.37480v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-22",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     }
   ]
 }
