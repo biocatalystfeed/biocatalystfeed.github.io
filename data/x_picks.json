@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "_BrightFocus",
-      "postUrl": "https://x.com/_BrightFocus/status/2135164940646277382",
-      "linkedUrl": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/",
-      "postedAt": "2026-12-22",
-      "headline": "From schizophrenia to Alzheimer's: understanding the KarXT clinical trials",
-      "blurb": "BrightFocus looks at whether KarXT, approved for schizophrenia as Cobenfy, could help with some of the hardest symptoms of Alzheimer's, as explained by psychiatrist Paul Newhouse.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2135313783639728550",
       "linkedUrl": "https://www.nature.com/articles/s41514-026-00510-6",
@@ -164,6 +154,15 @@
       "blurb": "Public health leaders caution that reduced funding and conflicting vaccine messaging may slow the effort to regain elimination status.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2135851398940286983",
+      "linkedUrl": "https://x.com/neuralink/status/2135851398940286983",
+      "postedAt": "2026-12-23",
+      "headline": "Neuralink said the first LINK Pivotal Study participant received its implant",
+      "blurb": "The company wants more participants with ALS to explore thought-based computer control; its post did not link a paper, trial record or regulator notice.",
+      "kind": "other"
     }
   ]
 }
