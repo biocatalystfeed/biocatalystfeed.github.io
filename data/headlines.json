@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-24T08:25:14.682Z",
+  "generated_at": "2026-12-24T10:24:15.251Z",
   "event_date": "2026-12-24",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "401 from https://www.fda.gov/media/76860/download"
+      "status": "ok",
+      "fetched": 8,
+      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
     },
     {
       "id": "purple-book",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "fetched": 0,
-      "note": "fetch failed"
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
@@ -81,14 +81,14 @@
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "The operation was aborted due to timeout"
+      "note": "500 from https://api.biorxiv.org/details/biorxiv/2026-12-18/2026-12-24/0"
     },
     {
       "id": "medrxiv",
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "Unexpected end of JSON input"
+      "note": "500 from https://api.biorxiv.org/details/medrxiv/2026-12-18/2026-12-24/0"
     },
     {
       "id": "bcf-papers",
@@ -121,9 +121,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "error",
-      "fetched": 0,
-      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+      "status": "ok",
+      "fetched": 10,
+      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
     },
     {
       "id": "nih-news",
@@ -364,22 +364,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rejuvenation_Center.JPG/960px-Rejuvenation_Center.JPG",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Rejuvenation_Center.JPG",
-        "credit": "Undeadlift",
-        "licence": "CC BY-SA 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "alt": "The Rejuvenation Center is used by employees for short, private rest periods during the day.",
-        "width": 960,
-        "height": 720,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Rejuvenation\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2135904152039424365",
@@ -432,9 +417,9 @@
         "credit": "Edgar181",
         "licence": "Public domain",
         "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "chemical structure of piceatannol",
+        "alt": "Chemical structure of Piceatannol",
         "width": 500,
-        "height": 273,
+        "height": 274,
         "hosting": "hotlink",
         "type": "diagram",
         "relevance": 3,
@@ -457,19 +442,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
+        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA02355",
+        "credit": "NASA/JPL/MSSS",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
+        "width": 435,
+        "height": 640,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Confirm\""
       }
     },
     {
@@ -580,6 +565,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "orange-book:204630:2027-01-08",
+      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
+      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2027-01-08",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 15d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "x:https://x.com/neuralink/status/2135851398940286983",
       "headline": "Neuralink said the first LINK Pivotal Study participant received its implant",
       "blurb": "The company wants more participants with ALS to explore thought-based computer control; its post did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2135851398940286983",
@@ -594,6 +594,21 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://x.com/neuralink/status/2135851398940286983"
+    },
+    {
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "sec-edgar:0001213900-26-132110",
@@ -627,19 +642,19 @@
       "linked_url": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
       "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/statnews/status/2135797591283507582",
@@ -658,51 +673,6 @@
       "linked_url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38357v1",
-      "headline": "Protein aggregation as a free-boundary problem. II. Parameters from a molecular structure and comparison",
-      "blurb": "Parameters of protein aggregation models are often fitted to kinetic data, which can hide errors of the approximations. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.38357v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38435v1",
-      "headline": "Post-hoc detection of AI-generated proteins from sequence alone",
-      "blurb": "Artificial intelligence tools for de novo protein design are revolutionizing biology. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.38435v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
       "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
       "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
@@ -718,10 +688,10 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39413v1",
-      "headline": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
-      "blurb": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.39413v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38357v1",
+      "headline": "Protein aggregation as a free-boundary problem. II. Parameters from a molecular structure and comparison",
+      "blurb": "Parameters of protein aggregation models are often fitted to kinetic data, which can hide errors of the approximations. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.38357v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-23",
@@ -748,6 +718,21 @@
       "scout_source": "ema"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38435v1",
+      "headline": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "blurb": "Artificial intelligence tools for de novo protein design are revolutionizing biology. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.38435v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "x:https://x.com/IEEESpectrum/status/2135390525746266322",
       "headline": "The top 5 biomedical stories of 2026",
       "blurb": "IEEE Spectrum's year-end list spans cortisol wearables, a new cancer treatment and early users of exoskeletons and brain-computer interfaces. https://spectrum.ieee.org/top-biomedical-news-2026",
@@ -764,19 +749,19 @@
       "linked_url": "https://spectrum.ieee.org/top-biomedical-news-2026"
     },
     {
-      "id": "sec-edgar:0001193125-26-498652",
-      "headline": "Xenon Announces Positive Topline Data",
-      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-16",
-      "significance": 85,
-      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 8d old +3 = 85. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39413v1",
+      "headline": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+      "blurb": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.39413v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135313783639728550",
@@ -793,6 +778,21 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://www.nature.com/articles/s41514-026-00510-6"
+    },
+    {
+      "id": "sec-edgar:0001193125-26-498652",
+      "headline": "Xenon Announces Positive Topline Data",
+      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 85,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 8d old +3 = 85. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
@@ -945,6 +945,21 @@
       "scout_source": "openai-news"
     },
     {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
+      "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-18",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; 6d old +6 = 76. FDA press release. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
+    },
+    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -960,6 +975,21 @@
       "scout_source": "deepmind"
     },
     {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-18",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; 6d old +6 = 76. FDA press release. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
+    },
+    {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "headline": "Reconstructing molecular structures with AI",
       "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
@@ -973,6 +1003,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-15",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 9d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
