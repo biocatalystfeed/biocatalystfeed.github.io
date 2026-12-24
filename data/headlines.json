@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-24T06:24:09.135Z",
+  "generated_at": "2026-12-24T08:25:14.682Z",
   "event_date": "2026-12-24",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/media/76860/download"
     },
     {
       "id": "purple-book",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
+      "status": "error",
       "fetched": 0,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "note": "fetch failed"
     },
     {
       "id": "europepmc",
@@ -81,7 +81,7 @@
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "Unexpected end of JSON input"
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "medrxiv",
@@ -121,9 +121,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "ok",
-      "fetched": 10,
-      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
       "id": "nih-news",
@@ -364,7 +364,38 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rejuvenation_Center.JPG/960px-Rejuvenation_Center.JPG",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Rejuvenation_Center.JPG",
+        "credit": "Undeadlift",
+        "licence": "CC BY-SA 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "alt": "The Rejuvenation Center is used by employees for short, private rest periods during the day.",
+        "width": 960,
+        "height": 720,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Rejuvenation\"",
+        "provider": "commons"
+      }
+    },
+    {
+      "id": "x:https://x.com/JoinLifespan/status/2135904152039424365",
+      "headline": "Sleep regularity is a stronger predictor of mortality risk than sleep duration",
+      "blurb": "A 2023 cohort study of about 61,000 UK Biobank participants linked more consistent sleep-wake timing with lower all-cause, cancer and cardiometabolic mortality. https://doi.org/10.1093/sleep/zsad253",
+      "source_url": "https://x.com/JoinLifespan/status/2135904152039424365",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-24",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiometabolic).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://doi.org/10.1093/sleep/zsad253"
     },
     {
       "id": "clinicaltrials-calendar:NCT06008119:2026-12-24",
@@ -401,9 +432,9 @@
         "credit": "Edgar181",
         "licence": "Public domain",
         "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Chemical structure of Piceatannol",
+        "alt": "chemical structure of piceatannol",
         "width": 500,
-        "height": 274,
+        "height": 273,
         "hosting": "hotlink",
         "type": "diagram",
         "relevance": 3,
@@ -426,19 +457,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA02355",
-        "credit": "NASA/JPL/MSSS",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
-        "width": 435,
-        "height": 640,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
+        "credit": "H.-P.Haack, Leipzig",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "width": 960,
+        "height": 1337,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Confirm\""
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
       }
     },
     {
@@ -563,21 +594,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://x.com/neuralink/status/2135851398940286983"
-    },
-    {
-      "id": "orange-book:204630:2027-01-08",
-      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
-      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-08",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 15d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
     },
     {
       "id": "sec-edgar:0001213900-26-132110",
@@ -794,20 +810,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "x:https://x.com/davidasinclair/status/2135359448323604794",
-      "headline": "Cardiovascular risk and white matter lesion location tied to cognitive outcomes",
-      "blurb": "Clustering data from two German cohorts, researchers identified four reproducible patterns of brain lesions and cardiovascular risk that differed in arterial territories involved and in cognition. https://www.nature.com/articles/s41467-026-80419-6",
-      "source_url": "https://x.com/davidasinclair/status/2135359448323604794",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-22",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s41467-026-80419-6"
+      "id": "purple-book:125825:new:2026-10-30",
+      "headline": "Voceryq gets a Purple Book license",
+      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-10-30",
+      "significance": 82,
+      "significance_rationale": "purple-351a 88; 55d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -823,21 +838,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "purple-book:125825:new:2026-10-30",
-      "headline": "Voceryq gets a Purple Book license",
-      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-10-30",
-      "significance": 82,
-      "significance_rationale": "purple-351a 88; 55d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "purple-book"
     },
     {
       "id": "nih-reporter:11464932",
@@ -945,21 +945,6 @@
       "scout_source": "openai-news"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
-      "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; 6d old +6 = 76. FDA press release. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -975,21 +960,6 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; 6d old +6 = 76. FDA press release. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "headline": "Reconstructing molecular structures with AI",
       "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks.",
@@ -1003,21 +973,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-15",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 9d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
