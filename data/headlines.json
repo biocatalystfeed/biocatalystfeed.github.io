@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-24T00:24:58.135Z",
+  "generated_at": "2026-12-24T02:24:26.246Z",
   "event_date": "2026-12-24",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -79,16 +79,16 @@
     {
       "id": "biorxiv",
       "enabled": true,
-      "status": "ok",
-      "fetched": 19,
-      "note": "biorxiv details API, 2026-12-18 to 2026-12-24, 60 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles. A molecular biology bioRxiv preprint is kept only when the title matches those AI-method terms."
+      "status": "error",
+      "fetched": 0,
+      "note": "500 from https://api.biorxiv.org/details/biorxiv/2026-12-18/2026-12-24/30"
     },
     {
       "id": "medrxiv",
       "enabled": true,
-      "status": "ok",
-      "fetched": 14,
-      "note": "medrxiv details API, 2026-12-18 to 2026-12-24, 120 metadata rows scanned. Titles are linked to the preprint page. A blurb uses one results sentence of at most 25 words when the abstract is present, and otherwise says the server and that the item is a preprint, not peer-reviewed. The abstract is not copied. Category filter is bioinformatics, genomics, synthetic biology, systems biology, pharmacology, or bioengineering for bioRxiv, and clinical categories with a therapy or trial word for medRxiv, plus AI-method titles. A molecular biology bioRxiv preprint is kept only when the title matches those AI-method terms."
+      "status": "error",
+      "fetched": 0,
+      "note": "500 from https://api.biorxiv.org/details/medrxiv/2026-12-18/2026-12-24/0"
     },
     {
       "id": "bcf-papers",
@@ -411,19 +411,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA02355",
-        "credit": "NASA/JPL/MSSS",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
-        "width": 435,
-        "height": 640,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
+        "credit": "H.-P.Haack, Leipzig",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "width": 960,
+        "height": 1337,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Confirm\""
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
       }
     },
     {
@@ -532,6 +532,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
+    },
+    {
+      "id": "x:https://x.com/neuralink/status/2135851398940286983",
+      "headline": "Neuralink said the first LINK Pivotal Study participant received its implant",
+      "blurb": "The company wants more participants with ALS to explore thought-based computer control; its post did not link a paper, trial record or regulator notice. https://x.com/neuralink/status/2135851398940286983",
+      "source_url": "https://x.com/neuralink/status/2135851398940286983",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-23",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "x",
+      "linked_url": "https://x.com/neuralink/status/2135851398940286983"
     },
     {
       "id": "adcom:2026-25515:meeting",
@@ -657,37 +673,6 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/_BrightFocus/status/2135164940646277382",
-      "headline": "From schizophrenia to Alzheimer's: understanding the KarXT clinical trials",
-      "blurb": "BrightFocus looks at whether KarXT, approved for schizophrenia as Cobenfy, could help with some of the hardest symptoms of Alzheimer's, as explained by psychiatrist Paul Newhouse. https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/",
-      "source_url": "https://x.com/_BrightFocus/status/2135164940646277382",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-22",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (alzheimer).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.brightfocus.org/resource/from-schizophrenia-to-alzheimers-understanding-the-karxt-clinical-trials/"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 14d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
       "id": "x:https://x.com/davidasinclair/status/2135313783639728550",
       "headline": "Senescence protein signatures predict dementia risk in two cohorts",
       "blurb": "Blood protein scores tied to cellular senescence were associated with later dementia in two cohorts, and genetic analysis flagged TBCA as potentially causal. https://www.nature.com/articles/s41514-026-00510-6",
@@ -704,19 +689,19 @@
       "linked_url": "https://www.nature.com/articles/s41514-026-00510-6"
     },
     {
-      "id": "sec-edgar:0001193125-26-498652",
-      "headline": "Xenon Announces Positive Topline Data",
-      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-16",
-      "significance": 85,
-      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 8d old +3 = 85. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 14d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135359448323604794",
@@ -735,6 +720,21 @@
       "linked_url": "https://www.nature.com/articles/s41467-026-80419-6"
     },
     {
+      "id": "sec-edgar:0001193125-26-498652",
+      "headline": "Xenon Announces Positive Topline Data",
+      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 85,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 8d old +3 = 85. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "sec-edgar-8k"
+    },
+    {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
       "headline": "Praxis Precision Medicines receives an FDA complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
@@ -744,36 +744,6 @@
       "published_at": "2026-12-14",
       "significance": 85,
       "significance_rationale": "fda-crl 82; 10d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-crl"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.12.17.26370513",
-      "headline": "Artificial intelligence for cardiovascular risk assessments with incomplete data",
-      "blurb": "Cardiovascular disease (CVD) is the leading cause of death worldwide; however, its burden can be reduced through primary prevention. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370513",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-18",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
-      "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf",
-      "source_type": "regulator",
-      "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-12-07",
-      "significance": 85,
-      "significance_rationale": "fda-crl 82; 17d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -793,6 +763,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
+    },
+    {
+      "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
+      "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf",
+      "source_type": "regulator",
+      "source_name": "FDA complete response letters (openFDA)",
+      "published_at": "2026-12-07",
+      "significance": 85,
+      "significance_rationale": "fda-crl 82; 17d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-crl"
     },
     {
       "id": "nih-reporter:11464932",
@@ -885,36 +870,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "medrxiv:10.64898/2026.12.16.26370705",
-      "headline": "Shared Decision-Making to Improve Cardiovascular Preventive Care: Results of a Stepped-Wedge, Cluster-Randomized Pragmatic Trial",
-      "blurb": "C_LIO_LIEncounter tools such as Statin Choice have been found to support SDM in small trials and observational studies, but whether implementation strategies that promote SDM. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.16.26370705",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-18",
-      "significance": 58,
-      "significance_rationale": "paper-medrxiv 52; 6d old +6 = 58. medRxiv preprint in a configured clinical category. Not peer-reviewed. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
-      "headline": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
-      "blurb": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than.",
-      "source_url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-18",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 6d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "blurb": "Lab tests found evidence of binding across five targets.",
@@ -960,36 +915,6 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "biorxiv:10.1101/869115",
-      "headline": "KRISP-meR: A Reference-free Guide-RNA Design Tool for CRISPR/Cas9",
-      "blurb": "On datasets from three different organisms show that the expected cuts estimated by kRISP-meR from reads agree closely with those computed from reference assemblies. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.1101/869115",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-18",
-      "significance": 56,
-      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 2 ×1.35 (crispr).",
-      "tier": 2,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "biorxiv"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 76,
-      "significance_rationale": "fda-press 70; 6d old +6 = 76. FDA press release. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -1005,16 +930,16 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
       "source_type": "news",
       "source_name": "FDA press releases",
-      "published_at": "2026-12-15",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 9d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 3,
+      "published_at": "2026-12-18",
+      "significance": 76,
+      "significance_rationale": "fda-press 70; 6d old +6 = 76. FDA press release. Topic tier 3 ×1.",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
@@ -1033,6 +958,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-15",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 9d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -1095,36 +1035,6 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "medrxiv:10.64898/2026.08.12.26360276",
-      "headline": "Multi-model LLM assessment of Quality Control Circle methodological quality: a designed-anchor reliability study",
-      "blurb": ": Inter-model reliability on the primary k=4 panel was good: ICC(A,1) = 0.843 (95% CI 0.812 to 0.870; case-level bootstrap 0.782 to 0.874) on 239. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.08.12.26360276",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-19",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
-    },
-    {
-      "id": "biorxiv:10.64898/2026.12.16.774579",
-      "headline": "Machine Learning-Assisted Lateral Flow Immunoassays for Semi-Quantitative Assessment of Indoor Allergens in Residential Dust",
-      "blurb": "It covers demonstrate feasibility of integrating allergen specific lateral flow immunoassays with computational image analysis. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774579",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-18",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.36853v1",
       "headline": "Scaling Hessian Interatomic Potentials via Self-Distillation",
       "blurb": "Molecular Hessians, the second derivatives of energy, are essential for geometry optimization, vibrational spectra, free energies, and transition-state search. Posted on arXiv. Preprint, not peer-reviewed.",
@@ -1140,21 +1050,6 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "biorxiv:10.64898/2026.12.16.774716",
-      "headline": "The last mile problem in antibody design",
-      "blurb": "ProteinMPNN gave the most favourable binding energies, on average comparable to the starting antibody, while AbMPNN, AntiBMPNN and AntiFold performed similarly and RFantibody showed. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774716",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-18",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37254v1",
       "headline": "AlphaSurf: On-the-Fly Surface Computations for Protein Representation Learning",
       "blurb": "Learning from protein surfaces is a powerful paradigm comprising two stages: constructing a geometric representation and learning from it. Posted on arXiv. Preprint, not peer-reviewed.",
@@ -1168,21 +1063,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA211127:2026-12-17:ORIG:1",
-      "headline": "FDA approves Alembic's Riociguat (riociguat) for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary",
-      "blurb": "Alembic, application ANDA 211127, approved 2026-12-17.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211127",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-17",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 7d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.37480v1",
