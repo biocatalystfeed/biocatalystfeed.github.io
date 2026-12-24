@@ -3,27 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2135313783639728550",
-      "linkedUrl": "https://www.nature.com/articles/s41514-026-00510-6",
-      "postedAt": "2026-12-22",
-      "headline": "Senescence protein signatures predict dementia risk in two cohorts",
-      "blurb": "Blood protein scores tied to cellular senescence were associated with later dementia in two cohorts, and genetic analysis flagged TBCA as potentially causal.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41514-026-00510-6"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2135354166159589451",
-      "linkedUrl": "https://www.statnews.com/2026/12/22/gilead-cart-anito-cel-multiple-myeloma-zenddmya/",
-      "postedAt": "2026-12-22",
-      "headline": "FDA approves Gilead's multiple myeloma cell therapy Zenddmya",
-      "blurb": "STAT reports the new CAR-T treatment for the blood cancer sets up competition with another cell therapy.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "elonmusk",
       "postUrl": "https://x.com/elonmusk/status/2135450804199043284",
       "linkedUrl": "https://x.com/elonmusk/status/2135450804199043284",
@@ -115,17 +94,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2135359448323604794",
-      "linkedUrl": "https://www.nature.com/articles/s41467-026-80419-6",
-      "postedAt": "2026-12-22",
-      "headline": "Cardiovascular risk and white matter lesion location tied to cognitive outcomes",
-      "blurb": "Clustering data from two German cohorts, researchers identified four reproducible patterns of brain lesions and cardiovascular risk that differed in arterial territories involved and in cognition.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41467-026-80419-6"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2135486010494513454",
       "linkedUrl": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/",
@@ -174,6 +142,27 @@
       "kind": "paper",
       "blurbSource": "abstract",
       "doi": "10.1093/sleep/zsad253"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2135762992432349243",
+      "linkedUrl": "https://www.cell.com/med/abstract/S2666-6340(26)00391-0",
+      "postedAt": "2026-12-23",
+      "headline": "Metabolomic aging clocks: unraveling disease associations and modifiable risk factors",
+      "blurb": "A Med review examines how clocks built from metabolic profiles relate to disease, lifestyle and environment, and the methodological challenges still limiting clinical use.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1016/j.medj.2026.101388"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2135815708395082052",
+      "linkedUrl": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+      "postedAt": "2026-12-23",
+      "headline": "Experimental vaccine targets leading risk factor for gastric cancer",
+      "blurb": "Biochemist Thomas Borén discusses an H. pylori vaccine aimed at a key bacterial protein, with the goal of preventing stomach cancer, ulcers and gastritis.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
