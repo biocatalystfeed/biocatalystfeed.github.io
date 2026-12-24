@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T23:27:00.341Z",
+  "generated_at": "2026-12-24T06:37:48.710Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
     },
     {
       "name": "Modern Wisdom",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -94,6 +94,23 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "The Best Moments Of Modern Wisdom (2026) - #1193",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB6698400966.mp3",
+      "published": "2026-12-24T06:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "longevity",
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-24T06:37:48.710Z"
+    },
     {
       "show": "Huberman Lab",
       "tier": "A",
@@ -3375,20 +3392,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Marcello Hernández and Kevin Hart",
-      "url": "https://www.youtube.com/shorts/g7uFu_IAoTo",
-      "published": "2026-12-16T00:00:47.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T08:46:59.004Z"
     }
   ]
 }
