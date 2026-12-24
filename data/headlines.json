@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-24T04:24:32.372Z",
+  "generated_at": "2026-12-24T06:24:09.135Z",
   "event_date": "2026-12-24",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,7 +10,7 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 266,
+      "fetched": 262,
       "note": "openFDA drugsfda applications with an approval dated 20260915 to 20261224, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (14 labels matched). An approval with no indication is kept below the top slots."
     },
     {
@@ -81,14 +81,14 @@
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "500 from https://api.biorxiv.org/details/biorxiv/2026-12-18/2026-12-24/30"
+      "note": "Unexpected end of JSON input"
     },
     {
       "id": "medrxiv",
       "enabled": true,
       "status": "error",
       "fetched": 0,
-      "note": "500 from https://api.biorxiv.org/details/medrxiv/2026-12-18/2026-12-24/30"
+      "note": "Unexpected end of JSON input"
     },
     {
       "id": "bcf-papers",
@@ -364,22 +364,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg/960px-Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pseudoangiomatous_stromal_hyperplasia_(PASH).jpg",
-        "credit": "Mikael Häggström , M.D.",
-        "licence": "CC0",
-        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "alt": "Histopathology of pseudoangiomatous stromal hyperplasia (PASH). H&E stain",
-        "width": 960,
-        "height": 719,
-        "hosting": "hotlink",
-        "type": "micrograph",
-        "relevance": 3,
-        "reason": "drug \"Stromal\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT06008119:2026-12-24",
@@ -441,19 +426,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
+        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA02355",
+        "credit": "NASA/JPL/MSSS",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
+        "width": 435,
+        "height": 640,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Confirm\""
       }
     },
     {
@@ -626,19 +611,19 @@
       "linked_url": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38357v1",
-      "headline": "Protein aggregation as a free-boundary problem. II. Parameters from a molecular structure and comparison",
-      "blurb": "Parameters of protein aggregation models are often fitted to kinetic data, which can hide errors of the approximations. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.38357v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/statnews/status/2135797591283507582",
@@ -657,40 +642,10 @@
       "linked_url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38435v1",
-      "headline": "Post-hoc detection of AI-generated proteins from sequence alone",
-      "blurb": "Artificial intelligence tools for de novo protein design are revolutionizing biology. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.38435v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 10d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39413v1",
-      "headline": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
-      "blurb": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.39413v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38357v1",
+      "headline": "Protein aggregation as a free-boundary problem. II. Parameters from a molecular structure and comparison",
+      "blurb": "Parameters of protein aggregation models are often fitted to kinetic data, which can hide errors of the approximations. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.38357v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-23",
@@ -717,6 +672,66 @@
       "scout_source": "ema"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38435v1",
+      "headline": "Post-hoc detection of AI-generated proteins from sequence alone",
+      "blurb": "Artificial intelligence tools for de novo protein design are revolutionizing biology. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.38435v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39413v1",
+      "headline": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
+      "blurb": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.39413v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-23",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 14d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "x:https://x.com/IEEESpectrum/status/2135390525746266322",
       "headline": "The top 5 biomedical stories of 2026",
       "blurb": "IEEE Spectrum's year-end list spans cortisol wearables, a new cancer treatment and early users of exoskeletons and brain-computer interfaces. https://spectrum.ieee.org/top-biomedical-news-2026",
@@ -733,19 +748,19 @@
       "linked_url": "https://spectrum.ieee.org/top-biomedical-news-2026"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "sec-edgar:0001193125-26-498652",
+      "headline": "Xenon Announces Positive Topline Data",
+      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-16",
+      "significance": 85,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 8d old +3 = 85. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135313783639728550",
@@ -764,19 +779,19 @@
       "linked_url": "https://www.nature.com/articles/s41514-026-00510-6"
     },
     {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
+      "headline": "Praxis Precision Medicines receives an FDA complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 14d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "source_name": "FDA complete response letters (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 85,
+      "significance_rationale": "fda-crl 82; 10d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "openfda-crl"
     },
     {
       "id": "x:https://x.com/davidasinclair/status/2135359448323604794",
@@ -795,30 +810,15 @@
       "linked_url": "https://www.nature.com/articles/s41467-026-80419-6"
     },
     {
-      "id": "sec-edgar:0001193125-26-498652",
-      "headline": "Xenon Announces Positive Topline Data",
-      "blurb": "The company announced positive topline results from the Phase 3 X-NOVA2 clinical trial evaluating azetukalner in Major Depressive Disorder (MDD). Filed Dec 16 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex991.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-16",
-      "significance": 85,
-      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 8d old +3 = 85. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
-      "headline": "Praxis Precision Medicines receives an FDA complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf",
+      "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
+      "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf",
       "source_type": "regulator",
       "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-12-14",
+      "published_at": "2026-12-07",
       "significance": 85,
-      "significance_rationale": "fda-crl 82; 10d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
+      "significance_rationale": "fda-crl 82; 17d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -838,21 +838,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "purple-book"
-    },
-    {
-      "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
-      "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf",
-      "source_type": "regulator",
-      "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-12-07",
-      "significance": 85,
-      "significance_rationale": "fda-crl 82; 17d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-crl"
     },
     {
       "id": "nih-reporter:11464932",
