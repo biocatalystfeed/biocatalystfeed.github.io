@@ -163,6 +163,17 @@
       "headline": "Neuralink said the first LINK Pivotal Study participant received its implant",
       "blurb": "The company wants more participants with ALS to explore thought-based computer control; its post did not link a paper, trial record or regulator notice.",
       "kind": "other"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2135904152039424365",
+      "linkedUrl": "https://doi.org/10.1093/sleep/zsad253",
+      "postedAt": "2026-12-24",
+      "headline": "Sleep regularity is a stronger predictor of mortality risk than sleep duration",
+      "blurb": "A 2023 cohort study of about 61,000 UK Biobank participants linked more consistent sleep-wake timing with lower all-cause, cancer and cardiometabolic mortality.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1093/sleep/zsad253"
     }
   ]
 }
