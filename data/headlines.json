@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-24T20:24:16.681Z",
+  "generated_at": "2026-12-24T22:25:12.729Z",
   "event_date": "2026-12-24",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 276,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -398,36 +398,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:PPR:PPR1401530",
-      "headline": "Stromal Rejuvenation and Extracellular Matrix Remodeling by Young Mesenchymal Stem Cells Counteract Immunosenescence",
-      "blurb": "Published 2026-12-23 in Europe PMC (PPR PPR1401530).",
-      "source_url": "https://doi.org/10.21203/rs.3.rs-12056833/v1",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-23",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 1d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immunosenescence).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT07000123:2027-01-11",
-      "headline": "Phase 3 AZD0780 study in cardiovascular disease reaches primary completion Jan 11",
-      "blurb": "AstraZeneca is testing AZD0780 in cardiovascular disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT07000123",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2027-01-11",
-      "significance": 81,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 18d +3 = 81. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 4,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
       "id": "x:https://x.com/EricTopol/status/2135762992432349243",
       "headline": "Metabolomic aging clocks: unraveling disease associations and modifiable risk factors",
       "blurb": "A Med review examines how clocks built from metabolic profiles relate to disease, lifestyle and environment, and the methodological challenges still limiting clinical use. https://www.cell.com/med/abstract/S2666-6340(26)00391-0",
@@ -444,19 +414,19 @@
       "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00391-0"
     },
     {
-      "id": "europepmc:MED:43227630",
-      "headline": "Piceatannol alleviates thymus immunosenescence by regulating Keap1/Nrf2/ARE signaling in thymic epithelial cells",
-      "blurb": "Intraperitoneal injection of 10 mg/kg PIC significantly ameliorated age-related thymic involution in aged mice, increased the number of TECs and their subsets, bolstered the thymic. Published in International immunopharmacology.",
-      "source_url": "https://doi.org/10.1016/j.intimp.2026.117858",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-22",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 2d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immunosenescence).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "id": "clinicaltrials-calendar:NCT07000123:2027-01-11",
+      "headline": "Phase 3 AZD0780 study in cardiovascular disease reaches primary completion Jan 11",
+      "blurb": "AstraZeneca is testing AZD0780 in cardiovascular disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT07000123",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2027-01-11",
+      "significance": 81,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 18d +3 = 81. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 4,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2135904152039424365",
@@ -475,21 +445,6 @@
       "linked_url": "https://doi.org/10.1093/sleep/zsad253"
     },
     {
-      "id": "europepmc:MED:43228228",
-      "headline": "AI-assisted multi-omics personalized nutrition: Implications for metabolic health, inflammaging, and cellular senescence",
-      "blurb": "Suggest that AI-assisted individualized nutrition strategies offer potential for improving metabolic and inflammatory pathways mechanistically associated with inflammaging and cellular senescence. Published in Experimental gerontology.",
-      "source_url": "https://doi.org/10.1016/j.exger.2026.113430",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-22",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 2d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "clinicaltrials-calendar:NCT06008119:2026-12-24",
       "headline": "Phase 3 BRAF study in colorectal cancer metastatic reaches primary completion Dec 24",
       "blurb": "Shanghai Kechow is testing BRAF in colorectal cancer metastatic.",
@@ -503,21 +458,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "europepmc:MED:43228841",
-      "headline": "Immune aging as a driver and effector of age-related disease",
-      "blurb": "Immune aging is a fundamental remodeling of the immune system that inextricably links organismal aging to the pathogenesis of age-related diseases. Published in Cellular & molecular immunology.",
-      "source_url": "https://doi.org/10.1038/s41423-026-01506-8",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-22",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 2d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immune aging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
     },
     {
       "id": "x:https://x.com/JoinLifespan/status/2135474685890711566",
@@ -582,6 +522,21 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "orange-book:204630:2027-01-08",
+      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
+      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2027-01-08",
+      "significance": 67,
+      "significance_rationale": "orange-loe-exclusivity 64; in 15d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
+    },
+    {
       "id": "x:https://x.com/EricTopol/status/2136114694188663145",
       "headline": "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development",
       "blurb": "Researchers profiled 44 patient-derived colorectal organoids and blood DNA from 584 people, finding most chromatin accessibility changes already present by the adenoma stage. https://www.science.org/doi/10.1126/scitranslmed.aee0664",
@@ -598,21 +553,6 @@
       "linked_url": "https://www.science.org/doi/10.1126/scitranslmed.aee0664"
     },
     {
-      "id": "orange-book:204630:2027-01-08",
-      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
-      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-08",
-      "significance": 67,
-      "significance_rationale": "orange-loe-exclusivity 64; in 15d +3 = 67. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
-    },
-    {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
       "headline": "FDA lists an approval for Khondaya",
       "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
@@ -626,6 +566,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/neuralink/status/2135851398940286983",
@@ -644,15 +599,15 @@
       "linked_url": "https://x.com/neuralink/status/2135851398940286983"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -674,16 +629,16 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 14d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 14d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
@@ -704,19 +659,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 14d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
+      "id": "medrxiv:10.64898/2026.12.17.26370513",
+      "headline": "Artificial intelligence for cardiovascular risk assessments with incomplete data",
+      "blurb": "Cardiovascular disease (CVD) is the leading cause of death worldwide; however, its burden can be reduced through primary prevention. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370513",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-18",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (cardiovascular).",
+      "tier": 3,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "scout_source": "medrxiv"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -732,21 +687,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.12.17.26370513",
-      "headline": "Artificial intelligence for cardiovascular risk assessments with incomplete data",
-      "blurb": "Cardiovascular disease (CVD) is the leading cause of death worldwide; however, its burden can be reduced through primary prevention. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370513",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-18",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 6d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 2 ×1.35 (cardiovascular).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "medrxiv"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
@@ -959,20 +899,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "x:https://x.com/biospace/status/2135752495083241702",
-      "headline": "Pfizer crafts $250M molecular glue partnership with China's HitGen",
-      "blurb": "The collaboration pairs a targeted-proximity drug platform with an AI-enabled engine for optimizing molecules. https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen",
-      "source_url": "https://x.com/biospace/status/2135752495083241702",
+      "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-23",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-10",
+      "significance": 71,
+      "significance_rationale": "ai-news 68; 14d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen"
+      "scout_source": "deepmind"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
@@ -988,21 +927,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
-    },
-    {
-      "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-12-10",
-      "significance": 71,
-      "significance_rationale": "ai-news 68; 14d old +3 = 71. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "deepmind"
     },
     {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -1078,6 +1002,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
+    },
+    {
+      "id": "x:https://x.com/biospace/status/2135752495083241702",
+      "headline": "Pfizer crafts $250M molecular glue partnership with China's HitGen",
+      "blurb": "The collaboration pairs a targeted-proximity drug platform with an AI-enabled engine for optimizing molecules. https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen",
+      "source_url": "https://x.com/biospace/status/2135752495083241702",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-23",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.38357v1",
@@ -1168,21 +1108,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA220918:2026-12-17:ORIG:1",
-      "headline": "Difelikefalin Acetate receives FDA approval",
-      "blurb": "Indication not yet published. Gland, application ANDA 220918, approved 2026-12-17.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=220918",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-17",
-      "significance": 36,
-      "significance_rationale": "fda-anda 30; 7d old +6 = 36. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (fda approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     }
   ]
 }
