@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T06:37:48.710Z",
+  "generated_at": "2026-12-24T19:10:05.042Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -371,6 +371,23 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+      "url": "https://www.hubermanlab.com/episode/essentials-harnessing-passion-drive-and-persistence-for-lifelong-success-tony-hawk",
+      "published": "2026-12-24T09:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.075,
+      "matched": [
+        "longevity",
+        "sleep"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-24T19:10:05.042Z"
     },
     {
       "show": "Moonshots with Peter Diamandis",
@@ -937,6 +954,22 @@
     {
       "show": "Diary of a CEO",
       "tier": "A",
+      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "url": "https://www.youtube.com/watch?v=cZsGxbTu6cg",
+      "published": "2026-12-24T08:00:32.000Z",
+      "score": 0.221,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.221,
+      "matched": [
+        "sleep"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
       "title": "Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!",
       "url": "https://www.youtube.com/watch?v=GfzOnhAAk48",
       "published": "2026-12-09T08:00:39.000Z",
@@ -1072,6 +1105,274 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2601 - Brian Redban",
+      "url": "https://www.youtube.com/watch?v=gocI1srVc04",
+      "published": "2026-12-24T18:00:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "RSVP Etiquette",
+      "url": "https://www.youtube.com/shorts/xBBprqd3BH4",
+      "published": "2026-12-24T17:10:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Bradley Whitford on Delivering Jack Nicholson's Iconic Line From 'A Few Good Men'",
+      "url": "https://www.youtube.com/shorts/1Ns4h5RkVcE",
+      "published": "2026-12-24T16:10:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jon Hamm Remembers Clint Eastwood as 'One of One'",
+      "url": "https://www.youtube.com/shorts/paEztslJTpI",
+      "published": "2026-12-24T14:30:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holiday Entertainment Roundup: What to Watch During the Break",
+      "url": "https://www.youtube.com/watch?v=ilu8QOVXCEA",
+      "published": "2026-12-24T14:27:48.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Al Roker and Hoda Kotb to Return for 138th Rose Parade on NBC",
+      "url": "https://www.youtube.com/watch?v=-4TdG8yJ3S4",
+      "published": "2026-12-24T14:26:50.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Exclusive: See Spotify’s Most Streamed Holiday Songs of 2026",
+      "url": "https://www.youtube.com/watch?v=k6lJ3fBtMdc",
+      "published": "2026-12-24T13:44:57.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Thoughtful Ways to Give Back This Holiday Season",
+      "url": "https://www.youtube.com/watch?v=Oy4CnZW5hsg",
+      "published": "2026-12-24T13:28:56.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Astronauts Makes Christmas Eve Space Walk for ISS Repairs",
+      "url": "https://www.youtube.com/watch?v=2GIr0dL6uuE",
+      "published": "2026-12-24T13:21:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
+      "url": "https://www.youtube.com/watch?v=-cYlyxF3emM",
+      "published": "2026-12-24T13:17:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Christmas Shopping Crunch: Last-Minute Tips and Store Hours",
+      "url": "https://www.youtube.com/watch?v=Yu7otq3QLrI",
+      "published": "2026-12-24T13:16:58.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Hollywood Stars Remember Legendary Actor Clint Eastwood",
+      "url": "https://www.youtube.com/watch?v=3Yw9BaVrw-A",
+      "published": "2026-12-24T12:53:48.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Tripledemic of Flu, COVID and RSV, Drives Holiday Season Illness",
+      "url": "https://www.youtube.com/watch?v=hG2sD0iuUMs",
+      "published": "2026-12-24T12:50:48.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Extends Trade Truce With China, Weighs AI Chip Export Bill",
+      "url": "https://www.youtube.com/watch?v=-eZFtE2XFjs",
+      "published": "2026-12-24T12:38:41.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Texas Warehouse Under Construction Collapses, Killing 3",
+      "url": "https://www.youtube.com/watch?v=kchZJuYwFF4",
+      "published": "2026-12-24T12:29:57.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Powerful Storm System Disrupts Christmas Eve Air Travel",
+      "url": "https://www.youtube.com/watch?v=ikiC-LQVVn8",
+      "published": "2026-12-24T12:29:03.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "the most boring bedroom ever",
+      "url": "https://www.youtube.com/shorts/QYGVgh1k3oY",
+      "published": "2026-12-24T00:20:49.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-24T19:10:05.042Z"
     },
     {
       "show": "Today",
@@ -3102,296 +3403,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "breakfast of champions",
-      "url": "https://www.youtube.com/shorts/w4y5CEN4gNE",
-      "published": "2026-12-16T23:54:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Pat Sajak Addresses Rumors He’s Joining TODAY",
-      "url": "https://www.youtube.com/watch?v=TTc-WDZS7ds",
-      "published": "2026-12-16T23:30:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Johnny Depp Tell-All Docuseries to Release on Netflix in 2027",
-      "url": "https://www.youtube.com/watch?v=-b0HJBSbAks",
-      "published": "2026-12-16T22:00:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Philanthropist MacKenzie Scott Gifts $1 Billion to Feeding America",
-      "url": "https://www.youtube.com/watch?v=xOVkWGnxYFg",
-      "published": "2026-12-16T22:00:02.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Grinch on TODAY",
-      "url": "https://www.youtube.com/shorts/PgP42_WUXfk",
-      "published": "2026-12-16T21:00:43.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "New Version of Las Vegas Sphere Will Come to Orlando",
-      "url": "https://www.youtube.com/watch?v=sxEemlxAl68",
-      "published": "2026-12-16T20:30:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Novel Idea: Great Gift Picks for the Book Lovers on Your List",
-      "url": "https://www.youtube.com/watch?v=bA1VlEcFARU",
-      "published": "2026-12-16T20:30:33.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "DeVon Franklin on Bringing True Stories to Screen",
-      "url": "https://www.youtube.com/shorts/U6jPY-eMyA4",
-      "published": "2026-12-16T20:01:25.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See Mentalist Oz Pearlman Reads TODAY Anchors’ Minds",
-      "url": "https://www.youtube.com/watch?v=x-uJWn-Gbo4",
-      "published": "2026-12-16T20:00:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "The Grinch Makes 70th Anniversary Announcement on TODAY",
-      "url": "https://www.youtube.com/watch?v=wxl0mXxEzAg",
-      "published": "2026-12-16T19:15:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Hoda Kotb Shares Hilarious Holiday Card Mishap",
-      "url": "https://www.youtube.com/watch?v=TdquuNJ9zgo",
-      "published": "2026-12-16T19:00:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Devon Franklin Talks True Story Behind ‘Give Me Some Sugah’",
-      "url": "https://www.youtube.com/watch?v=e5STAWbmZEg",
-      "published": "2026-12-16T19:00:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Willem Dafoe Reacts to the Internet Calling Him ‘Willem DaFINE’",
-      "url": "https://www.youtube.com/shorts/-hOw6TTgiWY",
-      "published": "2026-12-16T19:00:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "DeVon Franklin Talks True Story Behind ‘Give Me Some Sugah’",
-      "url": "https://www.youtube.com/shorts/7DEcKPHscrk",
-      "published": "2026-12-16T18:30:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2597 - Timothy Alberino",
-      "url": "https://www.youtube.com/watch?v=N89O4mRcFa0",
-      "published": "2026-12-16T18:00:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Teacher Recreates Iconic ‘Elf’ Moment for Students",
-      "url": "https://www.youtube.com/watch?v=ySDEiMtYDh8",
-      "published": "2026-12-16T17:30:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Willem Dafoe Talks ‘Werwulf, Reflects on 50-Year Acting Career",
-      "url": "https://www.youtube.com/watch?v=Ys0uFMDYV7w",
-      "published": "2026-12-16T17:30:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Pat Sajack Wants to Host the '7th Hour of TODAY' 😂",
-      "url": "https://www.youtube.com/shorts/t6RQhyAXRaE",
-      "published": "2026-12-16T17:30:09.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Christmas Lights on Your Car Could Put You on the Naughty List",
-      "url": "https://www.youtube.com/watch?v=E-ZmDvrZ97U",
-      "published": "2026-12-16T17:00:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-16T21:21:15.438Z"
     }
   ]
 }
