@@ -3,76 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "elonmusk",
-      "postUrl": "https://x.com/elonmusk/status/2135450804199043284",
-      "linkedUrl": "https://x.com/elonmusk/status/2135450804199043284",
-      "postedAt": "2026-12-22",
-      "headline": "Elon Musk said Neuralink is many leagues ahead of other brain interfaces",
-      "blurb": "Musk described an invisible, skull-flush, inductively charged design; the post linked no paper, trial record or regulator notice to support the comparison.",
-      "kind": "other"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135367382067540433",
-      "linkedUrl": "https://www.biospace.com/drug-development/gsk-halts-enrollment-for-5-adc-trials-amid-safety-review",
-      "postedAt": "2026-12-22",
-      "headline": "GSK halts enrollment for 5 ADC trials amid safety review",
-      "blurb": "The pause covers all Phase 3 studies of a Hansoh-licensed antibody-drug conjugate while GSK reassesses dosing; the safety signals are not confirmed.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135397446482067962",
-      "linkedUrl": "https://www.biospace.com/drug-development/astrazeneca-scraps-volrustomig-once-billed-as-a-5b-opportunity-after-phase-3-setbacks",
-      "postedAt": "2026-12-22",
-      "headline": "AstraZeneca scraps volrustomig after Phase 3 setbacks",
-      "blurb": "The company is dropping the drug, once forecast to exceed $5 billion in peak sales, after a futility analysis in head and neck cancer.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2135378240906961185",
-      "linkedUrl": "https://www.nature.com/articles/s41746-026-03524-2",
-      "postedAt": "2026-12-22",
-      "headline": "Detection of type 2 diabetes from 20-second speech recordings",
-      "blurb": "A validation study of a voice-based prediction model reports results against self-reported diagnoses and, in a smaller subset, HbA1c blood tests.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41746-026-03524-2"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2135379490306232770",
-      "linkedUrl": "https://www.nature.com/articles/s41551-026-01856-8",
-      "postedAt": "2026-12-22",
-      "headline": "LLM-driven robotic ultrasound system undergoes large-scale clinical validation",
-      "blurb": "A two-center randomized crossover study with 301 participants compared a supervised autonomous scanning system with junior radiologists on completeness and image quality.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1038/s41551-026-01856-8"
-    },
-    {
-      "handle": "IEEESpectrum",
-      "postUrl": "https://x.com/IEEESpectrum/status/2135390525746266322",
-      "linkedUrl": "https://spectrum.ieee.org/top-biomedical-news-2026",
-      "postedAt": "2026-12-22",
-      "headline": "The top 5 biomedical stories of 2026",
-      "blurb": "IEEE Spectrum's year-end list spans cortisol wearables, a new cancer treatment and early users of exoskeletons and brain-computer interfaces.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "elonmusk",
-      "postUrl": "https://x.com/elonmusk/status/2135451845967634938",
-      "linkedUrl": "https://x.com/elonmusk/status/2135451845967634938",
-      "postedAt": "2026-12-22",
-      "headline": "Elon Musk said Neuralink Blindsight is ready for a first human implant",
-      "blurb": "He says it has worked in monkeys for years; the post did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2135496620212891932",
       "linkedUrl": "https://doi.org/10.3389/fnut.2026.2059069",
@@ -161,6 +91,38 @@
       "postedAt": "2026-12-23",
       "headline": "Experimental vaccine targets leading risk factor for gastric cancer",
       "blurb": "Biochemist Thomas Borén discusses an H. pylori vaccine aimed at a key bacterial protein, with the goal of preventing stomach cancer, ulcers and gastritis.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2136123888207847550",
+      "linkedUrl": "https://www.cell.com/cell-metabolism/abstract/S1550-4131(26)00540-1",
+      "postedAt": "2026-12-24",
+      "headline": "Circadian dysregulation as a hallmark of aging",
+      "blurb": "A Cell Metabolism article considers whether body-clock disruption belongs among the recognized features of biological aging.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1016/j.cmet.2026.11.021"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2136114694188663145",
+      "linkedUrl": "https://www.science.org/doi/10.1126/scitranslmed.aee0664",
+      "postedAt": "2026-12-24",
+      "headline": "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development",
+      "blurb": "Researchers profiled 44 patient-derived colorectal organoids and blood DNA from 584 people, finding most chromatin accessibility changes already present by the adenoma stage.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/scitranslmed.aee0664"
+    },
+    {
+      "handle": "biospace",
+      "postUrl": "https://x.com/biospace/status/2135752495083241702",
+      "linkedUrl": "https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen",
+      "postedAt": "2026-12-23",
+      "headline": "Pfizer crafts $250M molecular glue partnership with China's HitGen",
+      "blurb": "The collaboration pairs a targeted-proximity drug platform with an AI-enabled engine for optimizing molecules.",
       "kind": "other",
       "blurbSource": "page-description"
     }
