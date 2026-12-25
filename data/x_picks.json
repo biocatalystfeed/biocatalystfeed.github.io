@@ -3,26 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135767467477565729",
-      "linkedUrl": "https://www.biospace.com/fda/fda-accepts-merck-modernas-cancer-vaccine-compass-psilocybin-treatment",
-      "postedAt": "2026-12-23",
-      "headline": "FDA accepts Merck-Moderna cancer vaccine, Compass psilocybin treatment",
-      "blurb": "The agency is now reviewing applications for what could become its first approved cancer vaccine and first approved classical psychedelic.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2135797591283507582",
-      "linkedUrl": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/",
-      "postedAt": "2026-12-23",
-      "headline": "CDC releases plan to eliminate measles again, says it will take years",
-      "blurb": "Public health leaders caution that reduced funding and conflicting vaccine messaging may slow the effort to regain elimination status.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2135851398940286983",
       "linkedUrl": "https://x.com/neuralink/status/2135851398940286983",
@@ -41,17 +21,6 @@
       "kind": "paper",
       "blurbSource": "abstract",
       "doi": "10.1093/sleep/zsad253"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2135762992432349243",
-      "linkedUrl": "https://www.cell.com/med/abstract/S2666-6340(26)00391-0",
-      "postedAt": "2026-12-23",
-      "headline": "Metabolomic aging clocks: unraveling disease associations and modifiable risk factors",
-      "blurb": "A Med review examines how clocks built from metabolic profiles relate to disease, lifestyle and environment, and the methodological challenges still limiting clinical use.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1016/j.medj.2026.101388"
     },
     {
       "handle": "statnews",
@@ -86,16 +55,6 @@
       "doi": "10.1126/scitranslmed.aee0664"
     },
     {
-      "handle": "biospace",
-      "postUrl": "https://x.com/biospace/status/2135752495083241702",
-      "linkedUrl": "https://www.biospace.com/business/pfizer-crafts-250m-molecular-glue-partnership-with-chinas-hitgen",
-      "postedAt": "2026-12-23",
-      "headline": "Pfizer crafts $250M molecular glue partnership with China's HitGen",
-      "blurb": "The collaboration pairs a targeted-proximity drug platform with an AI-enabled engine for optimizing molecules.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "alzforum",
       "postUrl": "https://x.com/alzforum/status/2136114662320087234",
       "linkedUrl": "https://www.alzforum.org/news/research-news/do-meningeal-regulatory-t-cells-guard-against-tau-toxicity",
@@ -112,6 +71,27 @@
       "postedAt": "2026-12-24",
       "headline": "AI chatbots can give safe medical advice until they get pushback",
       "blurb": "A study found chatbots abandoned safe guidance when users pushed back, pointing to a weakness that ordinary web searches do not share.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2136205771537051951",
+      "linkedUrl": "https://www.science.org/doi/10.1126/science.aen7008",
+      "postedAt": "2026-12-24",
+      "headline": "Why some infections spark outbreaks",
+      "blurb": "A Science article looks at how isolated cases and chains of transmission can help explain why a pathogen spreads widely in certain communities.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/science.aen7008"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2135817470875156755",
+      "linkedUrl": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+      "postedAt": "2026-12-23",
+      "headline": "MIT's Hugh Herr: Muscle surgery boosts prosthetic limb embodiment",
+      "blurb": "STAT reports on a surgical approach that helps above-knee amputees sense their phantom limbs as real and feel their prostheses as part of themselves.",
       "kind": "other",
       "blurbSource": "page-description"
     }
