@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-25T02:24:54.619Z",
+  "generated_at": "2026-12-25T04:24:57.377Z",
   "event_date": "2026-12-25",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 5,
+      "fetched": 0,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -794,21 +794,6 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
-      "headline": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
-      "blurb": "Two batches of Uniphyllin 200 mg prolonged-release tablets, numbers 10029464 and 10029465, have been recalled as a precaution following stability testing that identified faster than.",
-      "source_url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-18",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 7d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "blurb": "Lab tests found evidence of binding across five targets.",
@@ -1050,21 +1035,6 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39413v1",
-      "headline": "Multiparameter Persistent Topological Laplacians for Drug Discovery",
-      "blurb": "Drug discovery benefits from computational methods that connect molecular structure with target binding, biological activity, and safety-related properties to support compound screening and prioritization. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.39413v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "biorxiv:10.64898/2026.12.12.773482",
       "headline": "Structural and stochastic characterization of Boolean network dynamics in a model of Ebola immunity",
       "blurb": "Illustrate how structural and stochastic analyses provide complementary information about Boolean network dynamics. Posted on bioRxiv. Preprint, not peer-reviewed.",
@@ -1078,36 +1048,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39648v1",
-      "headline": "Local sheaf spectral analysis of protein-ligand binding energies",
-      "blurb": "Protein--ligand binding affinity depends on the spatial arrangement of atoms at the binding interface. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.39648v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.39698v1",
-      "headline": "What Does Domain Knowledge Add to a Small Protein Language Model?",
-      "blurb": "We tested these patterns on ESM-2 (8M parameters) and a k-mer encoder, with three knowledge sources. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.39698v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-23",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     }
   ]
 }
