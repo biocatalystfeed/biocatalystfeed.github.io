@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T06:51:54.534Z",
+  "generated_at": "2026-12-25T18:56:34.408Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -26,8 +26,8 @@
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -355,6 +355,22 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-04T01:24:43.720Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Karolyn Grimes on the Longevity of 'It's a Wonderful Life'",
+      "url": "https://www.youtube.com/shorts/6mxISm9GUtk",
+      "published": "2026-12-25T18:00:05.000Z",
+      "score": 0.8,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.24,
+      "matched": [
+        "longevity"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-25T18:56:34.408Z"
     },
     {
       "show": "Today",
@@ -1105,6 +1121,232 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jalen Brunson Talks Family, Work Ethic, How He Handles Pressure",
+      "url": "https://www.youtube.com/watch?v=304-d1RsowA",
+      "published": "2026-12-25T15:31:25.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Co-hosts of the 3rd Hour of TODAY Exchange Secret Santa Gifts",
+      "url": "https://www.youtube.com/watch?v=sslbDd83eJU",
+      "published": "2026-12-25T15:30:37.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See TODAY Anchors Exchange Secret Santa Gifts",
+      "url": "https://www.youtube.com/watch?v=xR_MmJ6HJK0",
+      "published": "2026-12-25T14:15:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See the Polish City Where Gingerbread Traditions Come From",
+      "url": "https://www.youtube.com/watch?v=N-murL1-qgE",
+      "published": "2026-12-25T14:15:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Real Tree or Forever Fir? Survey Reveals What Americans Prefer",
+      "url": "https://www.youtube.com/watch?v=ijc4qhaWZ0w",
+      "published": "2026-12-25T13:46:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Kieran Culkin Firmly Counts ‘Die Hard’ as a Holiday Movie",
+      "url": "https://www.youtube.com/watch?v=1ycIMif5HSI",
+      "published": "2026-12-25T13:45:40.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Look Back on How TODAY Has Marked Christmas Since 1952",
+      "url": "https://www.youtube.com/watch?v=Xb_Yk3tLxi8",
+      "published": "2026-12-25T13:37:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Replicas of Kevin McAllister's 'Home Alone' Hat Go Up for Sale",
+      "url": "https://www.youtube.com/watch?v=BoC-T6UJV9M",
+      "published": "2026-12-25T13:36:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pope Leo Celebrates Christmas Day Mass in Vatican City",
+      "url": "https://www.youtube.com/watch?v=zkUYlRLiWDc",
+      "published": "2026-12-25T13:24:47.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Watch: Dad Returns From Deployment in Time for Christmas",
+      "url": "https://www.youtube.com/watch?v=CXBEVUcBMdA",
+      "published": "2026-12-25T13:05:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What Are the Best Movies to Ever Come Out on Christmas Day?",
+      "url": "https://www.youtube.com/watch?v=4o3ic_5zFbE",
+      "published": "2026-12-25T13:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "box office"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "How the Royal Family Marks Christmas With Cherished Traditions",
+      "url": "https://www.youtube.com/watch?v=k66Blvv7n9o",
+      "published": "2026-12-25T12:58:32.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Get Look at the White House's Christmas Decorations for 2026",
+      "url": "https://www.youtube.com/watch?v=-nVKrBz3NmM",
+      "published": "2026-12-25T12:42:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pope Leo XIV's 2026: A Look at His Year of Trials and Triumphs",
+      "url": "https://www.youtube.com/watch?v=DHK7Y4_Aw2g",
+      "published": "2026-12-25T12:41:48.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "cancer",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-25T18:56:34.408Z"
     },
     {
       "show": "Joe Rogan Experience",
@@ -3175,234 +3417,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Monica Barbaro on the Possibility of a 'Top Gun' 3",
-      "url": "https://www.youtube.com/shorts/LLnYI1eynjg",
-      "published": "2026-12-17T19:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Leaving Town for the Holidays? Don’t Skip These Safety Tips",
-      "url": "https://www.youtube.com/watch?v=jQyZMnLm_Bc",
-      "published": "2026-12-17T18:30:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "it is finished",
-      "url": "https://www.youtube.com/shorts/NBfC5Hzlc3Y",
-      "published": "2026-12-17T18:08:50.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2598 - Dave Smith",
-      "url": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
-      "published": "2026-12-17T18:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Pope Leo XIV Greets Jennifer Hudson: ‘My Fellow Chicagoan!’",
-      "url": "https://www.youtube.com/watch?v=amVJoibJagE",
-      "published": "2026-12-17T17:45:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Livestream Shopping Has People Finding Deals — and Community",
-      "url": "https://www.youtube.com/watch?v=qAsRrO6cFcg",
-      "published": "2026-12-17T17:15:17.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Karolyn Grimes Remembers Jimmy Stewart",
-      "url": "https://www.youtube.com/shorts/t0p9oalSVtA",
-      "published": "2026-12-17T17:10:06.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "DON'T MAKE THE SAME MISTAKES NEXT YEAR!",
-      "url": "https://www.youtube.com/shorts/S6FEHq0L6a0",
-      "published": "2026-12-17T17:00:37.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "NBA Team Owners to Vote on Las Vegas and Seattle Expansions",
-      "url": "https://www.youtube.com/watch?v=Z3rfQrAbywA",
-      "published": "2026-12-17T17:00:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "CBS Mornings",
-      "tier": "A",
-      "title": "A look inside HBO's new \"Harry Potter\" series",
-      "url": "https://www.cbsnews.com/news/hbo-new-harry-potter-series-new-generation-stars-magical-world-rebuilt",
-      "published": "2026-12-17T15:40:00.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump’s Last-Minute Veto of Epstein Bill Sparks Bipartisan Outrage",
-      "url": "https://www.youtube.com/watch?v=-cGpfgGCdvM",
-      "published": "2026-12-17T13:00:06.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Lutnick to Face Grilling Over Nvidia Chips Smuggled Into China",
-      "url": "https://www.youtube.com/watch?v=4dzZv6m_qTI",
-      "published": "2026-12-17T12:37:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Headlines | December 17, 2026",
-      "url": "https://www.youtube.com/shorts/2u4BHSVFgk0",
-      "published": "2026-12-17T12:20:23.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Prince Surprises Bryant Gumbel On His Last Day at TODAY",
-      "url": "https://www.youtube.com/shorts/sbgcUzZzo2M",
-      "published": "2026-12-17T11:00:03.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "1983: Cabbage Patch Kids Craze Takes Over Holiday Season",
-      "url": "https://www.youtube.com/watch?v=Yd3PB6iPmb0",
-      "published": "2026-12-17T10:00:14.000Z",
-      "score": 0,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "weighted_score": 0,
-      "matched": [
-        "stock"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T13:41:09.152Z"
     }
   ]
 }
