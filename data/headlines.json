@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-25T06:24:41.898Z",
+  "generated_at": "2026-12-25T08:25:34.373Z",
   "event_date": "2026-12-25",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 260,
-      "note": "openFDA drugsfda applications with an approval dated 20260916 to 20261225, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (15 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 266,
+      "note": "openFDA drugsfda applications with an approval dated 20260916 to 20261225, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -367,19 +367,19 @@
       "scout_source": "x",
       "linked_url": "https://www.cell.com/cell-metabolism/abstract/S1550-4131(26)00540-1",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/iss038e024951/iss038e024951~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/iss038e024951",
-        "credit": "Koichi Wakata",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "iss038e024951 (1/5/2014) --- Japan Aerospace Exploration Agency (JAXA) Koichi Wakata strapped into his sleeping bag in his sleep station located in the Node 2. Circadian Rhythms in",
-        "width": 425,
-        "height": 640,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Circadian_clock_of_mammals.PNG/500px-Circadian_clock_of_mammals.PNG",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Circadian_clock_of_mammals.PNG",
+        "credit": "Nitramus",
+        "licence": "CC BY-SA 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "alt": "The core loops of the circadian clock of mammals. PER=Period, CRY=Cryptochrome, BMAL1=Brain and Muscle ARNT-like 1 CK1d/e=Casein kinase 1 delta/epsilon. red arrows indicate inhibit",
+        "width": 500,
+        "height": 330,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Circadian\""
+        "reason": "drug \"Circadian\"",
+        "provider": "commons"
       }
     },
     {
