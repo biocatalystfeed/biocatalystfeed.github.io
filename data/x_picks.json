@@ -3,38 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2136123888207847550",
-      "linkedUrl": "https://www.cell.com/cell-metabolism/abstract/S1550-4131(26)00540-1",
-      "postedAt": "2026-12-24",
-      "headline": "Circadian dysregulation as a hallmark of aging",
-      "blurb": "A Cell Metabolism article considers whether body-clock disruption belongs among the recognized features of biological aging.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.cmet.2026.11.021"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2136114694188663145",
-      "linkedUrl": "https://www.science.org/doi/10.1126/scitranslmed.aee0664",
-      "postedAt": "2026-12-24",
-      "headline": "Chromatin landscapes and cell-free DNA fragmentation in colorectal cancer development",
-      "blurb": "Researchers profiled 44 patient-derived colorectal organoids and blood DNA from 584 people, finding most chromatin accessibility changes already present by the adenoma stage.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/scitranslmed.aee0664"
-    },
-    {
-      "handle": "alzforum",
-      "postUrl": "https://x.com/alzforum/status/2136114662320087234",
-      "linkedUrl": "https://www.alzforum.org/news/research-news/do-meningeal-regulatory-t-cells-guard-against-tau-toxicity",
-      "postedAt": "2026-12-24",
-      "headline": "Do meningeal regulatory T cells guard against tau toxicity?",
-      "blurb": "A preprint reports that in tauopathy mice these cells falter, letting other T cells enter the brain and do damage.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2136179856773648399",
       "linkedUrl": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
