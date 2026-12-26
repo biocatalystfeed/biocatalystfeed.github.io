@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-26T20:24:05.865Z",
+  "generated_at": "2026-12-26T22:23:52.552Z",
   "event_date": "2026-12-26",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -394,7 +394,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg/960px-Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pseudoangiomatous_stromal_hyperplasia_(PASH).jpg",
+        "credit": "Mikael Häggström , M.D.",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "Histopathology of pseudoangiomatous stromal hyperplasia (PASH). H&E stain",
+        "width": 960,
+        "height": 719,
+        "hosting": "hotlink",
+        "type": "micrograph",
+        "relevance": 3,
+        "reason": "drug \"Stromal\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT07000123:2027-01-11",
@@ -431,9 +446,9 @@
         "credit": "Edgar181",
         "licence": "Public domain",
         "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Chemical structure of Piceatannol",
+        "alt": "chemical structure of piceatannol",
         "width": 500,
-        "height": 274,
+        "height": 273,
         "hosting": "hotlink",
         "type": "diagram",
         "relevance": 3,
@@ -863,37 +878,6 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "x:https://x.com/FDA/status/2136557855306104913",
-      "headline": "FDA's public health pillars: FY26 in action",
-      "blurb": "An agency year-end summary groups fiscal 2026 work under food safety, treatment development, supply chains and access to treatment options. https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
-      "source_url": "https://x.com/FDA/status/2136557855306104913",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-25",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 8d old +3 = 73. FDA press release. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -909,15 +893,15 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
       "source_type": "news",
       "source_name": "FDA press releases",
-      "published_at": "2026-12-15",
+      "published_at": "2026-12-18",
       "significance": 73,
-      "significance_rationale": "fda-press 70; 11d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "significance_rationale": "fda-press 70; 8d old +3 = 73. FDA press release. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -937,6 +921,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
+    },
+    {
+      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
+      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "source_type": "news",
+      "source_name": "FDA press releases",
+      "published_at": "2026-12-15",
+      "significance": 73,
+      "significance_rationale": "fda-press 70; 11d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "fda-press"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -999,20 +998,20 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2136205771537051951",
-      "headline": "Why some infections spark outbreaks",
-      "blurb": "A Science article looks at how isolated cases and chains of transmission can help explain why a pathogen spreads widely in certain communities. https://www.science.org/doi/10.1126/science.aen7008",
-      "source_url": "https://x.com/EricTopol/status/2136205771537051951",
+      "id": "x:https://x.com/FDA/status/2136557855306104913",
+      "headline": "FDA's public health pillars: FY26 in action",
+      "blurb": "An agency year-end summary groups fiscal 2026 work under food safety, treatment development, supply chains and access to treatment options. https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
+      "source_url": "https://x.com/FDA/status/2136557855306104913",
       "source_type": "news",
       "source_name": "X",
-      "published_at": "2026-12-24",
+      "published_at": "2026-12-25",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/10.1126/science.aen7008"
+      "linked_url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action"
     },
     {
       "id": "medrxiv:10.64898/2026.12.17.26370761",
@@ -1030,10 +1029,10 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/statnews/status/2136179856773648399",
-      "headline": "AI chatbots can give safe medical advice until they get pushback",
-      "blurb": "A study found chatbots abandoned safe guidance when users pushed back, pointing to a weakness that ordinary web searches do not share. https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
-      "source_url": "https://x.com/statnews/status/2136179856773648399",
+      "id": "x:https://x.com/EricTopol/status/2136205771537051951",
+      "headline": "Why some infections spark outbreaks",
+      "blurb": "A Science article looks at how isolated cases and chains of transmission can help explain why a pathogen spreads widely in certain communities. https://www.science.org/doi/10.1126/science.aen7008",
+      "source_url": "https://x.com/EricTopol/status/2136205771537051951",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-24",
@@ -1043,7 +1042,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
+      "linked_url": "https://www.science.org/doi/10.1126/science.aen7008"
     },
     {
       "id": "biorxiv:10.64898/2026.12.15.774392",
@@ -1059,6 +1058,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2136179856773648399",
+      "headline": "AI chatbots can give safe medical advice until they get pushback",
+      "blurb": "A study found chatbots abandoned safe guidance when users pushed back, pointing to a weakness that ordinary web searches do not share. https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
+      "source_url": "https://x.com/statnews/status/2136179856773648399",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-24",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.40388v1",
