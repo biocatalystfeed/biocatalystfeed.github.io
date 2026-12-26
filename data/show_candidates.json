@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T18:56:34.408Z",
+  "generated_at": "2026-12-26T06:32:08.896Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
     },
     {
       "name": "Huberman Lab",
@@ -26,8 +26,8 @@
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
     },
     {
       "name": "Modern Wisdom",
@@ -802,6 +802,22 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-07T08:50:31.119Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "How Escape The Traps Of A Dopamine Hole - Newel Of Knowledge - #1194",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7039906689.mp3",
+      "published": "2026-12-26T06:00:00.000Z",
+      "score": 0.52,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.52,
+      "matched": [
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-26T06:32:08.896Z"
     },
     {
       "show": "Today",
@@ -3392,22 +3408,6 @@
       "title": "Jenna Bush Hager Hosts Event in Georgia for ‘Theo of Golden’",
       "url": "https://www.youtube.com/watch?v=8CdN_COsf7Y",
       "published": "2026-12-17T20:00:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Céline Dion Doc ‘I Will Go On’ Chronicles Her Return to the Stage",
-      "url": "https://www.youtube.com/watch?v=96y8lAxfSlk",
-      "published": "2026-12-17T19:00:20.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
