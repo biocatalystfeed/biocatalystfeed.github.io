@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-26T16:24:48.211Z",
+  "generated_at": "2026-12-26T18:23:58.491Z",
   "event_date": "2026-12-26",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -789,22 +789,6 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "x:https://x.com/FDA/status/2136557855306104913",
-      "headline": "FDA's public health pillars: FY26 in action",
-      "blurb": "An agency year-end summary groups fiscal 2026 work under food safety, treatment development, supply chains and access to treatment options. https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
-      "source_url": "https://x.com/FDA/status/2136557855306104913",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-25",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action"
-    },
-    {
       "id": "medrxiv:10.64898/2026.12.17.26370820",
       "headline": "Glucagon-Like Peptide-1 Receptor Agonists and Cardiovascular Outcomes for Patients with Heart Failure",
       "blurb": "In the population of HFpEF patients receiving GLP-1 RA or other diabetes medications in the context of diabetes management, GLP-1 RA therapies were associated. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -878,6 +862,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
+    },
+    {
+      "id": "x:https://x.com/FDA/status/2136557855306104913",
+      "headline": "FDA's public health pillars: FY26 in action",
+      "blurb": "An agency year-end summary groups fiscal 2026 work under food safety, treatment development, supply chains and access to treatment options. https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
+      "source_url": "https://x.com/FDA/status/2136557855306104913",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-25",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
