@@ -3,36 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2135851398940286983",
-      "linkedUrl": "https://x.com/neuralink/status/2135851398940286983",
-      "postedAt": "2026-12-23",
-      "headline": "Neuralink said the first LINK Pivotal Study participant received its implant",
-      "blurb": "The company wants more participants with ALS to explore thought-based computer control; its post did not link a paper, trial record or regulator notice.",
-      "kind": "other"
-    },
-    {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2135904152039424365",
-      "linkedUrl": "https://doi.org/10.1093/sleep/zsad253",
-      "postedAt": "2026-12-24",
-      "headline": "Sleep regularity is a stronger predictor of mortality risk than sleep duration",
-      "blurb": "A 2023 cohort study of about 61,000 UK Biobank participants linked more consistent sleep-wake timing with lower all-cause, cancer and cardiometabolic mortality.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1093/sleep/zsad253"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2135815708395082052",
-      "linkedUrl": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
-      "postedAt": "2026-12-23",
-      "headline": "Experimental vaccine targets leading risk factor for gastric cancer",
-      "blurb": "Biochemist Thomas Borén discusses an H. pylori vaccine aimed at a key bacterial protein, with the goal of preventing stomach cancer, ulcers and gastritis.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2136123888207847550",
       "linkedUrl": "https://www.cell.com/cell-metabolism/abstract/S1550-4131(26)00540-1",
@@ -86,12 +56,23 @@
       "doi": "10.1126/science.aen7008"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2135817470875156755",
-      "linkedUrl": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-      "postedAt": "2026-12-23",
-      "headline": "MIT's Hugh Herr: Muscle surgery boosts prosthetic limb embodiment",
-      "blurb": "STAT reports on a surgical approach that helps above-knee amputees sense their phantom limbs as real and feel their prostheses as part of themselves.",
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2136628869176168881",
+      "linkedUrl": "https://doi.org/10.1001/jamanetworkopen.2024.10021",
+      "postedAt": "2026-12-26",
+      "headline": "Olive oil consumption, diet quality and risk of dementia-related death",
+      "blurb": "A 2024 analysis of about 92,000 US nurses and health professionals associated higher olive oil intake with a lower risk of dying from dementia.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1001/jamanetworkopen.2024.10021"
+    },
+    {
+      "handle": "FDA",
+      "postUrl": "https://x.com/FDA/status/2136557855306104913",
+      "linkedUrl": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
+      "postedAt": "2026-12-25",
+      "headline": "FDA's public health pillars: FY26 in action",
+      "blurb": "An agency year-end summary groups fiscal 2026 work under food safety, treatment development, supply chains and access to treatment options.",
       "kind": "other",
       "blurbSource": "page-description"
     }
