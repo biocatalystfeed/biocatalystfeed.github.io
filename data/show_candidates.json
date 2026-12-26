@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:38:42.698Z",
+  "generated_at": "2026-12-26T22:19:56.425Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -1137,6 +1137,34 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Best of 2026: Ethan Hawke Says Daughter Maya Gets Recognized More THan Him",
+      "url": "https://www.youtube.com/shorts/gD1ixw6ZPgE",
+      "published": "2026-12-26T18:00:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-26T22:19:56.425Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holly Robinson Peete on Bringing Topics Like Autism and Kwanzaa to Hallmark",
+      "url": "https://www.youtube.com/shorts/aIMBMPYJQLw",
+      "published": "2026-12-26T17:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-26T22:19:56.425Z"
     },
     {
       "show": "Today",
@@ -3376,38 +3404,6 @@
       "title": "The Gazillion Bubble Show Set for Its First North American Tour",
       "url": "https://www.youtube.com/watch?v=RmvWRiAHj9U",
       "published": "2026-12-17T20:00:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Dolly Parton to Be Honored by Elizabeth Dole Foundation",
-      "url": "https://www.youtube.com/watch?v=ejzmG5XW4cc",
-      "published": "2026-12-17T20:00:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jenna Bush Hager Hosts Event in Georgia for ‘Theo of Golden’",
-      "url": "https://www.youtube.com/watch?v=8CdN_COsf7Y",
-      "published": "2026-12-17T20:00:18.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
