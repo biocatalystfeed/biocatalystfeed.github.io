@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-26T02:24:08.390Z",
+  "generated_at": "2026-12-26T04:24:52.857Z",
   "event_date": "2026-12-26",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -101,7 +101,7 @@
       "id": "bcf-ai-discovery",
       "enabled": true,
       "status": "ok",
-      "fetched": 4,
+      "fetched": 0,
       "note": "BioCatalystFeed Worker /ai-discovery. Curated model cards are included only when verified_as_of or published falls in the last 45 days. arXiv rows come from the worker's allowlisted category query and are labeled as preprints. Summaries are not copied. No X client is called."
     },
     {
@@ -395,7 +395,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg/960px-Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pseudoangiomatous_stromal_hyperplasia_(PASH).jpg",
+        "credit": "Mikael Häggström , M.D.",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "Histopathology of pseudoangiomatous stromal hyperplasia (PASH). H&E stain",
+        "width": 960,
+        "height": 719,
+        "hosting": "hotlink",
+        "type": "micrograph",
+        "relevance": 3,
+        "reason": "drug \"Stromal\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT06212999:2026-12-26",
@@ -432,9 +447,9 @@
         "credit": "Edgar181",
         "licence": "Public domain",
         "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Chemical structure of Piceatannol",
+        "alt": "chemical structure of piceatannol",
         "width": 500,
-        "height": 274,
+        "height": 273,
         "hosting": "hotlink",
         "type": "diagram",
         "relevance": 3,
@@ -1078,19 +1093,19 @@
       "linked_url": "https://www.alzforum.org/news/research-news/do-meningeal-regulatory-t-cells-guard-against-tau-toxicity"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.40388v1",
-      "headline": "DogmaBench: Evaluating AI Agents on Cross-Modal Biomolecular Research Across the Central Dogma",
-      "blurb": "The Central Dogma of molecular biology -- governing how genetic information flows across DNA, RNA, and protein and how these molecules work together in complexes. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.40388v1",
+      "id": "biorxiv:10.1101/2025.11.14.688455",
+      "headline": "Distinct matrix viscoelasticity in bone fracture hematoma steers macrophage polarization",
+      "blurb": "Suggest that hematoma maturation may act as a mechanical timer of inflammation during healing and point to stress relaxation as a target for immunomodulatory biomaterials. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.11.14.688455",
       "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-24",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-20",
+      "significance": 56,
+      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 2,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "biorxiv"
     },
     {
       "id": "x:https://x.com/statnews/status/2136179856773648399",
@@ -1107,66 +1122,6 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.40956v1",
-      "headline": "DFT-level continuum solvation from small molecules to proteins with an equivariant neural network",
-      "blurb": "Quantum-chemical solvation models such as COSMO-SAC predict liquid-mixture thermodynamics from molecular structure, but their need for DFT calculations limits the number and size of molecules. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.40956v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-24",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "biorxiv:10.1101/2025.11.14.688455",
-      "headline": "Distinct matrix viscoelasticity in bone fracture hematoma steers macrophage polarization",
-      "blurb": "Suggest that hematoma maturation may act as a mechanical timer of inflammation during healing and point to stress relaxation as a target for immunomodulatory biomaterials. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.1101/2025.11.14.688455",
-      "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-20",
-      "significance": 56,
-      "significance_rationale": "paper-preprint 50; 6d old +6 = 56. bioRxiv preprint in a configured biology category. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 2,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "biorxiv"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.41083v1",
-      "headline": "Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?",
-      "blurb": "Night-migratory songbirds can detect Earth's magnetic field within minutes of takeoff, even on moonless nights. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.41083v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-24",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 2d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "openfda-drugsfda:ANDA211127:2026-12-17:ORIG:1",
-      "headline": "FDA approves Alembic's Riociguat (riociguat) for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary",
-      "blurb": "Alembic, application ANDA 211127, approved 2026-12-17.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211127",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-17",
-      "significance": 33,
-      "significance_rationale": "fda-anda 30; 9d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
-      "tier": 1,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
     }
   ]
 }
