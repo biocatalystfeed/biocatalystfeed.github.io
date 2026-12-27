@@ -3,25 +3,15 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2136179856773648399",
-      "linkedUrl": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/",
-      "postedAt": "2026-12-24",
-      "headline": "AI chatbots can give safe medical advice until they get pushback",
-      "blurb": "A study found chatbots abandoned safe guidance when users pushed back, pointing to a weakness that ordinary web searches do not share.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2136205771537051951",
-      "linkedUrl": "https://www.science.org/doi/10.1126/science.aen7008",
-      "postedAt": "2026-12-24",
-      "headline": "Why some infections spark outbreaks",
-      "blurb": "A Science article looks at how isolated cases and chains of transmission can help explain why a pathogen spreads widely in certain communities.",
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2136991360091664434",
+      "linkedUrl": "https://doi.org/10.1073/pnas.1506264112",
+      "postedAt": "2026-12-27",
+      "headline": "Quantification of biological aging in young adults",
+      "blurb": "A 2015 study reports that aging can be measured in people still young enough for prevention of age-related disease, before chronic illness appears.",
       "kind": "paper",
       "blurbSource": "crossref",
-      "doi": "10.1126/science.aen7008"
+      "doi": "10.1073/pnas.1506264112"
     },
     {
       "handle": "JoinLifespan",
