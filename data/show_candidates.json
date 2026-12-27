@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T06:23:46.787Z",
+  "generated_at": "2026-12-27T13:52:05.727Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -1137,6 +1137,20 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "20 Years Since ‘The Holiday,’ Fans Still Flock to UK Town Where the Movie Was Set",
+      "url": "https://www.youtube.com/shorts/UXy7StgcosI",
+      "published": "2026-12-27T12:00:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T13:52:05.727Z"
     },
     {
       "show": "Today",
@@ -3394,22 +3408,6 @@
       "matched": [
         "business",
         "box office"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "The Gazillion Bubble Show Set for Its First North American Tour",
-      "url": "https://www.youtube.com/watch?v=RmvWRiAHj9U",
-      "published": "2026-12-17T20:00:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
       ],
       "verdict": "skip",
       "first_seen": "2026-12-17T22:25:08.738Z"
