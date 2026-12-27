@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:52:05.727Z",
+  "generated_at": "2026-12-27T22:36:36.994Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -1137,6 +1137,146 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "sauna final boss",
+      "url": "https://www.youtube.com/shorts/DFcxpsaDz2M",
+      "published": "2026-12-27T17:39:47.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Virginia’s Beloved Big Spring Mill Reopens After Nearly Four Years",
+      "url": "https://www.youtube.com/watch?v=3fQHitR5zj0",
+      "published": "2026-12-27T16:43:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Highs and Lows of 2026: FIFA Visitors, Bad Bunny, More",
+      "url": "https://www.youtube.com/watch?v=SvqCZCwSdHQ",
+      "published": "2026-12-27T15:02:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "TODAY Viewers Show Off 25 Mugs in Sunday Mug Shot",
+      "url": "https://www.youtube.com/watch?v=hMzCIDTLoks",
+      "published": "2026-12-27T15:01:14.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Willie Geist Reflects on His 2026 Sunday Sitdowns",
+      "url": "https://www.youtube.com/watch?v=KrUxA47hYwA",
+      "published": "2026-12-27T14:58:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Top News Stories of 2026: AI Race, Immigration, NBA Finals, More",
+      "url": "https://www.youtube.com/watch?v=GJ4gLtiOxF4",
+      "published": "2026-12-27T14:47:56.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Nor’easter to Bring Heavy Rains, Winds to Millions of Travelers",
+      "url": "https://www.youtube.com/watch?v=LBU3iVX45DM",
+      "published": "2026-12-27T14:32:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "NASA Astronaut Takes Part in Second Spacewalk Aboard ISS",
+      "url": "https://www.youtube.com/watch?v=8oU0G3Ra3u0",
+      "published": "2026-12-27T14:29:01.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Israel Launches Deadly Strikes Against Hezbollah Commander",
+      "url": "https://www.youtube.com/watch?v=iDb0b8JszGk",
+      "published": "2026-12-27T14:27:49.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Weighs Military Action in Cuba, Lawmakers Push Back",
+      "url": "https://www.youtube.com/watch?v=sWgR0yptkhE",
+      "published": "2026-12-27T14:23:33.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-27T22:36:36.994Z"
     },
     {
       "show": "Today",
@@ -3252,165 +3392,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Shines Light on Merriest Main Street in New Orleans",
-      "url": "https://www.youtube.com/shorts/wpe0T5DJHeA",
-      "published": "2026-12-18T15:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY in 2026: Look Back at All the Fun We Had",
-      "url": "https://www.youtube.com/watch?v=9uwN0mxI3J0",
-      "published": "2026-12-18T14:41:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Monica Barbaro Talks ‘Artificial,’ Taking Cast on Tour of Hometown",
-      "url": "https://www.youtube.com/watch?v=bu4SzAiVJRw",
-      "published": "2026-12-18T00:15:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T05:49:38.301Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Strategies to Take the Stress Out of the Holiday Season",
-      "url": "https://www.youtube.com/watch?v=_n42qsTFAek",
-      "published": "2026-12-17T23:15:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T05:49:38.301Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "the harry potter trio being just like their characters",
-      "url": "https://www.youtube.com/shorts/KCmQW76-r6g",
-      "published": "2026-12-17T23:00:53.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T05:49:38.301Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Ina Garten Reveals She Turned Down a ‘Gilmore Girls’ Cameo",
-      "url": "https://www.youtube.com/watch?v=CBsd6KtMVKg",
-      "published": "2026-12-17T22:00:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘It’s A Wonderful Life’ Star Karolyn Grimes Talks Cameo in ‘Jimmy’",
-      "url": "https://www.youtube.com/watch?v=ADWsF2as5XM",
-      "published": "2026-12-17T21:30:27.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Elevated and Practical Holiday Gifts for the Men on Your List",
-      "url": "https://www.youtube.com/watch?v=cJkLVo3pxJY",
-      "published": "2026-12-17T21:00:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "\"It's a Wonderful Life\" Iconic Line",
-      "url": "https://www.youtube.com/shorts/UEBubQ625Fw",
-      "published": "2026-12-17T21:00:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Movie Frenzy Kicks off for ‘Dune: Part 3’ and ‘Avengers: Doomsday’",
-      "url": "https://www.youtube.com/watch?v=nokRHer1QWw",
-      "published": "2026-12-17T20:30:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business",
-        "box office"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-17T22:25:08.738Z"
     }
   ]
 }
