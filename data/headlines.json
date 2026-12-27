@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-27T14:24:09.221Z",
+  "generated_at": "2026-12-27T16:25:16.078Z",
   "event_date": "2026-12-27",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
+      "status": "error",
       "fetched": 0,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "note": "fetch failed"
     },
     {
       "id": "europepmc",
@@ -365,7 +365,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://doi.org/10.1073/pnas.1506264112"
+      "linked_url": "https://doi.org/10.1073/pnas.1506264112",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Universal_quantification_in_Begriffsschrift.PNG/500px-Universal_quantification_in_Begriffsschrift.PNG",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Universal_quantification_in_Begriffsschrift.PNG",
+        "credit": "No machine-readable author provided. Sciss~commonswiki assumed (based on copyright claims).",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Gottlob Frege 's notation for universal quantification in his Begriffsschrift .",
+        "width": 500,
+        "height": 109,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Quantification\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
@@ -382,16 +397,16 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Neuropathological_features_of_Alzheimer%27s_disease.png/960px-Neuropathological_features_of_Alzheimer%27s_disease.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Neuropathological_features_of_Alzheimer's_disease.png",
+        "credit": "Vidovic, N and Spittau, B",
+        "licence": "CC BY 3.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/3.0",
+        "alt": "Diagram showing the pathology of Alzheimer's disease",
         "width": 960,
-        "height": 1337,
+        "height": 756,
         "hosting": "hotlink",
-        "type": "photo",
+        "type": "diagram",
         "relevance": 3,
         "reason": "org \"Alzheimer\"",
         "provider": "commons"
@@ -455,22 +470,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Piceatannol.png/500px-Piceatannol.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Piceatannol.png",
-        "credit": "Edgar181",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Chemical structure of Piceatannol",
-        "width": 500,
-        "height": 274,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Piceatannol\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT03994471:2026-12-31",
