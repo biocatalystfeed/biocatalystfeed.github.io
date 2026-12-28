@@ -486,7 +486,9 @@ export function loadCalendarMechanismInputs(root) {
   for (const slug of fs.readdirSync(mechDir)) {
     const file = path.join(mechDir, slug, "index.html");
     if (!fs.existsSync(file)) continue;
-    mechanismPages.push({ slug, html: fs.readFileSync(file, "utf8") });
+    const html = fs.readFileSync(file, "utf8");
+    if (html.includes('data-calendar-archive="true"')) continue;
+    mechanismPages.push({ slug, html });
   }
   const catalog = mechanismDrugs(mechanismPages);
   const drugPages = [];
