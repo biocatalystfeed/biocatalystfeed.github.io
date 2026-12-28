@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T22:36:36.994Z",
+  "generated_at": "2026-12-28T07:17:48.788Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
     },
     {
       "name": "Modern Wisdom",
@@ -644,6 +644,23 @@
       "first_seen": "2026-12-23T23:27:00.341Z"
     },
     {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "17 Lessons For 2027 - #1195",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB5772853582.mp3",
+      "published": "2026-12-28T06:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.741,
+      "matched": [
+        "brain",
+        "immune"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-28T07:17:48.788Z"
+    },
+    {
       "show": "60 Minutes",
       "tier": "A",
       "title": "12/20/2026: Up In Smoke, Singapore, Olivia Rodrigo",
@@ -1137,6 +1154,22 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "60 Minutes",
+      "tier": "A",
+      "title": "12/27/2026: Electric Shock, Human Towers",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9268581/9268581_2026-12-24-185021.192.mp3?rssID=5945",
+      "published": "2026-12-28T02:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "market"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T07:17:48.788Z"
     },
     {
       "show": "Bryan Johnson",
@@ -3351,38 +3384,6 @@
       "title": "Hoda Kotb Shares Inside Look at ‘Sing Your Heart Out’ Special",
       "url": "https://www.youtube.com/shorts/WEtxvwW4UyE",
       "published": "2026-12-18T16:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY Shines Light on Merriest Main Street in New Orleans",
-      "url": "https://www.youtube.com/watch?v=GurET0yaqcs",
-      "published": "2026-12-18T15:30:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Elizabeth Holmes Files Motion to Vacate Fraud Conviction",
-      "url": "https://www.youtube.com/watch?v=Z1cFw9Ggbms",
-      "published": "2026-12-18T15:00:27.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
