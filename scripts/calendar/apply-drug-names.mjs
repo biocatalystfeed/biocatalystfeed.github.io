@@ -173,6 +173,7 @@ for (const entry of fs.readdirSync(drugRoot, { withFileTypes: true })) {
   const file = path.join(drugRoot, entry.name, "index.html");
   if (!fs.existsSync(file)) continue;
   const html = read(file);
+  if (html.includes('data-calendar-archive="true"')) continue;
   pages.set(entry.name, { slug: entry.name, title: titleOf(html), html });
 }
 
@@ -224,7 +225,11 @@ for (const job of merges) {
 
 for (const entry of fs.readdirSync(drugRoot, { withFileTypes: true })) {
   if (!entry.isDirectory()) continue;
-  if (!finalPages.has(entry.name)) fs.rmSync(path.join(drugRoot, entry.name), { recursive: true, force: true });
+  if (!finalPages.has(entry.name)) {
+    const file = path.join(drugRoot, entry.name, "index.html");
+    if (fs.existsSync(file) && read(file).includes('data-calendar-archive="true"')) continue;
+    fs.rmSync(path.join(drugRoot, entry.name), { recursive: true, force: true });
+  }
 }
 
 function labelFor(slug, next) {

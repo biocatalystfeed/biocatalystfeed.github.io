@@ -9,6 +9,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { compileAreas } from "./areas.mjs";
 import { insertDigestSignup } from "./digest-signup.mjs";
+import { isArchiveHtml } from "./archive-pages.mjs";
 import {
   addSitemapUrls,
   assignTrialAreas,
@@ -78,6 +79,7 @@ function loadCompanies() {
     const file = path.join(calendar, "company", ticker, "index.html");
     if (!fs.existsSync(file)) continue;
     const html = read(file);
+    if (isArchiveHtml(html)) continue;
     const title = html.match(/<title>([^<]*)<\/title>/);
     const named = title ? title[1].match(/^[^(]+\((.*)\) catalysts:/) : null;
     const name = named ? named[1].trim() : ticker;
@@ -90,6 +92,7 @@ function loadDrugs() {
   const drugs = [];
   walkHtml(path.join(calendar, "drug"), (slug, file) => {
     const html = read(file);
+    if (isArchiveHtml(html)) return;
     const heading = html.match(/<h1>([\s\S]*?)<\/h1>/);
     if (!heading) return;
     const name = heading[1].replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim().replace(/:\s*trial readouts.*$/i, "").trim();
@@ -114,7 +117,9 @@ function loadTrials(drugNcts) {
   walkHtml(path.join(calendar, "drug"), (_slug, file) => sources.push(file));
   for (const file of sources) {
     if (!fs.existsSync(file)) continue;
-    const { trials, fda: events } = extractSections(read(file));
+    const html = read(file);
+    if (isArchiveHtml(html)) continue;
+    const { trials, fda: events } = extractSections(html);
     for (const trial of trials) addTrial(map, trial);
     fda.push(...events);
   }
@@ -142,6 +147,7 @@ function patchPages(plan) {
   let patched = 0;
   walkHtml(path.join(calendar, "company"), (ticker, file) => {
     const html = read(file);
+    if (isArchiveHtml(html)) return;
     const next = insertEntityLinks(html, companyLinkParagraph(plan.companyLinks.get(ticker)));
     if (next !== html) {
       write(file, next);
@@ -150,6 +156,7 @@ function patchPages(plan) {
   });
   walkHtml(path.join(calendar, "drug"), (slug, file) => {
     const html = read(file);
+    if (isArchiveHtml(html)) return;
     const info = plan.drugLinks.get(slug);
     const next = insertEntityLinks(html, info ? drugLinkParagraph({ ...info, slug }) : "");
     if (next !== html) {
@@ -213,7 +220,18 @@ function patchIndexes() {
 
 function resetOutput() {
   for (const name of ["sponsor", "modality", "mechanism", "alternative"]) {
-    fs.rmSync(path.join(calendar, name), { recursive: true, force: true });
+    const dir = path.join(calendar, name);
+    if (!fs.existsSync(dir)) continue;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        const file = path.join(full, "index.html");
+        if (fs.existsSync(file) && isArchiveHtml(read(file))) continue;
+        fs.rmSync(full, { recursive: true, force: true });
+      } else if (entry.name === "index.html") {
+        fs.rmSync(full, { force: true });
+      }
+    }
   }
 }
 
@@ -240,8 +258,20 @@ export function buildEntitySite() {
   const digestPatched = patchDigestSignup();
   const urls = sitemapLocs(plan);
   const lastmod = generatedAt.slice(0, 10);
+  const archiveUrls = [];
+  for (const name of ["sponsor", "modality", "mechanism", "alternative"]) {
+    const dir = path.join(calendar, name);
+    if (!fs.existsSync(dir)) continue;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (!entry.isDirectory()) continue;
+      const file = path.join(dir, entry.name, "index.html");
+      if (fs.existsSync(file) && isArchiveHtml(read(file))) {
+        archiveUrls.push(`/calendar/${name}/${entry.name}/`);
+      }
+    }
+  }
   for (const file of [path.join(calendar, "sitemap.xml"), path.join(repo, "sitemap.xml")]) {
-    write(file, addSitemapUrls(read(file), urls, lastmod));
+    write(file, addSitemapUrls(read(file), [...urls, ...archiveUrls], lastmod));
   }
   return {
     generatedAt,
