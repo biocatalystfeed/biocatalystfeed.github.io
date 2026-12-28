@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-28T18:23:39.961Z",
+  "generated_at": "2026-12-28T20:24:24.493Z",
   "event_date": "2026-12-28",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,7 +10,7 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 256,
+      "fetched": 251,
       "note": "openFDA drugsfda applications with an approval dated 20260919 to 20261228, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
@@ -395,22 +395,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://doi.org/10.1073/pnas.1506264112",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/CT_quantification_basic_principle.png/960px-CT_quantification_basic_principle.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:CT_quantification_basic_principle.png",
-        "credit": "-- Ygonaar 23:09, 7 March 2006 (UTC)",
-        "licence": "CC BY-SA 3.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "alt": "Mathematic basic principle of CT quantification justification. For complete description, please see real-time PCR french Wikipédia article. This potential class is PCR , enzymology",
-        "width": 960,
-        "height": 414,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Quantification\"",
-        "provider": "commons"
-      }
+      "linked_url": "https://doi.org/10.1073/pnas.1506264112"
     },
     {
       "id": "clinicaltrials-calendar:NCT07000123:2027-01-11",
@@ -444,21 +429,6 @@
       "linked_url": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06925594:2026-12-28",
-      "headline": "Phase 3 TH-SC01 study in crohn's disease reaches its primary completion Dec 28",
-      "blurb": "Jiangsu Topcel-KH is testing TH-SC01 in crohn's disease.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06925594",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2026-12-28",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 0d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
       "id": "europepmc:PPR:PPR1401530",
       "headline": "Stromal Rejuvenation and Extracellular Matrix Remodeling by Young Mesenchymal Stem Cells Counteract Immunosenescence",
       "blurb": "Published 2026-12-23 in Europe PMC (PPR PPR1401530).",
@@ -474,15 +444,15 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06641089:2027-01-04",
-      "headline": "Phase 3 Anti-TNF study in arthritis, psoriatic reaches primary completion Jan 4",
-      "blurb": "MoonLake Immunotherapeutics is testing Anti-TNF in arthritis, psoriatic.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06641089",
+      "id": "clinicaltrials-calendar:NCT06925594:2026-12-28",
+      "headline": "Phase 3 TH-SC01 study in crohn's disease reaches its primary completion Dec 28",
+      "blurb": "Jiangsu Topcel-KH is testing TH-SC01 in crohn's disease.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06925594",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
-      "published_at": "2027-01-04",
+      "published_at": "2026-12-28",
       "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 0d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -504,20 +474,19 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/davidasinclair/status/2137417577869795564",
-      "headline": "Artificial intelligence analysis of routine echocardiography to detect obstructive coronary artery disease",
-      "blurb": "A multisite evaluation found that an AI model reading routine resting echocardiogram videos detected obstructive coronary artery disease beyond standard risk factors and echo findings. https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1",
-      "source_url": "https://x.com/davidasinclair/status/2137417577869795564",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-28",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "clinicaltrials-calendar:NCT06641089:2027-01-04",
+      "headline": "Phase 3 Anti-TNF study in arthritis, psoriatic reaches primary completion Jan 4",
+      "blurb": "MoonLake Immunotherapeutics is testing Anti-TNF in arthritis, psoriatic.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06641089",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2027-01-04",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1"
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "europepmc:MED:43228228",
@@ -529,37 +498,6 @@
       "published_at": "2026-12-22",
       "significance": 70,
       "significance_rationale": "paper-aging 64; 6d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2137485459798237634",
-      "headline": "How policy is holding back HIV prevention",
-      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers. https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
-      "source_url": "https://x.com/statnews/status/2137485459798237634",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-28",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/"
-    },
-    {
-      "id": "europepmc:MED:43228841",
-      "headline": "Immune aging as a driver and effector of age-related disease",
-      "blurb": "Immune aging is a fundamental remodeling of the immune system that inextricably links organismal aging to the pathogenesis of age-related diseases. Published in Cellular & molecular immunology.",
-      "source_url": "https://doi.org/10.1038/s41423-026-01506-8",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2026-12-22",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; 6d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immune aging).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
@@ -581,6 +519,37 @@
       "scout_source": "federal-register-adcom"
     },
     {
+      "id": "europepmc:MED:43228841",
+      "headline": "Immune aging as a driver and effector of age-related disease",
+      "blurb": "Immune aging is a fundamental remodeling of the immune system that inextricably links organismal aging to the pathogenesis of age-related diseases. Published in Cellular & molecular immunology.",
+      "source_url": "https://doi.org/10.1038/s41423-026-01506-8",
+      "source_type": "paper",
+      "source_name": "Europe PMC",
+      "published_at": "2026-12-22",
+      "significance": 70,
+      "significance_rationale": "paper-aging 64; 6d old +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immune aging).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "europepmc"
+    },
+    {
+      "id": "x:https://x.com/EricTopol/status/2137584691108872479",
+      "headline": "The vigilant ribosome: a molecular rheostat for cell fate decisions",
+      "blurb": "Ribosomes can sense cellular damage early and trigger stress responses that shape whether cells adapt, inflame, or die, before DNA-repair pathways take over. https://www.science.org/doi/10.1126/science.aej0882",
+      "source_url": "https://x.com/EricTopol/status/2137584691108872479",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-28",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/10.1126/science.aej0882"
+    },
+    {
       "id": "orange-book:022304:2027-01-03",
       "headline": "Orange Book last listed protection for Nucynta is Jan 3",
       "blurb": "Last unexpired listing is exclusivity PED. Exclusivity date is the Orange Book listing.",
@@ -596,6 +565,22 @@
       "scout_source": "orange-book"
     },
     {
+      "id": "x:https://x.com/davidasinclair/status/2137417577869795564",
+      "headline": "Artificial intelligence analysis of routine echocardiography to detect obstructive coronary artery disease",
+      "blurb": "A multisite evaluation found that an AI model reading routine resting echocardiogram videos detected obstructive coronary artery disease beyond standard risk factors and echo findings. https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1",
+      "source_url": "https://x.com/davidasinclair/status/2137417577869795564",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-28",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1"
+    },
+    {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
       "headline": "FDA lists an approval for Khondaya",
       "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
@@ -609,6 +594,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-drugsfda"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2137485459798237634",
+      "headline": "How policy is holding back HIV prevention",
+      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers. https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
+      "source_url": "https://x.com/statnews/status/2137485459798237634",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-28",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
@@ -851,22 +852,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "x:https://x.com/statnews/status/2137294706535010621",
-      "headline": "Health insurance failed a truck driver when he needed it most",
-      "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage. https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
-      "source_url": "https://x.com/statnews/status/2137294706535010621",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-27",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/"
-    },
-    {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
       "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
       "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
@@ -940,6 +925,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2137294706535010621",
+      "headline": "Health insurance failed a truck driver when he needed it most",
+      "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage. https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
+      "source_url": "https://x.com/statnews/status/2137294706535010621",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-27",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/"
     },
     {
       "id": "nvidia-blog:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -1105,6 +1106,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "openfda-drugsfda:ANDA211127:2026-12-17:ORIG:1",
+      "headline": "FDA approves Alembic's Riociguat (riociguat) for adults with: Persistent/recurrent Chronic Thromboembolic Pulmonary",
+      "blurb": "Alembic, application ANDA 211127, approved 2026-12-17.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=211127",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-17",
+      "significance": 33,
+      "significance_rationale": "fda-anda 30; 11d old +3 = 33. Original abbreviated new drug (generic) approval. Topic tier 3 ×1 (narrow approval).",
+      "tier": 1,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.40956v1",
