@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:17:48.788Z",
+  "generated_at": "2026-12-28T22:54:30.483Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -94,6 +94,24 @@
     }
   ],
   "episodes": [
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Improve Fascia for Health, Mobility & Pain Relief",
+      "url": "https://www.hubermanlab.com/episode/improve-fascia-for-health-mobility-and-pain-relief",
+      "published": "2026-12-28T09:00:00.000Z",
+      "score": 1,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.8,
+      "matched": [
+        "aging",
+        "brain",
+        "microbiome"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
     {
       "show": "Modern Wisdom",
       "tier": "B",
@@ -389,6 +407,24 @@
       "first_seen": "2026-12-04T01:24:43.720Z"
     },
     {
+      "show": "Moonshots with Peter Diamandis",
+      "tier": "B",
+      "title": "Holiday Special: Answering the Hardest Questions We've Ever Asked | EP #324",
+      "url": "https://traffic.megaphone.fm/DVVTS6696386490.mp3",
+      "published": "2026-12-28T16:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "weighted_score": 2.075,
+      "matched": [
+        "longevity",
+        "disease",
+        "medical"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
       "show": "Huberman Lab",
       "tier": "A",
       "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
@@ -642,6 +678,24 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "There's A Hidden Switch Inside You That Ignites Right Before Death! | Dr Anna Lembke",
+      "url": "https://www.youtube.com/watch?v=IxI3B_XdulQ",
+      "published": "2026-12-28T08:00:07.000Z",
+      "score": 0.741,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.741,
+      "matched": [
+        "neuroscience",
+        "brain",
+        "hormone"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-28T22:54:30.483Z"
     },
     {
       "show": "Modern Wisdom",
@@ -1003,7 +1057,7 @@
     {
       "show": "Diary of a CEO",
       "tier": "A",
-      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "title": "Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
       "url": "https://www.youtube.com/watch?v=cZsGxbTu6cg",
       "published": "2026-12-24T08:00:32.000Z",
       "score": 0.221,
@@ -1154,6 +1208,262 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Gary Neuman on Building Better Communication in an AI World",
+      "url": "https://www.youtube.com/watch?v=yoKH06l2yvw",
+      "published": "2026-12-28T21:30:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "mental health",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Harry Potter Casts His Magic on HBO Max’s Streaming Numbers",
+      "url": "https://www.youtube.com/watch?v=U3RRYWcC0OI",
+      "published": "2026-12-28T21:00:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "These Are the Most Anticipated Shows of 2027",
+      "url": "https://www.youtube.com/watch?v=eFNeHVAkIJg",
+      "published": "2026-12-28T20:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "medical",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Get a First Look at Season 5 of ‘Bridgerton’",
+      "url": "https://www.youtube.com/watch?v=Gr8h-SL7EyA",
+      "published": "2026-12-28T19:30:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Bryan Johnson",
+      "tier": "B",
+      "title": "the sole purpose of don’t die is AI alignment",
+      "url": "https://www.youtube.com/shorts/2azi94P-nco",
+      "published": "2026-12-28T19:23:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Megan Hilty Talks Role in Broadway’s ‘It’s a Wonderful Life’",
+      "url": "https://www.youtube.com/watch?v=XrbuWqntc1U",
+      "published": "2026-12-28T19:00:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Sports Broadcaster Lindsay Czarniak Talks Work-Life Balance",
+      "url": "https://www.youtube.com/watch?v=bTBa-flnZJU",
+      "published": "2026-12-28T17:30:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "NBC to Mark TODAY’s 75th Anniversary With Primetime Special",
+      "url": "https://www.youtube.com/watch?v=hgwcD7ClXGc",
+      "published": "2026-12-28T17:00:29.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Texas Community Comes Together for Deserving Family",
+      "url": "https://www.youtube.com/watch?v=4X5W8Vdvf2U",
+      "published": "2026-12-28T16:30:24.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Megan Hilty's Surprise Christmas Gift",
+      "url": "https://www.youtube.com/shorts/IN4OzgVT1uo",
+      "published": "2026-12-28T16:30:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Gen. Dan Caine Urges Cuba Not to Retaliate After US Strike",
+      "url": "https://www.youtube.com/watch?v=0sqXAxD34R4",
+      "published": "2026-12-28T16:10:30.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Cuba Will Be Free,’ Trump Says Following US Strike on Havana",
+      "url": "https://www.youtube.com/watch?v=YglmKb252cQ",
+      "published": "2026-12-28T16:09:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Singapore Charges Megaspeed in Alleged Nvidia Chip Scandal",
+      "url": "https://www.youtube.com/watch?v=srw2DBTXM1g",
+      "published": "2026-12-28T16:00:34.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "NBC’s Emilie Ikeda Welcomes Baby Girl on Christmas Day",
+      "url": "https://www.youtube.com/watch?v=XaTGPBbfJPA",
+      "published": "2026-12-28T16:00:03.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Says Cuba Would Be ‘Foolish’ to Retaliate After US Strike",
+      "url": "https://www.youtube.com/watch?v=3gV3bbXuiSo",
+      "published": "2026-12-28T15:42:47.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "University of Idaho Murders Doc Shows New Footage of Arrest",
+      "url": "https://www.youtube.com/watch?v=g4jbA7LrU0U",
+      "published": "2026-12-28T15:30:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-28T22:54:30.483Z"
     },
     {
       "show": "60 Minutes",
@@ -3104,295 +3414,6 @@
       "matched": [],
       "verdict": "skip",
       "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Willie Geist Says Goodbye to ‘Morning Joe’ Team",
-      "url": "https://www.youtube.com/watch?v=BWqKig40Tkg",
-      "published": "2026-12-20T14:37:34.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Hollywood Roars Back as 2026 Box Office Numbers Skyrocket",
-      "url": "https://www.youtube.com/watch?v=uwfKAZJiiqE",
-      "published": "2026-12-20T14:34:55.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "box office"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Netanyahu Urges Violent Protests to Continue Against Eisenkot",
-      "url": "https://www.youtube.com/watch?v=ITOJhwLZRrM",
-      "published": "2026-12-20T14:27:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-      "url": "https://www.youtube.com/watch?v=of2tGqPUfnk",
-      "published": "2026-12-20T14:25:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Holiday Travel in Full Swing: How the Weather Will Impact Your Trip",
-      "url": "https://www.youtube.com/watch?v=fO0Uz5Az7I4",
-      "published": "2026-12-20T14:20:53.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Rihanna Gives Sheinelle Jones a Pep Talk | Best of TODAY 2026",
-      "url": "https://www.youtube.com/shorts/XhKVZTtp7-I",
-      "published": "2026-12-20T13:00:07.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jonathan Bennett on Telling LGBTQ+ Stories on the Hallmark Channel",
-      "url": "https://www.youtube.com/shorts/MemyZRD_FeA",
-      "published": "2026-12-19T17:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-19T21:37:47.458Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Why the Holiday Season is the Perfect Time to Practice Gratitude",
-      "url": "https://www.youtube.com/watch?v=xCfmwXHbslE",
-      "published": "2026-12-18T21:00:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Macy’s Helps Transform the TODAY Plaza Into Winter Wonderland",
-      "url": "https://www.youtube.com/watch?v=OBJDJ96OW_Q",
-      "published": "2026-12-18T19:00:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Hoda Kotb Shares Inside Look at ‘Sing Your Heart Out’ Special",
-      "url": "https://www.youtube.com/watch?v=Hd8i7spoPgE",
-      "published": "2026-12-18T19:00:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Social Media Star Jack Edwards on the New Chapter in His Life",
-      "url": "https://www.youtube.com/watch?v=jZ0mSGttp-4",
-      "published": "2026-12-18T19:00:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Airport Employees Help Young Girl Reunite With Lost Stuffy",
-      "url": "https://www.youtube.com/shorts/reAnkvuTb74",
-      "published": "2026-12-18T19:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Steve Kornacki Previews Detroit Lions-Minnesota Vikings Game",
-      "url": "https://www.youtube.com/watch?v=j1QYNcAW0HA",
-      "published": "2026-12-18T18:00:27.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2599 - Lucy Biggers",
-      "url": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
-      "published": "2026-12-18T18:00:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "The Do’s and Don’ts of Healthy Hair for Men and Women",
-      "url": "https://www.youtube.com/watch?v=Siyr1iQ5Mwc",
-      "published": "2026-12-18T18:00:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "hair loss",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "why does this willem dafoe shot feel so long?",
-      "url": "https://www.youtube.com/shorts/hUUT7xz6B6w",
-      "published": "2026-12-18T17:00:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Final Weekend of Holiday Shopping: Where to Find Deals",
-      "url": "https://www.youtube.com/watch?v=3LoJ8Bil6KA",
-      "published": "2026-12-18T16:03:52.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "3rd Hour of TODAY Hosts Look Back on the Fun They Had in 2026",
-      "url": "https://www.youtube.com/watch?v=4n8pYI5LB2U",
-      "published": "2026-12-18T16:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Hoda Kotb Shares Inside Look at ‘Sing Your Heart Out’ Special",
-      "url": "https://www.youtube.com/shorts/WEtxvwW4UyE",
-      "published": "2026-12-18T16:00:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-18T22:22:03.193Z"
     }
   ]
 }
