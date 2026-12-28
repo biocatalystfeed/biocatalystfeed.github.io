@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-28T02:24:11.903Z",
+  "generated_at": "2026-12-28T04:23:57.702Z",
   "event_date": "2026-12-28",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -365,7 +365,22 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://doi.org/10.1073/pnas.1506264112"
+      "linked_url": "https://doi.org/10.1073/pnas.1506264112",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Universal_quantification_in_Begriffsschrift.PNG/500px-Universal_quantification_in_Begriffsschrift.PNG",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Universal_quantification_in_Begriffsschrift.PNG",
+        "credit": "No machine-readable author provided. Sciss~commonswiki assumed (based on copyright claims).",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Gottlob Frege 's notation for universal quantification in his Begriffsschrift .",
+        "width": 500,
+        "height": 109,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Quantification\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT06925594:2026-12-28",
@@ -395,7 +410,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg/960px-Histopathology_of_pseudoangiomatous_stromal_hyperplasia_%28PASH%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Histopathology_of_pseudoangiomatous_stromal_hyperplasia_(PASH).jpg",
+        "credit": "Mikael Häggström , M.D.",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "Histopathology of pseudoangiomatous stromal hyperplasia (PASH). H&E stain",
+        "width": 960,
+        "height": 719,
+        "hosting": "hotlink",
+        "type": "micrograph",
+        "relevance": 3,
+        "reason": "drug \"Stromal\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
@@ -447,9 +477,9 @@
         "credit": "Edgar181",
         "licence": "Public domain",
         "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "chemical structure of piceatannol",
+        "alt": "Chemical structure of Piceatannol",
         "width": 500,
-        "height": 273,
+        "height": 274,
         "hosting": "hotlink",
         "type": "diagram",
         "relevance": 3,
