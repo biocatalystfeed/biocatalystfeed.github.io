@@ -3,6 +3,17 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2137584691108872479",
+      "linkedUrl": "https://www.science.org/doi/10.1126/science.aej0882",
+      "postedAt": "2026-12-28",
+      "headline": "The vigilant ribosome: a molecular rheostat for cell fate decisions",
+      "blurb": "Ribosomes can sense cellular damage early and trigger stress responses that shape whether cells adapt, inflame, or die, before DNA-repair pathways take over.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/science.aej0882"
+    },
+    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2137417577869795564",
       "linkedUrl": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1",
