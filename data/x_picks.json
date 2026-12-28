@@ -3,6 +3,27 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2137417577869795564",
+      "linkedUrl": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1",
+      "postedAt": "2026-12-28",
+      "headline": "Artificial intelligence analysis of routine echocardiography to detect obstructive coronary artery disease",
+      "blurb": "A multisite evaluation found that an AI model reading routine resting echocardiogram videos detected obstructive coronary artery disease beyond standard risk factors and echo findings.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.64898/2026.12.24.26371435"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137303765656961382",
+      "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+      "postedAt": "2026-12-27",
+      "headline": "Longevity means brain health for those at genetic risk of Alzheimer's",
+      "blurb": "People facing inherited Alzheimer's risk often frame longevity as protecting brain health, and experts warn that prevention businesses may exploit that fear.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "JoinLifespan",
       "postUrl": "https://x.com/JoinLifespan/status/2136991360091664434",
       "linkedUrl": "https://doi.org/10.1073/pnas.1506264112",
@@ -14,23 +35,22 @@
       "doi": "10.1073/pnas.1506264112"
     },
     {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2136628869176168881",
-      "linkedUrl": "https://doi.org/10.1001/jamanetworkopen.2024.10021",
-      "postedAt": "2026-12-26",
-      "headline": "Olive oil consumption, diet quality and risk of dementia-related death",
-      "blurb": "A 2024 analysis of about 92,000 US nurses and health professionals associated higher olive oil intake with a lower risk of dying from dementia.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1001/jamanetworkopen.2024.10021"
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137485459798237634",
+      "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
+      "postedAt": "2026-12-28",
+      "headline": "How policy is holding back HIV prevention",
+      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers.",
+      "kind": "other",
+      "blurbSource": "page-description"
     },
     {
-      "handle": "FDA",
-      "postUrl": "https://x.com/FDA/status/2136557855306104913",
-      "linkedUrl": "https://www.fda.gov/about-fda/fdas-public-health-pillars-fy26-action",
-      "postedAt": "2026-12-25",
-      "headline": "FDA's public health pillars: FY26 in action",
-      "blurb": "An agency year-end summary groups fiscal 2026 work under food safety, treatment development, supply chains and access to treatment options.",
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137294706535010621",
+      "linkedUrl": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
+      "postedAt": "2026-12-27",
+      "headline": "Health insurance failed a truck driver when he needed it most",
+      "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage.",
       "kind": "other",
       "blurbSource": "page-description"
     }
