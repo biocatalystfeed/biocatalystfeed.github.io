@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-28T16:25:08.824Z",
+  "generated_at": "2026-12-28T18:23:39.961Z",
   "event_date": "2026-12-28",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -791,22 +791,6 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "x:https://x.com/statnews/status/2137294706535010621",
-      "headline": "Health insurance failed a truck driver when he needed it most",
-      "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage. https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
-      "source_url": "https://x.com/statnews/status/2137294706535010621",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-27",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/"
-    },
-    {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "blurb": "Lab tests found evidence of binding across five targets.",
@@ -865,6 +849,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2137294706535010621",
+      "headline": "Health insurance failed a truck driver when he needed it most",
+      "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage. https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
+      "source_url": "https://x.com/statnews/status/2137294706535010621",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-27",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
