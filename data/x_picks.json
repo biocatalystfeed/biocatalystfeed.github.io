@@ -64,6 +64,48 @@
       "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2137701892138664050",
+      "linkedUrl": "https://spj.science.org/doi/10.34133/research.1472",
+      "postedAt": "2026-12-29",
+      "headline": "Cell reprogramming: therapeutic advances and challenges",
+      "blurb": "A review compares direct, partial, and fusion-based reprogramming, noting lifespan gains in mouse aging models and early clinical testing of ER-100.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.34133/research.1472"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2137579642957811959",
+      "linkedUrl": "https://www.cell.com/neuron/abstract/S0896-6273(26)00929-3",
+      "postedAt": "2026-12-28",
+      "headline": "Brain-body interactions in Alzheimer's disease: pathogenesis, blood biomarkers, and therapy",
+      "blurb": "The Neuron review discusses systemic links beyond the brain, circulating markers, and treatment approaches for this neurodegenerative condition.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1016/j.neuron.2026.12.007"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2137578500840374559",
+      "linkedUrl": "https://www.cell.com/med/abstract/S2666-6340(26)00396-X",
+      "postedAt": "2026-12-28",
+      "headline": "Life's essential 8, cardiovascular disease, and mortality in metabolic dysfunction-associated steatotic liver disease",
+      "blurb": "A study of three cohorts examines how a composite heart-health score relates to cardiovascular disease and death among people with fatty liver disease.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1016/j.medj.2026.101393"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2137664284205392180",
+      "linkedUrl": "https://x.com/neuralink/status/2137664284205392180",
+      "postedAt": "2026-12-28",
+      "headline": "Neuralink said its first participant described using the implant",
+      "blurb": "The post did not link a paper, trial record or regulator notice, and recounts a participant's first experience with the implant.",
+      "kind": "other"
     }
   ]
 }
