@@ -35,17 +35,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2136991360091664434",
-      "linkedUrl": "https://doi.org/10.1073/pnas.1506264112",
-      "postedAt": "2026-12-27",
-      "headline": "Quantification of biological aging in young adults",
-      "blurb": "A 2015 study reports that aging can be measured in people still young enough for prevention of age-related disease, before chronic illness appears.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1073/pnas.1506264112"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2137485459798237634",
       "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
@@ -106,6 +95,17 @@
       "headline": "Neuralink said its first participant described using the implant",
       "blurb": "The post did not link a paper, trial record or regulator notice, and recounts a participant's first experience with the implant.",
       "kind": "other"
+    },
+    {
+      "handle": "JoinLifespan",
+      "postUrl": "https://x.com/JoinLifespan/status/2137716281935528356",
+      "linkedUrl": "https://www.nature.com/articles/s41586-026-10940-7",
+      "postedAt": "2026-12-29",
+      "headline": "Late-life semaglutide treatment slows ageing and extends lifespan in female mice",
+      "blurb": "In older female mice, three months of the GLP-1 drug improved physical function and ageing markers, and continued dosing lengthened lifespan in patterns similar to calorie restriction.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1038/s41586-026-10940-7"
     }
   ]
 }
