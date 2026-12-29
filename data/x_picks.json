@@ -3,17 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2137584691108872479",
-      "linkedUrl": "https://www.science.org/doi/10.1126/science.aej0882",
-      "postedAt": "2026-12-28",
-      "headline": "The vigilant ribosome: a molecular rheostat for cell fate decisions",
-      "blurb": "Ribosomes can sense cellular damage early and trigger stress responses that shape whether cells adapt, inflame, or die, before DNA-repair pathways take over.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1126/science.aej0882"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2137417577869795564",
       "linkedUrl": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1",
@@ -104,6 +93,27 @@
       "postedAt": "2026-12-29",
       "headline": "Dementia is a huge problem. The U.S. can tackle it",
       "blurb": "A columnist uses two roadside billboards to reflect on how dementia is discussed and whether the country can address it.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2137942339423535565",
+      "linkedUrl": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00507-8",
+      "postedAt": "2026-12-29",
+      "headline": "Circadian dysregulation of myeloid cells drives subretinal macrophage accumulation in age-related macular degeneration",
+      "blurb": "Peripheral monocytes from people with AMD showed circadian dysregulation, and loss of BMAL1 in myeloid cells drove age-dependent retinal inflammation in mice.",
+      "kind": "paper",
+      "blurbSource": "page-description",
+      "doi": "10.1016/j.immuni.2026.12.003"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2137972967074320883",
+      "linkedUrl": "https://neuralink.com/",
+      "postedAt": "2026-12-29",
+      "headline": "Neuralink: pioneering brain computer interfaces",
+      "blurb": "The company describes a generalized brain interface intended to restore autonomy for people with unmet medical needs.",
       "kind": "other",
       "blurbSource": "page-description"
     }
