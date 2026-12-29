@@ -1382,6 +1382,160 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "NDA221027": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA213564": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "BLA761433": {
+      "indication": "adults with locally advanced or metastatic NSCLC with EGFR exon 19 deletions or exon 21 L858R substitution",
+      "classPhrase": "a 1 indications and usage rybrevant faspro is a combination of amivantamab, a bispecific egf receptor-directed and met receptor-directed antibody, and hyaluronidase, an endoglycosidase indicated: in combination with lazertinib for the first-line treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 19 deletions or exon 21 l858r substitution mutations, as detected by an fda-approved test. ( 1.1 ) in combination with carboplatin and pemetrexed for the treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 19 deletions or exon 21 l858r substitution mutations, whose disease has progressed on or after treatment with an egfr tyrosine kinase inhibitor. ( 1.2 ) in combination with carboplatin and pemetrexed for the first-line treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 20 insertion mutations, as detected by an fda-approved test. ( 1.3 ) as a single agent for the treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 20 insertion mutations, as detected by an fda-approved test, whose disease has progressed on or after platinum-based chemotherapy. ( 1.4 ) as a single agent for the treatment of adult patients with recurrent or metastatic hnscc whose disease has progressed on or after platinum-based chemotherapy and an anti-pd-(l)1 antibody. limitations of use: rybrevant faspro is not indicated as a treatment for patients with opscc that is hpv-associated (i.e., by p16 ihc). ( 1.5 ) this indication is approved under accelerated approval based on overall response rate and duration of response. continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s). ( 1.5 ) 1.1 first-line treatment of nsclc with egfr exon 19 deletions or exon 21 l858r substitution mutations rybrevant faspro, in combination with lazertinib, is indicated for the first-line treatment of adult patients with locally advanced or metastatic non-small cell lung cancer (nsclc) with epidermal growth factor receptor (egfr) exon 19 deletions or exon 21 l858r substitution mutations, as detected by an fda-approved test [see dosage and administration (2.2) ] . 1.2 previously treated nsclc with egfr exon 19 deletions or exon 21 l858r substitution mutations rybrevant faspro, in combination with carboplatin and pemetrexed, is indicated for the treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 19 deletions or exon 21 l858r substitution mutations, whose disease has progressed on or after treatment with an egfr tyrosine kinase inhibitor [see dosage and administration (2.2) ]. 1.3 first-line treatment of nsclc with egfr exon 20 insertion mutations rybrevant faspro, in combination with carboplatin and pemetrexed, is indicated for the first-line treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 20 insertion mutations, as detected by an fda-approved test [see dosage and administration (2.2) ] . 1.4 previously treated nsclc with egfr exon 20 insertion mutations rybrevant faspro is indicated as a single agent for the treatment of adult patients with locally advanced or metastatic nsclc with egfr exon 20 insertion mutations, as detected by an fda-approved test [see dosage and administration (2.2) ] , whose disease has progressed on or after platinum-based chemotherapy. 1.5 previously treated hnscc rybrevant faspro is indicated as a single agent for the treatment of adult patients with recurrent or metastatic head and neck squamous cell carcinoma (hnscc) whose disease has progressed on or after platinum-based chemotherapy and an anti-pd-(l)1 antibody. limitations of use: rybrevant faspro is not indicated as a treatment for patients with oropharyngeal squamous cell carcinoma (opscc) that is human papillomavirus (hpv)-associated (i.e., by p16 ihc). this indication is approved under accelerated approval based on overall response rate and duration of response [see clinical studies (14.5) ] . continued approval for this indication may be contingent upon verification and description of clinical benefit in a confirmatory trial(s).",
+      "combo": "lazertinib",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "NDA022526": {
+      "indication": "women less than 65 years of age with acquired, generalized hypoactive sexual desire disorder (HSDD) as",
+      "classPhrase": "a p-glycoprotein inhibitor",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA217976": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "NDA221328": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA210987": {
+      "indication": "major depressive disorder (MDD) in adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA219311": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
+    },
+    "ANDA211066": {
+      "indication": "major depressive disorder (MDD) in adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA211085": {
+      "indication": "major depressive disorder (MDD) in adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA211101": {
+      "indication": "major depressive disorder (MDD) in adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA211105": {
+      "indication": "major depressive disorder (MDD) in adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA221190": {
+      "indication": "",
+      "classPhrase": "",
+      "combo": "",
+      "unpublished": true,
+      "source": "",
+      "sourceUrl": "",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name",
+        "fda-label-document",
+        "sponsor-press"
+      ]
     }
   }
 }
