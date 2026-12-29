@@ -70,6 +70,19 @@
       "headline": "Sinclair says age reversal is now being tested in people. Here's what the ER-100 trial involves.",
       "doi": "",
       "sourceUrl": "https://biocat.ai/articles/2026/sinclair-er-100/"
+    },
+    {
+      "itemId": "sec-edgar:0001829126-26-013858",
+      "canonicalUrl": "https://sec.gov/Archives/edgar/data/1979414/000182912626013858/neonctechnologies_ex99-1.htm",
+      "eventKey": "url:https://sec.gov/Archives/edgar/data/1979414/000182912626013858/neonctechnologies_ex99-1.htm",
+      "firstLeadAt": "2026-12-29T04:23:51.840Z",
+      "stintStartedAt": "2026-12-29T04:23:51.840Z",
+      "lastChosenAt": "2026-12-29T04:23:51.840Z",
+      "eventFirstLeadAt": "2026-12-29T04:23:51.840Z",
+      "publishedAt": "2026-12-28",
+      "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
+      "doi": "",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013858/neonctechnologies_ex99-1.htm"
     }
   ]
 }
