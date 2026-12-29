@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T07:36:36.748Z",
+  "generated_at": "2026-12-29T20:23:21.885Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -1245,6 +1245,256 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Conan O’Brien Reveals He Made Up Fake Beef With Willem Dafoe",
+      "url": "https://www.youtube.com/watch?v=1e7nPlGIPis",
+      "published": "2026-12-29T20:00:16.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Craig's Phone Going Off",
+      "url": "https://www.youtube.com/shorts/woB7h0Nd--c",
+      "published": "2026-12-29T20:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Dylan Dreyer on Raising Her 3 Boys With Help From Her Mother",
+      "url": "https://www.youtube.com/watch?v=T6hFFzcMM40",
+      "published": "2026-12-29T19:00:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Just in Time’ Star Nicholas Christopher on His Unconventional Casting",
+      "url": "https://www.youtube.com/shorts/M3KY-EicVww",
+      "published": "2026-12-29T19:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2602 - Brian Cory Dobbs",
+      "url": "https://www.youtube.com/watch?v=gkJM4dHATmQ",
+      "published": "2026-12-29T18:00:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Amy Poehler to Return for Second Season of Comedy Series ‘Dig’",
+      "url": "https://www.youtube.com/watch?v=yuM_jFlQ4-k",
+      "published": "2026-12-29T18:00:13.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "90-year-old Superfan Gets Wonderful Surprise From Country Music Star Riley Green",
+      "url": "https://www.youtube.com/shorts/8zveSCyYNyk",
+      "published": "2026-12-29T18:00:07.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Holy Chow! Pope Leo Welcomes New Puppy Named Max",
+      "url": "https://www.youtube.com/watch?v=gRmQzm--qks",
+      "published": "2026-12-29T16:30:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "You Can Be Part of Jay-Z’s Super Bowl Halftime Show! Here’s How",
+      "url": "https://www.youtube.com/watch?v=Q9lwzHWeBuU",
+      "published": "2026-12-29T16:30:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Astronauts Conduct 3rd Spacewalk in Effort to Fix Faulty ISS Pump",
+      "url": "https://www.youtube.com/watch?v=8S7-7vCQH7c",
+      "published": "2026-12-29T16:30:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Faces Pushback After Calling Taiwan a Part of China",
+      "url": "https://www.youtube.com/watch?v=g7V2IhHRxsg",
+      "published": "2026-12-29T15:30:02.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "“Rabbit Rabbit” Author Jennifer E. Smith on Writing Her Most Personal Novel Yet",
+      "url": "https://www.youtube.com/watch?v=qJyQGbnmbUE",
+      "published": "2026-12-29T15:28:46.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "A Look Back at AI in 2026 and a Look Ahead at What 2027 Holds",
+      "url": "https://www.youtube.com/watch?v=au3rsWw9Ge0",
+      "published": "2026-12-29T15:00:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Last-Minute Money Moves to Make By Dec. 31 to Start 2027 Strong",
+      "url": "https://www.youtube.com/watch?v=a38mjCvMrtM",
+      "published": "2026-12-29T15:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Dylan Dreyer Throwback",
+      "url": "https://www.youtube.com/shorts/R-4Wvya4Z1M",
+      "published": "2026-12-29T14:37:43.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Inside the Political Fallout of the United States’ Strike on Cuba",
+      "url": "https://www.youtube.com/watch?v=r73SYrW27Lk",
+      "published": "2026-12-29T14:30:31.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T20:23:21.885Z"
     },
     {
       "show": "Today",
@@ -3171,258 +3421,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Philip Anthony Mitchell Talks Faith, Fatherhood and His Critics",
-      "url": "https://www.youtube.com/watch?v=KcV4FMGE7n8",
-      "published": "2026-12-21T17:00:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How to Manage Debt From the Holiday Shopping Season",
-      "url": "https://www.youtube.com/watch?v=twkb-0u32W0",
-      "published": "2026-12-21T17:00:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "60 Minutes",
-      "tier": "A",
-      "title": "Extended Interview: Olivia Rodrigo",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/serve.castfire.com/audio/9246954/9246954_2026-12-21-165454.192.mp3?rssID=5945",
-      "published": "2026-12-21T17:00:00.000Z",
-      "score": 0,
-      "topic_tier": 4,
-      "topic_weight": 0.7,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "A’Ja Wilson and Bam Adebayo Expecting First Child",
-      "url": "https://www.youtube.com/watch?v=8YqHw1oKvik",
-      "published": "2026-12-21T16:30:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See William and Kate’s Unconventional Christmas Card",
-      "url": "https://www.youtube.com/watch?v=GBTq6XZYMOw",
-      "published": "2026-12-21T16:30:21.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Magician Gabriella Lester Leaves TODAY’s Craig Melvin Stunned",
-      "url": "https://www.youtube.com/watch?v=OVkI69mtKOY",
-      "published": "2026-12-21T16:06:26.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Reports of Injuries Linked to Squishy Toys: What to Know",
-      "url": "https://www.youtube.com/watch?v=RlvWN8zkhKw",
-      "published": "2026-12-21T15:30:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Frankie Valli, Lead Singer of The Four Seasons, Dies at 92",
-      "url": "https://www.youtube.com/watch?v=DQZcGez91gk",
-      "published": "2026-12-21T14:00:35.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "JD Vance Hits Back at Hecklers During Conservative Conference",
-      "url": "https://www.youtube.com/watch?v=V2EZ2Q6529w",
-      "published": "2026-12-21T13:45:05.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "OpenAI Pauses One of its Models After it Goes Rogue",
-      "url": "https://www.youtube.com/watch?v=H3yv5I9_ZlQ",
-      "published": "2026-12-21T13:33:21.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Severe Storms Threaten Holiday Travel at Airports Across the US",
-      "url": "https://www.youtube.com/watch?v=3MDr1MingTA",
-      "published": "2026-12-21T13:33:18.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Philip Anthony Mitchell on Faith, Fatherhood & His Critics",
-      "url": "https://www.youtube.com/watch?v=VQiCeG0gfR8",
-      "published": "2026-12-21T11:00:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How Allen Levi’s ‘’Theo of Golden’ Became a 5 Million-Copy Bestseller",
-      "url": "https://www.youtube.com/watch?v=beuD88ksS0o",
-      "published": "2026-12-21T11:00:11.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Best of 2026: Gwyneth Paltrow Calls Arugula A Dairy Substitute",
-      "url": "https://www.youtube.com/shorts/63DTGN-er7k",
-      "published": "2026-12-21T11:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "Passive Income Experts: Nobody Sees This 2027 Opportunity Yet! | Daniel Priestley & Chris Koerner",
-      "url": "https://www.youtube.com/watch?v=xxu6uc6Xxdc",
-      "published": "2026-12-21T08:00:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "memory",
-        "business",
-        "market"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-21T16:01:57.490Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "What Will Trump’s Final 2 Years Look Like as He Faces Limits?",
-      "url": "https://www.youtube.com/watch?v=WBadAhpX2Ao",
-      "published": "2026-12-20T14:57:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
     }
   ]
 }
