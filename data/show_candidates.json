@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T22:54:30.483Z",
+  "generated_at": "2026-12-29T07:36:36.748Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
     },
     {
       "name": "Modern Wisdom",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "error",
-      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -1007,6 +1007,26 @@
       "first_seen": "2026-12-16T21:21:15.438Z"
     },
     {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://latent.space/p/goodfire-2",
+      "published": "2026-12-26T23:44:20.000Z",
+      "score": 0.506,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0.354,
+      "matched": [
+        "neuron",
+        "cognitive",
+        "memory",
+        "business",
+        "valuation"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-29T07:36:36.748Z"
+    },
+    {
       "show": "Bryan Johnson",
       "tier": "B",
       "title": "final food 4 hours before sleep",
@@ -1053,6 +1073,23 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-11T15:40:31.094Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile",
+      "published": "2026-12-24T19:22:22.000Z",
+      "score": 0.32,
+      "topic_tier": 4,
+      "topic_weight": 0.7,
+      "weighted_score": 0.224,
+      "matched": [
+        "brain",
+        "cognition"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-29T07:36:36.748Z"
     },
     {
       "show": "Diary of a CEO",
@@ -3379,34 +3416,6 @@
       "title": "What Will Trump’s Final 2 Years Look Like as He Faces Limits?",
       "url": "https://www.youtube.com/watch?v=WBadAhpX2Ao",
       "published": "2026-12-20T14:57:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "NBC New York Anchor Celebrates 70th Birthday in Sunday Mug Shot",
-      "url": "https://www.youtube.com/watch?v=EoTntvqyVcc",
-      "published": "2026-12-20T14:46:44.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-20T21:52:25.289Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Robert Singleton, Educator and Civil Rights Pioneer, Dies at 90",
-      "url": "https://www.youtube.com/watch?v=aLp1_8m5_YM",
-      "published": "2026-12-20T14:40:51.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
