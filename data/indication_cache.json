@@ -1536,6 +1536,37 @@
         "fda-label-document",
         "sponsor-press"
       ]
+    },
+    "ANDA219811": {
+      "indication": "adults with H",
+      "classPhrase": "a 1 indications and usage esomeprazole magnesium delayed-release capsules are a proton pump inhibitor (ppi). esomeprazole magnesium delayed-release capsules are indicated for the: short-term treatment in the healing of erosive esophagitis (ee) in adults and pediatric patients 12 years to 17 years of age. ( 1.1 ) maintenance of healing of ee in adults. ( 1.2 ) short-term treatment of heartburn and other symptoms associated gerd in adults and pediatric patients 12 years to 17 years of age. ( 1.3 ) risk reduction of nonsteroidal anti-inflammatory drugs (nsaid)-associated gastric ulcer in adults at risk for developing gastric ulcers due to age (60 years and older) and/or documented history of gastric ulcers. ( 1.4 ) helicobacter pylori eradication in adult patients to reduce the risk of duodenal ulcer recurrence in combination with amoxicillin and clarithromycin. ( 1.5 ) long-term treatment of pathological hypersecretory conditions, including zollinger-ellison syndrome in adults. ( 1.6 ) 1.1 healing of erosive esophagitis (ee) adults esomeprazole magnesium delayed-release capsules are indicated for the short-term treatment (4 to 8 weeks) in the healing and symptomatic resolution of diagnostically confirmed ee in adults. for those patients who have not healed after 4 to 8 weeks of treatment, an additional 4- to 8- week course of esomeprazole magnesium delayed-release capsules may be considered. pediatric patients 12 years to 17 years of age esomeprazole magnesium delayed-release capsules are indicated for the short-term treatment (4 to 8 weeks) for the healing of ee in pediatric patients 12 years to 17 years of age. 1.2 maintenance of healing of ee esomeprazole magnesium delayed-release capsules are indicated for the maintenance of healing of ee in adults. controlled studies do not extend beyond 6 months. 1.3 treatment of symptomatic gerd adults esomeprazole magnesium delayed-release capsules are indicated for short-term treatment (4 to 8 weeks) of heartburn and other symptoms associated with gerd in adults. pediatric patients 12 years to 17 years of age esomeprazole magnesium delayed-release capsules are indicated for short-term treatment (4 weeks) of heartburn and other symptoms associated with gerd in pediatric patients 12 years to 17 years of age. 1.4 risk reduction of nonsteroidal anti-inflammatory drugs (nsaid)-associated gastric ulcer esomeprazole magnesium delayed-release capsules are indicated for the reduction in the occurrence of gastric ulcers associated with continuous nsaid therapy in adult patients at risk for developing gastric ulcers. patients are considered to be at risk due to their age (60 years and older) and/or documented history of gastric ulcers. controlled studies do not extend beyond 6 months. 1.5 helicobacter pylori eradication to reduce the risk of duodenal ulcer recurrence eradication of h. pylori has been shown to reduce the risk of duodenal ulcer recurrence. triple therapy esomeprazole magnesium delayed-release capsules in combination with amoxicillin and clarithromycin is indicated for the treatment of adult patients with h. pylori infection and duodenal ulcer disease (active or history of within the past 5 years) to eradicate h. pylori . in patients who fail therapy, susceptibility testing should be done. if resistance to clarithromycin is demonstrated or susceptibility testing is not possible, alternative antimicrobial therapy should be instituted [see clinical pharmacology (12.4) and the prescribing information for clarithromycin ]. 1.6 pathological hypersecretory conditions including zollinger-ellison syndrome esomeprazole magnesium delayed-release capsules are indicated for the long-term treatment of pathological hypersecretory conditions, including zollinger-ellison syndrome, in adults.",
+      "combo": "amoxicillin",
+      "sourceUrl": "",
+      "source": "openfda-label-name",
+      "tried": [
+        "openfda-label-application",
+        "openfda-label-name"
+      ]
+    },
+    "BLA761112": {
+      "indication": "acquired thrombotic thrombocytopenic purpura (aTTP): In adults in combination with immunosuppressive therapy,",
+      "classPhrase": "",
+      "combo": "immunosuppressive",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA219733": {
+      "indication": "patients with myelodysplastic syndrome (MDS)",
+      "classPhrase": "",
+      "combo": "standard",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
     }
   }
 }
