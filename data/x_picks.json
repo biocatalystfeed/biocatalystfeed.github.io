@@ -45,16 +45,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137294706535010621",
-      "linkedUrl": "https://www.statnews.com/2026/12/23/medical-debt-despite-health-insurance-part-9-out-of-pocket-series/",
-      "postedAt": "2026-12-27",
-      "headline": "Health insurance failed a truck driver when he needed it most",
-      "blurb": "A Minnesota couple lost savings, an inheritance and retirement plans to medical debt even though the job provided health coverage.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2137701892138664050",
       "linkedUrl": "https://spj.science.org/doi/10.34133/research.1472",
@@ -106,6 +96,16 @@
       "kind": "paper",
       "blurbSource": "crossref",
       "doi": "10.1038/s41586-026-10940-7"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137787952650445040",
+      "linkedUrl": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/",
+      "postedAt": "2026-12-29",
+      "headline": "Dementia is a huge problem. The U.S. can tackle it",
+      "blurb": "A columnist uses two roadside billboards to reflect on how dementia is discussed and whether the country can address it.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
