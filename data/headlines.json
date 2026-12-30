@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-30T10:23:42.685Z",
+  "generated_at": "2026-12-30T12:23:31.672Z",
   "event_date": "2026-12-30",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -59,7 +59,7 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 235,
+      "fetched": 239,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
     },
     {
@@ -426,7 +426,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hillfort_gate-mechanisms%2C_figure_28.jpg/960px-Hillfort_gate-mechanisms%2C_figure_28.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hillfort_gate-mechanisms%2C_figure_28.jpg",
+        "credit": "Rachel Pope, Richard Mason, Derek Hamilton, Eddie Rule, and John Swogger",
+        "licence": "CC BY 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
+        "alt": "Original caption read: \"Schematic diagram illustrating the direction of working of the disc (EDY-010; not to scale).\"",
+        "width": 960,
+        "height": 563,
+        "hosting": "hotlink",
+        "type": "diagram",
+        "relevance": 3,
+        "reason": "drug \"Mechanisms\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT06194734:2026-12-30",
@@ -674,21 +689,6 @@
       "linked_url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.45890v1",
-      "headline": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
-      "blurb": "Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.45890v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-29",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "sec-edgar:0001829126-26-013858",
       "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
       "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
@@ -704,21 +704,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46024v1",
-      "headline": "Physically Aware Post-Training for Diffusion-Based Protein Dynamics",
-      "blurb": "Molecular dynamics (MD) has been proven to be an effective tool for simulating protein ensembles, kinetics, and state transitions. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.46024v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-29",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
       "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
       "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
@@ -732,21 +717,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46350v1",
-      "headline": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
-      "blurb": "AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.46350v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-29",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2137578500840374559",
@@ -780,19 +750,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "purple-book:125825:new:2026-10-30",
-      "headline": "Voceryq gets a Purple Book license",
-      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-10-30",
-      "significance": 82,
-      "significance_rationale": "purple-351a 88; 61d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.45890v1",
+      "headline": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+      "blurb": "Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.45890v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-29",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "purple-book"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -808,6 +778,51 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46024v1",
+      "headline": "Physically Aware Post-Training for Diffusion-Based Protein Dynamics",
+      "blurb": "Molecular dynamics (MD) has been proven to be an effective tool for simulating protein ensembles, kinetics, and state transitions. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.46024v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-29",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "purple-book:125825:new:2026-10-30",
+      "headline": "Voceryq gets a Purple Book license",
+      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-10-30",
+      "significance": 82,
+      "significance_rationale": "purple-351a 88; 61d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46350v1",
+      "headline": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+      "blurb": "AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.46350v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-29",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "nih-reporter:11464932",
