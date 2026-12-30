@@ -15,16 +15,6 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137303765656961382",
-      "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
-      "postedAt": "2026-12-27",
-      "headline": "Longevity means brain health for those at genetic risk of Alzheimer's",
-      "blurb": "People facing inherited Alzheimer's risk often frame longevity as protecting brain health, and experts warn that prevention businesses may exploit that fear.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2137485459798237634",
       "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
       "postedAt": "2026-12-28",
@@ -116,6 +106,27 @@
       "blurb": "The company describes a generalized brain interface intended to restore autonomy for people with unmet medical needs.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137945401214763260",
+      "linkedUrl": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+      "postedAt": "2026-12-29",
+      "headline": "Experimental vaccine targets leading risk factor for gastric cancer",
+      "blurb": "A mouse study looked at whether immunizing against H. pylori could stop the infection from leading to stomach tumors.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2137781937871983060",
+      "linkedUrl": "https://doi.org/10.1093/eurheartj/ehag1029",
+      "postedAt": "2026-12-29",
+      "headline": "Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence",
+      "blurb": "Three US cohorts covering about 225,000 adults were followed for associations between repeated activity-guideline adherence and later cardiovascular events.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1093/eurheartj/ehag1029"
     }
   ]
 }
