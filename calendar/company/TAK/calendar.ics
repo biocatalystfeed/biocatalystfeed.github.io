@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:1b7e1d97f0940c50819c@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:TAK P3 readout (est.): A Study to Evaluate the Safety and Tolerabil
@@ -33,7 +33,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4b33593894ecbcdad1@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:TAK P2 readout (est.): A Study of Zasocitinib in Adults With Hidrad
@@ -50,7 +50,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:9daab703f82916dfc778@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:TAK P3 readout (est.): A Study of Teduglutide in Chinese Adults Wit
@@ -67,7 +67,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:e4ba6eb5f7e8d50cfe63@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:TAK P2 readout (est.): A Study on the Safety of TAK-279 and Whether
@@ -86,7 +86,7 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:94c7268c1e00fd42d070@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:TAK P3 readout (est.): A Study of TAK-755 in Participants With Cong
@@ -102,8 +102,41 @@ URL:https://clinicaltrials.gov/study/NCT04683003
 CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
+UID:f7d073567093314fe918@biocat.ai
+DTSTAMP:20261230T175957Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:TAK P2 readout (est.): A Study of Zasocitinib in Adults With Nonseg
+ mental Vitiligo
+DESCRIPTION:A Study of Zasocitinib in Adults With Nonsegmental Vitiligo\nNC
+ T07108283 | PHASE2 | ACTIVE_NOT_RECRUITING | sponsor: Takeda\nPrimary comp
+ letion date (ESTIMATED)\; top-line results usually follow later.\nTicker T
+ AK (confidence 0.9)\nSource: https://clinicaltrials.gov/study/NCT07108283\
+ nScheduling/reference data from public records\; dates can move. Not inves
+ tment\, legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://clinicaltrials.gov/study/NCT07108283
+CATEGORIES:readout,ESTIMATED
+END:VEVENT
+BEGIN:VEVENT
+UID:fc366a0c26b1d2cd7ac0@biocat.ai
+DTSTAMP:20261230T175957Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:TAK APPROVAL: ENTYVIO
+DESCRIPTION:Approved 2026-12-18: ENTYVIO (BLA125476 SUPPL67)\nConfidence: c
+ onfirmed\nTicker TAK (confidence 0.6)\nSource: https://www.accessdata.fda.
+ gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=125476\nSched
+ uling/reference data from public records\; dates can move. Not investment\
+ , legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=125476
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:d231270d89944eaf7f57@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20260828
 DTEND;VALUE=DATE:20260829
 SUMMARY:TAK APPROVAL: MIMRYLO
@@ -119,7 +152,7 @@ CATEGORIES:approval,confirmed
 END:VEVENT
 BEGIN:VEVENT
 UID:1a55b1c8a3bad1fb3e36@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20260805
 DTEND;VALUE=DATE:20260806
 SUMMARY:TAK APPROVAL: ORZEYFUL

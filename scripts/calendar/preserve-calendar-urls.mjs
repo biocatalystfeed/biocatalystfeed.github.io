@@ -21,6 +21,7 @@ import {
   collectPublishedRecords,
   entityNameFromHtml,
   findSuccessor,
+  successorFromPublishedHtml,
   isArchiveHtml,
   isEntityCalendarUrl,
   parseCalendarUrl,
@@ -202,6 +203,7 @@ export function preserveCalendarUrls({
     const name = sourceHtml ? entityNameFromHtml(sourceHtml, url) : parsed.slug || parsed.kind;
     const successor = sourceHtml
       ? findSuccessor({ oldUrl: url, oldHtml: sourceHtml, currentPages: pages, addedUrls })
+        || successorFromPublishedHtml(sourceHtml, pages)
       : null;
     const kept = sourceHtml ? recordsForArchive({ oldHtml: sourceHtml, name, slug: parsed.slug, kind: parsed.kind, records }) : { trials: [], fda: [] };
     const stats = impressions ? impressions.get(url) || { impressions: 0, clicks: 0 } : null;

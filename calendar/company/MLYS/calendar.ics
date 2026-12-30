@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cf78e8dd472f8adc6439@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:MLYS PDUFA (company-disclosed): lorundrostat
@@ -25,8 +25,24 @@ URL:https://www.sec.gov/Archives/edgar/data/1933414/000193341426000142/mlys
 CATEGORIES:pdufa,company-disclosed
 END:VEVENT
 BEGIN:VEVENT
+UID:56b30ae8f7c46697d982@biocat.ai
+DTSTAMP:20261230T175957Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:MLYS APPROVAL: LOHYPTO
+DESCRIPTION:Approved 2026-12-18: LOHYPTO (NDA221027 ORIG1)\nConfidence: con
+ firmed\nTicker MLYS (confidence 0.9)\nSource: https://www.accessdata.fda.g
+ ov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=221027\nSchedu
+ ling/reference data from public records\; dates can move. Not investment\,
+  legal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overvie
+ w.process&ApplNo=221027
+CATEGORIES:approval,confirmed
+END:VEVENT
+BEGIN:VEVENT
 UID:cd01c905d0543e6490b9@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20260401
 DTEND;VALUE=DATE:20260402
 SUMMARY:MLYS PDUFA (company-disclosed): PDUFA second quarter of 2026 - Mine

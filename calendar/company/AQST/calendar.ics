@@ -10,24 +10,24 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:3dbf6886137afdd01452@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:AQST PDUFA (company-disclosed): PDUFA March 16\, 2027 - Aquestive T
  herapeutics\, Inc.
 DESCRIPTION:PDUFA March 16\, 2027 - Aquestive Therapeutics\, Inc.\nConfiden
  ce: company-disclosed\nTicker AQST (confidence 1.0)\nSource: https://www.s
- ec.gov/Archives/edgar/data/1398733/000139873326000079/jefferiesglobalhealt
- hcar.htm\nScheduling/reference data from public records\; dates can move. 
+ ec.gov/Archives/edgar/data/1398733/000139873326000082/corporatepowerpointp
+ rese.htm\nScheduling/reference data from public records\; dates can move. 
  Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
-URL:https://www.sec.gov/Archives/edgar/data/1398733/000139873326000079/jeff
- eriesglobalhealthcar.htm
+URL:https://www.sec.gov/Archives/edgar/data/1398733/000139873326000082/corp
+ oratepowerpointprese.htm
 CATEGORIES:pdufa,company-disclosed
 END:VEVENT
 BEGIN:VEVENT
 UID:9f4314ec45a81baa3f89@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20260130
 DTEND;VALUE=DATE:20260131
 SUMMARY:AQST CRL: dibutepinephrine sublingual film

@@ -474,9 +474,8 @@ test("the committed calendar extract yields only in-window mechanism-page decisi
   }
   const ozempic = items.find((item) => item.headline.includes("OZEMPIC"));
   assert.ok(ozempic, items.map((item) => item.headline).join("\n"));
-  // Drugs@FDA now lists NDA213051 products as OZEMPIC. RYBELSUS is NDA213182.
-  assert.match(ozempic.headline, /FDA approved OZEMPIC \(NOVO\) on Dec 2/);
-  assert.doesNotMatch(ozempic.headline, /RYBELSUS/);
+  // The 2026-12-30 Drugs@FDA record for NDA213051 lists both OZEMPIC and RYBELSUS.
+  assert.match(ozempic.headline, /FDA approved OZEMPIC and RYBELSUS \(NOVO\) on Dec 2/);
   assert.match(ozempic.source_url, /ApplNo=213051/);
   assert.match(ozempic.blurb, /glp-1-receptor-agonist/);
   assert.equal(items.some((item) => /imsidolimab|date passed|zanidatamab/i.test(item.headline)), false);
