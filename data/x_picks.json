@@ -3,16 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137485459798237634",
-      "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
-      "postedAt": "2026-12-28",
-      "headline": "How policy is holding back HIV prevention",
-      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2137701892138664050",
       "linkedUrl": "https://spj.science.org/doi/10.34133/research.1472",
@@ -116,6 +106,16 @@
       "kind": "paper",
       "blurbSource": "crossref",
       "doi": "10.1093/eurheartj/ehag1029"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137728058207461395",
+      "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
+      "postedAt": "2026-12-29",
+      "headline": "How policy is holding back HIV prevention",
+      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
