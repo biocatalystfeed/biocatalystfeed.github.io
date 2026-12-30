@@ -14,28 +14,6 @@
       "doi": "10.34133/research.1472"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2137579642957811959",
-      "linkedUrl": "https://www.cell.com/neuron/abstract/S0896-6273(26)00929-3",
-      "postedAt": "2026-12-28",
-      "headline": "Brain-body interactions in Alzheimer's disease: pathogenesis, blood biomarkers, and therapy",
-      "blurb": "The Neuron review discusses systemic links beyond the brain, circulating markers, and treatment approaches for this neurodegenerative condition.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.neuron.2026.12.007"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2137578500840374559",
-      "linkedUrl": "https://www.cell.com/med/abstract/S2666-6340(26)00396-X",
-      "postedAt": "2026-12-28",
-      "headline": "Life's essential 8, cardiovascular disease, and mortality in metabolic dysfunction-associated steatotic liver disease",
-      "blurb": "A study of three cohorts examines how a composite heart-health score relates to cardiovascular disease and death among people with fatty liver disease.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1016/j.medj.2026.101393"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2137664284205392180",
       "linkedUrl": "https://x.com/neuralink/status/2137664284205392180",
@@ -116,6 +94,25 @@
       "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "fwhealthtech",
+      "postUrl": "https://x.com/fwhealthtech/status/2137944039441981734",
+      "linkedUrl": "https://firstwordhealthtech.com/story/8612358",
+      "postedAt": "2026-12-29",
+      "headline": "BIOTRONIK Neuro gets FDA nod for activity-tracking spinal stimulator",
+      "blurb": "The upgraded spinal cord stimulator adds an accelerometer that records daily activity and sends it to a remote monitoring platform, with a limited US rollout expected in early 2027.",
+      "kind": "approval",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2138337136042545500",
+      "linkedUrl": "https://x.com/neuralink/status/2138337136042545500",
+      "postedAt": "2026-12-30",
+      "headline": "Neuralink said a participant paralyzed from the neck down is making art again",
+      "blurb": "The post did not link a paper, trial record or regulator notice, and describes a participant controlling a cursor with her mind to make art.",
+      "kind": "other"
     }
   ]
 }
