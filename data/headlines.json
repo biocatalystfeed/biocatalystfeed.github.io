@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-30T08:23:38.315Z",
+  "generated_at": "2026-12-30T10:23:42.685Z",
   "event_date": "2026-12-30",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -426,22 +426,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Periodontitis_Cr%C3%B3nica_Severa.JPG/500px-Periodontitis_Cr%C3%B3nica_Severa.JPG",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Periodontitis_Cr%C3%B3nica_Severa.JPG",
-        "credit": "Zeron AGUSTIN ZERON",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Periodontitis crónica severa en un paciente masculino de 60 años de edad.",
-        "width": 500,
-        "height": 375,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Periodontitis\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT06194734:2026-12-30",
@@ -627,19 +612,19 @@
       "linked_url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.45890v1",
-      "headline": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
-      "blurb": "Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.45890v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-29",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 20d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2137942339423535565",
@@ -658,19 +643,19 @@
       "linked_url": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00507-8"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46024v1",
-      "headline": "Physically Aware Post-Training for Diffusion-Based Protein Dynamics",
-      "blurb": "Molecular dynamics (MD) has been proven to be an effective tool for simulating protein ensembles, kinetics, and state transitions. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.46024v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-29",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 20d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/statnews/status/2137945401214763260",
@@ -689,10 +674,10 @@
       "linked_url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46350v1",
-      "headline": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
-      "blurb": "AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.46350v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.45890v1",
+      "headline": "SQUID: Structure- and Quantum-field-informed Inverse Molecular Designer",
+      "blurb": "Molecular recognition is governed by electrostatics, yet deep generative models of 3D molecular structure rarely exploit them. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.45890v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-29",
@@ -702,21 +687,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "bcf-ai-discovery"
-    },
-    {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 20d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "sec-edgar:0001829126-26-013858",
@@ -734,19 +704,49 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46024v1",
+      "headline": "Physically Aware Post-Training for Diffusion-Based Protein Dynamics",
+      "blurb": "Molecular dynamics (MD) has been proven to be an effective tool for simulating protein ensembles, kinetics, and state transitions. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.46024v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-29",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 20d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 20d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.46350v1",
+      "headline": "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
+      "blurb": "AI-driven peptide design has emerged as a prominent frontier for immunotherapy, especially cancer vaccines and T-cell therapies. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.46350v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-29",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2137578500840374559",
@@ -763,21 +763,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00396-X"
-    },
-    {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 20d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
