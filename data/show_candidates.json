@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:06:02.927Z",
+  "generated_at": "2026-12-30T19:51:15.606Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "error",
-      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -1176,6 +1176,22 @@
     {
       "show": "Latent Space",
       "tier": "B",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram",
+      "published": "2026-12-29T21:57:06.000Z",
+      "score": 0.136,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.136,
+      "matched": [
+        "memory"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Latent Space",
+      "tier": "B",
       "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
       "url": "https://latent.space/p/lovable",
       "published": "2026-12-10T21:51:50.000Z",
@@ -1245,6 +1261,259 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What to Buy Before the New Year: Cars, TVs, More",
+      "url": "https://www.youtube.com/watch?v=fxBy9RqOfdM",
+      "published": "2026-12-30T19:00:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Jack Black Professes His Passion for McDonald’s Filet-O-Fish",
+      "url": "https://www.youtube.com/watch?v=vQFDZSEzeQU",
+      "published": "2026-12-30T19:00:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "\"Off Campus\" on TODAY",
+      "url": "https://www.youtube.com/shorts/h-V7qgcbYl8",
+      "published": "2026-12-30T19:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "JRE MMA Show #192 with John Danaher & Gordon Ryan",
+      "url": "https://www.youtube.com/watch?v=aQM9Z-h_VzM",
+      "published": "2026-12-30T18:00:23.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pop-Tarts Mascots ‘Snackrificed’ at Oklahoma-Clemson Game",
+      "url": "https://www.youtube.com/watch?v=GhlSvYaLszw",
+      "published": "2026-12-30T18:00:15.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "NYT’s Joel Fagliano Break Down Hardest Puzzles of 2026",
+      "url": "https://www.youtube.com/watch?v=AusgDa4VSSQ",
+      "published": "2026-12-30T17:30:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What is Twixmaxxing? Inside the Holiday Productivity Trend",
+      "url": "https://www.youtube.com/watch?v=A4MH2xDO8Ko",
+      "published": "2026-12-30T17:00:14.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The New York Times’ Crossword Maker Shows How He Makes Puzzles",
+      "url": "https://www.youtube.com/shorts/UB8oWXYU2L4",
+      "published": "2026-12-30T17:00:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Raising the Cannons’ Tops Netflix Charts Around the World",
+      "url": "https://www.youtube.com/watch?v=2Nl2vBjCliU",
+      "published": "2026-12-30T17:00:00.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Get an Inside Look at the New London Museum",
+      "url": "https://www.youtube.com/watch?v=UizPO4ruguI",
+      "published": "2026-12-30T16:30:34.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "A Hippopotamus for Christmas! Virginia Zoo Welcomes Baby Hippo",
+      "url": "https://www.youtube.com/watch?v=28Zcua1IpeM",
+      "published": "2026-12-30T16:30:09.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Wellness Trends for 2027: Weighted Apparel, Beauty Sleep, More",
+      "url": "https://www.youtube.com/watch?v=JmxxE_y6BB0",
+      "published": "2026-12-30T16:03:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "sleep",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Elizabeth Holmes’ Bid to Overturn Fraud Conviction Moves Forward",
+      "url": "https://www.youtube.com/watch?v=34RcVbWXDcA",
+      "published": "2026-12-30T15:15:20.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Democrats Vow to Vote on New War Powers Resolution Next Week",
+      "url": "https://www.youtube.com/watch?v=knSUYzRlsMo",
+      "published": "2026-12-30T14:30:10.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Mike Waltz Declines to Say Cuba Posed Imminent Threat to US",
+      "url": "https://www.youtube.com/watch?v=Q1gEgvr-zWg",
+      "published": "2026-12-30T14:00:28.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Winter Weather Impacts Busy New Year’s Eve Travel Nationwide",
+      "url": "https://www.youtube.com/watch?v=e_YQTpfR8RA",
+      "published": "2026-12-30T14:00:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-30T19:51:15.606Z"
     },
     {
       "show": "Today",
@@ -3151,276 +3420,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Hilton CEO Chris Nassetta on Airbnb's Effect on the Hotel Industry",
-      "url": "https://www.youtube.com/shorts/SDm4FCOJNNY",
-      "published": "2026-12-22T16:00:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Weighs Turning Red Cross HQ Into His Presidential Library",
-      "url": "https://www.youtube.com/shorts/mWhUDhkhkxQ",
-      "published": "2026-12-22T15:25:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "A Not-So-Merry Price Tag: Inflation Drives Up Cost of Christmas",
-      "url": "https://www.youtube.com/watch?v=Eck0ngSzoME",
-      "published": "2026-12-22T14:00:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T14:30:42.511Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Weighs Turning Red Cross HQ Into His Presidential Library",
-      "url": "https://www.youtube.com/watch?v=_e8-dKnB6FE",
-      "published": "2026-12-22T13:41:48.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T14:30:42.511Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Administration Offers to Pay Married Stay-at-Home Parents",
-      "url": "https://www.youtube.com/watch?v=ItuewAn2qUs",
-      "published": "2026-12-22T13:41:43.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T14:30:42.511Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Powerful Storm System Threatens Final Holiday Travel Push",
-      "url": "https://www.youtube.com/watch?v=CzqGSGQyk40",
-      "published": "2026-12-22T13:40:34.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T14:30:42.511Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Set to Meet Israel’s New Prime Minister Gadi Eisenkot",
-      "url": "https://www.youtube.com/watch?v=XjGeQeef1fw",
-      "published": "2026-12-22T13:40:34.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T14:30:42.511Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Tips to Help You Stick to Your New Year’s Resolutions",
-      "url": "https://www.youtube.com/watch?v=SesD8VwzSfA",
-      "published": "2026-12-22T00:00:27.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘Now You See Me Live’ Host Works His Magic Live on TODAY",
-      "url": "https://www.youtube.com/watch?v=jCMAube50UQ",
-      "published": "2026-12-21T20:00:24.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "how to fix mold",
-      "url": "https://www.youtube.com/shorts/o-AxbbcMQk8",
-      "published": "2026-12-21T19:48:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Why Matt Damon Believes He’s a Better Actor Than Ben Affleck",
-      "url": "https://www.youtube.com/watch?v=rICjINVscQY",
-      "published": "2026-12-21T19:00:32.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Diary of a CEO",
-      "tier": "A",
-      "title": "HOW TO MAKE $10,000 A MONTH",
-      "url": "https://www.youtube.com/shorts/YZmnnUPWKp4",
-      "published": "2026-12-21T18:00:31.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Sandra Bullock: ‘While You Were Sleeping’ is a Christmas Movie",
-      "url": "https://www.youtube.com/watch?v=DWF2fqYV7mc",
-      "published": "2026-12-21T18:00:20.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "A December Debate: is 'While You Were Sleeping' a Christmas Movie?",
-      "url": "https://www.youtube.com/shorts/7TshnLLUv5U",
-      "published": "2026-12-21T18:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How Tennessee’s Blackberry Farm Resort Thrives After 50 Years",
-      "url": "https://www.youtube.com/watch?v=PruXTauKBXA",
-      "published": "2026-12-21T17:30:38.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Winter Solstice Explained Through Hot Chocolate",
-      "url": "https://www.youtube.com/shorts/i9aLOv9lQSo",
-      "published": "2026-12-21T17:30:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Magician Gabriella Lester Leaves TODAY’s Craig Melvin Stunned",
-      "url": "https://www.youtube.com/shorts/YcZoPUCFi9k",
-      "published": "2026-12-21T17:10:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T00:57:55.579Z"
     }
   ]
 }
