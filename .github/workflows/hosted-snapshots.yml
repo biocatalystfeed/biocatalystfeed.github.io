@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install biocatalystfeed
-        run: pip install "biocatalystfeed==0.4.9"
+        run: pip install "biocatalystfeed==0.4.14"
       - name: Build snapshots
         run: python scripts/hosted/snapshot.py
       - name: Commit data/hosted
