@@ -639,7 +639,7 @@ function nav(depth) {
     [`${up}mechanism/`, "Mechanisms"],
     [`${up}alternative/`, "Alternatives"],
   ];
-  return items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join(" / ");
+  return `${items.map(([href, label]) => `<a href="${href}">${esc(label)}</a>`).join(" / ")} / <a href="https://app.biocat.ai/">Sign in</a>`;
 }
 
 function shell({ title, description, path, body, generatedAt, depth, jsonld }) {

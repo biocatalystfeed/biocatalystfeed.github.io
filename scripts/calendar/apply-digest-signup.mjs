@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { insertDigestSignup } from "./digest-signup.mjs";
+import { applyCalendarAppLinks } from "./apply-app-links.mjs";
 
 const repo = path.resolve(import.meta.dirname, "../..");
 const calendar = path.join(repo, "calendar");
@@ -33,7 +34,8 @@ export function applyDigestSignup(root = calendar) {
       unchanged += 1;
     }
   }
-  return { pages: files.length, updated, unchanged };
+  const appLinks = applyCalendarAppLinks(root);
+  return { pages: files.length, updated, unchanged, appLinks };
 }
 
 const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
