@@ -10,6 +10,7 @@ import { pathToFileURL } from "node:url";
 import { compileAreas } from "./areas.mjs";
 import { insertDigestSignup } from "./digest-signup.mjs";
 import { isArchiveHtml } from "./archive-pages.mjs";
+import { applyCalendarAppLinks } from "./apply-app-links.mjs";
 import {
   addSitemapUrls,
   assignTrialAreas,
@@ -256,6 +257,7 @@ export function buildEntitySite() {
   const patched = patchPages(plan);
   patchIndexes();
   const digestPatched = patchDigestSignup();
+  const appLinks = applyCalendarAppLinks();
   const urls = sitemapLocs(plan);
   const lastmod = generatedAt.slice(0, 10);
   const archiveUrls = [];
@@ -282,6 +284,7 @@ export function buildEntitySite() {
     alternatives: plan.alternatives.length,
     patched,
     digestPatched,
+    appLinks,
     urls: urls.length,
     trials: trials.length,
     drugs: drugs.length,
