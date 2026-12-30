@@ -3,17 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2137417577869795564",
-      "linkedUrl": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1",
-      "postedAt": "2026-12-28",
-      "headline": "Artificial intelligence analysis of routine echocardiography to detect obstructive coronary artery disease",
-      "blurb": "A multisite evaluation found that an AI model reading routine resting echocardiogram videos detected obstructive coronary artery disease beyond standard risk factors and echo findings.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.64898/2026.12.24.26371435"
-    },
-    {
       "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2137485459798237634",
       "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
