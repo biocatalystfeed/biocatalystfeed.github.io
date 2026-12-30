@@ -362,6 +362,7 @@ index = index.replace(/<li><a href="([^"]+)">[\s\S]*?<\/li>/g, (li, href) => {
   return li;
 });
 index = index.replace(/>\d+ drugs/, `>${seen.size} drugs`);
+index = index.replace(/content="\d+ drugs/, `content="${seen.size} drugs`);
 fs.writeFileSync(indexFile, index);
 
 const report = { removed, renamed, split, pages: finalPages.size };

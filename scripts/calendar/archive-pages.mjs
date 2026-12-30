@@ -114,6 +114,24 @@ export function findSuccessor({ oldUrl, oldHtml, currentPages, addedUrls = [] })
   return best;
 }
 
+// A later refresh rewrites archive pages from the previously published HTML.
+// Keep a successor link already on that page when the successor URL is still live.
+export function successorFromPublishedHtml(html, currentPages) {
+  const match = String(html || "").match(
+    /This calendar URL was replaced by <a href="\.\.\/\.\.\/([^"/]+)\/([^"/]+)\/">([^<]*)<\/a>/,
+  );
+  if (!match) return null;
+  const url = `/calendar/${match[1]}/${match[2]}/`;
+  const live = currentPages instanceof Map ? currentPages.get(url) : "";
+  if (!live || isArchiveHtml(live)) return null;
+  return {
+    url,
+    kind: match[1],
+    slug: match[2],
+    name: decodeBasic(match[3]),
+  };
+}
+
 export function collectPublishedRecords(pages) {
   const trials = new Map();
   const fda = [];

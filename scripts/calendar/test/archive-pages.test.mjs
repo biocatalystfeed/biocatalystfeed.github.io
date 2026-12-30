@@ -10,6 +10,7 @@ import {
   isArchiveHtml,
   parseCalendarUrl,
   renderArchivePage,
+  successorFromPublishedHtml,
 } from "../archive-pages.mjs";
 import { digestSignupHtml } from "../digest-signup.mjs";
 import { findDeletedCalendarUrls, groupUrlsByType } from "../preserve-calendar-urls.mjs";
@@ -134,6 +135,25 @@ test("the refresh check flags every previously published entity URL that is miss
   });
 });
 
+test("a rewritten archive keeps a previously published successor while that page is live", () => {
+  const previous =
+    '<p>This calendar URL was replaced by <a href="../../sponsor/filana-therapeutics-inc-flna/">Filana Therapeutics, Inc. FLNA</a>.</p>';
+  const pages = new Map([
+    ["/calendar/sponsor/filana-therapeutics-inc-flna/", "<h1>Filana Therapeutics, Inc. FLNA trials, drugs and catalysts</h1>"],
+  ]);
+  assert.deepEqual(successorFromPublishedHtml(previous, pages), {
+    url: "/calendar/sponsor/filana-therapeutics-inc-flna/",
+    kind: "sponsor",
+    slug: "filana-therapeutics-inc-flna",
+    name: "Filana Therapeutics, Inc. FLNA",
+  });
+  pages.set(
+    "/calendar/sponsor/filana-therapeutics-inc-flna/",
+    '<html data-calendar-archive="true"><h1>Filana</h1></html>',
+  );
+  assert.equal(successorFromPublishedHtml(previous, pages), null);
+});
+
 test("archive sitemap entries are added once and kept", () => {
   const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://biocat.ai/</loc></url></urlset>\n';
   const once = addArchiveSitemapUrls(xml, ["/calendar/drug/raloxifene/"], "2026-12-23");
@@ -186,7 +206,7 @@ test("preserve-calendar-urls does not rewrite calendar.ics or calendar.json", ()
   const json = fs.readFileSync(path.join(root, "calendar/calendar.json"));
   assert.equal(ics.includes(Buffer.from("calendar-archive")), false);
   const parsed = JSON.parse(json.toString("utf8"));
-  assert.equal(parsed.generated_at, "2026-12-23T17:56:54Z");
+  assert.equal(parsed.generated_at, "2026-12-30T17:53:49Z");
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "calendar-archive-"));
   fs.writeFileSync(path.join(tmp, "keep.txt"), "ok");
   assert.equal(fs.readFileSync(path.join(root, "calendar/calendar.ics")).equals(ics), true);

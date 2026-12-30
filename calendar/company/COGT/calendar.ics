@@ -10,7 +10,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:9de2dd1e25daed0a5595@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:COGT P1/P2 readout (est.): A Study of an FGFR2/3 Inhibitor (CGT4859
@@ -29,23 +29,40 @@ CATEGORIES:readout,ESTIMATED
 END:VEVENT
 BEGIN:VEVENT
 UID:a0f06b3d1c83a3223745@biocat.ai
-DTSTAMP:20261223T180341Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+DTSTAMP:20261230T175957Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 SUMMARY:COGT PDUFA (company-disclosed): bezuclastinib
-DESCRIPTION:PDUFA November 30\, 2026 - Cogent Biosciences\, Inc. (bezuclast
+DESCRIPTION:PDUFA December 30\, 2026 - Cogent Biosciences\, Inc. (bezuclast
  inib)\nConfidence: company-disclosed\nTicker COGT (confidence 1.0)\nSource
- : https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt-
- ex99_1.htm\nScheduling/reference data from public records\; dates can move
- . Not investment\, legal or medical advice.
+ : https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d1598
+ 66d8k.htm\nScheduling/reference data from public records\; dates can move.
+  Not investment\, legal or medical advice.
 TRANSP:TRANSPARENT
-URL:https://www.sec.gov/Archives/edgar/data/1622229/000119312526449926/cogt
- -ex99_1.htm
+URL:https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159
+ 866d8k.htm
+CATEGORIES:pdufa,company-disclosed
+END:VEVENT
+BEGIN:VEVENT
+UID:278d243770a691a0fdee@biocat.ai
+DTSTAMP:20261230T175957Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:COGT PDUFA (company-disclosed): PDUFA March 30\, 2027 - Cogent Bios
+ ciences\, Inc.
+DESCRIPTION:PDUFA March 30\, 2027 - Cogent Biosciences\, Inc.\nConfidence: 
+ company-disclosed\nTicker COGT (confidence 1.0)\nSource: https://www.sec.g
+ ov/Archives/edgar/data/1622229/000119312526514026/d159866d8k.htm\nScheduli
+ ng/reference data from public records\; dates can move. Not investment\, l
+ egal or medical advice.
+TRANSP:TRANSPARENT
+URL:https://www.sec.gov/Archives/edgar/data/1622229/000119312526514026/d159
+ 866d8k.htm
 CATEGORIES:pdufa,company-disclosed
 END:VEVENT
 BEGIN:VEVENT
 UID:82c8693f9308bd071a82@biocat.ai
-DTSTAMP:20261223T180341Z
+DTSTAMP:20261230T175957Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:COGT APPROVAL: EKITNA
