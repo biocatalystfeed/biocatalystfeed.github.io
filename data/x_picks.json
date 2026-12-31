@@ -3,47 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2137942339423535565",
-      "linkedUrl": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00507-8",
-      "postedAt": "2026-12-29",
-      "headline": "Circadian dysregulation of myeloid cells drives subretinal macrophage accumulation in age-related macular degeneration",
-      "blurb": "Peripheral monocytes from people with AMD showed circadian dysregulation, and loss of BMAL1 in myeloid cells drove age-dependent retinal inflammation in mice.",
-      "kind": "paper",
-      "blurbSource": "page-description",
-      "doi": "10.1016/j.immuni.2026.12.003"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2137972967074320883",
-      "linkedUrl": "https://neuralink.com/",
-      "postedAt": "2026-12-29",
-      "headline": "Neuralink: pioneering brain computer interfaces",
-      "blurb": "The company describes a generalized brain interface intended to restore autonomy for people with unmet medical needs.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137945401214763260",
-      "linkedUrl": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
-      "postedAt": "2026-12-29",
-      "headline": "Experimental vaccine targets leading risk factor for gastric cancer",
-      "blurb": "A mouse study looked at whether immunizing against H. pylori could stop the infection from leading to stomach tumors.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "fwhealthtech",
-      "postUrl": "https://x.com/fwhealthtech/status/2137944039441981734",
-      "linkedUrl": "https://firstwordhealthtech.com/story/8612358",
-      "postedAt": "2026-12-29",
-      "headline": "BIOTRONIK Neuro gets FDA nod for activity-tracking spinal stimulator",
-      "blurb": "The upgraded spinal cord stimulator adds an accelerometer that records daily activity and sends it to a remote monitoring platform, with a limited US rollout expected in early 2027.",
-      "kind": "approval",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2138337136042545500",
       "linkedUrl": "https://x.com/neuralink/status/2138337136042545500",
@@ -64,6 +23,16 @@
     },
     {
       "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2138208977288667554",
+      "linkedUrl": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
+      "postedAt": "2026-12-30",
+      "headline": "How the U.S. medical school association thinks about AI",
+      "blurb": "AAMC leaders urge medical educators to rethink physicians' roles and how training is judged as artificial intelligence enters health care.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2138571365082861593",
       "linkedUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
       "postedAt": "2026-12-31",
@@ -71,6 +40,17 @@
       "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights.",
       "kind": "other",
       "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2138663948769792395",
+      "linkedUrl": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
+      "postedAt": "2026-12-31",
+      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
+      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury.",
+      "kind": "paper",
+      "blurbSource": "abstract",
+      "doi": "10.1016/j.medj.2026.101398"
     }
   ]
 }
