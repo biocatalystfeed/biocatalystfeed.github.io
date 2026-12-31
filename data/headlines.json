@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-31T10:23:32.977Z",
+  "generated_at": "2026-12-31T12:23:36.025Z",
   "event_date": "2026-12-31",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 263,
-      "note": "openFDA drugsfda applications with an approval dated 20260922 to 20261231, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 259,
+      "note": "openFDA drugsfda applications with an approval dated 20260922 to 20261231, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (15 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -59,7 +59,7 @@
       "id": "europepmc",
       "enabled": true,
       "status": "ok",
-      "fetched": 196,
+      "fetched": 209,
       "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
     },
     {
@@ -394,22 +394,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hillfort_gate-mechanisms%2C_figure_28.jpg/960px-Hillfort_gate-mechanisms%2C_figure_28.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hillfort_gate-mechanisms%2C_figure_28.jpg",
-        "credit": "Rachel Pope, Richard Mason, Derek Hamilton, Eddie Rule, and John Swogger",
-        "licence": "CC BY 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
-        "alt": "Original caption read: \"Schematic diagram illustrating the direction of working of the disc (EDY-010; not to scale).\"",
-        "width": 960,
-        "height": 563,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Mechanisms\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT03994471:2026-12-31",
@@ -454,22 +439,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA01656",
-        "credit": "NASA/JPL/DLR",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
-        "width": 640,
-        "height": 297,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Spatial\""
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "europepmc:MED:43227630",
@@ -608,6 +578,21 @@
       "scout_source": "openfda-drugsfda"
     },
     {
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 21d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "x:https://x.com/statnews/status/2138302796461920597",
       "headline": "A titan of vaccine development sees his field's achievements slip away",
       "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede. https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
@@ -624,36 +609,6 @@
       "linked_url": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 21d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48044v1",
-      "headline": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
-      "blurb": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.48044v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-30",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
       "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
       "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
@@ -667,21 +622,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48402v1",
-      "headline": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
-      "blurb": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.48402v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-30",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "sec-edgar:0001829126-26-013858",
@@ -745,19 +685,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "purple-book:125825:new:2026-10-30",
-      "headline": "Voceryq gets a Purple Book license",
-      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-10-30",
-      "significance": 82,
-      "significance_rationale": "purple-351a 88; 62d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 4,
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48044v1",
+      "headline": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+      "blurb": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.48044v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-30",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "purple-book"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -773,6 +713,36 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48402v1",
+      "headline": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+      "blurb": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.48402v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-30",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "purple-book:125825:new:2026-10-30",
+      "headline": "Voceryq gets a Purple Book license",
+      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-10-30",
+      "significance": 82,
+      "significance_rationale": "purple-351a 88; 62d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
     },
     {
       "id": "nih-reporter:11464932",

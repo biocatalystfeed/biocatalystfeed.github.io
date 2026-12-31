@@ -1567,6 +1567,26 @@
       "tried": [
         "openfda-label-application"
       ]
+    },
+    "ANDA211130": {
+      "indication": "major depressive disorder (MDD) in adults ( 1 , 14 )",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
+    },
+    "ANDA211131": {
+      "indication": "major depressive disorder (MDD) in adults",
+      "classPhrase": "",
+      "combo": "",
+      "sourceUrl": "",
+      "source": "openfda-label-application",
+      "tried": [
+        "openfda-label-application"
+      ]
     }
   }
 }
