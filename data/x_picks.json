@@ -3,26 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2137701892138664050",
-      "linkedUrl": "https://spj.science.org/doi/10.34133/research.1472",
-      "postedAt": "2026-12-29",
-      "headline": "Cell reprogramming: therapeutic advances and challenges",
-      "blurb": "A review compares direct, partial, and fusion-based reprogramming, noting lifespan gains in mouse aging models and early clinical testing of ER-100.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.34133/research.1472"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2137664284205392180",
-      "linkedUrl": "https://x.com/neuralink/status/2137664284205392180",
-      "postedAt": "2026-12-28",
-      "headline": "Neuralink said its first participant described using the implant",
-      "blurb": "The post did not link a paper, trial record or regulator notice, and recounts a participant's first experience with the implant.",
-      "kind": "other"
-    },
-    {
       "handle": "JoinLifespan",
       "postUrl": "https://x.com/JoinLifespan/status/2137716281935528356",
       "linkedUrl": "https://www.nature.com/articles/s41586-026-10940-7",
