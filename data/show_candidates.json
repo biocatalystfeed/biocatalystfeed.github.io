@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T07:10:12.011Z",
+  "generated_at": "2026-12-31T20:08:22.365Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Modern Wisdom",
@@ -82,8 +82,8 @@
       "name": "Latent Space",
       "tier": "B",
       "feed": "https://api.substack.com/feed/podcast/1084089.rss",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "403 from https://api.substack.com/feed/podcast/1084089.rss"
     },
     {
       "name": "Moonshots with Peter Diamandis",
@@ -555,6 +555,23 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Huberman Lab",
+      "tier": "A",
+      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+      "url": "https://www.hubermanlab.com/episode/essentials-fitness-toolkit-for-improved-physical-health",
+      "published": "2026-12-31T09:00:00.000Z",
+      "score": 0.741,
+      "topic_tier": 2,
+      "topic_weight": 1.35,
+      "weighted_score": 1,
+      "matched": [
+        "brain",
+        "cardiovascular"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2026-12-31T20:08:22.365Z"
     },
     {
       "show": "Huberman Lab",
@@ -1285,6 +1302,273 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2603 - Brian Simpson",
+      "url": "https://www.youtube.com/watch?v=-hWPySKS5Xk",
+      "published": "2026-12-31T18:00:39.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The New York Times’ Mini Crossword Creator Has This Advice For Players",
+      "url": "https://www.youtube.com/shorts/TbZL8PMvFsM",
+      "published": "2026-12-31T17:30:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Strategies to Avoid Burnout While Your Kids Test Your Patience",
+      "url": "https://www.youtube.com/watch?v=gz-nTQP-zfU",
+      "published": "2026-12-31T17:00:21.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "PopUp Bagels Debuts TODAY Schmear: Morning Mocha",
+      "url": "https://www.youtube.com/watch?v=4KylaNTlJXg",
+      "published": "2026-12-31T15:00:37.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "4 Simple Swaps to Make Healthy Living Approachable in 2027",
+      "url": "https://www.youtube.com/watch?v=mToCInSryLA",
+      "published": "2026-12-31T14:21:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Top Google Searches in Sports, Movies, TV and Music for 2026",
+      "url": "https://www.youtube.com/watch?v=XWKc-Z6tMhU",
+      "published": "2026-12-31T14:20:57.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "‘Heated Rivalry’ Star Connor Storie Joins ‘Ghost Rider’ Cast",
+      "url": "https://www.youtube.com/watch?v=s94pI7ecSIE",
+      "published": "2026-12-31T14:04:38.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Is Elvis Presley Coming Back to Vegas Through New Technology?",
+      "url": "https://www.youtube.com/watch?v=gZpXOcHcd1k",
+      "published": "2026-12-31T14:04:14.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Seth Rogen Scores Joyce Carol Oates Apology",
+      "url": "https://www.youtube.com/watch?v=hdCVt_KKpJA",
+      "published": "2026-12-31T14:03:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Bono Talks Activism, Faith, Dolly Parton’s Legacy, U2, More",
+      "url": "https://www.youtube.com/watch?v=EvjsJ_p9ehA",
+      "published": "2026-12-31T14:03:22.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Extended: Bono Talks (RED,) 50 Years of U2, His Faith, More",
+      "url": "https://www.youtube.com/watch?v=mKrWGI811zI",
+      "published": "2026-12-31T14:02:49.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Flu Cases Surge Nationwide Ahead of the New Year: What to Know",
+      "url": "https://www.youtube.com/watch?v=MuRaZ1AeE3I",
+      "published": "2026-12-31T13:34:12.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Remembering the Stars Who Died in 2026",
+      "url": "https://www.youtube.com/watch?v=rUKlt04L1Uk",
+      "published": "2026-12-31T13:33:52.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The 2027 Rose Parade Has Been Postponed Due to Weather",
+      "url": "https://www.youtube.com/shorts/dTa6nPxhNv8",
+      "published": "2026-12-31T13:09:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "New Drugs Set to Revolutionize Weight Loss Industry in 2027",
+      "url": "https://www.youtube.com/watch?v=ugVH-ansUyU",
+      "published": "2026-12-31T13:02:17.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "drug",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trump Reportedly Weighing New Strikes Against Iran",
+      "url": "https://www.youtube.com/watch?v=KPOaaXp50Rg",
+      "published": "2026-12-31T12:55:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
+    },
+    {
+      "show": "Diary of a CEO",
+      "tier": "A",
+      "title": "The SHOCKING Truth About The Pyramids No One Tells You | Graham Hancock & More",
+      "url": "https://www.youtube.com/watch?v=qsc5IrKVDPg",
+      "published": "2026-12-31T08:00:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2026-12-31T20:08:22.365Z"
     },
     {
       "show": "Today",
@@ -3146,288 +3430,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Clint Eastwood, Legendary Actor and Filmmaker, Dies at 96",
-      "url": "https://www.youtube.com/watch?v=pPOPjd_qdMc",
-      "published": "2026-12-23T12:30:58.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Best of 2026: Antony Starr Reacts to \"The Boys\" Meme",
-      "url": "https://www.youtube.com/shorts/-a8UXEkbJiM",
-      "published": "2026-12-23T11:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Best of 2026: Drew Starkey Gets Surprised By Message From DJ Pauly D",
-      "url": "https://www.youtube.com/shorts/yJld7-j-REo",
-      "published": "2026-12-23T01:00:09.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Jay-Z’s Daughter Rumi Carter Narrates Super Bowl Promo",
-      "url": "https://www.youtube.com/watch?v=5sZaetW2TMQ",
-      "published": "2026-12-23T00:30:13.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "See Paul Mescal and Barry Keoghan Transformed as Beatles",
-      "url": "https://www.youtube.com/watch?v=bxUmn4p0RtE",
-      "published": "2026-12-22T22:00:39.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Bryan Johnson",
-      "tier": "B",
-      "title": "cold, dark and boring",
-      "url": "https://www.youtube.com/shorts/oUpEPE4fr0g",
-      "published": "2026-12-22T21:43:01.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Rihanna Brings Holiday Cheer to Flight Crew in Viral Video",
-      "url": "https://www.youtube.com/watch?v=PPz8bpHv0SE",
-      "published": "2026-12-22T21:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Hilton CEO on New Line of Hotels, How AI is Changing the Industry",
-      "url": "https://www.youtube.com/watch?v=wiGABUJwrB8",
-      "published": "2026-12-22T20:45:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘The Pitt’ Clocks in for Season 3 in New Trailer",
-      "url": "https://www.youtube.com/watch?v=ii0arxzMcTk",
-      "published": "2026-12-22T20:30:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "medical",
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Savannah Guthrie, Craig Melvin to Host ‘NBC 100: The Countdown’",
-      "url": "https://www.youtube.com/watch?v=AJYYqWoGgnc",
-      "published": "2026-12-22T20:30:08.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How to Choose the Perfect Plant for Everyone on Your Holiday List",
-      "url": "https://www.youtube.com/watch?v=o-Y4vslzW1Q",
-      "published": "2026-12-22T19:00:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Gene Wilder’s Nephew Talks New Doc on the Legendary Actor",
-      "url": "https://www.youtube.com/watch?v=xjyxR5aisSs",
-      "published": "2026-12-22T18:30:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "People Unveils the Biggest Moments of 2026 on TODAY",
-      "url": "https://www.youtube.com/watch?v=fPuxZiKXsC0",
-      "published": "2026-12-22T18:30:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business",
-        "box office"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How Much Would Kevin McCallister’s Grocery Haul Cost in 2026?",
-      "url": "https://www.youtube.com/watch?v=KDkvSGVMfdI",
-      "published": "2026-12-22T18:30:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Joe Rogan Experience",
-      "tier": "A",
-      "title": "Joe Rogan Experience #2600 - Matt McCusker",
-      "url": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
-      "published": "2026-12-22T18:00:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Most Notable Moments of 2026: Artemis Mission, Olympics, More",
-      "url": "https://www.youtube.com/watch?v=SleGoBAx2wo",
-      "published": "2026-12-22T17:15:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Christmas Dreams Come True for Music Students",
-      "url": "https://www.youtube.com/watch?v=ViLU7XHl2NM",
-      "published": "2026-12-22T16:30:37.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Britney Spears Defends Justin Timberlake Amid Doc Backlash",
-      "url": "https://www.youtube.com/watch?v=Z8cx243sDj8",
-      "published": "2026-12-22T16:30:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-22T23:29:06.873Z"
     }
   ]
 }
