@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-31T04:23:29.436Z",
+  "generated_at": "2026-12-31T06:23:54.149Z",
   "event_date": "2026-12-31",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -115,8 +115,8 @@
       "id": "sec-edgar-8k",
       "enabled": true,
       "status": "ok",
-      "fetched": 10,
-      "note": "SEC EDGAR daily index Form 8-K rows for 95 tickers already listed in calendar/calendar.json. 8 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for every matched company. Item 7.01 and 8.01 filings are opened for an EX-99 press release, or for the Item 7.01/8.01 body when no exhibit is furnished. Headlines use the extracted title. Clinical readouts and regulatory updates rank above routine corporate filings such as offerings, dividends, and earnings."
+      "fetched": 11,
+      "note": "SEC EDGAR daily index Form 8-K rows for 95 tickers already listed in calendar/calendar.json. 7 index days were not posted (403 or 404), which is how SEC answers for a weekend, a holiday, or a file that is not up yet. Requests use BioCatalystFeed contact@biocat.ai, per the SEC fair-access User-Agent rule, and stay on /files and /Archives (not /cgi-bin, which robots.txt disallows). Item codes come from the data.sec.gov submissions index for every matched company. Item 7.01 and 8.01 filings are opened for an EX-99 press release, or for the Item 7.01/8.01 body when no exhibit is furnished. Headlines use the extracted title. Clinical readouts and regulatory updates rank above routine corporate filings such as offerings, dividends, and earnings."
     },
     {
       "id": "fda-press",
@@ -366,19 +366,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA02355",
-        "credit": "NASA/JPL/MSSS",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
-        "width": 435,
-        "height": 640,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
+        "credit": "H.-P.Haack, Leipzig",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Erstbeschreibung der Alzheimer-Demenz",
+        "width": 960,
+        "height": 1337,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Confirm\""
+        "reason": "org \"Alzheimer\"",
+        "provider": "commons"
       }
     },
     {
@@ -564,21 +564,6 @@
       "linked_url": "https://x.com/neuralink/status/2138337136042545500"
     },
     {
-      "id": "mhra:https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
-      "headline": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
-      "blurb": "Dr Caroline Addey has been recognised with an MBE for her exceptional dedication to public health, supporting colleagues, inspiring future scientists and making a difference.",
-      "source_url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-30",
-      "significance": 80,
-      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
-    },
-    {
       "id": "orange-book:022304:2027-01-03",
       "headline": "Orange Book last listed protection for Nucynta is Jan 3",
       "blurb": "Last unexpired listing is exclusivity PED. Exclusivity date is the Orange Book listing.",
@@ -592,6 +577,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "orange-book"
+    },
+    {
+      "id": "mhra:https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+      "headline": "MHRA colleague recognised in 2027 New Year Honours for services to public health",
+      "blurb": "Dr Caroline Addey has been recognised with an MBE for her exceptional dedication to public health, supporting colleagues, inspiring future scientists and making a difference.",
+      "source_url": "https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
+      "source_type": "regulator",
+      "source_name": "UK MHRA",
+      "published_at": "2026-12-30",
+      "significance": 80,
+      "significance_rationale": "mhra-news 74; 1d old +6 = 80. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "mhra"
     },
     {
       "id": "sec-edgar:0001193125-26-514026",
@@ -609,21 +609,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48044v1",
-      "headline": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
-      "blurb": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.48044v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-30",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
-    },
-    {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
       "headline": "FDA lists an approval for Khondaya",
       "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
@@ -639,10 +624,10 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48402v1",
-      "headline": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
-      "blurb": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.48402v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48044v1",
+      "headline": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+      "blurb": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.48044v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-30",
@@ -669,6 +654,36 @@
       "scout_source": "ema"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48402v1",
+      "headline": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+      "blurb": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.48402v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-30",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 91,
+      "significance_rationale": "ema-opinion 84; conditional +4; 21d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "sec-edgar:0001829126-26-013858",
       "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
       "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
@@ -684,16 +699,16 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
+      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
+      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
-      "significance": 91,
-      "significance_rationale": "ema-opinion 84; conditional +4; 21d old +3 = 91. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "significance": 87,
+      "significance_rationale": "ema-opinion 84; 21d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
@@ -715,19 +730,19 @@
       "linked_url": "https://doi.org/10.1093/eurheartj/ehag1029"
     },
     {
-      "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
-      "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
-      "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pasatru",
+      "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
+      "headline": "Praxis Precision Medicines receives an FDA complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf",
       "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 87,
-      "significance_rationale": "ema-opinion 84; 21d old +3 = 87. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "source_name": "FDA complete response letters (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 85,
+      "significance_rationale": "fda-crl 82; 17d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "ema"
+      "scout_source": "openfda-crl"
     },
     {
       "id": "x:https://x.com/neuralink/status/2137972967074320883",
@@ -746,15 +761,15 @@
       "linked_url": "https://neuralink.com/"
     },
     {
-      "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
-      "headline": "Praxis Precision Medicines receives an FDA complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_NDA221226_20261214.pdf",
+      "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
+      "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
+      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
+      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf",
       "source_type": "regulator",
       "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 85,
-      "significance_rationale": "fda-crl 82; 17d old +3 = 85. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
+      "published_at": "2026-12-07",
+      "significance": 82,
+      "significance_rationale": "fda-crl 82; 24d old 0 = 82. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -775,21 +790,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/"
-    },
-    {
-      "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
-      "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
-      "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
-      "source_url": "https://download.open.fda.gov/crl/CRL_NDA220045_20261207.pdf",
-      "source_type": "regulator",
-      "source_name": "FDA complete response letters (openFDA)",
-      "published_at": "2026-12-07",
-      "significance": 82,
-      "significance_rationale": "fda-crl 82; 24d old 0 = 82. FDA complete response letter. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-crl"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
