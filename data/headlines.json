@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-31T06:23:54.149Z",
+  "generated_at": "2026-12-31T08:23:29.492Z",
   "event_date": "2026-12-31",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -366,19 +366,19 @@
       "topic_weight": 1.35,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/-46.1-_alois_alzheimer_1906.jpg/960px--46.1-_alois_alzheimer_1906.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:-46.1-_alois_alzheimer_1906.jpg",
-        "credit": "H.-P.Haack, Leipzig",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Erstbeschreibung der Alzheimer-Demenz",
-        "width": 960,
-        "height": 1337,
+        "src": "https://images-assets.nasa.gov/image/PIA02355/PIA02355~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA02355",
+        "credit": "NASA/JPL/MSSS",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Movement of Whole Martian Dunes Difficult to Detect or Confirm",
+        "width": 435,
+        "height": 640,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "org \"Alzheimer\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Confirm\""
       }
     },
     {
@@ -394,22 +394,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hillfort_gate-mechanisms%2C_figure_28.jpg/960px-Hillfort_gate-mechanisms%2C_figure_28.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hillfort_gate-mechanisms%2C_figure_28.jpg",
-        "credit": "Rachel Pope, Richard Mason, Derek Hamilton, Eddie Rule, and John Swogger",
-        "licence": "CC BY 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
-        "alt": "Original caption read: \"Schematic diagram illustrating the direction of working of the disc (EDY-010; not to scale).\"",
-        "width": 960,
-        "height": 563,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Mechanisms\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT03994471:2026-12-31",
@@ -454,22 +439,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA01656",
-        "credit": "NASA/JPL/DLR",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
-        "width": 640,
-        "height": 297,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Spatial\""
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "europepmc:MED:43227630",
@@ -517,22 +487,6 @@
       "scout_source": "europepmc"
     },
     {
-      "id": "x:https://x.com/JoinLifespan/status/2137716281935528356",
-      "headline": "Late-life semaglutide treatment slows ageing and extends lifespan in female mice",
-      "blurb": "In older female mice, three months of the GLP-1 drug improved physical function and ageing markers, and continued dosing lengthened lifespan in patterns similar to calorie restriction. https://www.nature.com/articles/s41586-026-10940-7",
-      "source_url": "https://x.com/JoinLifespan/status/2137716281935528356",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-29",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (extends lifespan).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "x",
-      "linked_url": "https://www.nature.com/articles/s41586-026-10940-7"
-    },
-    {
       "id": "adcom:2026-26316:meeting",
       "headline": "FDA advisory meeting Feb 17: Pharmacy Compounding Advisory Committee",
       "blurb": "Notice of Meeting; Establishment of a Public Docket; Request for Comments-Bulk Drug Substances Nominated for Inclusion on the Section 503A Bulk Drug Substances List. Federal Register publication date 2026-12-28.",
@@ -546,6 +500,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "federal-register-adcom"
+    },
+    {
+      "id": "orange-book:022304:2027-01-03",
+      "headline": "Orange Book last listed protection for Nucynta is Jan 3",
+      "blurb": "Last unexpired listing is exclusivity PED. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022304",
+      "source_type": "regulator",
+      "source_name": "FDA Orange Book",
+      "published_at": "2027-01-03",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 3d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "orange-book"
     },
     {
       "id": "x:https://x.com/neuralink/status/2138337136042545500",
@@ -562,21 +531,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://x.com/neuralink/status/2138337136042545500"
-    },
-    {
-      "id": "orange-book:022304:2027-01-03",
-      "headline": "Orange Book last listed protection for Nucynta is Jan 3",
-      "blurb": "Last unexpired listing is exclusivity PED. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022304",
-      "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-03",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 3d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "orange-book"
     },
     {
       "id": "mhra:https://www.gov.uk/government/news/mhra-colleague-recognised-in-2027-new-year-honours-for-services-to-public-health",
@@ -607,6 +561,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2138302796461920597",
+      "headline": "A titan of vaccine development sees his field's achievements slip away",
+      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede. https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
+      "source_url": "https://x.com/statnews/status/2138302796461920597",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-30",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/"
     },
     {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
@@ -714,20 +684,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "x:https://x.com/davidasinclair/status/2137781937871983060",
-      "headline": "Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence",
-      "blurb": "Three US cohorts covering about 225,000 adults were followed for associations between repeated activity-guideline adherence and later cardiovascular events. https://doi.org/10.1093/eurheartj/ehag1029",
-      "source_url": "https://x.com/davidasinclair/status/2137781937871983060",
+      "id": "x:https://x.com/neuralink/status/2137972967074320883",
+      "headline": "Neuralink: pioneering brain computer interfaces",
+      "blurb": "The company describes a generalized brain interface intended to restore autonomy for people with unmet medical needs. https://neuralink.com/",
+      "source_url": "https://x.com/neuralink/status/2137972967074320883",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-29",
       "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (cardiovascular).",
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
       "tier": 3,
       "topic_tier": 2,
       "topic_weight": 1.35,
       "scout_source": "x",
-      "linked_url": "https://doi.org/10.1093/eurheartj/ehag1029"
+      "linked_url": "https://neuralink.com/"
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
@@ -745,20 +715,19 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "x:https://x.com/neuralink/status/2137972967074320883",
-      "headline": "Neuralink: pioneering brain computer interfaces",
-      "blurb": "The company describes a generalized brain interface intended to restore autonomy for people with unmet medical needs. https://neuralink.com/",
-      "source_url": "https://x.com/neuralink/status/2137972967074320883",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-29",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (Neuralink).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://neuralink.com/"
+      "id": "purple-book:125825:new:2026-10-30",
+      "headline": "Voceryq gets a Purple Book license",
+      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
+      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
+      "source_type": "regulator",
+      "source_name": "FDA Purple Book",
+      "published_at": "2026-10-30",
+      "significance": 82,
+      "significance_rationale": "purple-351a 88; 62d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
+      "tier": 4,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "purple-book"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -774,37 +743,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2137787952650445040",
-      "headline": "Dementia is a huge problem. The U.S. can tackle it",
-      "blurb": "A columnist uses two roadside billboards to reflect on how dementia is discussed and whether the country can address it. https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/",
-      "source_url": "https://x.com/statnews/status/2137787952650445040",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-29",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 2 ×1.35 (dementia).",
-      "tier": 3,
-      "topic_tier": 2,
-      "topic_weight": 1.35,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/"
-    },
-    {
-      "id": "purple-book:125825:new:2026-10-30",
-      "headline": "Voceryq gets a Purple Book license",
-      "blurb": "The Purple Book records a new biologics license for voceryq (doruxapapogene ralaplasmid and lalikinogene sifuplasmid-gxfd). BLA 125825, date Oct 30, Inovio Pharmaceuticals, Inc.",
-      "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/PurpleBook/2026/purplebook-search-November-data-download.csv",
-      "source_type": "regulator",
-      "source_name": "FDA Purple Book",
-      "published_at": "2026-10-30",
-      "significance": 82,
-      "significance_rationale": "purple-351a 88; 62d old -6 = 82. New 351(a) biologic in the Purple Book monthly changes report. Topic tier 3 ×1.",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "purple-book"
     },
     {
       "id": "nih-reporter:11464932",
@@ -1124,10 +1062,10 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/statnews/status/2137728058207461395",
-      "headline": "How policy is holding back HIV prevention",
-      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers. https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
-      "source_url": "https://x.com/statnews/status/2137728058207461395",
+      "id": "x:https://x.com/statnews/status/2137847092680794300",
+      "headline": "Health AI research in 2026 that met the moment with evidence",
+      "blurb": "Experts nominated clinical AI papers published in 2026 and explained why those studies stood out. https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+      "source_url": "https://x.com/statnews/status/2137847092680794300",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-29",
@@ -1137,7 +1075,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/"
+      "linked_url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/"
     },
     {
       "id": "biorxiv:10.64898/2026.12.22.776030",
@@ -1153,6 +1091,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "biorxiv"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2137945401214763260",
+      "headline": "Experimental vaccine targets leading risk factor for gastric cancer",
+      "blurb": "A mouse study looked at whether immunizing against H. pylori could stop the infection from leading to stomach tumors. https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/",
+      "source_url": "https://x.com/statnews/status/2137945401214763260",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-29",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/"
     },
     {
       "id": "medrxiv:10.64898/2026.12.24.26371435",
