@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2026-12-31T08:23:29.492Z",
+  "generated_at": "2026-12-31T10:23:32.977Z",
   "event_date": "2026-12-31",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -394,7 +394,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Hillfort_gate-mechanisms%2C_figure_28.jpg/960px-Hillfort_gate-mechanisms%2C_figure_28.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Hillfort_gate-mechanisms%2C_figure_28.jpg",
+        "credit": "Rachel Pope, Richard Mason, Derek Hamilton, Eddie Rule, and John Swogger",
+        "licence": "CC BY 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
+        "alt": "Original caption read: \"Schematic diagram illustrating the direction of working of the disc (EDY-010; not to scale).\"",
+        "width": 960,
+        "height": 563,
+        "hosting": "hotlink",
+        "type": "diagram",
+        "relevance": 3,
+        "reason": "drug \"Mechanisms\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT03994471:2026-12-31",
@@ -439,7 +454,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://images-assets.nasa.gov/image/PIA01656/PIA01656~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA01656",
+        "credit": "NASA/JPL/DLR",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Europa, Ganymede, and Callisto: Surface Comparison at High Spatial Resolution",
+        "width": 640,
+        "height": 297,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "provider": "nasa",
+        "reason": "drug \"Spatial\""
+      }
     },
     {
       "id": "europepmc:MED:43227630",
@@ -563,22 +593,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "x:https://x.com/statnews/status/2138302796461920597",
-      "headline": "A titan of vaccine development sees his field's achievements slip away",
-      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede. https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
-      "source_url": "https://x.com/statnews/status/2138302796461920597",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-30",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/"
-    },
-    {
       "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
       "headline": "FDA lists an approval for Khondaya",
       "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
@@ -594,19 +608,20 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48044v1",
-      "headline": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
-      "blurb": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.48044v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/statnews/status/2138302796461920597",
+      "headline": "A titan of vaccine development sees his field's achievements slip away",
+      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede. https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
+      "source_url": "https://x.com/statnews/status/2138302796461920597",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-30",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
@@ -624,10 +639,10 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48402v1",
-      "headline": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
-      "blurb": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.48402v1",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48044v1",
+      "headline": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+      "blurb": "Representation-level probes are a candidate complement to similarity-based biosecurity screening of protein sequences, for example as monitors in agentic protein-design workflows, and deploying such. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.48044v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-30",
@@ -652,6 +667,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.48402v1",
+      "headline": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+      "blurb": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.48402v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-30",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "sec-edgar:0001829126-26-013858",
