@@ -3,27 +3,6 @@
   "enabled": true,
   "picks": [
     {
-      "handle": "JoinLifespan",
-      "postUrl": "https://x.com/JoinLifespan/status/2137716281935528356",
-      "linkedUrl": "https://www.nature.com/articles/s41586-026-10940-7",
-      "postedAt": "2026-12-29",
-      "headline": "Late-life semaglutide treatment slows ageing and extends lifespan in female mice",
-      "blurb": "In older female mice, three months of the GLP-1 drug improved physical function and ageing markers, and continued dosing lengthened lifespan in patterns similar to calorie restriction.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1038/s41586-026-10940-7"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137787952650445040",
-      "linkedUrl": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/",
-      "postedAt": "2026-12-29",
-      "headline": "Dementia is a huge problem. The U.S. can tackle it",
-      "blurb": "A columnist uses two roadside billboards to reflect on how dementia is discussed and whether the country can address it.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2137942339423535565",
       "linkedUrl": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00507-8",
@@ -55,27 +34,6 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2137781937871983060",
-      "linkedUrl": "https://doi.org/10.1093/eurheartj/ehag1029",
-      "postedAt": "2026-12-29",
-      "headline": "Long-term leisure-time physical activity and incident cardiovascular disease: importance of guideline adherence",
-      "blurb": "Three US cohorts covering about 225,000 adults were followed for associations between repeated activity-guideline adherence and later cardiovascular events.",
-      "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.1093/eurheartj/ehag1029"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137728058207461395",
-      "linkedUrl": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/",
-      "postedAt": "2026-12-29",
-      "headline": "How policy is holding back HIV prevention",
-      "blurb": "Patients who stand to gain most from newer PrEP options may never be able to obtain them because of coverage and policy barriers.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
       "handle": "fwhealthtech",
       "postUrl": "https://x.com/fwhealthtech/status/2137944039441981734",
       "linkedUrl": "https://firstwordhealthtech.com/story/8612358",
@@ -93,6 +51,26 @@
       "headline": "Neuralink said a participant paralyzed from the neck down is making art again",
       "blurb": "The post did not link a paper, trial record or regulator notice, and describes a participant controlling a cursor with her mind to make art.",
       "kind": "other"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2137847092680794300",
+      "linkedUrl": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
+      "postedAt": "2026-12-29",
+      "headline": "Health AI research in 2026 that met the moment with evidence",
+      "blurb": "Experts nominated clinical AI papers published in 2026 and explained why those studies stood out.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2138302796461920597",
+      "linkedUrl": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
+      "postedAt": "2026-12-30",
+      "headline": "A titan of vaccine development sees his field's achievements slip away",
+      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
