@@ -54,21 +54,21 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2137847092680794300",
-      "linkedUrl": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/",
-      "postedAt": "2026-12-29",
-      "headline": "Health AI research in 2026 that met the moment with evidence",
-      "blurb": "Experts nominated clinical AI papers published in 2026 and explained why those studies stood out.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2138302796461920597",
       "linkedUrl": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
       "postedAt": "2026-12-30",
       "headline": "A titan of vaccine development sees his field's achievements slip away",
       "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2138571365082861593",
+      "linkedUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "postedAt": "2026-12-31",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights.",
       "kind": "other",
       "blurbSource": "page-description"
     }
