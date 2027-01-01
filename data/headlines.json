@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-01T20:23:42.321Z",
+  "generated_at": "2027-01-01T22:23:38.605Z",
   "event_date": "2027-01-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -397,19 +397,19 @@
       "scout_source": "x",
       "linked_url": "https://spj.science.org/doi/10.34133/csbj.0292",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Distance_of_one_place_to_one_line.png/500px-Distance_of_one_place_to_one_line.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Distance_of_one_place_to_one_line.png",
-        "credit": "Rii'jeg'fkep'c",
-        "licence": "CC0",
-        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "alt": "Distance of one place to one line",
-        "width": 500,
-        "height": 334,
+        "src": "https://images-assets.nasa.gov/image/PIA06242/PIA06242~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA06242",
+        "credit": "NASA/JPL/Space Science Institute",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Clouds in the Distance",
+        "width": 640,
+        "height": 595,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Distance\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Distance\""
       }
     },
     {
@@ -849,20 +849,19 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2138663948769792395",
-      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
-      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury. https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
-      "source_url": "https://x.com/EricTopol/status/2138663948769792395",
+      "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "source_name": "Google DeepMind",
+      "published_at": "2026-12-10",
+      "significance": 68,
+      "significance_rationale": "ai-news 68; 22d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
+      "scout_source": "deepmind"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
@@ -878,37 +877,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "fda-press"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2138571365082861593",
-      "headline": "The top medical advances of 2026",
-      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
-      "source_url": "https://x.com/statnews/status/2138571365082861593",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
-    },
-    {
-      "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "source_url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source_type": "news",
-      "source_name": "Google DeepMind",
-      "published_at": "2026-12-10",
-      "significance": 68,
-      "significance_rationale": "ai-news 68; 22d old 0 = 68. Official lab blog post on an AI or biology topic. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "deepmind"
     },
     {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -956,19 +924,20 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
-      "headline": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
-      "blurb": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50374v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/EricTopol/status/2138663948769792395",
+      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
+      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury. https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
+      "source_url": "https://x.com/EricTopol/status/2138663948769792395",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-31",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -986,10 +955,26 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
-      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
-      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50998v1",
+      "id": "x:https://x.com/statnews/status/2138571365082861593",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "source_url": "https://x.com/statnews/status/2138571365082861593",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-31",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
+      "headline": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+      "blurb": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50374v1",
       "source_type": "paper",
       "source_name": "BioCatalystFeed AI discovery",
       "published_at": "2026-12-31",
@@ -1016,19 +1001,19 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "biorxiv:10.1101/2025.04.21.649820",
-      "headline": "Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search",
-      "blurb": "Suggest a model of how RecA-family recombinases function in early homologous recombination, by coordinating the incoming DNA between RecA's various DNA binding sites depending. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.21.649820",
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
+      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
+      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50998v1",
       "source_type": "paper",
-      "source_name": "bioRxiv",
-      "published_at": "2026-12-27",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-31",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "biorxiv"
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "medrxiv:10.64898/2026.10.12.26365328",
@@ -1046,10 +1031,10 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "biorxiv:10.64898/2026.12.17.774951",
-      "headline": "Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks",
-      "blurb": ": Our reaction center classification algorithm reproduced KEGG RCLASS's manually curated annotations with 98.71% accuracy, significantly outperforming KEGG's own E-zyme tools. Posted on bioRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774951",
+      "id": "biorxiv:10.1101/2025.04.21.649820",
+      "headline": "Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search",
+      "blurb": "Suggest a model of how RecA-family recombinases function in early homologous recombination, by coordinating the incoming DNA between RecA's various DNA binding sites depending. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.1101/2025.04.21.649820",
       "source_type": "paper",
       "source_name": "bioRxiv",
       "published_at": "2026-12-27",
@@ -1074,6 +1059,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "medrxiv"
+    },
+    {
+      "id": "biorxiv:10.64898/2026.12.17.774951",
+      "headline": "Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks",
+      "blurb": ": Our reaction center classification algorithm reproduced KEGG RCLASS's manually curated annotations with 98.71% accuracy, significantly outperforming KEGG's own E-zyme tools. Posted on bioRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774951",
+      "source_type": "paper",
+      "source_name": "bioRxiv",
+      "published_at": "2026-12-27",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 5d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "biorxiv"
     }
   ]
 }
