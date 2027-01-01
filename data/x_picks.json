@@ -3,6 +3,17 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2138821129896894677",
+      "linkedUrl": "https://spj.science.org/doi/10.34133/csbj.0292",
+      "postedAt": "2027-01-01",
+      "headline": "Distance, survival, and sex: addressing a 3-way trade-off in healthspan trial recruitment",
+      "blurb": "Routine tests were used to find sex-balanced adults aged 52 to 79 who had moved away from healthy physiology but still had low short-term mortality.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.34133/csbj.0292"
+    },
+    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2138337136042545500",
       "linkedUrl": "https://x.com/neuralink/status/2138337136042545500",
