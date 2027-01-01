@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-01T16:25:51.493Z",
+  "generated_at": "2027-01-01T18:23:46.003Z",
   "event_date": "2027-01-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -457,19 +457,19 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA17229/PIA17229~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA17229",
-        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Through the Ages",
-        "width": 249,
-        "height": 640,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Four_versions_of_a_floodlight_through_rain_on_a_window.jpg/960px-Four_versions_of_a_floodlight_through_rain_on_a_window.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Four_versions_of_a_floodlight_through_rain_on_a_window.jpg",
+        "credit": "W.carter",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "A composition of four photos of a halogen floodlight far away as seen through heavy rain hammering on and pouring down a double-glazed window in Gåseberg, Lysekil Municipality, Swe",
+        "width": 960,
+        "height": 960,
         "hosting": "hotlink",
         "type": "photo",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Through\""
+        "reason": "drug \"Through\"",
+        "provider": "commons"
       }
     },
     {
@@ -548,16 +548,16 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "orange-book:022110:2027-01-01",
-      "headline": "Vibativ: Orange Book protection date Jan 1",
-      "blurb": "NDA 022110. Applicant listed as Apotex Inc.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=022110",
+      "id": "orange-book:204630:2027-01-08",
+      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
+      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
       "source_type": "regulator",
       "source_name": "FDA Orange Book",
-      "published_at": "2027-01-01",
-      "significance": 58,
-      "significance_rationale": "orange-loe-patent 52; in 0d +6 = 58. Soonest Orange Book loss of exclusivity is a listed patent. Topic tier 3 ×1.",
-      "tier": 2,
+      "published_at": "2027-01-08",
+      "significance": 70,
+      "significance_rationale": "orange-loe-exclusivity 64; in 7d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
+      "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "orange-book"
@@ -759,22 +759,6 @@
       "scout_source": "mhra"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2138663948769792395",
-      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
-      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury. https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
-      "source_url": "https://x.com/EricTopol/status/2138663948769792395",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
-    },
-    {
       "id": "sec-edgar:0001193125-26-514026",
       "headline": "The U.S. Food and Drug Administration (“FDA”) informed Cogent Biosciences, Inc. (“Cogent”)",
       "blurb": "Filed Dec 30 on Form 8-K. Cogent Biosciences, Inc. furnished the update.",
@@ -788,22 +772,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2138571365082861593",
-      "headline": "The top medical advances of 2026",
-      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
-      "source_url": "https://x.com/statnews/status/2138571365082861593",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
     },
     {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -866,19 +834,20 @@
       "scout_source": "biorxiv"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
-      "headline": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
-      "blurb": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50374v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/EricTopol/status/2138663948769792395",
+      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
+      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury. https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
+      "source_url": "https://x.com/EricTopol/status/2138663948769792395",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-31",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
@@ -896,19 +865,20 @@
       "scout_source": "fda-press"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
-      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
-      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50998v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/statnews/status/2138571365082861593",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "source_url": "https://x.com/statnews/status/2138571365082861593",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-31",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
     },
     {
       "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
@@ -956,6 +926,21 @@
       "scout_source": "fda-press"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
+      "headline": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+      "blurb": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50374v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-31",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -969,6 +954,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
+      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
+      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50998v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-31",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
