@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-01T12:24:27.249Z",
+  "generated_at": "2027-01-01T14:25:18.082Z",
   "event_date": "2027-01-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -366,16 +366,16 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
-        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Chemical structure of Extracellular",
-        "width": 400,
-        "height": 139,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Extracellular_Matrix_gl.png/960px-Extracellular_Matrix_gl.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix_gl.png",
+        "credit": "Extracellular matrix gl.png : Twooars derivative work: Miguelferig",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "extracellular matrix with base membrane and endothelium",
+        "width": 960,
+        "height": 692,
         "hosting": "hotlink",
-        "type": "diagram",
+        "type": "photo",
         "relevance": 3,
         "reason": "drug \"Extracellular\"",
         "provider": "commons"
@@ -395,22 +395,7 @@
       "topic_tier": 1,
       "topic_weight": 2.8,
       "scout_source": "x",
-      "linked_url": "https://spj.science.org/doi/10.34133/csbj.0292",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA06242/PIA06242~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA06242",
-        "credit": "NASA/JPL/Space Science Institute",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Clouds in the Distance",
-        "width": 640,
-        "height": 595,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Distance\""
-      }
+      "linked_url": "https://spj.science.org/doi/10.34133/csbj.0292"
     },
     {
       "id": "europepmc:MED:43167559",
@@ -425,7 +410,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Extracellular_Matrix.png/960px-Extracellular_Matrix.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix.png",
+        "credit": "Twooars",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Schema de la Matrice Extracellulaire",
+        "width": 960,
+        "height": 644,
+        "hosting": "hotlink",
+        "type": "diagram",
+        "relevance": 3,
+        "reason": "drug \"Extracellular\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT07000123:2027-01-11",
@@ -455,7 +455,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Four_versions_of_a_floodlight_through_rain_on_a_window.jpg/960px-Four_versions_of_a_floodlight_through_rain_on_a_window.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Four_versions_of_a_floodlight_through_rain_on_a_window.jpg",
+        "credit": "W.carter",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "A composition of four photos of a halogen floodlight far away as seen through heavy rain hammering on and pouring down a double-glazed window in Gåseberg, Lysekil Municipality, Swe",
+        "width": 960,
+        "height": 960,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "reason": "drug \"Through\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT05221840:2027-01-08",
@@ -563,22 +578,6 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2138663948769792395",
-      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
-      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury. https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
-      "source_url": "https://x.com/EricTopol/status/2138663948769792395",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
-    },
-    {
       "id": "sec-edgar:0001829126-26-013858",
       "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
       "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
@@ -592,22 +591,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2138571365082861593",
-      "headline": "The top medical advances of 2026",
-      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
-      "source_url": "https://x.com/statnews/status/2138571365082861593",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
@@ -671,6 +654,22 @@
       "scout_source": "openfda-crl"
     },
     {
+      "id": "x:https://x.com/EricTopol/status/2138663948769792395",
+      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
+      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury. https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
+      "source_url": "https://x.com/EricTopol/status/2138663948769792395",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2026-12-31",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
+    },
+    {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
       "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
       "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
@@ -686,19 +685,20 @@
       "scout_source": "ema"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
-      "headline": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
-      "blurb": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50374v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
+      "id": "x:https://x.com/statnews/status/2138571365082861593",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "source_url": "https://x.com/statnews/status/2138571365082861593",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2026-12-31",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
     },
     {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
@@ -714,21 +714,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
-      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
-      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50998v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-31",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
@@ -806,6 +791,21 @@
       "scout_source": "mhra"
     },
     {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
+      "headline": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+      "blurb": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50374v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-31",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
+    },
+    {
       "id": "sec-edgar:0001193125-26-514026",
       "headline": "The U.S. Food and Drug Administration (“FDA”) informed Cogent Biosciences, Inc. (“Cogent”)",
       "blurb": "Filed Dec 30 on Form 8-K. Cogent Biosciences, Inc. furnished the update.",
@@ -819,6 +819,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
+      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
+      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50998v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-31",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -1001,10 +1016,10 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "x:https://x.com/statnews/status/2138208977288667554",
-      "headline": "How the U.S. medical school association thinks about AI",
-      "blurb": "AAMC leaders urge medical educators to rethink physicians' roles and how training is judged as artificial intelligence enters health care. https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
-      "source_url": "https://x.com/statnews/status/2138208977288667554",
+      "id": "x:https://x.com/statnews/status/2138302796461920597",
+      "headline": "A titan of vaccine development sees his field's achievements slip away",
+      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede. https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
+      "source_url": "https://x.com/statnews/status/2138302796461920597",
       "source_type": "news",
       "source_name": "X",
       "published_at": "2026-12-30",
@@ -1014,7 +1029,7 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/"
+      "linked_url": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -1030,22 +1045,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2138302796461920597",
-      "headline": "A titan of vaccine development sees his field's achievements slip away",
-      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede. https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
-      "source_url": "https://x.com/statnews/status/2138302796461920597",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-30",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/"
     },
     {
       "id": "medrxiv:10.64898/2026.12.22.26371120",
