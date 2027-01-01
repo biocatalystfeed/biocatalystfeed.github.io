@@ -3,6 +3,15 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "neuralink",
+      "postUrl": "https://x.com/neuralink/status/2139063365633036634",
+      "linkedUrl": "https://x.com/neuralink/status/2139063365633036634",
+      "postedAt": "2027-01-01",
+      "headline": "Neuralink said it shared its internal year-in-review video",
+      "blurb": "The post did not link a paper, trial record or regulator notice, and shares an internal year-in-review video with the public.",
+      "kind": "other"
+    },
+    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2138821129896894677",
       "linkedUrl": "https://spj.science.org/doi/10.34133/csbj.0292",
@@ -12,25 +21,6 @@
       "kind": "paper",
       "blurbSource": "crossref",
       "doi": "10.34133/csbj.0292"
-    },
-    {
-      "handle": "neuralink",
-      "postUrl": "https://x.com/neuralink/status/2138337136042545500",
-      "linkedUrl": "https://x.com/neuralink/status/2138337136042545500",
-      "postedAt": "2026-12-30",
-      "headline": "Neuralink said a participant paralyzed from the neck down is making art again",
-      "blurb": "The post did not link a paper, trial record or regulator notice, and describes a participant controlling a cursor with her mind to make art.",
-      "kind": "other"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2138302796461920597",
-      "linkedUrl": "https://www.statnews.com/2026/03/02/stanley-plotkin-profile-godfather-of-vaccines-worried/",
-      "postedAt": "2026-12-30",
-      "headline": "A titan of vaccine development sees his field's achievements slip away",
-      "blurb": "Stanley Plotkin, a longtime vaccine researcher, is described as watching earlier gains in his field recede.",
-      "kind": "other",
-      "blurbSource": "page-description"
     },
     {
       "handle": "statnews",
