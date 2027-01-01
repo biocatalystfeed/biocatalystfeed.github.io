@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-01T06:24:15.260Z",
+  "generated_at": "2027-01-01T08:26:08.974Z",
   "event_date": "2027-01-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -10,8 +10,8 @@
       "id": "openfda-drugsfda",
       "enabled": true,
       "status": "ok",
-      "fetched": 262,
-      "note": "openFDA drugsfda applications with an approval dated 20260923 to 20270101, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (12 labels matched). An approval with no indication is kept below the top slots."
+      "fetched": 260,
+      "note": "openFDA drugsfda applications with an approval dated 20260923 to 20270101, filtered locally to the matching submission. Indication text comes from the openFDA label, then a Drugs@FDA page, then a sponsor release, and is cached (13 labels matched). An approval with no indication is kept below the top slots."
     },
     {
       "id": "openfda-crl",
@@ -58,9 +58,9 @@
     {
       "id": "europepmc",
       "enabled": true,
-      "status": "ok",
-      "fetched": 199,
-      "note": "Europe PMC metadata, including MEDLINE records. PubMed E-utilities are not called: eutils.ncbi.nlm.nih.gov robots.txt is Disallow: /. Queries cover phase 3 titles, a fixed high-impact journal list, AI-in-biology titles (machine learning, deep learning, protein language, artificial intelligence, agentic, AI agent, LLM, and large language model, with a biology title word), and an aging-immunity title query (immunosenescence, immune aging, thymic involution, aged mice with a vaccine or immune term, and vaccination in older adults). The journal query asks for up to 1000 rows a page and follows nextCursorMark for one more page when the first page is full. Author corrections, errata, and Nature news DOIs (10.1038/d41586-) are removed from those journal results before records are passed on, ahead of the per-source cap. The aging-immunity query asks for 25 rows and skips letters, editorials, comments, abstracts, and corrections. Titles that assert efficacy or effectiveness are skipped. A blurb uses one results sentence of at most 25 words when abstractText is present, and the journal otherwise. The abstract is not copied. Crawl-delay on ebi.ac.uk is respected between pages."
+      "status": "error",
+      "fetched": 0,
+      "note": "The operation was aborted due to timeout"
     },
     {
       "id": "clinicaltrials-calendar",
@@ -352,33 +352,34 @@
   ],
   "items": [
     {
-      "id": "europepmc:MED:43155385",
-      "headline": "Extracellular Vesicles: Carriers of Immunosenescence and Inflammaging",
-      "blurb": "The same vesicles are also being tested as a means of dampening that state. Published in Immunological reviews.",
-      "source_url": "https://doi.org/10.1111/imr.70200",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
+      "id": "x:https://x.com/davidasinclair/status/2138821129896894677",
+      "headline": "Distance, survival, and sex: addressing a 3-way trade-off in healthspan trial recruitment",
+      "blurb": "Routine tests were used to find sex-balanced adults aged 52 to 79 who had moved away from healthy physiology but still had low short-term mortality. https://spj.science.org/doi/10.34133/csbj.0292",
+      "source_url": "https://x.com/davidasinclair/status/2138821129896894677",
+      "source_type": "news",
+      "source_name": "X",
       "published_at": "2027-01-01",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; in 0d +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (immunosenescence).",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (healthspan).",
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
+      "scout_source": "x",
+      "linked_url": "https://spj.science.org/doi/10.34133/csbj.0292",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
-        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Chemical structure of Extracellular",
-        "width": 400,
-        "height": 139,
+        "src": "https://images-assets.nasa.gov/image/PIA06242/PIA06242~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA06242",
+        "credit": "NASA/JPL/Space Science Institute",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Clouds in the Distance",
+        "width": 640,
+        "height": 595,
         "hosting": "hotlink",
-        "type": "diagram",
+        "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Extracellular\"",
-        "provider": "commons"
+        "provider": "nasa",
+        "reason": "drug \"Distance\""
       }
     },
     {
@@ -397,21 +398,6 @@
       "scout_source": "clinicaltrials-calendar"
     },
     {
-      "id": "europepmc:MED:43167559",
-      "headline": "Extracellular DNA as a Key DAMP in Inflammaging: Molecular Mechanisms and Clinical Implications",
-      "blurb": "Inflammaging, the chronic low-grade sterile inflammation associated with aging, contributes to age-related disease. Published in Immunological reviews.",
-      "source_url": "https://doi.org/10.1111/imr.70201",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2027-01-01",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; in 0d +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc"
-    },
-    {
       "id": "orange-book:022110:2027-01-01",
       "headline": "Vibativ: Orange Book protection date Jan 1",
       "blurb": "NDA 022110. Applicant listed as Apotex Inc.",
@@ -427,36 +413,6 @@
       "scout_source": "orange-book"
     },
     {
-      "id": "europepmc:MED:43182878",
-      "headline": "Through the Lens of Inflammaging: How the Aging Immune System Shapes Sepsis and Severe",
-      "blurb": "The aging immune system is caught in a paradox. Published in Immunological reviews.",
-      "source_url": "https://doi.org/10.1111/imr.70202",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2027-01-01",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; in 0d +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 1 ×2.8 (inflammaging).",
-      "tier": 3,
-      "topic_tier": 1,
-      "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://images-assets.nasa.gov/image/PIA17229/PIA17229~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/PIA17229",
-        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "Through the Ages",
-        "width": 249,
-        "height": 640,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "provider": "nasa",
-        "reason": "drug \"Through\""
-      }
-    },
-    {
       "id": "clinicaltrials-calendar:NCT03887455:2026-12-31",
       "headline": "Phase 3 Confirm study in Alzheimer's disease reaches primary completion Dec 31",
       "blurb": "Eisai is testing confirm in alzheimer's disease.",
@@ -469,36 +425,6 @@
       "tier": 4,
       "topic_tier": 2,
       "topic_weight": 1.35,
-      "scout_source": "clinicaltrials-calendar"
-    },
-    {
-      "id": "europepmc:MED:43253002",
-      "headline": "AGS Reports on Findings from the AGS Older Adults Vaccine Initiative",
-      "blurb": "Published 2027-01-01 in Journal of gerontological nursing (MED 43253002).",
-      "source_url": "https://doi.org/10.3928/00989134-20261207-03",
-      "source_type": "paper",
-      "source_name": "Europe PMC",
-      "published_at": "2027-01-01",
-      "significance": 70,
-      "significance_rationale": "paper-aging 64; in 0d +6 = 70. Europe PMC record whose title is about immune aging, immunosenescence, thymic involution, or vaccination in aged animals or older adults. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "europepmc"
-    },
-    {
-      "id": "clinicaltrials-calendar:NCT05221840:2027-01-08",
-      "headline": "Phase 3 Global study reaches its primary completion Jan 8",
-      "blurb": "AstraZeneca is testing global in a common form of lung cancer.",
-      "source_url": "https://clinicaltrials.gov/study/NCT05221840",
-      "source_type": "trial",
-      "source_name": "ClinicalTrials.gov",
-      "published_at": "2027-01-08",
-      "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1 (lung cancer).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar"
     },
     {
@@ -517,15 +443,15 @@
       "scout_source": "federal-register-adcom"
     },
     {
-      "id": "clinicaltrials-calendar:NCT06495918:2027-01-08",
-      "headline": "Phase 3 OTX-TKI study in neovascular age-related macular degeneration reaches primary completion Jan 8",
-      "blurb": "Ocular Therapeutix is the sponsor of this phase 3 study.",
-      "source_url": "https://clinicaltrials.gov/study/NCT06495918",
+      "id": "clinicaltrials-calendar:NCT05221840:2027-01-08",
+      "headline": "Phase 3 Global study reaches its primary completion Jan 8",
+      "blurb": "AstraZeneca is testing global in a common form of lung cancer.",
+      "source_url": "https://clinicaltrials.gov/study/NCT05221840",
       "source_type": "trial",
       "source_name": "ClinicalTrials.gov",
       "published_at": "2027-01-08",
       "significance": 84,
-      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1 (lung cancer).",
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -548,19 +474,19 @@
       "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 18d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
+      "id": "clinicaltrials-calendar:NCT06495918:2027-01-08",
+      "headline": "Phase 3 OTX-TKI study in neovascular age-related macular degeneration reaches primary completion Jan 8",
+      "blurb": "Ocular Therapeutix is the sponsor of this phase 3 study.",
+      "source_url": "https://clinicaltrials.gov/study/NCT06495918",
+      "source_type": "trial",
+      "source_name": "ClinicalTrials.gov",
+      "published_at": "2027-01-08",
+      "significance": 84,
+      "significance_rationale": "trial-phase3 70; pivotal-readout +8; in 7d +6 = 84. Phase 3 primary completion date on the ClinicalTrials.gov study record. Topic tier 3 ×1.",
+      "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "clinicaltrials-calendar"
     },
     {
       "id": "x:https://x.com/statnews/status/2138571365082861593",
@@ -577,6 +503,21 @@
       "topic_weight": 1,
       "scout_source": "x",
       "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
+    },
+    {
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 18d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50374v1",
@@ -818,21 +759,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openai-news"
-    },
-    {
-      "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
-      "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
-      "source_url": "https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
-      "source_type": "regulator",
-      "source_name": "UK MHRA",
-      "published_at": "2026-12-21",
-      "significance": 77,
-      "significance_rationale": "mhra-news 74; 11d old +3 = 77. UK MHRA news item from the GOV.UK atom feed. Topic tier 3 ×1 (narrow approval).",
-      "tier": 4,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "mhra"
     },
     {
       "id": "sec-edgar:0001829126-26-013633",
