@@ -34,16 +34,6 @@
     },
     {
       "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2138208977288667554",
-      "linkedUrl": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
-      "postedAt": "2026-12-30",
-      "headline": "How the U.S. medical school association thinks about AI",
-      "blurb": "AAMC leaders urge medical educators to rethink physicians' roles and how training is judged as artificial intelligence enters health care.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
       "postUrl": "https://x.com/statnews/status/2138571365082861593",
       "linkedUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
       "postedAt": "2026-12-31",
