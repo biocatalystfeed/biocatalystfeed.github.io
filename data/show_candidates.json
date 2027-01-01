@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T07:31:35.584Z",
+  "generated_at": "2027-01-01T20:21:24.638Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "error",
-      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
+      "status": "ok",
+      "error": null
     },
     {
       "name": "CBS Mornings",
@@ -1302,6 +1302,258 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
+    },
+    {
+      "show": "Joe Rogan Experience",
+      "tier": "A",
+      "title": "Joe Rogan Experience #2604 - Joey Diaz",
+      "url": "https://www.youtube.com/watch?v=tB7-3CLeG20",
+      "published": "2027-01-01T18:00:05.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Carson Learns About a New “Fancy” Ingredient from Meredith Hayden of Wishbone Kitchen",
+      "url": "https://www.youtube.com/shorts/LvNH1nsy72M",
+      "published": "2027-01-01T15:30:06.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Trends in Fashion and Wellness to Embrace in 2027",
+      "url": "https://www.youtube.com/watch?v=D8X8HraWMTk",
+      "published": "2027-01-01T14:04:41.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Pop Culture Releases to Look Forward to in 2027",
+      "url": "https://www.youtube.com/watch?v=SoDEcc7Xdxg",
+      "published": "2027-01-01T14:03:57.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The TODAY Show Crew Discusses Their New Year's Resolutions",
+      "url": "https://www.youtube.com/shorts/aLzj-nXTyy4",
+      "published": "2027-01-01T14:00:08.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Classic Movies and TV Shows to Watch on New Year’s Weekend",
+      "url": "https://www.youtube.com/watch?v=Bv7VdkOiKXQ",
+      "published": "2027-01-01T13:45:54.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "What Was the Buzziest Movie of 2026?",
+      "url": "https://www.youtube.com/watch?v=JntxTucz7Ak",
+      "published": "2027-01-01T13:45:04.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Buzziest Shows of 2026 Ranked: See the Top 3!",
+      "url": "https://www.youtube.com/watch?v=M4LXwil3QWw",
+      "published": "2027-01-01T13:44:11.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "See New Year’s Eve Celebrations and the Cleanup From Around the World",
+      "url": "https://www.youtube.com/shorts/mj6WN-EKNZc",
+      "published": "2027-01-01T13:30:37.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Who Were the Most Intriguing People of 2026? See the Top 3!",
+      "url": "https://www.youtube.com/watch?v=pDQuan88x7U",
+      "published": "2027-01-01T12:59:47.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The Year Ahead in Space Exploration: What to Expect in 2027",
+      "url": "https://www.youtube.com/watch?v=4v7NZCT_9xg",
+      "published": "2027-01-01T12:52:26.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Sports in 2027: Look Ahead at the Exciting Events on the Calendar",
+      "url": "https://www.youtube.com/watch?v=EmfJAjeDxdc",
+      "published": "2027-01-01T12:44:50.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Health in the Year Ahead: 2027 is Set for Medical Breakthroughs",
+      "url": "https://www.youtube.com/watch?v=hh2pajO2TUE",
+      "published": "2027-01-01T12:43:40.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "medical",
+        "medicine",
+        "cancer",
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The Economy in the Year Ahead: What to Expect in 2027",
+      "url": "https://www.youtube.com/watch?v=RMj389Nnyz8",
+      "published": "2027-01-01T12:42:35.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business",
+        "market"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "The Year Ahead: What to Expect in Politics in 2027",
+      "url": "https://www.youtube.com/watch?v=7V4Kj_hOySs",
+      "published": "2027-01-01T12:41:18.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
+    },
+    {
+      "show": "Today",
+      "tier": "A",
+      "title": "Rose Parade Set for Saturday After Storms Force Postponement",
+      "url": "https://www.youtube.com/watch?v=aHhFUJL2GF8",
+      "published": "2027-01-01T12:40:27.000Z",
+      "score": 0,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0,
+      "matched": [
+        "business"
+      ],
+      "verdict": "skip",
+      "first_seen": "2027-01-01T20:21:24.638Z"
     },
     {
       "show": "Joe Rogan Experience",
@@ -3178,258 +3430,6 @@
       ],
       "verdict": "skip",
       "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Clint Eastwood on His Definition of Success",
-      "url": "https://www.youtube.com/shorts/VWJU5nWtj6g",
-      "published": "2026-12-23T15:00:04.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Last-Minute Gift Ideas You Can Get Without Leaving Your Home",
-      "url": "https://www.youtube.com/watch?v=D0pMUyhgB80",
-      "published": "2026-12-23T14:27:16.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Andy Cohen Gets Mistaken for John Mayer’s Father!",
-      "url": "https://www.youtube.com/watch?v=QRo-MFBEQl0",
-      "published": "2026-12-23T14:15:40.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "12-Year-Old Does ‘SNL’-Inspired Sebastian Maniscalco Impression",
-      "url": "https://www.youtube.com/watch?v=CY_yuT0ZCDw",
-      "published": "2026-12-23T14:14:51.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "‘Obsession’ Director Stars in New Movie ‘Anything But Ghosts’",
-      "url": "https://www.youtube.com/watch?v=nvAZTkWHPYw",
-      "published": "2026-12-23T14:14:30.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Holiday Tipping 2026: How to Say Thanks Without Spending a Lot",
-      "url": "https://www.youtube.com/watch?v=BdXjfwuHqPw",
-      "published": "2026-12-23T13:43:19.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "TODAY to Celebrate 75 Years With Fan Fest: How to Get Tickets",
-      "url": "https://www.youtube.com/watch?v=Z9iFBy1nbYU",
-      "published": "2026-12-23T13:42:50.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Dave Karger Looks Back on Favorite Clint Eastwood Interviews",
-      "url": "https://www.youtube.com/watch?v=TjEYj4ZQLAk",
-      "published": "2026-12-23T13:42:29.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "SpaceX Completes Historic Double Catch of Returning Starship",
-      "url": "https://www.youtube.com/watch?v=k8gUS4aW0uU",
-      "published": "2026-12-23T13:42:10.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Clint Eastwood on How He'd Like to be Remembered",
-      "url": "https://www.youtube.com/shorts/a4cr9hz1yyY",
-      "published": "2026-12-23T13:31:31.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Remembering Clint Eastwood’s Time on TODAY",
-      "url": "https://www.youtube.com/watch?v=ITL775mMm-4",
-      "published": "2026-12-23T12:56:02.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Legendary Actor and Director Clint Eastwood Dies at 96",
-      "url": "https://www.youtube.com/shorts/LtS32va4NgQ",
-      "published": "2026-12-23T12:49:45.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Faces Backlash Over Sale of Historic Red Cross Building",
-      "url": "https://www.youtube.com/watch?v=qgJFwQqmQGw",
-      "published": "2026-12-23T12:46:12.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Trump Says There Are ‘No Immediate Plans’ for Action Against Iran",
-      "url": "https://www.youtube.com/watch?v=iehw3FYnac8",
-      "published": "2026-12-23T12:40:31.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Home for Christmas? Flight Delays and Cancellations Expected",
-      "url": "https://www.youtube.com/watch?v=vGt7EeGz2is",
-      "published": "2026-12-23T12:33:36.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "Severe Storms Wreak Havoc on Christmas Travel Across US",
-      "url": "https://www.youtube.com/watch?v=_qe_3Lkl_Uw",
-      "published": "2026-12-23T12:31:22.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T14:14:21.118Z"
     }
   ]
 }
