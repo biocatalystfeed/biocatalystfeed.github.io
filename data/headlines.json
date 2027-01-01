@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-01T04:23:39.879Z",
+  "generated_at": "2027-01-01T06:24:15.260Z",
   "event_date": "2027-01-01",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -366,16 +366,16 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Extracellular_Matrix_gl.png/960px-Extracellular_Matrix_gl.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix_gl.png",
-        "credit": "Extracellular matrix gl.png : Twooars derivative work: Miguelferig",
-        "licence": "CC0",
-        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "alt": "extracellular matrix with base membrane and endothelium",
-        "width": 960,
-        "height": 692,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
+        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Chemical structure of Extracellular",
+        "width": 400,
+        "height": 139,
         "hosting": "hotlink",
-        "type": "photo",
+        "type": "diagram",
         "relevance": 3,
         "reason": "drug \"Extracellular\"",
         "provider": "commons"
@@ -409,22 +409,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Extracellular_Matrix.png/960px-Extracellular_Matrix.png",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix.png",
-        "credit": "Twooars",
-        "licence": "Public domain",
-        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "alt": "Schema de la Matrice Extracellulaire",
-        "width": 960,
-        "height": 644,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Extracellular\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "orange-book:022110:2027-01-01",
@@ -563,19 +548,19 @@
       "linked_url": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0"
     },
     {
-      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50269v1",
-      "headline": "Structure-Guided Generative Diffusion: A Dyson Brownian Motion Approach",
-      "blurb": "Generative diffusion models typically learn the underlying structure of a target distribution from data, even when substantial prior knowledge about that structure is available. Posted on arXiv. Preprint, not peer-reviewed.",
-      "source_url": "https://arxiv.org/abs/2612.50269v1",
-      "source_type": "paper",
-      "source_name": "BioCatalystFeed AI discovery",
-      "published_at": "2026-12-31",
-      "significance": 60,
-      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
-      "tier": 3,
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
+      "source_type": "regulator",
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 18d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "bcf-ai-discovery"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/statnews/status/2138571365082861593",
@@ -609,21 +594,6 @@
       "scout_source": "bcf-ai-discovery"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 18d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
-    },
-    {
       "id": "sec-edgar:0001829126-26-013858",
       "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
       "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
@@ -637,6 +607,21 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "bcf-ai:arxiv:https://arxiv.org/abs/2612.50998v1",
+      "headline": "Multiscale models for polar auxin transport in plants. Part 1. Up-the-gradient transport",
+      "blurb": "Auxin, a hormone that guides plant development, is pumped out of cells by PIN proteins, whose position on the membrane sets the direction of transport. Posted on arXiv. Preprint, not peer-reviewed.",
+      "source_url": "https://arxiv.org/abs/2612.50998v1",
+      "source_type": "paper",
+      "source_name": "BioCatalystFeed AI discovery",
+      "published_at": "2026-12-31",
+      "significance": 60,
+      "significance_rationale": "ai-preprint 54; 1d old +6 = 60. arXiv preprint returned by the BioCatalystFeed AI discovery endpoint. Not peer-reviewed. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "bcf-ai-discovery"
     },
     {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
