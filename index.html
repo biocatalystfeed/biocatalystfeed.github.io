@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clinicaltrials.gov https://www.ebi.ac.uk https://api.biocatalystfeed.com https://*.workers.dev; base-uri 'self'; form-action https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://challenges.cloudflare.com; style-src 'self'; img-src 'self' data:; connect-src 'self' https://clinicaltrials.gov https://www.ebi.ac.uk https://api.biocatalystfeed.com https://*.workers.dev https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; base-uri 'self'; form-action https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BioCatalystFeed: source-available biotech catalyst and research tracker</title>
@@ -23,6 +23,7 @@
 <meta name="twitter:image" content="https://biocat.ai/assets/brand/og-image.png">
 <link rel="icon" href="/assets/brand/favicon.ico" sizes="48x48"><link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="style.css">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"BioCatalystFeed","applicationCategory":"DeveloperApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://biocat.ai/","codeRepository":"https://github.com/biocatalystfeed/biocatalystfeed","sameAs":"https://discord.gg/xPWSA6GzG2"}</script>
 </head>
 <body>
@@ -55,6 +56,7 @@
     <form method="post" action="https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe" class="cta">
       <input id="digest-email" class="digest-email" name="email" aria-label="Email address" type="email" required autocomplete="email" placeholder="you@example.com">
       <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="cf-turnstile" data-sitekey="0x4AAAAAAHNYqV0vmH3iA_bc"></div>
       <button class="btn" type="submit">Subscribe</button>
     </form>
     <p class="note">We send a confirmation link first. Every email has a one-click unsubscribe link. We store only your address and subscription status.</p>

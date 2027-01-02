@@ -7,6 +7,9 @@ import {
   DIGEST_NOTE,
   DIGEST_TITLE,
   DIGEST_VALUE,
+  TURNSTILE_ORIGIN,
+  TURNSTILE_SCRIPT,
+  TURNSTILE_WIDGET,
   digestSignupHtml,
   insertDigestSignup,
 } from "../digest-signup.mjs";
@@ -29,6 +32,13 @@ function assertDigestForm(html, label) {
     label,
   );
   assert.match(html, /<button type="submit">Subscribe<\/button>/, label);
+  assert.equal(html.includes(TURNSTILE_WIDGET), true, label);
+  assert.ok(
+    html.indexOf(TURNSTILE_WIDGET) < html.indexOf('<button type="submit">Subscribe</button>'),
+    `${label}: Turnstile widget sits before the submit button`,
+  );
+  assert.equal((html.match(/https:\/\/challenges\.cloudflare\.com\/turnstile\/v0\/api\.js/g) || []).length, 1, `${label}: Turnstile script loads once`);
+  assert.equal(html.includes(TURNSTILE_SCRIPT), true, label);
   assert.match(html, new RegExp(DIGEST_NOTE.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")), label);
   assert.equal(html.split(DIGEST_ACTION).length - 1 >= 1, true, label);
   const digestAt = html.indexOf('class="calendar-digest"');
@@ -63,6 +73,18 @@ test("CSP form-action permits the homepage digest endpoint when a policy is pres
     '<html><head><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; form-action \'self\'"></head><body><h1>Example</h1><p>Intro.</p><table></table></body></html>';
   const next = insertDigestSignup(html);
   assert.match(next, /form-action 'self' https:\/\/bcf-mcp\.lively-recipe-5a12\.workers\.dev\/digest\/subscribe/);
+  assert.match(next, new RegExp(`script-src[^"]*${TURNSTILE_ORIGIN.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+  assert.match(next, new RegExp(`frame-src[^"]*${TURNSTILE_ORIGIN.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+});
+
+test("CSP connect-src permits Turnstile when that directive is present", () => {
+  const html =
+    '<html><head><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\'; connect-src \'self\'; form-action \'self\'"></head><body><h1>Example</h1><p>Intro.</p><table></table></body></html>';
+  const next = insertDigestSignup(html);
+  assert.match(next, /script-src 'self' https:\/\/challenges\.cloudflare\.com/);
+  assert.match(next, /connect-src 'self' https:\/\/challenges\.cloudflare\.com/);
+  assert.match(next, /frame-src https:\/\/challenges\.cloudflare\.com/);
+  assert.equal(insertDigestSignup(next), next);
 });
 
 test("generated sponsor pages include the digest signup", () => {
@@ -122,8 +144,12 @@ test("every calendar HTML page includes the digest form and calendar.ics is unch
       if (entry.isDirectory()) walk(full);
       else if (entry.name === "index.html") {
         const html = fs.readFileSync(full, "utf8");
-        if (!html.includes(digestSignupHtml()) && !html.includes(`action="${DIGEST_ACTION}"`)) missing.push(full);
+        if (!html.includes(digestSignupHtml())) missing.push(full);
         if ((html.match(/class="calendar-digest"/g) || []).length !== 1) missing.push(`${full} (count)`);
+        if ((html.match(/https:\/\/challenges\.cloudflare\.com\/turnstile\/v0\/api\.js/g) || []).length !== 1) {
+          missing.push(`${full} (turnstile script)`);
+        }
+        if (!html.includes(TURNSTILE_WIDGET)) missing.push(`${full} (turnstile widget)`);
       }
     }
   }

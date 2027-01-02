@@ -2,6 +2,10 @@
 // Posts to the same endpoint as the homepage #digest form. No popups or sticky bars.
 
 export const DIGEST_ACTION = "https://bcf-mcp.lively-recipe-5a12.workers.dev/digest/subscribe";
+export const TURNSTILE_SITEKEY = "0x4AAAAAAHNYqV0vmH3iA_bc";
+export const TURNSTILE_ORIGIN = "https://challenges.cloudflare.com";
+export const TURNSTILE_SCRIPT = `<script src="${TURNSTILE_ORIGIN}/turnstile/v0/api.js" async defer></script>`;
+export const TURNSTILE_WIDGET = `<div class="cf-turnstile" data-sitekey="${TURNSTILE_SITEKEY}"></div>`;
 
 export const DIGEST_TITLE = "Weekly regulatory digest";
 export const DIGEST_VALUE =
@@ -32,6 +36,7 @@ export function digestSignupHtml() {
     `<form method="post" action="${DIGEST_ACTION}">` +
     `<input name="email" type="email" required autocomplete="email" aria-label="Email address" placeholder="you@example.com">` +
     `<input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">` +
+    TURNSTILE_WIDGET +
     `<button type="submit">Subscribe</button>` +
     `</form>` +
     `<p class="note">${DIGEST_NOTE}</p>` +
@@ -54,6 +59,38 @@ export function ensureDigestFormAction(html) {
     }
     return `<meta http-equiv="Content-Security-Policy" content="${next}">`;
   });
+}
+
+function allowCspHost(content, directive, host, { addIfMissing }) {
+  const re = new RegExp(`(?:^|;)\\s*(${directive})\\s+([^;]*)`, "i");
+  const match = content.match(re);
+  if (match) {
+    const value = match[2].trim();
+    if (value.split(/\s+/).includes(host)) return content;
+    return content.replace(re, (full, name, current) => {
+      const prefix = full.startsWith(";") ? "; " : "";
+      return `${prefix}${name} ${current.trim()} ${host}`;
+    });
+  }
+  if (!addIfMissing) return content;
+  return `${content.replace(/;?\s*$/, "")}; ${directive} ${host}`;
+}
+
+export function ensureTurnstileCsp(html) {
+  return html.replace(CSP_META, (full, content) => {
+    let next = allowCspHost(content, "script-src", TURNSTILE_ORIGIN, { addIfMissing: true });
+    next = allowCspHost(next, "frame-src", TURNSTILE_ORIGIN, { addIfMissing: true });
+    next = allowCspHost(next, "connect-src", TURNSTILE_ORIGIN, { addIfMissing: false });
+    if (next === content) return full;
+    return `<meta http-equiv="Content-Security-Policy" content="${next}">`;
+  });
+}
+
+export function ensureTurnstileScript(html) {
+  if (html.includes(`${TURNSTILE_ORIGIN}/turnstile/v0/api.js`)) return html;
+  if (html.includes("</head>")) return html.replace("</head>", `${TURNSTILE_SCRIPT}</head>`);
+  if (html.includes("</body>")) return html.replace("</body>", `${TURNSTILE_SCRIPT}</body>`);
+  return `${html}${TURNSTILE_SCRIPT}`;
 }
 
 export function ensureDigestCss(html) {
@@ -102,7 +139,9 @@ function introEnd(html) {
 export function insertDigestSignup(html) {
   if (!html.includes("<h1")) return html;
   let next = ensureDigestFormAction(html);
+  next = ensureTurnstileCsp(next);
   next = ensureDigestCss(next);
+  next = ensureTurnstileScript(next);
   const snippet = digestSignupHtml();
   if (next.includes(DIGEST_MARK)) next = next.replace(DIGEST_BLOCK, "");
   const at = introEnd(next);
