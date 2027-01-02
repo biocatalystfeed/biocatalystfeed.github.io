@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-02T02:23:23.634Z",
+  "generated_at": "2027-01-02T04:23:45.938Z",
   "event_date": "2027-01-02",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -366,18 +366,18 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
-        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Chemical structure of Extracellular",
-        "width": 400,
-        "height": 139,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Giant_lipid_vesicles_%2816193318889%29.jpg/960px-Giant_lipid_vesicles_%2816193318889%29.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Giant_lipid_vesicles_(16193318889).jpg",
+        "credit": "eLife - the journal",
+        "licence": "CC BY 2.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/2.0",
+        "alt": "(c) 2014, Oglęcka et al, subject to a CC-BY 4.0 license (creativecommons.org/licenses/by/4.0/). Free to use and re-use, provided proper attribution is included. Original research a",
+        "width": 960,
+        "height": 780,
         "hosting": "hotlink",
-        "type": "diagram",
+        "type": "photo",
         "relevance": 3,
-        "reason": "drug \"Extracellular\"",
+        "reason": "drug \"Vesicles\"",
         "provider": "commons"
       }
     },
@@ -411,18 +411,18 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Fcvm-05-00012-g001.jpg/500px-Fcvm-05-00012-g001.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Fcvm-05-00012-g001.jpg",
-        "credit": "Fumihiro Sanada, Yoshiaki Taniyama, Jun Muratsu, Rei Otsu, Hideo Shimizu, Hiromi Rakugi and Ryuichi Morishita",
-        "licence": "CC BY 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
-        "alt": "Figure 1. Source of “inflammaging”. Among the main causes of inflammaging, the accumulation of cell senescence, pro-coagulation factors, cell debris such as circulating mitochondri",
-        "width": 500,
-        "height": 483,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
+        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Chemical structure of Extracellular",
+        "width": 400,
+        "height": 139,
         "hosting": "hotlink",
-        "type": "photo",
+        "type": "diagram",
         "relevance": 3,
-        "reason": "drug \"Inflammaging\"",
+        "reason": "drug \"Extracellular\"",
         "provider": "commons"
       }
     },
@@ -439,7 +439,22 @@
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "clinicaltrials-calendar",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Heterogeneous_breast_tumor_in_3D.jpg/960px-Heterogeneous_breast_tumor_in_3D.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Heterogeneous_breast_tumor_in_3D.jpg",
+        "credit": "Sshah74",
+        "licence": "CC BY 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
+        "alt": "This is a pre-malignant breast tumor grown from breast cancer cells in a 3D matrix that mimics human breast tissue. The blue represents a nucleus, found in each cell present in the",
+        "width": 960,
+        "height": 960,
+        "hosting": "hotlink",
+        "type": "micrograph",
+        "relevance": 3,
+        "reason": "exact condition \"breast cancer\" shown as a micrograph",
+        "provider": "commons"
+      }
     },
     {
       "id": "europepmc:MED:43182878",
@@ -454,7 +469,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://images-assets.nasa.gov/image/PIA17229/PIA17229~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/PIA17229",
+        "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Carnegie Institution of Washington",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "Through the Ages",
+        "width": 249,
+        "height": 640,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "provider": "nasa",
+        "reason": "drug \"Through\""
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT05221840:2027-01-08",
