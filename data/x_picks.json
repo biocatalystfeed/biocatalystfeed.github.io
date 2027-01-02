@@ -3,6 +3,16 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "davidasinclair",
+      "postUrl": "https://x.com/davidasinclair/status/2139343450076291407",
+      "linkedUrl": "https://lifespan.com/blogs/magazine/2027-the-year-longevity-science-and-everything-else-goes-exponential",
+      "postedAt": "2027-01-02",
+      "headline": "2027: The year longevity science (and everything else) goes exponential",
+      "blurb": "A magazine article opens with a recipient marking one year without dialysis after receiving a kidney from a genetically engineered pig.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2139100407578476572",
       "linkedUrl": "https://www.science.org/doi/10.1126/sciadv.aek1797",
@@ -44,6 +54,16 @@
       "blurbSource": "page-description"
     },
     {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2139090758208528554",
+      "linkedUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "postedAt": "2027-01-01",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
       "handle": "EricTopol",
       "postUrl": "https://x.com/EricTopol/status/2138676892513567169",
       "linkedUrl": "https://www.cell.com/cell-biomaterials/fulltext/S3050-5623(26)00336-3",
@@ -53,26 +73,6 @@
       "kind": "paper",
       "blurbSource": "abstract",
       "doi": "10.1016/j.celbio.2026.100680"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2138571365082861593",
-      "linkedUrl": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
-      "postedAt": "2026-12-31",
-      "headline": "The top medical advances of 2026",
-      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights.",
-      "kind": "other",
-      "blurbSource": "page-description"
-    },
-    {
-      "handle": "statnews",
-      "postUrl": "https://x.com/statnews/status/2138573379313569889",
-      "linkedUrl": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/",
-      "postedAt": "2026-12-31",
-      "headline": "Inside one doctor's efforts to preserve the lost art of breech births",
-      "blurb": "One of the last US doctors offering vaginal breech birth as an alternative to cesarean delivery is planning to retire.",
-      "kind": "other",
-      "blurbSource": "page-description"
     }
   ]
 }
