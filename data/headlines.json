@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-02T10:23:17.845Z",
+  "generated_at": "2027-01-02T12:23:22.737Z",
   "event_date": "2027-01-02",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -409,22 +409,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Fcvm-05-00012-g001.jpg/500px-Fcvm-05-00012-g001.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Fcvm-05-00012-g001.jpg",
-        "credit": "Fumihiro Sanada, Yoshiaki Taniyama, Jun Muratsu, Rei Otsu, Hideo Shimizu, Hiromi Rakugi and Ryuichi Morishita",
-        "licence": "CC BY 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
-        "alt": "Figure 1. Source of “inflammaging”. Among the main causes of inflammaging, the accumulation of cell senescence, pro-coagulation factors, cell debris such as circulating mitochondri",
-        "width": 500,
-        "height": 483,
-        "hosting": "hotlink",
-        "type": "photo",
-        "relevance": 3,
-        "reason": "drug \"Inflammaging\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT07673029:2027-01-09",
@@ -439,7 +424,22 @@
       "tier": 4,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "clinicaltrials-calendar"
+      "scout_source": "clinicaltrials-calendar",
+      "image": {
+        "src": "https://images-assets.nasa.gov/image/0004391/0004391~small.jpg",
+        "sourcePage": "https://images.nasa.gov/details/0004391",
+        "credit": "NASA",
+        "licence": "Public domain (U.S. government work)",
+        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+        "alt": "High magnification view of human primary breast tumor cells after 56 days of culture in a NASA Bioreactor. The arrow points to bead surface indicating breast cancer cells (as noted",
+        "width": 640,
+        "height": 418,
+        "hosting": "hotlink",
+        "type": "photo",
+        "relevance": 3,
+        "provider": "nasa",
+        "reason": "exact condition \"breast cancer\" shown as a photo"
+      }
     },
     {
       "id": "europepmc:MED:43182878",
