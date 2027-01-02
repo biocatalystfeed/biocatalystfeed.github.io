@@ -12,7 +12,7 @@ import {
   renderArchivePage,
   successorFromPublishedHtml,
 } from "../archive-pages.mjs";
-import { digestSignupHtml } from "../digest-signup.mjs";
+import { TURNSTILE_SCRIPT, TURNSTILE_WIDGET, digestSignupHtml } from "../digest-signup.mjs";
 import { findDeletedCalendarUrls, groupUrlsByType } from "../preserve-calendar-urls.mjs";
 
 const root = path.resolve(import.meta.dirname, "../../..");
@@ -39,6 +39,8 @@ test("archive pages state there are no current events and do not redirect", () =
   assert.match(html, /<link rel="canonical" href="https:\/\/biocat\.ai\/calendar\/drug\/raloxifene\/">/);
   assert.match(html, new RegExp(ARCHIVE_MARK.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   assert.equal(html.includes(digestSignupHtml()), true);
+  assert.equal(html.includes(TURNSTILE_WIDGET), true);
+  assert.equal(html.includes(TURNSTILE_SCRIPT), true);
   assert.doesNotMatch(html, /http-equiv=["']refresh["']/i);
   assert.doesNotMatch(html, /window\.location|location\.href|location\.replace/i);
   assert.doesNotMatch(html, /<table/i);
@@ -93,6 +95,8 @@ test("sponsor archive pages name the sponsor and keep the digest signup", () => 
   assert.match(html, /There are no current events for this sponsor\./);
   assert.match(html, /href="\.\.\/\.\.\/sponsor\/"/);
   assert.equal(html.includes(digestSignupHtml()), true);
+  assert.equal(html.includes(TURNSTILE_WIDGET), true);
+  assert.equal(html.includes(TURNSTILE_SCRIPT), true);
   assert.doesNotMatch(html, /http-equiv=["']refresh["']/i);
 });
 
@@ -173,6 +177,8 @@ test("the five named URLs and the other Dec 23 deletions are archive pages in th
     assert.equal(isArchiveHtml(html), true, url);
     assert.match(html, /There are no current events/);
     assert.equal(html.includes(digestSignupHtml()), true, url);
+    assert.equal(html.includes(TURNSTILE_WIDGET), true, url);
+    assert.equal(html.includes(TURNSTILE_SCRIPT), true, url);
     assert.doesNotMatch(html, /http-equiv=["']refresh["']/i);
   }
   const cassava = fs.readFileSync(path.join(root, "calendar/sponsor/cassava-sciences-inc/index.html"), "utf8");
