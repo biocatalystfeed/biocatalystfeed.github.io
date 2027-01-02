@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-02T14:23:37.573Z",
+  "generated_at": "2027-01-02T16:23:46.965Z",
   "event_date": "2027-01-02",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "fetched": 0,
-      "note": "fetch failed"
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
@@ -670,22 +670,6 @@
       "scout_source": "openfda-crl"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2139099539479183506",
-      "headline": "An unrecognized host response to microbial exposure resets circadian timing",
-      "blurb": "Diverse microbes reset mammalian cellular clocks and shifted phases in plants and algae, with bacterial components raising PER2 in a p38-linked response. https://www.science.org/doi/10.1126/sciadv.aek1492",
-      "source_url": "https://x.com/EricTopol/status/2139099539479183506",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1492"
-    },
-    {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
       "headline": "Europe recommends Regeneron Ireland's Pasatru for fibrodysplasia ossificans progressiva (FOP)",
       "blurb": "The European record covers treatment of adult patients with fibrodysplasia ossificans progressiva (FOP). Applicant Regeneron Ireland Designated Activity Company (DAC), product number EMEA/H/C/005750.",
@@ -699,22 +683,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "ema"
-    },
-    {
-      "id": "x:https://x.com/EricTopol/status/2139100407578476572",
-      "headline": "Spherical nucleic acid vaccines with kinetically tuned vacuolar processing",
-      "blurb": "In the study, vaccines tuned for vacuolar antigen processing produced stronger CD8 T cell responses and tumor rejection than matched cytosolic designs. https://www.science.org/doi/10.1126/sciadv.aek1797",
-      "source_url": "https://x.com/EricTopol/status/2139100407578476572",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1797"
     },
     {
       "id": "medrxiv:10.64898/2026.12.24.26371435",
@@ -732,22 +700,6 @@
       "scout_source": "medrxiv"
     },
     {
-      "id": "x:https://x.com/statnews/status/2139090758208528554",
-      "headline": "The top medical advances of 2026",
-      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
-      "source_url": "https://x.com/statnews/status/2139090758208528554",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
-    },
-    {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
       "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
@@ -761,22 +713,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2139108200766992695",
-      "headline": "3 trends to watch in trust in science",
-      "blurb": "The year ahead may show whether efforts to restore trust in science and public health are paying off, including around vaccination and ultraprocessed food. https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
-      "source_url": "https://x.com/statnews/status/2139108200766992695",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
@@ -854,6 +790,22 @@
       "scout_source": "mhra"
     },
     {
+      "id": "x:https://x.com/EricTopol/status/2139099539479183506",
+      "headline": "An unrecognized host response to microbial exposure resets circadian timing",
+      "blurb": "Diverse microbes reset mammalian cellular clocks and shifted phases in plants and algae, with bacterial components raising PER2 in a p38-linked response. https://www.science.org/doi/10.1126/sciadv.aek1492",
+      "source_url": "https://x.com/EricTopol/status/2139099539479183506",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1492"
+    },
+    {
       "id": "sec-edgar:0001193125-26-514026",
       "headline": "The U.S. Food and Drug Administration (“FDA”) informed Cogent Biosciences, Inc. (“Cogent”)",
       "blurb": "Filed Dec 30 on Form 8-K. Cogent Biosciences, Inc. furnished the update.",
@@ -867,6 +819,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "sec-edgar-8k"
+    },
+    {
+      "id": "x:https://x.com/EricTopol/status/2139100407578476572",
+      "headline": "Spherical nucleic acid vaccines with kinetically tuned vacuolar processing",
+      "blurb": "In the study, vaccines tuned for vacuolar antigen processing produced stronger CD8 T cell responses and tumor rejection than matched cytosolic designs. https://www.science.org/doi/10.1126/sciadv.aek1797",
+      "source_url": "https://x.com/EricTopol/status/2139100407578476572",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1797"
     },
     {
       "id": "openai-news:https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -884,6 +852,22 @@
       "scout_source": "openai-news"
     },
     {
+      "id": "x:https://x.com/statnews/status/2139090758208528554",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "source_url": "https://x.com/statnews/status/2139090758208528554",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
+    },
+    {
       "id": "mhra:https://www.gov.uk/government/news/trenibotulinumtoxin-e-boey-approved-for-the-temporary-improvement-of-frown-lines",
       "headline": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
       "blurb": "The MHRA has approved trenibotulinumtoxinE for the temporary treatment of moderate to severe frown lines between the eyebrows when these have an important psychological impact.",
@@ -897,6 +881,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "mhra"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2139108200766992695",
+      "headline": "3 trends to watch in trust in science",
+      "blurb": "The year ahead may show whether efforts to restore trust in science and public health are paying off, including around vaccination and ultraprocessed food. https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
+      "source_url": "https://x.com/statnews/status/2139108200766992695",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/"
     },
     {
       "id": "sec-edgar:0001829126-26-013633",
