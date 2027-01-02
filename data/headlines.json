@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-02T06:23:54.542Z",
+  "generated_at": "2027-01-02T08:23:18.080Z",
   "event_date": "2027-01-02",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -23,9 +23,9 @@
     {
       "id": "orange-book",
       "enabled": true,
-      "status": "ok",
-      "fetched": 8,
-      "note": "Monthly Orange Book zip. Headlines are NDA applications whose last unexpired listed protection falls within 75 days. Listed patents are not verified by FDA."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/media/76860/download"
     },
     {
       "id": "purple-book",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "error",
+      "status": "ok",
       "fetched": 0,
-      "note": "fetch failed"
+      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
     },
     {
       "id": "europepmc",
@@ -121,9 +121,9 @@
     {
       "id": "fda-press",
       "enabled": true,
-      "status": "ok",
-      "fetched": 7,
-      "note": "FDA press-release RSS. U.S. government work, published for syndication. Items are kept when the title or description names a drug, biologic, vaccine, trial, or related topic. The headline is the agency's title. The blurb adds the publication date and, when the description names a product before an outcome clause, that product text."
+      "status": "error",
+      "fetched": 0,
+      "note": "401 from https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
     },
     {
       "id": "nih-news",
@@ -366,18 +366,18 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Giant_lipid_vesicles_%2816193318889%29.jpg/960px-Giant_lipid_vesicles_%2816193318889%29.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Giant_lipid_vesicles_(16193318889).jpg",
-        "credit": "eLife - the journal",
-        "licence": "CC BY 2.0",
-        "basisUrl": "https://creativecommons.org/licenses/by/2.0",
-        "alt": "(c) 2014, Oglęcka et al, subject to a CC-BY 4.0 license (creativecommons.org/licenses/by/4.0/). Free to use and re-use, provided proper attribution is included. Original research a",
-        "width": 960,
-        "height": 780,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
+        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
+        "licence": "CC BY-SA 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "alt": "Chemical structure of Extracellular",
+        "width": 400,
+        "height": 139,
         "hosting": "hotlink",
-        "type": "photo",
+        "type": "diagram",
         "relevance": 3,
-        "reason": "drug \"Vesicles\"",
+        "reason": "drug \"Extracellular\"",
         "provider": "commons"
       }
     },
@@ -409,22 +409,7 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc",
-      "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
-        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Chemical structure of Extracellular",
-        "width": 400,
-        "height": 139,
-        "hosting": "hotlink",
-        "type": "diagram",
-        "relevance": 3,
-        "reason": "drug \"Extracellular\"",
-        "provider": "commons"
-      }
+      "scout_source": "europepmc"
     },
     {
       "id": "clinicaltrials-calendar:NCT07673029:2027-01-09",
@@ -548,19 +533,19 @@
       "linked_url": "https://x.com/neuralink/status/2139063365633036634"
     },
     {
-      "id": "orange-book:204630:2027-01-08",
-      "headline": "Orange Book last listed protection for Provayblue is Jan 8",
-      "blurb": "Last unexpired listing is exclusivity M-303. Exclusivity date is the Orange Book listing.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=N&Appl_No=204630",
+      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
+      "headline": "FDA lists an approval for Khondaya",
+      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
+      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
       "source_type": "regulator",
-      "source_name": "FDA Orange Book",
-      "published_at": "2027-01-08",
-      "significance": 70,
-      "significance_rationale": "orange-loe-exclusivity 64; in 6d +6 = 70. Soonest Orange Book loss of exclusivity is an exclusivity code. Topic tier 3 ×1.",
-      "tier": 3,
+      "source_name": "FDA Drugs@FDA (openFDA)",
+      "published_at": "2026-12-14",
+      "significance": 100,
+      "significance_rationale": "fda-nme 90; priority-review +8; 19d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "orange-book"
+      "scout_source": "openfda-drugsfda"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2139099539479183506",
@@ -579,19 +564,19 @@
       "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1492"
     },
     {
-      "id": "openfda-drugsfda:BLA761479:2026-12-14:ORIG:1",
-      "headline": "FDA lists an approval for Khondaya",
-      "blurb": "Indication not yet published. Novartis Pharms Corp, application BLA 761479, approved 2026-12-14.",
-      "source_url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-      "source_type": "regulator",
-      "source_name": "FDA Drugs@FDA (openFDA)",
-      "published_at": "2026-12-14",
-      "significance": 100,
-      "significance_rationale": "fda-nme 90; priority-review +8; 19d old +3 = 100. Original FDA approval classed Type 1 (new molecular entity). Topic tier 3 ×1 (narrow approval).",
+      "id": "sec-edgar:0001829126-26-013858",
+      "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
+      "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013858/neonctechnologies_ex99-1.htm",
+      "source_type": "filing",
+      "source_name": "SEC EDGAR",
+      "published_at": "2026-12-28",
+      "significance": 88,
+      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 5d old +6 = 88. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "openfda-drugsfda"
+      "scout_source": "sec-edgar-8k"
     },
     {
       "id": "x:https://x.com/EricTopol/status/2139100407578476572",
@@ -610,19 +595,19 @@
       "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1797"
     },
     {
-      "id": "sec-edgar:0001829126-26-013858",
-      "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
-      "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013858/neonctechnologies_ex99-1.htm",
-      "source_type": "filing",
-      "source_name": "SEC EDGAR",
-      "published_at": "2026-12-28",
+      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
+      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
+      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
       "significance": 88,
-      "significance_rationale": "sec-8k 58; clinical-readout +16; pivotal-readout +8; 5d old +6 = 88. SEC Form 8-K for a company whose ticker is already in calendar/calendar.json. Clinical readouts and regulatory updates rank above routine corporate filings. Topic tier 3 ×1 (narrow approval).",
+      "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "sec-edgar-8k"
+      "scout_source": "ema"
     },
     {
       "id": "x:https://x.com/statnews/status/2139108200766992695",
@@ -641,15 +626,15 @@
       "linked_url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/"
     },
     {
-      "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
-      "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
-      "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yorlivi",
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
       "source_type": "regulator",
       "source_name": "European Medicines Agency",
       "published_at": "2026-12-10",
       "significance": 88,
-      "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
+      "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -670,21 +655,6 @@
       "topic_weight": 1.35,
       "scout_source": "x",
       "linked_url": "https://www.cell.com/cell-biomaterials/fulltext/S3050-5623(26)00336-3"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 88,
-      "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
     },
     {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
@@ -867,21 +837,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "headline": "FDA Finalizes Guidances Aimed at Reducing Risk of Tuberculosis Transmission and Sepsis Risk",
-      "blurb": "Food and Drug Administration today announced it has has finalized two guidance documents to help tissue banks and other organizations better screen donors and protect.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-finalizes-guidances-aimed-reducing-risk-tuberculosis-transmission-and-sepsis-risk-through",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 15d old +3 = 73. FDA press release. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "nih-reporter:11388995",
       "headline": "Graph-Driven Wastewater Genomics: ML Imputation, Exposure Networks, and CRISPR-Virus Dynamics",
       "blurb": "Cornell University received $34,354 in NIH funding (F31). Project start Nov 15.",
@@ -897,21 +852,6 @@
       "scout_source": "nih-reporter"
     },
     {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "headline": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
-      "blurb": "Food and Drug Administration took two significant actions to further advance the Trump Administration’s Operation TrialBlazer, an initiative announced six months ago to help accelerate.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-18",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 15d old +3 = 73. FDA press release. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
-    },
-    {
       "id": "deepmind:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "blurb": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
@@ -925,21 +865,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "fda-press:http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "headline": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
-      "blurb": "The FDA approved Galleri, a prescription blood test that uses a single blood draw to screen for multiple types of cancer in adults aged 50.",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
-      "source_type": "news",
-      "source_name": "FDA press releases",
-      "published_at": "2026-12-15",
-      "significance": 73,
-      "significance_rationale": "fda-press 70; 18d old +3 = 73. FDA press release. Topic tier 3 ×1 (fda approval).",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "fda-press"
     },
     {
       "id": "openai-news:https://openai.com/index/reconstructing-molecular-structures-with-ai",
