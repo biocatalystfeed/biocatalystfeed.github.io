@@ -3,6 +3,27 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2139403617446621641",
+      "linkedUrl": "https://www.statnews.com/2026/12/21/longevity-business-sees-market-opportunity-dementia-prevention/",
+      "postedAt": "2027-01-02",
+      "headline": "The keys to staving off Alzheimer’s? You can pay to find out",
+      "blurb": "Brain health businesses are selling prevention-oriented services, prompting expert warnings about exaggerated claims and exploitation of customers.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2139390491611603064",
+      "linkedUrl": "https://www.science.org/doi/10.1126/sciadv.aeh7290",
+      "postedAt": "2027-01-02",
+      "headline": "Alpha cell inflammation during human pancreas aging and type 2 diabetes",
+      "blurb": "Interferon signaling recruited CD8 T cells to islets, whereas calorie restriction reduced this response in mice.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/sciadv.aeh7290"
+    },
+    {
       "handle": "davidasinclair",
       "postUrl": "https://x.com/davidasinclair/status/2139343450076291407",
       "linkedUrl": "https://lifespan.com/blogs/magazine/2027-the-year-longevity-science-and-everything-else-goes-exponential",
@@ -62,17 +83,6 @@
       "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights.",
       "kind": "other",
       "blurbSource": "page-description"
-    },
-    {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2138676892513567169",
-      "linkedUrl": "https://www.cell.com/cell-biomaterials/fulltext/S3050-5623(26)00336-3",
-      "postedAt": "2026-12-31",
-      "headline": "Machine learning-assisted photoacousticrobots enable risk stratification of atherosclerosis",
-      "blurb": "Photoacoustic nanorobots were designed to image denatured collagen in plaques, and machine learning was used to stratify atherosclerosis risk.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1016/j.celbio.2026.100680"
     }
   ]
 }
