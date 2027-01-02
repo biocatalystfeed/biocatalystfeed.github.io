@@ -3,6 +3,28 @@
   "enabled": true,
   "picks": [
     {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2139100407578476572",
+      "linkedUrl": "https://www.science.org/doi/10.1126/sciadv.aek1797",
+      "postedAt": "2027-01-01",
+      "headline": "Spherical nucleic acid vaccines with kinetically tuned vacuolar processing",
+      "blurb": "In the study, vaccines tuned for vacuolar antigen processing produced stronger CD8 T cell responses and tumor rejection than matched cytosolic designs.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/sciadv.aek1797"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2139099539479183506",
+      "linkedUrl": "https://www.science.org/doi/10.1126/sciadv.aek1492",
+      "postedAt": "2027-01-01",
+      "headline": "An unrecognized host response to microbial exposure resets circadian timing",
+      "blurb": "Diverse microbes reset mammalian cellular clocks and shifted phases in plants and algae, with bacterial components raising PER2 in a p38-linked response.",
+      "kind": "paper",
+      "blurbSource": "crossref",
+      "doi": "10.1126/sciadv.aek1492"
+    },
+    {
       "handle": "neuralink",
       "postUrl": "https://x.com/neuralink/status/2139063365633036634",
       "linkedUrl": "https://x.com/neuralink/status/2139063365633036634",
@@ -12,15 +34,25 @@
       "kind": "other"
     },
     {
-      "handle": "davidasinclair",
-      "postUrl": "https://x.com/davidasinclair/status/2138821129896894677",
-      "linkedUrl": "https://spj.science.org/doi/10.34133/csbj.0292",
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2139108200766992695",
+      "linkedUrl": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
       "postedAt": "2027-01-01",
-      "headline": "Distance, survival, and sex: addressing a 3-way trade-off in healthspan trial recruitment",
-      "blurb": "Routine tests were used to find sex-balanced adults aged 52 to 79 who had moved away from healthy physiology but still had low short-term mortality.",
+      "headline": "3 trends to watch in trust in science",
+      "blurb": "The year ahead may show whether efforts to restore trust in science and public health are paying off, including around vaccination and ultraprocessed food.",
+      "kind": "other",
+      "blurbSource": "page-description"
+    },
+    {
+      "handle": "EricTopol",
+      "postUrl": "https://x.com/EricTopol/status/2138676892513567169",
+      "linkedUrl": "https://www.cell.com/cell-biomaterials/fulltext/S3050-5623(26)00336-3",
+      "postedAt": "2026-12-31",
+      "headline": "Machine learning-assisted photoacousticrobots enable risk stratification of atherosclerosis",
+      "blurb": "Photoacoustic nanorobots were designed to image denatured collagen in plaques, and machine learning was used to stratify atherosclerosis risk.",
       "kind": "paper",
-      "blurbSource": "crossref",
-      "doi": "10.34133/csbj.0292"
+      "blurbSource": "abstract",
+      "doi": "10.1016/j.celbio.2026.100680"
     },
     {
       "handle": "statnews",
@@ -33,15 +65,14 @@
       "blurbSource": "page-description"
     },
     {
-      "handle": "EricTopol",
-      "postUrl": "https://x.com/EricTopol/status/2138663948769792395",
-      "linkedUrl": "https://www.cell.com/med/abstract/S2666-6340(26)00401-0",
+      "handle": "statnews",
+      "postUrl": "https://x.com/statnews/status/2138573379313569889",
+      "linkedUrl": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/",
       "postedAt": "2026-12-31",
-      "headline": "Early-life sugar restriction during the first 1,000 days and adult kidney disease",
-      "blurb": "Longer exposure to UK sugar rationing in the first 1,000 days was associated with lower adult risks of chronic kidney disease and acute kidney injury.",
-      "kind": "paper",
-      "blurbSource": "abstract",
-      "doi": "10.1016/j.medj.2026.101398"
+      "headline": "Inside one doctor's efforts to preserve the lost art of breech births",
+      "blurb": "One of the last US doctors offering vaginal breech birth as an alternative to cesarean delivery is planning to retire.",
+      "kind": "other",
+      "blurbSource": "page-description"
     }
   ]
 }
