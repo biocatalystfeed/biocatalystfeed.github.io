@@ -1,6 +1,6 @@
 {
   "schema": "biocat-headlines/1",
-  "generated_at": "2027-01-02T12:23:22.737Z",
+  "generated_at": "2027-01-02T14:23:37.573Z",
   "event_date": "2027-01-02",
   "generator": "scripts/headlines/populate.mjs",
   "user_agent": "BioCatalystFeed-Headlines/0.1 (+https://biocat.ai/headlines/; contact@biocat.ai)",
@@ -51,9 +51,9 @@
     {
       "id": "health-canada-noc",
       "enabled": true,
-      "status": "ok",
+      "status": "error",
       "fetched": 0,
-      "note": "Health Canada Notice of Compliance Database. Contains information licensed under the Open Government Licence – Canada. Administrative and veterinary notices are dropped."
+      "note": "fetch failed"
     },
     {
       "id": "europepmc",
@@ -352,6 +352,22 @@
   ],
   "items": [
     {
+      "id": "x:https://x.com/davidasinclair/status/2139343450076291407",
+      "headline": "2027: The year longevity science (and everything else) goes exponential",
+      "blurb": "A magazine article opens with a recipient marking one year without dialysis after receiving a kidney from a genetically engineered pig. https://lifespan.com/blogs/magazine/2027-the-year-longevity-science-and-everything-else-goes-exponential",
+      "source_url": "https://x.com/davidasinclair/status/2139343450076291407",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-02",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; in 0d +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 1 ×2.8 (longevity).",
+      "tier": 3,
+      "topic_tier": 1,
+      "topic_weight": 2.8,
+      "scout_source": "x",
+      "linked_url": "https://lifespan.com/blogs/magazine/2027-the-year-longevity-science-and-everything-else-goes-exponential"
+    },
+    {
       "id": "europepmc:MED:43155385",
       "headline": "Extracellular Vesicles: Carriers of Immunosenescence and Inflammaging",
       "blurb": "The same vesicles are also being tested as a means of dampening that state. Published in Immunological reviews.",
@@ -366,16 +382,16 @@
       "topic_weight": 2.8,
       "scout_source": "europepmc",
       "image": {
-        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Collagen-and-extracellular-matrix.tif/lossy-page1-500px-Collagen-and-extracellular-matrix.tif.jpg",
-        "sourcePage": "https://commons.wikimedia.org/wiki/File:Collagen-and-extracellular-matrix.tif",
-        "credit": "Illustration by David S. Goodsell, RCSB Protein Data Bank. doi: 10.2210/rcsb_pdb/goodsell-gallery-033",
-        "licence": "CC BY-SA 4.0",
-        "basisUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "alt": "Chemical structure of Extracellular",
-        "width": 400,
-        "height": 139,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Extracellular_Matrix_gl.png/960px-Extracellular_Matrix_gl.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix_gl.png",
+        "credit": "Extracellular matrix gl.png : Twooars derivative work: Miguelferig",
+        "licence": "CC0",
+        "basisUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "alt": "extracellular matrix with base membrane and endothelium",
+        "width": 960,
+        "height": 692,
         "hosting": "hotlink",
-        "type": "diagram",
+        "type": "photo",
         "relevance": 3,
         "reason": "drug \"Extracellular\"",
         "provider": "commons"
@@ -409,7 +425,22 @@
       "tier": 3,
       "topic_tier": 1,
       "topic_weight": 2.8,
-      "scout_source": "europepmc"
+      "scout_source": "europepmc",
+      "image": {
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Extracellular_Matrix.png/960px-Extracellular_Matrix.png",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Extracellular_Matrix.png",
+        "credit": "Twooars",
+        "licence": "Public domain",
+        "basisUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "alt": "Schema de la Matrice Extracellulaire",
+        "width": 960,
+        "height": 644,
+        "hosting": "hotlink",
+        "type": "diagram",
+        "relevance": 3,
+        "reason": "drug \"Extracellular\"",
+        "provider": "commons"
+      }
     },
     {
       "id": "clinicaltrials-calendar:NCT07673029:2027-01-09",
@@ -426,19 +457,19 @@
       "topic_weight": 1,
       "scout_source": "clinicaltrials-calendar",
       "image": {
-        "src": "https://images-assets.nasa.gov/image/0004391/0004391~small.jpg",
-        "sourcePage": "https://images.nasa.gov/details/0004391",
-        "credit": "NASA",
-        "licence": "Public domain (U.S. government work)",
-        "basisUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-        "alt": "High magnification view of human primary breast tumor cells after 56 days of culture in a NASA Bioreactor. The arrow points to bead surface indicating breast cancer cells (as noted",
-        "width": 640,
-        "height": 418,
+        "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Heterogeneous_breast_tumor_in_3D.jpg/960px-Heterogeneous_breast_tumor_in_3D.jpg",
+        "sourcePage": "https://commons.wikimedia.org/wiki/File:Heterogeneous_breast_tumor_in_3D.jpg",
+        "credit": "Sshah74",
+        "licence": "CC BY 4.0",
+        "basisUrl": "https://creativecommons.org/licenses/by/4.0",
+        "alt": "This is a pre-malignant breast tumor grown from breast cancer cells in a 3D matrix that mimics human breast tissue. The blue represents a nucleus, found in each cell present in the",
+        "width": 960,
+        "height": 960,
         "hosting": "hotlink",
-        "type": "photo",
+        "type": "micrograph",
         "relevance": 3,
-        "provider": "nasa",
-        "reason": "exact condition \"breast cancer\" shown as a photo"
+        "reason": "exact condition \"breast cancer\" shown as a micrograph",
+        "provider": "commons"
       }
     },
     {
@@ -563,22 +594,6 @@
       "scout_source": "openfda-drugsfda"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2139099539479183506",
-      "headline": "An unrecognized host response to microbial exposure resets circadian timing",
-      "blurb": "Diverse microbes reset mammalian cellular clocks and shifted phases in plants and algae, with bacterial components raising PER2 in a p38-linked response. https://www.science.org/doi/10.1126/sciadv.aek1492",
-      "source_url": "https://x.com/EricTopol/status/2139099539479183506",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1492"
-    },
-    {
       "id": "sec-edgar:0001829126-26-013858",
       "headline": "NeOnc Receives FDA Comment Letter Outlining a Phase 3 Accelerated Approval Pathway",
       "blurb": "The company announced that it has received a Comment Letter from the U.S. Food and Drug Administration (FDA) with the agency’s preliminary comments ahead. Filed Dec 28 on Form 8-K.",
@@ -594,22 +609,6 @@
       "scout_source": "sec-edgar-8k"
     },
     {
-      "id": "x:https://x.com/EricTopol/status/2139100407578476572",
-      "headline": "Spherical nucleic acid vaccines with kinetically tuned vacuolar processing",
-      "blurb": "In the study, vaccines tuned for vacuolar antigen processing produced stronger CD8 T cell responses and tumor rejection than matched cytosolic designs. https://www.science.org/doi/10.1126/sciadv.aek1797",
-      "source_url": "https://x.com/EricTopol/status/2139100407578476572",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1797"
-    },
-    {
       "id": "ema:EMEA/H/C/006515:ema-opinion:2026-12-10",
       "headline": "EU recommends norucholic acid (Yorlivi) for primary sclerosing cholangitis (PSC) in adults",
       "blurb": "Applicant Dr. Falk Pharma GmbH, product number EMEA/H/C/006515.",
@@ -619,37 +618,6 @@
       "published_at": "2026-12-10",
       "significance": 88,
       "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1.",
-      "tier": 5,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "ema"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2139108200766992695",
-      "headline": "3 trends to watch in trust in science",
-      "blurb": "The year ahead may show whether efforts to restore trust in science and public health are paying off, including around vaccination and ultraprocessed food. https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
-      "source_url": "https://x.com/statnews/status/2139108200766992695",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2027-01-01",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/"
-    },
-    {
-      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
-      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
-      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
-      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-      "source_type": "regulator",
-      "source_name": "European Medicines Agency",
-      "published_at": "2026-12-10",
-      "significance": 88,
-      "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
       "tier": 5,
       "topic_tier": 3,
       "topic_weight": 1,
@@ -672,6 +640,21 @@
       "linked_url": "https://www.cell.com/cell-biomaterials/fulltext/S3050-5623(26)00336-3"
     },
     {
+      "id": "ema:EMEA/H/C/006770:ema-opinion:2026-12-10",
+      "headline": "Europe recommends BeOne Medicines' Beqalzi for relapsed or refractory mantle cell lymphoma (MCL)",
+      "blurb": "Applicant BeOne Medicines Netherlands B.V., product number EMEA/H/C/006770.",
+      "source_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
+      "source_type": "regulator",
+      "source_name": "European Medicines Agency",
+      "published_at": "2026-12-10",
+      "significance": 88,
+      "significance_rationale": "ema-opinion 84; conditional +4; 23d old 0 = 88. EMA opinion on a medicine that is not yet authorised in this export. Topic tier 3 ×1 (narrow approval).",
+      "tier": 5,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "ema"
+    },
+    {
       "id": "openfda-crl:CRL_NDA221226_20261214.pdf",
       "headline": "Praxis Precision Medicines receives an FDA complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name clinical and safety. Application NDA 221226, letter date Dec 14.",
@@ -685,6 +668,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
+    },
+    {
+      "id": "x:https://x.com/EricTopol/status/2139099539479183506",
+      "headline": "An unrecognized host response to microbial exposure resets circadian timing",
+      "blurb": "Diverse microbes reset mammalian cellular clocks and shifted phases in plants and algae, with bacterial components raising PER2 in a p38-linked response. https://www.science.org/doi/10.1126/sciadv.aek1492",
+      "source_url": "https://x.com/EricTopol/status/2139099539479183506",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1492"
     },
     {
       "id": "ema:EMEA/H/C/005750:ema-opinion:2026-12-10",
@@ -702,6 +701,22 @@
       "scout_source": "ema"
     },
     {
+      "id": "x:https://x.com/EricTopol/status/2139100407578476572",
+      "headline": "Spherical nucleic acid vaccines with kinetically tuned vacuolar processing",
+      "blurb": "In the study, vaccines tuned for vacuolar antigen processing produced stronger CD8 T cell responses and tumor rejection than matched cytosolic designs. https://www.science.org/doi/10.1126/sciadv.aek1797",
+      "source_url": "https://x.com/EricTopol/status/2139100407578476572",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.science.org/doi/10.1126/sciadv.aek1797"
+    },
+    {
       "id": "medrxiv:10.64898/2026.12.24.26371435",
       "headline": "Artificial Intelligence Analysis of Routine Echocardiography to Detect Obstructive Coronary Artery Disease",
       "blurb": "Performance was compared with a baseline model, a logistic regression incorporating cardiovascular risk factors, LVEF, and RWMA, as well as the PREVENT atherosclerotic cardiovascular disease. Posted on medRxiv. Preprint, not peer-reviewed.",
@@ -717,6 +732,22 @@
       "scout_source": "medrxiv"
     },
     {
+      "id": "x:https://x.com/statnews/status/2139090758208528554",
+      "headline": "The top medical advances of 2026",
+      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
+      "source_url": "https://x.com/statnews/status/2139090758208528554",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
+    },
+    {
       "id": "openfda-crl:CRL_NDA220045_20261207.pdf",
       "headline": "FDA sends Eagle Pharmaceuticals, Inc. a complete response letter",
       "blurb": "A complete response letter means the application was not approved as submitted, and the headings name facility and safety. Application NDA 220045, letter date Dec 7.",
@@ -730,6 +761,22 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "openfda-crl"
+    },
+    {
+      "id": "x:https://x.com/statnews/status/2139108200766992695",
+      "headline": "3 trends to watch in trust in science",
+      "blurb": "The year ahead may show whether efforts to restore trust in science and public health are paying off, including around vaccination and ultraprocessed food. https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/",
+      "source_url": "https://x.com/statnews/status/2139108200766992695",
+      "source_type": "news",
+      "source_name": "X",
+      "published_at": "2027-01-01",
+      "significance": 64,
+      "significance_rationale": "x-pick 58; 1d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "tier": 3,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "scout_source": "x",
+      "linked_url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/"
     },
     {
       "id": "purple-book:125825:new:2026-10-30",
@@ -987,20 +1034,19 @@
       "scout_source": "deepmind"
     },
     {
-      "id": "x:https://x.com/statnews/status/2138571365082861593",
-      "headline": "The top medical advances of 2026",
-      "blurb": "A year-end review describes 2026 as a strong year for medical innovation and lists selected highlights. https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/",
-      "source_url": "https://x.com/statnews/status/2138571365082861593",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
+      "id": "medrxiv:10.64898/2026.12.22.26371120",
+      "headline": "Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis",
+      "blurb": "The hybrid retriever achieved a top-1 accuracy of 78.8%, compared with 62.6% for vector-based retrieval alone. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371120",
+      "source_type": "paper",
+      "source_name": "medRxiv",
+      "published_at": "2026-12-29",
+      "significance": 62,
+      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
       "tier": 3,
       "topic_tier": 3,
       "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/top-medical-advances-of-2026/"
+      "scout_source": "medrxiv"
     },
     {
       "id": "deepmind:https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -1016,37 +1062,6 @@
       "topic_tier": 3,
       "topic_weight": 1,
       "scout_source": "deepmind"
-    },
-    {
-      "id": "x:https://x.com/statnews/status/2138573379313569889",
-      "headline": "Inside one doctor's efforts to preserve the lost art of breech births",
-      "blurb": "One of the last US doctors offering vaginal breech birth as an alternative to cesarean delivery is planning to retire. https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/",
-      "source_url": "https://x.com/statnews/status/2138573379313569889",
-      "source_type": "news",
-      "source_name": "X",
-      "published_at": "2026-12-31",
-      "significance": 64,
-      "significance_rationale": "x-pick 58; 2d old +6 = 64. Curated X post. The post text is not copied. The item links to the post and to a primary source. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "x",
-      "linked_url": "https://www.statnews.com/2026/12/31/how-to-deliver-breech-babies-vaginally-one-doctors-story/"
-    },
-    {
-      "id": "medrxiv:10.64898/2026.12.22.26371120",
-      "headline": "Epiflow: Human-Artificial Intelligence Collaboration for Observational Study Design and Analysis",
-      "blurb": "The hybrid retriever achieved a top-1 accuracy of 78.8%, compared with 62.6% for vector-based retrieval alone. Posted on medRxiv. Preprint, not peer-reviewed.",
-      "source_url": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371120",
-      "source_type": "paper",
-      "source_name": "medRxiv",
-      "published_at": "2026-12-29",
-      "significance": 62,
-      "significance_rationale": "paper-ai 56; 4d old +6 = 62. Paper whose title names a machine-learning or AI method in biology. Topic tier 3 ×1.",
-      "tier": 3,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "scout_source": "medrxiv"
     },
     {
       "id": "biorxiv:10.64898/2026.12.11.772858",
@@ -1066,7 +1081,7 @@
     {
       "id": "medrxiv:10.64898/2026.10.12.26365328",
       "headline": "Artificial Intelligence-Based Modeling to Aid in the Identification of Genetic Conditions in Infants",
-      "blurb": ": Retrospective single-center cohort of 1,566 children with congenital heart disease and a confirmed genetic diagnosis. Posted on medRxiv. Preprint, not peer-reviewed.",
+      "blurb": "Methods and resultsRetrospective single-center cohort of 1,566 children with congenital heart disease and a confirmed genetic diagnosis. Posted on medRxiv. Preprint, not peer-reviewed.",
       "source_url": "https://www.medrxiv.org/content/10.64898/2026.10.12.26365328",
       "source_type": "paper",
       "source_name": "medRxiv",
