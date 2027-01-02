@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T20:21:24.638Z",
+  "generated_at": "2027-01-02T06:58:34.923Z",
   "shows": [
     {
       "name": "Joe Rogan Experience",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCzQUP1qoWDoEbmsQxvdjxgQ"
     },
     {
       "name": "Huberman Lab",
@@ -19,15 +19,15 @@
       "name": "Diary of a CEO",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCGq-a57w-aPwyi3pW7XLiHw"
     },
     {
       "name": "The Drive",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UC8kGsMa0LygSX9nkBcBH1Sg"
     },
     {
       "name": "60 Minutes",
@@ -40,8 +40,8 @@
       "name": "Today",
       "tier": "A",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UChDKyKQ59fYz3JO2fl0Z6sg"
     },
     {
       "name": "CBS Mornings",
@@ -68,8 +68,8 @@
       "name": "Bryan Johnson",
       "tier": "B",
       "feed": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg",
-      "status": "ok",
-      "error": null
+      "status": "error",
+      "error": "503 from https://www.youtube.com/feeds/videos.xml?channel_id=UCnRVL1-HJnXWB_Xi2dAoTcg"
     },
     {
       "name": "Modern Wisdom",
@@ -890,6 +890,22 @@
       ],
       "verdict": "candidate",
       "first_seen": "2026-12-07T08:50:31.119Z"
+    },
+    {
+      "show": "Modern Wisdom",
+      "tier": "B",
+      "title": "The Psychology Of People Who Refuse To Quit - Ross Edgley - #1196",
+      "url": "https://prfx.byspotify.com/e/pscrb.fm/rss/p/claritaspod.com/measure/traffic.megaphone.fm/SIXMSB7870546624.mp3",
+      "published": "2027-01-02T06:00:00.000Z",
+      "score": 0.52,
+      "topic_tier": 3,
+      "topic_weight": 1,
+      "weighted_score": 0.52,
+      "matched": [
+        "brain"
+      ],
+      "verdict": "candidate",
+      "first_seen": "2027-01-02T06:58:34.923Z"
     },
     {
       "show": "Modern Wisdom",
@@ -3405,22 +3421,6 @@
       "title": "Holiday Gift Card Tips: Organization, Selling for Cash, More",
       "url": "https://www.youtube.com/watch?v=HHkYSnMO3Wc",
       "published": "2026-12-23T15:30:28.000Z",
-      "score": 0,
-      "topic_tier": 3,
-      "topic_weight": 1,
-      "weighted_score": 0,
-      "matched": [
-        "business"
-      ],
-      "verdict": "skip",
-      "first_seen": "2026-12-23T23:27:00.341Z"
-    },
-    {
-      "show": "Today",
-      "tier": "A",
-      "title": "How to Keep Your Family Safe During the Holiday ‘Triple-Demic’",
-      "url": "https://www.youtube.com/watch?v=uXvP9EzcJ20",
-      "published": "2026-12-23T15:08:33.000Z",
       "score": 0,
       "topic_tier": 3,
       "topic_weight": 1,
